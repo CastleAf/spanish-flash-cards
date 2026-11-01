@@ -1,0 +1,326 @@
+# Spanish Flash Cards — Plan
+
+> Status: **Planning** · Last updated: 2026-11-01
+> Owner: CastleAf · Repo: `CastleAf/spanish-flash-cards`
+
+A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, icons, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
+
+---
+
+## 1. Decisions so far
+
+| Area | Decision |
+|---|---|
+| Audience | Me first, designed to go public later (licensing, landing page, accounts matter) |
+| Reference language | English (cards are ES ↔ EN) |
+| Primary device | iPhone (iOS Safari PWA constraints apply; see §9) |
+| Data storage | Local-first (IndexedDB) with export/import; login + cloud sync in a later phase |
+| Card direction | Both directions, scheduled separately: ES→EN (recognise) and EN→ES (produce) |
+| Grading | Swipe: left = forgot, right = knew it, up = too easy |
+| Scheduling | FSRS (`ts-fsrs`) |
+| Session modes | Daily review · Endless random practice · Practice by topic/level · Typed answer / quiz |
+| Dataset | Scripted pipeline: open sources + LLM enrichment, versioned JSON in repo |
+| Word unit | Lemmas + key irregular forms as their own cards (`hay`, `fue`, `voy`…) |
+| Card fields | Word + article/gender + part of speech + EN translation(s) + example sentence (ES+EN) + icon (when meaningful) + audio |
+| Audio | Pre-generated neural TTS (Azure Speech, es-ES), static MP3s, cached offline |
+| Icons | Commercial-safe sets only: OpenMoji (primary), Twemoji / Noto Emoji (fallback). No ARASAAC (non-commercial licence) |
+| Words without a meaningful icon | No icon; the layout still works without one |
+| Accents in typed answers | Accepted but flagged ("Mind the accent: canción"); a setting switches to strict |
+| New word order | By frequency (most common first) |
+| Grammar | Verb search + full tables (incl. *vosotros*), rules per tense, conjugation drills, general grammar topics |
+| Progress | Streak + daily goal, stats dashboard, word list with status, daily reminders (later phase) |
+| Stack | Vite + React + TypeScript + Tailwind + `vite-plugin-pwa` + Dexie + `ts-fsrs` |
+| Hosting | Cloudflare Pages (app) + Cloudflare R2 (audio) |
+| Enrichment cost | Done in Claude Code batches (no API key), validated by scripts; Azure TTS free tier |
+| Visual style | To be decided: 2–3 mockups in Phase 0 before building the UI |
+| MVP | Core loop (see Phase 2) |
+
+### Defaults I picked (change any of these)
+- **New words per day:** 10 (setting: 0–50). **Max reviews per day:** unlimited (setting).
+- **EN→ES card unlock:** the production card for a word is introduced only after its ES→EN card's first successful review, so beginners aren't overloaded.
+- **Sibling burying:** the two directions of the same word are never shown on the same day.
+- **Swipe → FSRS rating:** left = `Again`, right = `Good`, up = `Easy` (`Hard` is not used).
+- **Practice modes and the schedule:** Endless / topic practice only update FSRS when the card is actually due; otherwise they're "free practice" and are logged but don't reschedule. Typed/quiz answers in the daily session map to: wrong → `Again`, correct (or accent-flagged) → `Good`.
+- **Target retention:** 90% (FSRS `request_retention = 0.9`, setting 80–95%).
+- **Audio:** autoplay the Spanish word when the Spanish side is shown (setting); tap to replay; long-press for slow speed.
+- **App UI language:** English.
+- **Demo / landing page:** because the app is local-first, "Try it" on the landing page just opens the app as a guest with full functionality. An account is only needed later for sync.
+
+---
+
+## 2. Functional requirements
+
+### 2.1 Flashcards (core)
+- **F1** Card front shows the prompt (ES word + article + audio for ES→EN, or the EN meaning for EN→ES); a tap flips it.
+- **F2** Card back shows: the Spanish word with article (`el perro`), part of speech, EN translation(s), example sentence ES + EN (with its own audio), the icon if any, a CEFR level badge, and the topic.
+- **F3** Grade by swipe (left / right / up), with button fallbacks for accessibility. **Undo** the last grade.
+- **F4** FSRS scheduling per (word, direction) card. Every review is logged.
+- **F5** Daily session = due reviews first (most overdue first), mixed with N new cards in frequency order, ending on a "Done for today" screen with a summary.
+- **F6** Option to **"I already know this"** on a new card: it is marked as known and pushed far out, which lets non-beginners skip basics quickly.
+- **F7** Leech detection: a card forgotten 8+ times is flagged and offered for suspension or review in the word list.
+
+### 2.2 Other study modes (Phase 3)
+- **F8** Endless random practice (random, or weighted toward weak cards).
+- **F9** Practice by topic and/or CEFR level (filters can be combined).
+- **F10** Typed-answer mode (EN→ES): an on-screen helper row for `á é í ó ú ü ñ ¿ ¡`, with accent-tolerant checking (see defaults) and an article check for nouns (`perro` vs `el perro`; configurable).
+- **F11** Multiple-choice mode (4 options, distractors from the same POS/topic).
+- **F12** (Suggestion) Listening mode: audio only, then recall the meaning.
+
+### 2.3 Word list
+- **F13** Browse every word, with search (accent-insensitive) and filters by CEFR, topic, POS, and status (`new` / `learning` / `known` / `suspended`).
+- **F14** Word detail page: all fields, both card states (next due, stability), review history, and a link to the conjugation table for verbs.
+- **F15** Manual actions: suspend, reset, mark as known.
+
+### 2.4 Progress (Phase 4)
+- **F16** Daily goal (cards/day) with streak counting (one streak freeze per week, optional).
+- **F17** Stats: words known per CEFR level, a calendar heatmap, true retention, a 30-day review forecast, and time studied.
+- **F18** Daily reminder push notifications (Phase 7, which needs a backend; iOS requires the installed PWA).
+
+### 2.5 Grammar (Phase 6)
+- **F19** Verb search (accent-insensitive, also finds a verb from a conjugated form: `tuve` → `tener`).
+- **F20** Full conjugation tables covering indicative (presente, pretérito perfecto, pretérito indefinido, imperfecto, pluscuamperfecto, futuro, condicional, plus compound tenses), subjunctive (presente, imperfecto -ra/-se, perfecto, pluscuamperfecto), imperative (affirmative/negative), gerund and participle. All persons, including **vosotros**. Irregular forms are highlighted.
+- **F21** A short explanation per tense at the top: usage, formation, and 2–3 examples.
+- **F22** Conjugation drills (verb + person + tense → type the form), optionally scheduled with FSRS.
+- **F23** Grammar topic pages: ser vs estar, por vs para, articles and gender, pronouns (direct/indirect/reflexive), *gustar*-type verbs, preterite vs imperfect, and so on.
+
+### 2.6 Accounts, sync, public launch (Phase 7)
+- **F24** Optional account (email magic link and/or Sign in with Apple/Google).
+- **F25** Sync of review logs and settings across devices (offline-safe merge; see §5).
+- **F26** Landing page with a "Try it" button (guest mode) and attributions/licences.
+
+### 2.7 Later
+- **F27** Expressions/idioms as their own card type (`echar de menos`, `vale`, `¡qué guay!`).
+- **F28** Variant switch es-ES ↔ Latin American Spanish (vocabulary differences such as `ordenador/computadora` and `coche/carro`, *ustedes* instead of *vosotros*, and a seseo voice).
+
+### 2.8 Settings and data
+- **F29** Settings: new/day, max reviews, retention, audio autoplay, accent strictness, theme (light/dark/system), and an icon on/off toggle.
+- **F30** Export/import all progress as a JSON file (the backup before sync exists). A reminder appears if no backup has been made in 14 days.
+
+---
+
+## 3. Non-functional requirements
+- **N1 Offline-first:** after the first load the app fully works offline. The data for unlocked words is precached; audio is cached when first played, and the next ~50 new cards plus all due cards are prefetched.
+- **N2 Mobile UX:** one-thumb use; a card renders in under 100 ms; swipes run at 60 fps; respects iOS safe areas; no zoom on input focus.
+- **N3 Installable:** a manifest, icons, splash screens, and an iOS "Add to Home Screen" instruction sheet (iOS has no install prompt).
+- **N4 Durability:** call `navigator.storage.persist()`; IndexedDB schema migrations are versioned; export is always available.
+- **N5 Performance budget:** initial JS under 200 KB gzipped; word data is split into frequency chunks (1–1k, 1k–2k, …) and loaded lazily.
+- **N6 Accessibility:** buttons as an alternative to every swipe, sufficient contrast, `lang="es"` on Spanish text (correct screen-reader pronunciation), reduced-motion support.
+- **N7 Licensing compliance:** every data source is tracked in `data/SOURCES.md`, and attributions are shown in-app (see §6.4).
+- **N8 Quality:** unit tests for scheduling, answer checking, and data validation; e2e tests at iPhone viewport; CI on every push.
+
+---
+
+## 4. Architecture
+
+```
+┌────────────────────────── iPhone (installed PWA) ──────────────────────────┐
+│  React UI ── state (Zustand) ── domain logic (scheduler, session, checker) │
+│                     │                                                      │
+│              Dexie / IndexedDB  ← progress, review logs, settings          │
+│                     │                                                      │
+│  Service Worker (Workbox): precache app + word chunks, runtime-cache audio │
+└─────────────────────┬──────────────────────────────────────────────────────┘
+                      │ HTTPS (static)
+        ┌─────────────┴─────────────┐
+        │ Cloudflare Pages          │  app bundle + /data/words-*.json
+        │ Cloudflare R2 (+ CDN)     │  /audio/<hash>.mp3
+        └───────────────────────────┘
+   Phase 7 adds: Supabase (auth + Postgres for sync) and a Cloudflare Worker (web push)
+```
+
+### 4.1 Tech stack
+- **App:** Vite, React 19, TypeScript (strict), Tailwind CSS, React Router, Zustand (UI state), Dexie + `dexie-react-hooks` (persistence), `ts-fsrs` (scheduling), `vite-plugin-pwa` / Workbox (offline), Framer Motion or `@use-gesture/react` (swipe).
+- **Pipeline:** Node + TypeScript scripts (`tsx`), `zod` for schema validation, the Azure Speech SDK/REST for TTS, and the R2 upload via the S3-compatible API.
+- **Quality:** Vitest, Testing Library, Playwright (WebKit iPhone profile), ESLint, Prettier, GitHub Actions.
+- **Later:** Supabase (auth + Postgres + RLS), a Cloudflare Worker for Web Push (VAPID).
+
+### 4.2 Repository layout (planned)
+```
+/                  Vite app (src/, public/, index.html)
+  src/
+    app/           routes, layout, providers
+    features/      review/, practice/, words/, grammar/, stats/, settings/
+    domain/        scheduler.ts, session.ts, answerCheck.ts, types.ts
+    db/            dexie schema + migrations
+    data/          loaders for word chunks
+/pipeline          data scripts: fetch → lemmatise → enrich → icons → audio → build
+/data
+  raw/             downloaded sources (gitignored)
+  enriched/        reviewed batch JSON (committed)
+  build/           final chunks copied to public/ at build time
+  SOURCES.md       licences and attribution
+/docs              design mockups, decisions
+PLAN.md
+```
+
+---
+
+## 5. Data model
+
+### 5.1 Content (static, versioned, shipped as JSON)
+```ts
+type CEFR = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
+type POS = 'noun' | 'verb' | 'adj' | 'adv' | 'pron' | 'prep' | 'conj' | 'det' | 'interj' | 'num' | 'phrase';
+
+interface Word {
+  id: string;              // stable slug, e.g. "perro-n", "banco-n-2"
+  lemma: string;           // "perro"
+  pos: POS;
+  gender?: 'm' | 'f' | 'mf';   // nouns
+  article?: 'el' | 'la' | 'los' | 'las';  // incl. "el agua" cases
+  forms?: { fem?: string; plural?: string };  // "perra", "perros"
+  formOf?: { lemmaId: string; description: string }; // irregular-form cards: "fue" → ser/ir, 3sg pret.
+  en: string[];            // ["dog"]; first = primary
+  enNote?: string;         // disambiguation, e.g. "(financial institution)"
+  cefr: CEFR;
+  topics: string[];        // from a fixed taxonomy (~40 topics)
+  freqRank: number;        // 1 = most frequent
+  example: { es: string; en: string };
+  icon?: { set: 'openmoji' | 'twemoji' | 'noto'; code: string };
+  audio: { word: string; example: string };  // hashed file names on R2
+  variant: 'es-ES';
+  dataVersion: number;
+}
+```
+
+### 5.2 Progress (IndexedDB via Dexie)
+```ts
+interface CardState {           // one per (word, direction)
+  id: string;                   // `${wordId}:${'es-en' | 'en-es'}`
+  wordId: string;
+  direction: 'es-en' | 'en-es';
+  status: 'new' | 'learning' | 'review' | 'relearning' | 'suspended' | 'known';
+  fsrs: FSRSCard;               // due, stability, difficulty, reps, lapses, state, last_review
+  leech: boolean;
+}
+interface ReviewLog {           // append-only; the source of truth for sync and stats
+  id: string;                   // uuid
+  cardId: string;
+  rating: 'again' | 'good' | 'easy';
+  mode: 'daily' | 'endless' | 'topic' | 'typed' | 'mc' | 'listening';
+  scheduled: boolean;           // did it update FSRS?
+  answerMs: number;
+  at: string;                   // ISO timestamp
+  deviceId: string;
+}
+interface Settings { newPerDay; maxReviews; retention; autoplay; accentMode; theme; showIcons; … }
+```
+**Sync strategy (Phase 7):** review logs are append-only and globally unique. Sync means uploading/downloading logs and **replaying FSRS** from them to rebuild card state. That gives conflict-free merging across devices with no "last write wins" bugs.
+
+---
+
+## 6. Content pipeline
+
+The pipeline runs locally, and its output is committed so the build is deterministic.
+
+1. **Frequency source:** a Spanish frequency list (candidate: `hermitdave/FrequencyWords` from OpenSubtitles 2018, which is conversational and fits a speaking focus; licence to verify), cross-checked with a written-corpus list.
+2. **Lemmatisation and filtering:** map forms to lemmas using Wiktionary "form-of" data (kaikki.org extract) and/or spaCy `es_core_news`. Drop proper nouns and junk. Keep a curated list of **key irregular forms** (~100–200: `hay`, `fue`, `voy`, `tengo`, `dijo`, …) as `formOf` cards. Rank by summed frequency.
+3. **Base lexical data from Wiktionary (kaikki.org):** POS, gender, plural/feminine forms, and verb conjugations (used later for grammar).
+4. **LLM enrichment (Claude Code, batches of ~200):** EN translations, disambiguation, CEFR level, topics (from the fixed taxonomy), and one natural es-ES example sentence with its translation. Rules: Spain usage (`vosotros`, `ordenador`, `móvil`, `coche`), sentences of 5–12 words, and a vocabulary level of the sentence ≤ the word's level.
+5. **Validation (`pipeline/validate.ts`):** a zod schema, unique IDs, valid topic/CEFR values, an article/gender consistency check, the example must contain the word or a form of it, sentence length limits. Batches that fail are fixed before commit.
+6. **Icon matching:** search OpenMoji's tag/annotation data by EN translation and topic. The LLM picks the best icon **or none**, and a dev-only review page lets me approve/reject quickly. Only concrete nouns, actions and some adjectives get icons.
+7. **Audio (Azure Speech, es-ES neural voice, e.g. `es-ES-ElviraNeural`):** generate word and example MP3s (mono, 48 kbps); file name = hash(text + voice + settings), so regeneration is idempotent; upload to R2. Budget: ~10k words (~70k chars) plus ~10k sentences (~400k chars) is about 470k chars, close to the free tier's 500k/month, so it's spread over 2 months together with the extra irregular forms. The first 1,000 words fit easily.
+8. **Build:** emit `words-0001-1000.json`, `words-1001-2000.json`, … plus `index.json` (search index) into `public/data/`.
+
+### 6.1 Scale plan
+1,000 (MVP) → 2,000 → 5,000 → 10,000 lemmas. Each step is a pipeline run, a review pass, and a data-version bump. Adding words never resets progress, because word IDs are stable.
+
+### 6.2 Quality control
+- I spot-check about 10% of each batch, plus every A1/A2 word.
+- An in-app **"Report a problem"** button on each card writes to a local list, which can be exported into the next pipeline pass.
+
+### 6.3 Topic taxonomy (draft, ~40)
+Greetings & basics, people & family, body & health, food & drink, home, clothes, city & places, transport & travel, nature & weather, animals, time & dates, numbers, colours & shapes, work & jobs, school & education, shopping & money, sports & leisure, technology, emotions & character, communication, society & politics, abstract/function words, …
+
+### 6.4 Licensing (important for going public or paid)
+- **Wiktionary/kaikki** data is CC BY-SA. Anything derived from it is **share-alike**: the *word dataset* must stay CC BY-SA (with attribution), while the **app code can remain proprietary**. This is fine for a paid app, but the dataset itself can't be locked down.
+- **OpenMoji** is CC BY-SA 4.0 (attribution required). **Twemoji** graphics are CC BY 4.0, and **Noto Emoji** is Apache 2.0 / OFL.
+- **Frequency list:** licence to be checked before use.
+- **Azure TTS output:** commercial use is allowed under the Azure terms (to verify at that point).
+- LLM-generated translations and sentences: no third-party licence issues.
+- All of this goes in `data/SOURCES.md` and the in-app "About & credits" screen.
+
+---
+
+## 7. Roadmap
+
+Each phase ends with a deploy to Cloudflare Pages and a push to `main`.
+
+### Phase 0 — Foundations
+- Scaffold Vite + React + TS + Tailwind + PWA; ESLint/Prettier; Vitest + Playwright; GitHub Actions CI; Cloudflare Pages auto-deploy; R2 bucket.
+- **Design:** 2–3 visual directions (e.g. clean/minimal, playful, warm Spanish), shown as mockups of the card screen, the word list, and the done screen. You pick one, and it becomes the design tokens.
+- ✅ Done when an empty shell is installable on the iPhone from the live URL and works offline.
+
+### Phase 1 — Data pipeline v1
+- Steps 1–8 of §6 for the **top 1,000 lemmas plus key irregular forms**, with icons and audio.
+- ✅ Done when `words-0001-1000.json` passes validation, the audio is on R2, and the icons have been reviewed.
+
+### Phase 2 — MVP: core loop (first real daily use)
+- Dexie schema, FSRS scheduler wrapper, session builder (due + new, sibling burying, EN→ES unlock).
+- Card UI: flip, swipe left/right/up, undo, audio (autoplay + replay + slow), icon, example, gender/POS.
+- "I already know this" on new cards; Done screen with a summary.
+- Word list with search, filters, statuses, and a detail page.
+- Settings and export/import; the iOS install sheet; `storage.persist()`.
+- ✅ Done when I can do daily reviews offline on my iPhone for a week without issues.
+
+### Phase 3 — More study modes
+- Endless practice, topic/level practice, typed answers (accent helper row, tolerant checking), multiple choice, listening mode.
+
+### Phase 4 — Progress and motivation
+- Daily goal, streak, stats dashboard (per-level progress, heatmap, retention, forecast).
+
+### Phase 5 — Content scale-up
+- 2k → 5k → 10k lemmas through the pipeline; lazy-loaded chunks; audio generation spread over the free-tier months.
+
+### Phase 6 — Grammar
+- Conjugation data from Wiktionary inflections (validated against a rule-based conjugator to catch errors).
+- Verb search (including from conjugated forms), full tables with irregulars highlighted, tense explanations, drills (FSRS optional), and grammar topic pages.
+
+### Phase 7 — Accounts, sync, notifications, public launch
+- Supabase auth (magic link + Apple/Google), review-log sync with FSRS replay, a Web Push reminder via a Cloudflare Worker (on iOS this only works for the installed PWA).
+- Landing page with "Try it" guest mode, credits and licences, privacy policy.
+
+### Phase 8 — Expressions and variants
+- Expression/idiom cards; a Latin American Spanish variant (vocabulary overrides, *ustedes*, a LatAm voice).
+
+---
+
+## 8. Suggestions (included above, highlighted here)
+1. **"I already know this"** on new cards, so the top 1,000 doesn't bore you if you aren't a total beginner. A quick **placement sort** (swipe through 100 words: know/don't know) could seed the schedule.
+2. **EN→ES unlocked after ES→EN**, plus **sibling burying**, so the two directions don't make each other trivial.
+3. **Leech detection** for words that won't stick, which can get a custom mnemonic note.
+4. **Slow audio** on long-press; **listening mode**.
+5. **Accent helper row** in typed mode (iOS keyboards make `ñ` and accents slow to type).
+6. **Report a problem** per card, feeding the next pipeline pass.
+7. **Review logs as the source of truth**, which makes later sync and stats much easier.
+8. **Backup reminder** until cloud sync exists, because iOS storage isn't guaranteed.
+9. A Spain-specific touch: example sentences use *vosotros* and Peninsular vocabulary, and the voice uses *distinción* (`z`/`c` = θ).
+
+---
+
+## 9. iOS PWA constraints to design around
+- **No install prompt.** Show a custom "Share → Add to Home Screen" guide.
+- **Storage:** Safari may clear site data for non-installed sites. Installed home-screen apps are more durable but not guaranteed, so request `persist()` and offer export.
+- **Audio autoplay** needs a user gesture. The first tap in a session unlocks audio; keep one shared `AudioContext`/`<audio>` element.
+- **Web Push** only works when the app is installed to the Home Screen (iOS 16.4+), and it needs a push server.
+- **No vibration API** in iOS Safari, so swipe feedback is visual (and audio) only.
+- Keep `viewport-fit=cover` + safe-area insets, and 16px+ inputs to avoid zoom on focus.
+
+---
+
+## 10. Risks
+| Risk | Mitigation |
+|---|---|
+| LLM data errors (wrong CEFR/translation) | Schema validation, spot checks, report button, iterative versions |
+| Licence surprises when going public | Track every source in `SOURCES.md` from day 1; commercial-safe icons only |
+| TTS free-tier limits | Hash-based idempotent generation; spread over months; only ~470k chars total |
+| iOS storage eviction | `persist()`, backup reminders, sync in Phase 7 |
+| Scope creep (it's a big feature list) | Strict phase gates; MVP first and used daily before moving on |
+
+---
+
+## 11. Open questions (non-blocking)
+- What's your current Spanish level? It decides whether the placement sort is worth building in the MVP.
+- Your preferred TTS voice (female `Elvira` / male `Álvaro` / alternate per card)? I'll generate samples in Phase 1.
+- The app name/branding for the public version ("Spanish Flash Cards" for now).
+- Do you want CEFR levels and topics visible on the front of the card, or only on the back?
