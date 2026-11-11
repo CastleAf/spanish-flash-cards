@@ -63,6 +63,17 @@ const GENDER: Record<string, 'm' | 'f' | 'mf'> = {
   mfbysense: 'mf',
 };
 
+const LEMMA = /^[a-záéíóúüñ]+$/;
+const FORM = /^[a-záéíóúüñ]+( [a-záéíóúüñ]+)*$/;
+const BAD_FORM_TAGS = [
+  'table-tags',
+  'inflection-template',
+  'class',
+  'romanization',
+];
+const DEAD_SENSE_TAGS = ['alt-of', 'obsolete', 'archaic'];
+const LETTER_NAME = /name of the (Latin[- ]script )?letter/i;
+
 const MAX_GLOSSES = 4;
 const MAX_GLOSS_LENGTH = 120;
 
@@ -100,6 +111,11 @@ export async function buildLexicon(
     const pos = POS_MAP[entry.pos];
     if (!pos) continue;
     const senses = entry.senses ?? [];
+    if (
+      senses.length > 0 &&
+      senses.every((s) => s.tags?.some((t) => DEAD_SENSE_TAGS.includes(t)))
+    )
+      continue;
 
     if (senses.length > 0 && senses.every((s) => s.tags?.includes('form-of'))) {
       for (const sense of senses)
@@ -107,6 +123,11 @@ export async function buildLexicon(
           addLemma(lemmasOfForm, entry.word, f.word);
       continue;
     }
+
+    if (!LEMMA.test(entry.word)) continue;
+    const glossList = senses.flatMap((s) => s.glosses ?? []);
+    if (glossList.length > 0 && glossList.every((g) => LETTER_NAME.test(g)))
+      continue;
 
     let headword = headwords.get(entry.word);
     if (!headword) {
@@ -121,7 +142,12 @@ export async function buildLexicon(
     }
     if (!headword.pos.includes(pos)) headword.pos.push(pos);
 
-    const forms = entry.forms ?? [];
+    const forms = (entry.forms ?? [])
+      .map((f) => ({ ...f, form: f.form.toLocaleLowerCase('es') }))
+      .filter(
+        (f) =>
+          FORM.test(f.form) && !f.tags?.some((t) => BAD_FORM_TAGS.includes(t)),
+      );
     for (const { form } of forms) {
       if (!headword.inflections.includes(form)) headword.inflections.push(form);
       addLemma(lemmasOfForm, form, entry.word);
