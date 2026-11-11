@@ -1,8 +1,9 @@
 import { createHash } from 'node:crypto';
 import { createReadStream, createWriteStream } from 'node:fs';
-import { mkdir, rename, rm, stat, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, rename, rm, stat, writeFile } from 'node:fs/promises';
 import { Readable, Transform } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
+import { downloadedAtFor } from './lib/manifest.ts';
 
 const RAW_DIR = 'data/raw';
 
@@ -53,22 +54,32 @@ async function sha256(path: string): Promise<string> {
 }
 
 await mkdir(RAW_DIR, { recursive: true });
+const previous: { file: string; downloadedAt: string }[] = await readFile(
+  `${RAW_DIR}/manifest.json`,
+  'utf8',
+).then(JSON.parse, () => []);
 const manifest = [];
 for (const { url, file } of SOURCES) {
   const path = `${RAW_DIR}/${file}`;
-  if (await exists(path)) {
+  const downloaded = !(await exists(path));
+  if (!downloaded) {
     console.log(`skip ${file} (exists)`);
   } else {
     console.log(`download ${url}`);
     await download(url, path);
   }
-  const { size } = await stat(path);
+  const { size, mtime } = await stat(path);
   manifest.push({
     url,
     file,
     bytes: size,
     sha256: await sha256(path),
-    downloadedAt: new Date().toISOString(),
+    downloadedAt: downloadedAtFor({
+      downloaded,
+      previous: previous.find((e) => e.file === file)?.downloadedAt,
+      mtime,
+      now: new Date(),
+    }),
   });
 }
 await writeFile(
