@@ -110,5 +110,33 @@
   {
     "lemma": "mía",
     "reason": "feminine form duplicating mío"
+  },
+  {
+    "lemma": "hacendar",
+    "reason": "rare verb whose regular forms are homographs of a common word's forms (frequency artifact)"
+  },
+  {
+    "lemma": "piensar",
+    "reason": "rare verb whose regular forms are homographs of a common word's forms (frequency artifact)"
+  },
+  {
+    "lemma": "vivar",
+    "reason": "rare verb whose regular forms are homographs of a common word's forms (frequency artifact)"
+  },
+  {
+    "lemma": "mesar",
+    "reason": "rare verb whose regular forms are homographs of a common word's forms (frequency artifact)"
+  },
+  {
+    "lemma": "podar",
+    "reason": "rare verb whose regular forms are homographs of a common word's forms (frequency artifact)"
+  },
+  {
+    "lemma": "coser",
+    "reason": "rare verb whose regular forms are homographs of a common word's forms (frequency artifact)"
+  },
+  {
+    "lemma": "personarse",
+    "reason": "rare verb whose regular forms are homographs of a common word's forms (frequency artifact)"
   }
 ]

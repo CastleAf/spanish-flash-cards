@@ -1,111 +1,5 @@
 [
   {
-    "id": "futuro-adj",
-    "lemma": "futuro",
-    "posCandidates": [
-      "adj",
-      "noun"
-    ],
-    "glosses": {
-      "adj": [
-        "future (occurring in the future)"
-      ],
-      "noun": [
-        "future (the time ahead)",
-        "future, future tense"
-      ]
-    },
-    "count": 56394.5,
-    "inflections": [
-      "futura",
-      "futuros",
-      "futuras"
-    ],
-    "gender": "m",
-    "forms": {
-      "fem": "futura",
-      "plural": "futuros"
-    }
-  },
-  {
-    "id": "canción-n",
-    "lemma": "canción",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "song"
-      ]
-    },
-    "count": 56121,
-    "inflections": [
-      "canciones"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "canciones"
-    }
-  },
-  {
-    "id": "encima-adv",
-    "lemma": "encima",
-    "posCandidates": [
-      "adv",
-      "prep"
-    ],
-    "glosses": {
-      "adv": [
-        "on top of something",
-        "above something",
-        "on oneself",
-        "additionally"
-      ],
-      "prep": [
-        "on top of, (more loosely) above"
-      ]
-    },
-    "count": 56110,
-    "inflections": []
-  },
-  {
-    "id": "uh-interj",
-    "lemma": "uh",
-    "posCandidates": [
-      "interj"
-    ],
-    "glosses": {
-      "interj": [
-        "used to express disappointment or disdain"
-      ]
-    },
-    "count": 55996,
-    "inflections": []
-  },
-  {
-    "id": "servicio-n",
-    "lemma": "servicio",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "service",
-        "public toilet",
-        "amenity",
-        "silverware"
-      ]
-    },
-    "count": 55864,
-    "inflections": [
-      "servicios"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "servicios"
-    }
-  },
-  {
     "id": "cállate-interj",
     "lemma": "cállate",
     "posCandidates": [
@@ -4176,154 +4070,6 @@
     }
   },
   {
-    "id": "vivar-v",
-    "lemma": "vivar",
-    "posCandidates": [
-      "verb"
-    ],
-    "glosses": {
-      "verb": [
-        "to applaud"
-      ]
-    },
-    "count": 50312.166666666664,
-    "inflections": [
-      "vivo",
-      "vivé",
-      "vivado",
-      "vivar",
-      "vivando",
-      "vivada",
-      "vivados",
-      "vivadas",
-      "vivas",
-      "vivás",
-      "viva",
-      "vivamos",
-      "viváis",
-      "vivan",
-      "vivaba",
-      "vivabas",
-      "vivábamos",
-      "vivabais",
-      "vivaban",
-      "vivaste",
-      "vivó",
-      "vivasteis",
-      "vivaron",
-      "vivaré",
-      "vivarás",
-      "vivará",
-      "vivaremos",
-      "vivaréis",
-      "vivarán",
-      "vivaría",
-      "vivarías",
-      "vivaríamos",
-      "vivaríais",
-      "vivarían",
-      "vive",
-      "vives",
-      "vivés",
-      "vivemos",
-      "vivéis",
-      "viven",
-      "vivara",
-      "vivaras",
-      "viváramos",
-      "vivarais",
-      "vivaran",
-      "vivase",
-      "vivases",
-      "vivásemos",
-      "vivaseis",
-      "vivasen",
-      "vivare",
-      "vivares",
-      "viváremos",
-      "vivareis",
-      "vivaren",
-      "vivá",
-      "vivad",
-      "vivarme",
-      "vivarte",
-      "vivarle",
-      "vivarse",
-      "vivarnos",
-      "vivaros",
-      "vivarles",
-      "vivarlo",
-      "vivarla",
-      "vivarlos",
-      "vivarlas",
-      "vivándome",
-      "vivándote",
-      "vivándole",
-      "vivándose",
-      "vivándonos",
-      "vivándoos",
-      "vivándoles",
-      "vivándolo",
-      "vivándola",
-      "vivándolos",
-      "vivándolas",
-      "vívame",
-      "vívate",
-      "vívale",
-      "vívanos",
-      "vívales",
-      "vívalo",
-      "vívala",
-      "vívalos",
-      "vívalas",
-      "vivame",
-      "vivate",
-      "vivale",
-      "vivanos",
-      "vivales",
-      "vivalo",
-      "vivala",
-      "vivalos",
-      "vivalas",
-      "víveme",
-      "vívele",
-      "vívese",
-      "vívenos",
-      "víveles",
-      "vívelo",
-      "vívela",
-      "vívelos",
-      "vívelas",
-      "vivémoste",
-      "vivémosle",
-      "vivémonos",
-      "vivémoos",
-      "vivémosles",
-      "vivémoslo",
-      "vivémosla",
-      "vivémoslos",
-      "vivémoslas",
-      "vivadme",
-      "vivadle",
-      "vivadnos",
-      "vivaos",
-      "vivadles",
-      "vivadlo",
-      "vivadla",
-      "vivadlos",
-      "vivadlas",
-      "vívenme",
-      "vívenle",
-      "vívennos",
-      "vívenles",
-      "vívense",
-      "vívenlo",
-      "vívenla",
-      "vívenlos",
-      "vívenlas"
-    ]
-  },
-  {
     "id": "terminado-adj",
     "lemma": "terminado",
     "posCandidates": [
@@ -7072,155 +6818,6 @@
     "forms": {
       "plural": "mesas"
     }
-  },
-  {
-    "id": "mesar-v",
-    "lemma": "mesar",
-    "posCandidates": [
-      "verb"
-    ],
-    "glosses": {
-      "verb": [
-        "to pull out; to tear out (hair)",
-        "to stroke"
-      ]
-    },
-    "count": 47880.5,
-    "inflections": [
-      "meso",
-      "mesé",
-      "mesado",
-      "mesar",
-      "mesando",
-      "mesada",
-      "mesados",
-      "mesadas",
-      "mesas",
-      "mesás",
-      "mesa",
-      "mesamos",
-      "mesáis",
-      "mesan",
-      "mesaba",
-      "mesabas",
-      "mesábamos",
-      "mesabais",
-      "mesaban",
-      "mesaste",
-      "mesó",
-      "mesasteis",
-      "mesaron",
-      "mesaré",
-      "mesarás",
-      "mesará",
-      "mesaremos",
-      "mesaréis",
-      "mesarán",
-      "mesaría",
-      "mesarías",
-      "mesaríamos",
-      "mesaríais",
-      "mesarían",
-      "mese",
-      "meses",
-      "mesés",
-      "mesemos",
-      "meséis",
-      "mesen",
-      "mesara",
-      "mesaras",
-      "mesáramos",
-      "mesarais",
-      "mesaran",
-      "mesase",
-      "mesases",
-      "mesásemos",
-      "mesaseis",
-      "mesasen",
-      "mesare",
-      "mesares",
-      "mesáremos",
-      "mesareis",
-      "mesaren",
-      "mesá",
-      "mesad",
-      "mesarme",
-      "mesarte",
-      "mesarle",
-      "mesarse",
-      "mesarnos",
-      "mesaros",
-      "mesarles",
-      "mesarlo",
-      "mesarla",
-      "mesarlos",
-      "mesarlas",
-      "mesándome",
-      "mesándote",
-      "mesándole",
-      "mesándose",
-      "mesándonos",
-      "mesándoos",
-      "mesándoles",
-      "mesándolo",
-      "mesándola",
-      "mesándolos",
-      "mesándolas",
-      "mésame",
-      "mésate",
-      "mésale",
-      "mésanos",
-      "mésales",
-      "mésalo",
-      "mésala",
-      "mésalos",
-      "mésalas",
-      "mesame",
-      "mesate",
-      "mesale",
-      "mesanos",
-      "mesales",
-      "mesalo",
-      "mesala",
-      "mesalos",
-      "mesalas",
-      "méseme",
-      "mésele",
-      "mésese",
-      "mésenos",
-      "méseles",
-      "méselo",
-      "mésela",
-      "méselos",
-      "méselas",
-      "mesémoste",
-      "mesémosle",
-      "mesémonos",
-      "mesémoos",
-      "mesémosles",
-      "mesémoslo",
-      "mesémosla",
-      "mesémoslos",
-      "mesémoslas",
-      "mesadme",
-      "mesadle",
-      "mesadnos",
-      "mesaos",
-      "mesadles",
-      "mesadlo",
-      "mesadla",
-      "mesadlos",
-      "mesadlas",
-      "mésenme",
-      "mésenle",
-      "mésennos",
-      "mésenles",
-      "mésense",
-      "mésenlo",
-      "mésenla",
-      "mésenlos",
-      "mésenlas"
-    ]
   },
   {
     "id": "horrible-adj",
@@ -13330,5 +12927,281 @@
       "bésenlos",
       "bésenlas"
     ]
+  },
+  {
+    "id": "inteligente-adj",
+    "lemma": "inteligente",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "intelligent",
+        "clever",
+        "smart"
+      ]
+    },
+    "count": 41064,
+    "inflections": [
+      "inteligentes"
+    ]
+  },
+  {
+    "id": "temer-v",
+    "lemma": "temer",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to fear",
+        "to dread",
+        "to be afraid, sorry; to suspect"
+      ]
+    },
+    "count": 41024.16666666667,
+    "inflections": [
+      "temo",
+      "temí",
+      "temido",
+      "temer",
+      "temiendo",
+      "temida",
+      "temidos",
+      "temidas",
+      "temes",
+      "temés",
+      "teme",
+      "tememos",
+      "teméis",
+      "temen",
+      "temía",
+      "temías",
+      "temíamos",
+      "temíais",
+      "temían",
+      "temiste",
+      "temió",
+      "temimos",
+      "temisteis",
+      "temieron",
+      "temeré",
+      "temerás",
+      "temerá",
+      "temeremos",
+      "temeréis",
+      "temerán",
+      "temería",
+      "temerías",
+      "temeríamos",
+      "temeríais",
+      "temerían",
+      "tema",
+      "temas",
+      "temás",
+      "temamos",
+      "temáis",
+      "teman",
+      "temiera",
+      "temieras",
+      "temiéramos",
+      "temierais",
+      "temieran",
+      "temiese",
+      "temieses",
+      "temiésemos",
+      "temieseis",
+      "temiesen",
+      "temiere",
+      "temieres",
+      "temiéremos",
+      "temiereis",
+      "temieren",
+      "temé",
+      "temed",
+      "temerme",
+      "temerte",
+      "temerle",
+      "temerse",
+      "temernos",
+      "temeros",
+      "temerles",
+      "temerlo",
+      "temerla",
+      "temerlos",
+      "temerlas",
+      "temiéndome",
+      "temiéndote",
+      "temiéndole",
+      "temiéndose",
+      "temiéndonos",
+      "temiéndoos",
+      "temiéndoles",
+      "temiéndolo",
+      "temiéndola",
+      "temiéndolos",
+      "temiéndolas",
+      "témeme",
+      "témete",
+      "témele",
+      "témenos",
+      "témeles",
+      "témelo",
+      "témela",
+      "témelos",
+      "témelas",
+      "tememe",
+      "temete",
+      "temele",
+      "temenos",
+      "temeles",
+      "temelo",
+      "temela",
+      "temelos",
+      "temelas",
+      "témame",
+      "témale",
+      "témase",
+      "témanos",
+      "témales",
+      "témalo",
+      "témala",
+      "témalos",
+      "témalas",
+      "temámoste",
+      "temámosle",
+      "temámonos",
+      "temámoos",
+      "temámosles",
+      "temámoslo",
+      "temámosla",
+      "temámoslos",
+      "temámoslas",
+      "temedme",
+      "temedle",
+      "temednos",
+      "temeos",
+      "temedles",
+      "temedlo",
+      "temedla",
+      "temedlos",
+      "temedlas",
+      "témanme",
+      "témanle",
+      "témannos",
+      "témanles",
+      "témanse",
+      "témanlo",
+      "témanla",
+      "témanlos",
+      "témanlas"
+    ]
+  },
+  {
+    "id": "silencio-n",
+    "lemma": "silencio",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "silence",
+        "rest"
+      ]
+    },
+    "count": 40993,
+    "inflections": [
+      "silencios"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "silencios"
+    }
+  },
+  {
+    "id": "triste-adj",
+    "lemma": "triste",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "sad, saddened, blue, gloomy, unhappy, joyless, triste",
+        "As a temporary state.",
+        "sad, saddened, blue, gloomy, unhappy, joyless, triste",
+        "As a trait."
+      ]
+    },
+    "count": 40987,
+    "inflections": [
+      "tristes",
+      "tristísimo"
+    ]
+  },
+  {
+    "id": "edificio-n",
+    "lemma": "edificio",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "building"
+      ]
+    },
+    "count": 40922,
+    "inflections": [
+      "edificios"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "edificios"
+    }
+  },
+  {
+    "id": "duda-n",
+    "lemma": "duda",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "doubt",
+        "question",
+        "second thought"
+      ]
+    },
+    "count": 40769,
+    "inflections": [
+      "dudas",
+      "dubda"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "dudas"
+    }
+  },
+  {
+    "id": "ventana-n",
+    "lemma": "ventana",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "window (opening for light and air)",
+        "window frame",
+        "window (area on a computer screen)",
+        "small gap or opening; forest clearing"
+      ]
+    },
+    "count": 40650,
+    "inflections": [
+      "ventanas"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "ventanas"
+    }
   }
 ]

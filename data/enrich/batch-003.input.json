@@ -1,346 +1,5 @@
 [
   {
-    "id": "piensar-v",
-    "lemma": "piensar",
-    "posCandidates": [
-      "verb"
-    ],
-    "glosses": {
-      "verb": [
-        "to feed livestock"
-      ]
-    },
-    "count": 94298.5,
-    "inflections": [
-      "pienso",
-      "piensé",
-      "piensado",
-      "piensar",
-      "piensando",
-      "piensada",
-      "piensados",
-      "piensadas",
-      "piensas",
-      "piensás",
-      "piensa",
-      "piensamos",
-      "piensáis",
-      "piensan",
-      "piensaba",
-      "piensabas",
-      "piensábamos",
-      "piensabais",
-      "piensaban",
-      "piensaste",
-      "piensó",
-      "piensasteis",
-      "piensaron",
-      "piensaré",
-      "piensarás",
-      "piensará",
-      "piensaremos",
-      "piensaréis",
-      "piensarán",
-      "piensaría",
-      "piensarías",
-      "piensaríamos",
-      "piensaríais",
-      "piensarían",
-      "piense",
-      "pienses",
-      "piensés",
-      "piensemos",
-      "pienséis",
-      "piensen",
-      "piensara",
-      "piensaras",
-      "piensáramos",
-      "piensarais",
-      "piensaran",
-      "piensase",
-      "piensases",
-      "piensásemos",
-      "piensaseis",
-      "piensasen",
-      "piensare",
-      "piensares",
-      "piensáremos",
-      "piensareis",
-      "piensaren",
-      "piensá",
-      "piensad",
-      "piensarme",
-      "piensarte",
-      "piensarle",
-      "piensarse",
-      "piensarnos",
-      "piensaros",
-      "piensarles",
-      "piensarlo",
-      "piensarla",
-      "piensarlos",
-      "piensarlas",
-      "piensándome",
-      "piensándote",
-      "piensándole",
-      "piensándose",
-      "piensándonos",
-      "piensándoos",
-      "piensándoles",
-      "piensándolo",
-      "piensándola",
-      "piensándolos",
-      "piensándolas",
-      "piénsame",
-      "piénsate",
-      "piénsale",
-      "piénsanos",
-      "piénsales",
-      "piénsalo",
-      "piénsala",
-      "piénsalos",
-      "piénsalas",
-      "piensame",
-      "piensate",
-      "piensale",
-      "piensanos",
-      "piensales",
-      "piensalo",
-      "piensala",
-      "piensalos",
-      "piensalas",
-      "piénseme",
-      "piénsele",
-      "piénsese",
-      "piénsenos",
-      "piénseles",
-      "piénselo",
-      "piénsela",
-      "piénselos",
-      "piénselas",
-      "piensémoste",
-      "piensémosle",
-      "piensémonos",
-      "piensémoos",
-      "piensémosles",
-      "piensémoslo",
-      "piensémosla",
-      "piensémoslos",
-      "piensémoslas",
-      "piensadme",
-      "piensadle",
-      "piensadnos",
-      "piensaos",
-      "piensadles",
-      "piensadlo",
-      "piensadla",
-      "piensadlos",
-      "piensadlas",
-      "piénsenme",
-      "piénsenle",
-      "piénsennos",
-      "piénsenles",
-      "piénsense",
-      "piénsenlo",
-      "piénsenla",
-      "piénsenlos",
-      "piénsenlas"
-    ]
-  },
-  {
-    "id": "salvar-v",
-    "lemma": "salvar",
-    "posCandidates": [
-      "verb"
-    ],
-    "glosses": {
-      "verb": [
-        "to save",
-        "to rescue",
-        "to salvage",
-        "to cover (a distance)"
-      ]
-    },
-    "count": 93436,
-    "inflections": [
-      "salvo",
-      "salvé",
-      "salvado",
-      "salvar",
-      "salvando",
-      "salvada",
-      "salvados",
-      "salvadas",
-      "salvas",
-      "salvás",
-      "salva",
-      "salvamos",
-      "salváis",
-      "salvan",
-      "salvaba",
-      "salvabas",
-      "salvábamos",
-      "salvabais",
-      "salvaban",
-      "salvaste",
-      "salvó",
-      "salvasteis",
-      "salvaron",
-      "salvaré",
-      "salvarás",
-      "salvará",
-      "salvaremos",
-      "salvaréis",
-      "salvarán",
-      "salvaría",
-      "salvarías",
-      "salvaríamos",
-      "salvaríais",
-      "salvarían",
-      "salve",
-      "salves",
-      "salvés",
-      "salvemos",
-      "salvéis",
-      "salven",
-      "salvara",
-      "salvaras",
-      "salváramos",
-      "salvarais",
-      "salvaran",
-      "salvase",
-      "salvases",
-      "salvásemos",
-      "salvaseis",
-      "salvasen",
-      "salvare",
-      "salvares",
-      "salváremos",
-      "salvareis",
-      "salvaren",
-      "salvá",
-      "salvad",
-      "salvarme",
-      "salvarte",
-      "salvarle",
-      "salvarse",
-      "salvarnos",
-      "salvaros",
-      "salvarles",
-      "salvarlo",
-      "salvarla",
-      "salvarlos",
-      "salvarlas",
-      "salvándome",
-      "salvándote",
-      "salvándole",
-      "salvándose",
-      "salvándonos",
-      "salvándoos",
-      "salvándoles",
-      "salvándolo",
-      "salvándola",
-      "salvándolos",
-      "salvándolas",
-      "sálvame",
-      "sálvate",
-      "sálvale",
-      "sálvanos",
-      "sálvales",
-      "sálvalo",
-      "sálvala",
-      "sálvalos",
-      "sálvalas",
-      "salvame",
-      "salvate",
-      "salvale",
-      "salvanos",
-      "salvales",
-      "salvalo",
-      "salvala",
-      "salvalos",
-      "salvalas",
-      "sálveme",
-      "sálvele",
-      "sálvese",
-      "sálvenos",
-      "sálveles",
-      "sálvelo",
-      "sálvela",
-      "sálvelos",
-      "sálvelas",
-      "salvémoste",
-      "salvémosle",
-      "salvémonos",
-      "salvémoos",
-      "salvémosles",
-      "salvémoslo",
-      "salvémosla",
-      "salvémoslos",
-      "salvémoslas",
-      "salvadme",
-      "salvadle",
-      "salvadnos",
-      "salvaos",
-      "salvadles",
-      "salvadlo",
-      "salvadla",
-      "salvadlos",
-      "salvadlas",
-      "sálvenme",
-      "sálvenle",
-      "sálvennos",
-      "sálvenles",
-      "sálvense",
-      "sálvenlo",
-      "sálvenla",
-      "sálvenlos",
-      "sálvenlas"
-    ]
-  },
-  {
-    "id": "escuela-n",
-    "lemma": "escuela",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "school (an institution dedicated to teaching and learning)",
-        "school (the followers of a particular doctrine)",
-        "crag"
-      ]
-    },
-    "count": 93371.5,
-    "inflections": [
-      "escuelas"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "escuelas"
-    }
-  },
-  {
-    "id": "libro-n",
-    "lemma": "libro",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "book"
-      ]
-    },
-    "count": 93287,
-    "inflections": [
-      "libros"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "libros"
-    }
-  },
-  {
     "id": "tocar-v",
     "lemma": "tocar",
     "posCandidates": [
@@ -7249,96 +6908,6 @@
     }
   },
   {
-    "id": "personarse-v",
-    "lemma": "personarse",
-    "posCandidates": [
-      "verb"
-    ],
-    "glosses": {
-      "verb": [
-        "to arrive, turn up, make one's way"
-      ]
-    },
-    "count": 70972.5,
-    "inflections": [
-      "me persono",
-      "me personé",
-      "personado",
-      "personarse",
-      "personándose",
-      "personada",
-      "personados",
-      "personadas",
-      "personarme",
-      "personarte",
-      "personarnos",
-      "personaros",
-      "personándome",
-      "personándote",
-      "personándonos",
-      "personándoos",
-      "te personas",
-      "te personás",
-      "se persona",
-      "nos personamos",
-      "os personáis",
-      "se personan",
-      "me personaba",
-      "te personabas",
-      "se personaba",
-      "nos personábamos",
-      "os personabais",
-      "se personaban",
-      "te personaste",
-      "se personó",
-      "os personasteis",
-      "se personaron",
-      "me personaré",
-      "te personarás",
-      "se personará",
-      "nos personaremos",
-      "os personaréis",
-      "se personarán",
-      "me personaría",
-      "te personarías",
-      "se personaría",
-      "nos personaríamos",
-      "os personaríais",
-      "se personarían",
-      "me persone",
-      "te persones",
-      "te personés",
-      "se persone",
-      "nos personemos",
-      "os personéis",
-      "se personen",
-      "me personara",
-      "te personaras",
-      "se personara",
-      "nos personáramos",
-      "os personarais",
-      "se personaran",
-      "me personase",
-      "te personases",
-      "se personase",
-      "nos personásemos",
-      "os personaseis",
-      "se personasen",
-      "me personare",
-      "te personares",
-      "se personare",
-      "nos personáremos",
-      "os personareis",
-      "se personaren",
-      "persónate",
-      "personate",
-      "persónese",
-      "personémonos",
-      "personaos",
-      "persónense"
-    ]
-  },
-  {
     "id": "pie-n",
     "lemma": "pie",
     "posCandidates": [
@@ -11554,6 +11123,112 @@
     "gender": "f",
     "forms": {
       "plural": "atenciones"
+    }
+  },
+  {
+    "id": "futuro-adj",
+    "lemma": "futuro",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "future (occurring in the future)"
+      ],
+      "noun": [
+        "future (the time ahead)",
+        "future, future tense"
+      ]
+    },
+    "count": 56394.5,
+    "inflections": [
+      "futura",
+      "futuros",
+      "futuras"
+    ],
+    "gender": "m",
+    "forms": {
+      "fem": "futura",
+      "plural": "futuros"
+    }
+  },
+  {
+    "id": "canción-n",
+    "lemma": "canción",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "song"
+      ]
+    },
+    "count": 56121,
+    "inflections": [
+      "canciones"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "canciones"
+    }
+  },
+  {
+    "id": "encima-adv",
+    "lemma": "encima",
+    "posCandidates": [
+      "adv",
+      "prep"
+    ],
+    "glosses": {
+      "adv": [
+        "on top of something",
+        "above something",
+        "on oneself",
+        "additionally"
+      ],
+      "prep": [
+        "on top of, (more loosely) above"
+      ]
+    },
+    "count": 56110,
+    "inflections": []
+  },
+  {
+    "id": "uh-interj",
+    "lemma": "uh",
+    "posCandidates": [
+      "interj"
+    ],
+    "glosses": {
+      "interj": [
+        "used to express disappointment or disdain"
+      ]
+    },
+    "count": 55996,
+    "inflections": []
+  },
+  {
+    "id": "servicio-n",
+    "lemma": "servicio",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "service",
+        "public toilet",
+        "amenity",
+        "silverware"
+      ]
+    },
+    "count": 55864,
+    "inflections": [
+      "servicios"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "servicios"
     }
   }
 ]

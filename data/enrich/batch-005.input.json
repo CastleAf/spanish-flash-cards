@@ -1,281 +1,5 @@
 [
   {
-    "id": "inteligente-adj",
-    "lemma": "inteligente",
-    "posCandidates": [
-      "adj"
-    ],
-    "glosses": {
-      "adj": [
-        "intelligent",
-        "clever",
-        "smart"
-      ]
-    },
-    "count": 41064,
-    "inflections": [
-      "inteligentes"
-    ]
-  },
-  {
-    "id": "temer-v",
-    "lemma": "temer",
-    "posCandidates": [
-      "verb"
-    ],
-    "glosses": {
-      "verb": [
-        "to fear",
-        "to dread",
-        "to be afraid, sorry; to suspect"
-      ]
-    },
-    "count": 41024.16666666667,
-    "inflections": [
-      "temo",
-      "temí",
-      "temido",
-      "temer",
-      "temiendo",
-      "temida",
-      "temidos",
-      "temidas",
-      "temes",
-      "temés",
-      "teme",
-      "tememos",
-      "teméis",
-      "temen",
-      "temía",
-      "temías",
-      "temíamos",
-      "temíais",
-      "temían",
-      "temiste",
-      "temió",
-      "temimos",
-      "temisteis",
-      "temieron",
-      "temeré",
-      "temerás",
-      "temerá",
-      "temeremos",
-      "temeréis",
-      "temerán",
-      "temería",
-      "temerías",
-      "temeríamos",
-      "temeríais",
-      "temerían",
-      "tema",
-      "temas",
-      "temás",
-      "temamos",
-      "temáis",
-      "teman",
-      "temiera",
-      "temieras",
-      "temiéramos",
-      "temierais",
-      "temieran",
-      "temiese",
-      "temieses",
-      "temiésemos",
-      "temieseis",
-      "temiesen",
-      "temiere",
-      "temieres",
-      "temiéremos",
-      "temiereis",
-      "temieren",
-      "temé",
-      "temed",
-      "temerme",
-      "temerte",
-      "temerle",
-      "temerse",
-      "temernos",
-      "temeros",
-      "temerles",
-      "temerlo",
-      "temerla",
-      "temerlos",
-      "temerlas",
-      "temiéndome",
-      "temiéndote",
-      "temiéndole",
-      "temiéndose",
-      "temiéndonos",
-      "temiéndoos",
-      "temiéndoles",
-      "temiéndolo",
-      "temiéndola",
-      "temiéndolos",
-      "temiéndolas",
-      "témeme",
-      "témete",
-      "témele",
-      "témenos",
-      "témeles",
-      "témelo",
-      "témela",
-      "témelos",
-      "témelas",
-      "tememe",
-      "temete",
-      "temele",
-      "temenos",
-      "temeles",
-      "temelo",
-      "temela",
-      "temelos",
-      "temelas",
-      "témame",
-      "témale",
-      "témase",
-      "témanos",
-      "témales",
-      "témalo",
-      "témala",
-      "témalos",
-      "témalas",
-      "temámoste",
-      "temámosle",
-      "temámonos",
-      "temámoos",
-      "temámosles",
-      "temámoslo",
-      "temámosla",
-      "temámoslos",
-      "temámoslas",
-      "temedme",
-      "temedle",
-      "temednos",
-      "temeos",
-      "temedles",
-      "temedlo",
-      "temedla",
-      "temedlos",
-      "temedlas",
-      "témanme",
-      "témanle",
-      "témannos",
-      "témanles",
-      "témanse",
-      "témanlo",
-      "témanla",
-      "témanlos",
-      "témanlas"
-    ]
-  },
-  {
-    "id": "silencio-n",
-    "lemma": "silencio",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "silence",
-        "rest"
-      ]
-    },
-    "count": 40993,
-    "inflections": [
-      "silencios"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "silencios"
-    }
-  },
-  {
-    "id": "triste-adj",
-    "lemma": "triste",
-    "posCandidates": [
-      "adj"
-    ],
-    "glosses": {
-      "adj": [
-        "sad, saddened, blue, gloomy, unhappy, joyless, triste",
-        "As a temporary state.",
-        "sad, saddened, blue, gloomy, unhappy, joyless, triste",
-        "As a trait."
-      ]
-    },
-    "count": 40987,
-    "inflections": [
-      "tristes",
-      "tristísimo"
-    ]
-  },
-  {
-    "id": "edificio-n",
-    "lemma": "edificio",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "building"
-      ]
-    },
-    "count": 40922,
-    "inflections": [
-      "edificios"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "edificios"
-    }
-  },
-  {
-    "id": "duda-n",
-    "lemma": "duda",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "doubt",
-        "question",
-        "second thought"
-      ]
-    },
-    "count": 40769,
-    "inflections": [
-      "dudas",
-      "dubda"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "dudas"
-    }
-  },
-  {
-    "id": "ventana-n",
-    "lemma": "ventana",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "window (opening for light and air)",
-        "window frame",
-        "window (area on a computer screen)",
-        "small gap or opening; forest clearing"
-      ]
-    },
-    "count": 40650,
-    "inflections": [
-      "ventanas"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "ventanas"
-    }
-  },
-  {
     "id": "piso-n",
     "lemma": "piso",
     "posCandidates": [
@@ -10674,6 +10398,304 @@
     "gender": "f",
     "forms": {
       "plural": "bombas"
+    }
+  },
+  {
+    "id": "soportar-v",
+    "lemma": "soportar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to bear, to endure, to withstand, put up with, tolerate, to stomach, to weather, to handle",
+        "to support a weight or load"
+      ]
+    },
+    "count": 32354,
+    "inflections": [
+      "soporto",
+      "soporté",
+      "soportado",
+      "soportar",
+      "soportando",
+      "soportada",
+      "soportados",
+      "soportadas",
+      "soportas",
+      "soportás",
+      "soporta",
+      "soportamos",
+      "soportáis",
+      "soportan",
+      "soportaba",
+      "soportabas",
+      "soportábamos",
+      "soportabais",
+      "soportaban",
+      "soportaste",
+      "soportó",
+      "soportasteis",
+      "soportaron",
+      "soportaré",
+      "soportarás",
+      "soportará",
+      "soportaremos",
+      "soportaréis",
+      "soportarán",
+      "soportaría",
+      "soportarías",
+      "soportaríamos",
+      "soportaríais",
+      "soportarían",
+      "soporte",
+      "soportes",
+      "soportés",
+      "soportemos",
+      "soportéis",
+      "soporten",
+      "soportara",
+      "soportaras",
+      "soportáramos",
+      "soportarais",
+      "soportaran",
+      "soportase",
+      "soportases",
+      "soportásemos",
+      "soportaseis",
+      "soportasen",
+      "soportare",
+      "soportares",
+      "soportáremos",
+      "soportareis",
+      "soportaren",
+      "soportá",
+      "soportad",
+      "soportarme",
+      "soportarte",
+      "soportarle",
+      "soportarse",
+      "soportarnos",
+      "soportaros",
+      "soportarles",
+      "soportarlo",
+      "soportarla",
+      "soportarlos",
+      "soportarlas",
+      "soportándome",
+      "soportándote",
+      "soportándole",
+      "soportándose",
+      "soportándonos",
+      "soportándoos",
+      "soportándoles",
+      "soportándolo",
+      "soportándola",
+      "soportándolos",
+      "soportándolas",
+      "sopórtame",
+      "sopórtate",
+      "sopórtale",
+      "sopórtanos",
+      "sopórtales",
+      "sopórtalo",
+      "sopórtala",
+      "sopórtalos",
+      "sopórtalas",
+      "soportame",
+      "soportate",
+      "soportale",
+      "soportanos",
+      "soportales",
+      "soportalo",
+      "soportala",
+      "soportalos",
+      "soportalas",
+      "sopórteme",
+      "sopórtele",
+      "sopórtese",
+      "sopórtenos",
+      "sopórteles",
+      "sopórtelo",
+      "sopórtela",
+      "sopórtelos",
+      "sopórtelas",
+      "soportémoste",
+      "soportémosle",
+      "soportémonos",
+      "soportémoos",
+      "soportémosles",
+      "soportémoslo",
+      "soportémosla",
+      "soportémoslos",
+      "soportémoslas",
+      "soportadme",
+      "soportadle",
+      "soportadnos",
+      "soportaos",
+      "soportadles",
+      "soportadlo",
+      "soportadla",
+      "soportadlos",
+      "soportadlas",
+      "sopórtenme",
+      "sopórtenle",
+      "sopórtennos",
+      "sopórtenles",
+      "sopórtense",
+      "sopórtenlo",
+      "sopórtenla",
+      "sopórtenlos",
+      "sopórtenlas",
+      "suportar"
+    ]
+  },
+  {
+    "id": "té-n",
+    "lemma": "té",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "tea"
+      ]
+    },
+    "count": 32327,
+    "inflections": [
+      "tés"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "tés"
+    }
+  },
+  {
+    "id": "norte-adj",
+    "lemma": "norte",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "north, northern"
+      ],
+      "noun": [
+        "north (compass point)",
+        "north wind",
+        "guide, inspiration",
+        "goal, objective"
+      ]
+    },
+    "count": 32319,
+    "inflections": [
+      "nortes"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "nortes"
+    }
+  },
+  {
+    "id": "coronel-n",
+    "lemma": "coronel",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "colonel"
+      ]
+    },
+    "count": 32219,
+    "inflections": [
+      "coroneles",
+      "coronel",
+      "coronela",
+      "coronelas"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "coroneles",
+      "fem": "coronel"
+    }
+  },
+  {
+    "id": "estupendo-adj",
+    "lemma": "estupendo",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "stupendous",
+        "marvellous",
+        "fantastic",
+        "peachy, great"
+      ]
+    },
+    "count": 32202,
+    "inflections": [
+      "estupenda",
+      "estupendos",
+      "estupendas"
+    ],
+    "forms": {
+      "fem": "estupenda"
+    }
+  },
+  {
+    "id": "indio-adj",
+    "lemma": "indio",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "Indian (from India)",
+        "Indian, Native American",
+        "Spanish colonial racial term for a native of the East Indies (i.e. lands beyond India looking from the west)"
+      ],
+      "noun": [
+        "a native of India",
+        "a Native American",
+        "a native of the Spanish East Indies (such as the Philippines, Marianas (including Guam, Northern Marianas), Caroline Isl",
+        "indium"
+      ]
+    },
+    "count": 32165,
+    "inflections": [
+      "india",
+      "indios",
+      "indias"
+    ],
+    "gender": "m",
+    "forms": {
+      "fem": "india",
+      "plural": "indios"
+    }
+  },
+  {
+    "id": "estación-n",
+    "lemma": "estación",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "station",
+        "season (of the year)"
+      ]
+    },
+    "count": 32141.5,
+    "inflections": [
+      "estaciones"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "estaciones"
     }
   }
 ]
