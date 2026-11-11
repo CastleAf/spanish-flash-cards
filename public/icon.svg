@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Placeholder icon: replaced once a visual direction is picked -->
+  <rect width="512" height="512" fill="#c2410c"/>
+  <rect x="136" y="96" width="240" height="320" rx="28" fill="#ffffff"/>
+  <rect x="176" y="236" width="160" height="40" rx="20" fill="#c2410c"/>
+</svg>

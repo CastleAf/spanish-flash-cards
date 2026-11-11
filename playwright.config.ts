@@ -8,7 +8,18 @@ export default defineConfig({
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? [['list'], ['html', { open: 'never' }]] : 'list',
   use: { baseURL, trace: 'on-first-retry' },
-  projects: [{ name: 'iphone', use: { ...devices['iPhone 15'] } }],
+  projects: [
+    {
+      name: 'iphone',
+      use: { ...devices['iPhone 15'] },
+      testIgnore: /offline\.spec/,
+    },
+    {
+      name: 'chromium-offline',
+      use: { ...devices['Pixel 7'] },
+      testMatch: /offline\.spec/,
+    },
+  ],
   webServer: process.env.E2E_BASE_URL
     ? undefined
     : {
