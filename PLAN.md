@@ -30,7 +30,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 | Grammar | Verb search + full tables (incl. *vosotros*), rules per tense, conjugation drills, general grammar topics |
 | Progress | Streak + daily goal, stats dashboard, word list with status, daily reminders (later phase) |
 | Stack | Vite + React + TypeScript + Tailwind + `vite-plugin-pwa` + Dexie + `ts-fsrs` |
-| Hosting | Cloudflare Pages (app) + Cloudflare R2 (audio) |
+| Hosting | Cloudflare Workers static assets (app; Pages is now part of Workers) + Cloudflare R2 (audio) |
 | Enrichment cost | Done in Claude Code batches (no API key), validated by scripts; Azure TTS free tier |
 | Visual style | To be decided: 2–3 mockups in Phase 0 before building the UI |
 | MVP | Core loop (see Phase 2) |
@@ -124,7 +124,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 └─────────────────────┬──────────────────────────────────────────────────────┘
                       │ HTTPS (static)
         ┌─────────────┴─────────────┐
-        │ Cloudflare Pages          │  app bundle + /data/words-*.json
+        │ Cloudflare Workers assets │  app bundle + /data/words-*.json
         │ Cloudflare R2 (+ CDN)     │  /audio/<hash>.mp3
         └───────────────────────────┘
    Phase 7 adds: Supabase (auth + Postgres for sync) and a Cloudflare Worker (web push)
@@ -251,10 +251,10 @@ Greetings & basics, people & family, body & health, food & drink, home, clothes,
 
 ## 7. Roadmap
 
-Each phase ends with a deploy to Cloudflare Pages and a push to `main`.
+Each phase ends with a deploy to Cloudflare (Workers static assets) and a push to `main`.
 
 ### Phase 0 — Foundations
-- Scaffold Vite + React + TS + Tailwind + PWA; ESLint/Prettier; Vitest + Playwright; GitHub Actions CI; Cloudflare Pages auto-deploy.
+- Scaffold Vite + React + TS + Tailwind + PWA; oxlint/Prettier; Vitest + Playwright; GitHub Actions CI; Cloudflare Workers static-assets auto-deploy.
 - **Design:** 2–3 visual directions (e.g. clean/minimal, playful, warm Spanish), shown as mockups of the card screen, the word list, and the done screen. I pick one, and it becomes the design tokens.
 - ✅ Done when an empty shell is installable on the iPhone from the live URL and works offline.
 
