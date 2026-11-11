@@ -59,6 +59,21 @@ describe('makeBatchItems', () => {
     ]);
   });
 
+  test('a kept homograph survives the irregular-form rule; others are still dropped', () => {
+    const withHomographs = [...lemmas, ranked('fue', 4), ranked('vino', 5)];
+    const forms = [
+      ...irregulars,
+      { form: 'vino', lemmas: ['venir'], description: 'd', count: 9 },
+    ];
+    const items = makeBatchItems(withHomographs, forms, 5, [], ['vino']);
+    expect(items.filter((i) => !i.formOf).map((i) => i.id)).toEqual([
+      'perro-n',
+      'ser-v',
+      'gato-n',
+      'vino-n',
+    ]);
+  });
+
   test('irregular items are <form>-form, formOf <lemma>-v, inflections [form]', () => {
     const items = makeBatchItems(lemmas, irregulars, 1);
     expect(items[1]).toMatchObject({

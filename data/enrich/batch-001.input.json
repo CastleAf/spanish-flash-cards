@@ -8377,6 +8377,38 @@
     ]
   },
   {
+    "id": "hecho-adj",
+    "lemma": "hecho",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "done, completed",
+        "made"
+      ],
+      "noun": [
+        "fact",
+        "act, deed",
+        "act of hatching a plan or an idea"
+      ]
+    },
+    "count": 409197,
+    "inflections": [
+      "hecha",
+      "hechos",
+      "hechas",
+      "fecho",
+      "facto"
+    ],
+    "gender": "m",
+    "forms": {
+      "fem": "hecha",
+      "plural": "hechos"
+    }
+  },
+  {
     "id": "antes-adv",
     "lemma": "antes",
     "posCandidates": [
@@ -10081,6 +10113,25 @@
     "forms": {
       "plural": "madres"
     }
+  },
+  {
+    "id": "fuera-adv",
+    "lemma": "fuera",
+    "posCandidates": [
+      "adv",
+      "interj"
+    ],
+    "glosses": {
+      "adv": [
+        "outside, out",
+        "out"
+      ],
+      "interj": [
+        "out!, get out!"
+      ]
+    },
+    "count": 311571,
+    "inflections": []
   },
   {
     "id": "después-adv",
@@ -12139,6 +12190,22 @@
     }
   },
   {
+    "id": "oye-interj",
+    "lemma": "oye",
+    "posCandidates": [
+      "interj"
+    ],
+    "glosses": {
+      "interj": [
+        "hey! listen! (call to attract attention of a single person)"
+      ]
+    },
+    "count": 234324,
+    "inflections": [
+      "oe"
+    ]
+  },
+  {
     "id": "pedir-v",
     "lemma": "pedir",
     "posCandidates": [
@@ -12541,83 +12608,5 @@
       "plural": "manos",
       "fem": "mana"
     }
-  },
-  {
-    "id": "mío-pron",
-    "lemma": "mío",
-    "posCandidates": [
-      "pron",
-      "det"
-    ],
-    "glosses": {
-      "pron": [
-        "mine; of mine"
-      ],
-      "det": [
-        "mine, my; of mine"
-      ]
-    },
-    "count": 227166.5,
-    "inflections": [
-      "of singular masculine",
-      "míos",
-      "mía",
-      "mías"
-    ],
-    "forms": {
-      "fem": "mía"
-    }
-  },
-  {
-    "id": "mierda-n",
-    "lemma": "mierda",
-    "posCandidates": [
-      "noun",
-      "pron",
-      "interj",
-      "adv"
-    ],
-    "glosses": {
-      "noun": [
-        "shit (solid excretory product evacuated from the bowels; feces.)",
-        "shit (in expressions)",
-        "piece of shit; a bad thing; an object of poor quality.",
-        "thing"
-      ],
-      "pron": [
-        "nothing"
-      ],
-      "interj": [
-        "shit! fuck! (expression of worry, failure, shock, only for negative situations)"
-      ],
-      "adv": [
-        "the fuck"
-      ]
-    },
-    "count": 224903,
-    "inflections": [
-      "mierdas",
-      "mrd",
-      "mrda"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "mierdas"
-    }
-  },
-  {
-    "id": "conmigo-adv",
-    "lemma": "conmigo",
-    "posCandidates": [
-      "adv"
-    ],
-    "glosses": {
-      "adv": [
-        "with me",
-        "with myself"
-      ]
-    },
-    "count": 224527,
-    "inflections": []
   }
 ]

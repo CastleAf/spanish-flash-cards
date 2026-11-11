@@ -1,0 +1,15 @@
+[
+  {
+    "lemma": "vino",
+    "reason": "wine (noun); the verb use has its own vino-form card"
+  },
+  { "lemma": "sal", "reason": "salt (noun)" },
+  { "lemma": "traje", "reason": "suit (noun)" },
+  { "lemma": "muerto", "reason": "dead (adj/noun)" },
+  { "lemma": "hecho", "reason": "fact (noun)" },
+  { "lemma": "puesto", "reason": "job, post (noun)" },
+  { "lemma": "fuera", "reason": "outside (adv)" },
+  { "lemma": "venga", "reason": "come on! (interj)" },
+  { "lemma": "vaya", "reason": "wow, well (interj)" },
+  { "lemma": "oye", "reason": "hey! (interj)" }
+]

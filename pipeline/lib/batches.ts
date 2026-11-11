@@ -36,9 +36,14 @@ export function makeBatchItems(
   irregulars: (IrregularForm & { count: number })[],
   lemmaCount: number,
   excluded: string[] = [],
+  keptHomographs: string[] = [],
 ): BatchItem[] {
   // A lemma spelled like an irregular form is a homograph the form card already covers.
-  const skip = new Set([...excluded, ...irregulars.map((f) => f.form)]);
+  const kept = new Set(keptHomographs);
+  const skip = new Set([
+    ...excluded,
+    ...irregulars.map((f) => f.form).filter((f) => !kept.has(f)),
+  ]);
   const lemmaItems = ranked
     .filter((r) => !skip.has(r.lemma))
     .slice(0, lemmaCount)

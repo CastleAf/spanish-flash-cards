@@ -62,6 +62,8 @@ Key rules at a glance: `article` is required for nouns EXCEPT those with gender 
 - `gender`: optional, `m`, `f` or `mf`. Give it ONLY for a noun whose input item has no `gender` (for example `arte-n`, `mar-n`, `presidente-n`). If the input has a `gender`, it wins and yours is ignored, so omit yours.
 - `pos`: omit it unless the first entry of `posCandidates` is wrong for the word's main use. An override changes the final word id to `<lemma>-<posCode>` (codes: noun `n`, verb `v`, adj `adj`, adv `adv`, pron `pron`, prep `prep`, conj `conj`, det `det`, interj `interj`, num `num`, phrase `phr`) and drops gender and article unless the final pos is `noun`. Only override to `noun` when the input has a `gender` or you supply one. Never override a verb lemma that irregular-form cards point to (any `<lemma>-v` in a `formOf.lemmaIds`, such as `ser-v`, `ir-v`, `estar-v`): those items must stay `verb`. Keep `id` as the input id even when you override `pos`. If something is wrong that you cannot fix this way, say so in your final message.
 
+Kept homographs: a lemma item spelled like an irregular form (`vino`, `sal`, `traje`, `muerto`, `hecho`, `puesto`, `fuera`, `venga`, `vaya`, `oye`) must use its non-verb sense and a non-verb `pos` (noun, adj, adv or interj), because the verb use already has its own `<form>-form` card. Their input `posCandidates` already start with a non-verb entry, so no override is needed unless that first entry is wrong.
+
 ## Spain Spanish and sentence rules
 
 - Peninsular Spanish: `vosotros` forms are normal, and the vocabulary is `ordenador`, `móvil`, `coche`, `zumo`, `piso`, `patata`, `conducir`, not Latin American variants. Do not use `ustedes` as a stand-in for `vosotros`.

@@ -26,7 +26,10 @@ const irregulars = curated.map((f) => ({ ...f, count: countOf.get(f.form)! }));
 const excluded = read<{ lemma: string; reason: string }[]>(
   'data/curated/excluded-lemmas.json',
 ).map((e) => e.lemma);
-const items = makeBatchItems(ranked, irregulars, LEMMA_COUNT, excluded);
+const kept = read<{ lemma: string; reason: string }[]>(
+  'data/curated/kept-homographs.json',
+).map((e) => e.lemma);
+const items = makeBatchItems(ranked, irregulars, LEMMA_COUNT, excluded, kept);
 const clash = curated.filter((f) => f.lemmas.some((l) => excluded.includes(l)));
 if (clash.length > 0) {
   console.error(

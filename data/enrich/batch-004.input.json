@@ -1,5 +1,297 @@
 [
   {
+    "id": "futuro-adj",
+    "lemma": "futuro",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "future (occurring in the future)"
+      ],
+      "noun": [
+        "future (the time ahead)",
+        "future, future tense"
+      ]
+    },
+    "count": 56394.5,
+    "inflections": [
+      "futura",
+      "futuros",
+      "futuras"
+    ],
+    "gender": "m",
+    "forms": {
+      "fem": "futura",
+      "plural": "futuros"
+    }
+  },
+  {
+    "id": "canción-n",
+    "lemma": "canción",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "song"
+      ]
+    },
+    "count": 56121,
+    "inflections": [
+      "canciones"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "canciones"
+    }
+  },
+  {
+    "id": "encima-adv",
+    "lemma": "encima",
+    "posCandidates": [
+      "adv",
+      "prep"
+    ],
+    "glosses": {
+      "adv": [
+        "on top of something",
+        "above something",
+        "on oneself",
+        "additionally"
+      ],
+      "prep": [
+        "on top of, (more loosely) above"
+      ]
+    },
+    "count": 56110,
+    "inflections": []
+  },
+  {
+    "id": "uh-interj",
+    "lemma": "uh",
+    "posCandidates": [
+      "interj"
+    ],
+    "glosses": {
+      "interj": [
+        "used to express disappointment or disdain"
+      ]
+    },
+    "count": 55996,
+    "inflections": []
+  },
+  {
+    "id": "servicio-n",
+    "lemma": "servicio",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "service",
+        "public toilet",
+        "amenity",
+        "silverware"
+      ]
+    },
+    "count": 55864,
+    "inflections": [
+      "servicios"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "servicios"
+    }
+  },
+  {
+    "id": "cállate-interj",
+    "lemma": "cállate",
+    "posCandidates": [
+      "interj"
+    ],
+    "glosses": {
+      "interj": [
+        "shut up!"
+      ]
+    },
+    "count": 55856,
+    "inflections": []
+  },
+  {
+    "id": "papel-n",
+    "lemma": "papel",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "paper",
+        "role"
+      ]
+    },
+    "count": 55808,
+    "inflections": [
+      "papeles"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "papeles"
+    }
+  },
+  {
+    "id": "acercar-v",
+    "lemma": "acercar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to bring close",
+        "to zoom in",
+        "to approach, to get close, to come",
+        "to draw near, to gather around"
+      ]
+    },
+    "count": 55743,
+    "inflections": [
+      "acerco",
+      "acerqué",
+      "acercado",
+      "acercar",
+      "acercando",
+      "acercada",
+      "acercados",
+      "acercadas",
+      "acercas",
+      "acercás",
+      "acerca",
+      "acercamos",
+      "acercáis",
+      "acercan",
+      "acercaba",
+      "acercabas",
+      "acercábamos",
+      "acercabais",
+      "acercaban",
+      "acercaste",
+      "acercó",
+      "acercasteis",
+      "acercaron",
+      "acercaré",
+      "acercarás",
+      "acercará",
+      "acercaremos",
+      "acercaréis",
+      "acercarán",
+      "acercaría",
+      "acercarías",
+      "acercaríamos",
+      "acercaríais",
+      "acercarían",
+      "acerque",
+      "acerques",
+      "acerqués",
+      "acerquemos",
+      "acerquéis",
+      "acerquen",
+      "acercara",
+      "acercaras",
+      "acercáramos",
+      "acercarais",
+      "acercaran",
+      "acercase",
+      "acercases",
+      "acercásemos",
+      "acercaseis",
+      "acercasen",
+      "acercare",
+      "acercares",
+      "acercáremos",
+      "acercareis",
+      "acercaren",
+      "acercá",
+      "acercad",
+      "acercarme",
+      "acercarte",
+      "acercarle",
+      "acercarse",
+      "acercarnos",
+      "acercaros",
+      "acercarles",
+      "acercarlo",
+      "acercarla",
+      "acercarlos",
+      "acercarlas",
+      "acercándome",
+      "acercándote",
+      "acercándole",
+      "acercándose",
+      "acercándonos",
+      "acercándoos",
+      "acercándoles",
+      "acercándolo",
+      "acercándola",
+      "acercándolos",
+      "acercándolas",
+      "acércame",
+      "acércate",
+      "acércale",
+      "acércanos",
+      "acércales",
+      "acércalo",
+      "acércala",
+      "acércalos",
+      "acércalas",
+      "acercame",
+      "acercate",
+      "acercale",
+      "acercanos",
+      "acercales",
+      "acercalo",
+      "acercala",
+      "acercalos",
+      "acercalas",
+      "acérqueme",
+      "acérquele",
+      "acérquese",
+      "acérquenos",
+      "acérqueles",
+      "acérquelo",
+      "acérquela",
+      "acérquelos",
+      "acérquelas",
+      "acerquémoste",
+      "acerquémosle",
+      "acerquémonos",
+      "acerquémoos",
+      "acerquémosles",
+      "acerquémoslo",
+      "acerquémosla",
+      "acerquémoslos",
+      "acerquémoslas",
+      "acercadme",
+      "acercadle",
+      "acercadnos",
+      "acercaos",
+      "acercadles",
+      "acercadlo",
+      "acercadla",
+      "acercadlos",
+      "acercadlas",
+      "acérquenme",
+      "acérquenle",
+      "acérquennos",
+      "acérquenles",
+      "acérquense",
+      "acérquenlo",
+      "acérquenla",
+      "acérquenlos",
+      "acérquenlas"
+    ]
+  },
+  {
     "id": "ley-n",
     "lemma": "ley",
     "posCandidates": [
@@ -3859,6 +4151,29 @@
       "evítenlos",
       "evítenlas"
     ]
+  },
+  {
+    "id": "traje-n",
+    "lemma": "traje",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "suit",
+        "dress (distinctive style for particular occasion)",
+        "gown, dress (e.g. bridal gown, evening gown)",
+        "costume, outfit, getup (e.g. superhero costume; a regional, national, folk costume)"
+      ]
+    },
+    "count": 50322,
+    "inflections": [
+      "trajes"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "trajes"
+    }
   },
   {
     "id": "vivar-v",
@@ -9119,6 +9434,28 @@
     }
   },
   {
+    "id": "sal-n",
+    "lemma": "sal",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "salt; table salt",
+        "salt",
+        "bad luck, misfortune"
+      ]
+    },
+    "count": 45088.666666666664,
+    "inflections": [
+      "sales"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "sales"
+    }
+  },
+  {
     "id": "totalmente-adv",
     "lemma": "totalmente",
     "posCandidates": [
@@ -12993,476 +13330,5 @@
       "bésenlos",
       "bésenlas"
     ]
-  },
-  {
-    "id": "inteligente-adj",
-    "lemma": "inteligente",
-    "posCandidates": [
-      "adj"
-    ],
-    "glosses": {
-      "adj": [
-        "intelligent",
-        "clever",
-        "smart"
-      ]
-    },
-    "count": 41064,
-    "inflections": [
-      "inteligentes"
-    ]
-  },
-  {
-    "id": "temer-v",
-    "lemma": "temer",
-    "posCandidates": [
-      "verb"
-    ],
-    "glosses": {
-      "verb": [
-        "to fear",
-        "to dread",
-        "to be afraid, sorry; to suspect"
-      ]
-    },
-    "count": 41024.16666666667,
-    "inflections": [
-      "temo",
-      "temí",
-      "temido",
-      "temer",
-      "temiendo",
-      "temida",
-      "temidos",
-      "temidas",
-      "temes",
-      "temés",
-      "teme",
-      "tememos",
-      "teméis",
-      "temen",
-      "temía",
-      "temías",
-      "temíamos",
-      "temíais",
-      "temían",
-      "temiste",
-      "temió",
-      "temimos",
-      "temisteis",
-      "temieron",
-      "temeré",
-      "temerás",
-      "temerá",
-      "temeremos",
-      "temeréis",
-      "temerán",
-      "temería",
-      "temerías",
-      "temeríamos",
-      "temeríais",
-      "temerían",
-      "tema",
-      "temas",
-      "temás",
-      "temamos",
-      "temáis",
-      "teman",
-      "temiera",
-      "temieras",
-      "temiéramos",
-      "temierais",
-      "temieran",
-      "temiese",
-      "temieses",
-      "temiésemos",
-      "temieseis",
-      "temiesen",
-      "temiere",
-      "temieres",
-      "temiéremos",
-      "temiereis",
-      "temieren",
-      "temé",
-      "temed",
-      "temerme",
-      "temerte",
-      "temerle",
-      "temerse",
-      "temernos",
-      "temeros",
-      "temerles",
-      "temerlo",
-      "temerla",
-      "temerlos",
-      "temerlas",
-      "temiéndome",
-      "temiéndote",
-      "temiéndole",
-      "temiéndose",
-      "temiéndonos",
-      "temiéndoos",
-      "temiéndoles",
-      "temiéndolo",
-      "temiéndola",
-      "temiéndolos",
-      "temiéndolas",
-      "témeme",
-      "témete",
-      "témele",
-      "témenos",
-      "témeles",
-      "témelo",
-      "témela",
-      "témelos",
-      "témelas",
-      "tememe",
-      "temete",
-      "temele",
-      "temenos",
-      "temeles",
-      "temelo",
-      "temela",
-      "temelos",
-      "temelas",
-      "témame",
-      "témale",
-      "témase",
-      "témanos",
-      "témales",
-      "témalo",
-      "témala",
-      "témalos",
-      "témalas",
-      "temámoste",
-      "temámosle",
-      "temámonos",
-      "temámoos",
-      "temámosles",
-      "temámoslo",
-      "temámosla",
-      "temámoslos",
-      "temámoslas",
-      "temedme",
-      "temedle",
-      "temednos",
-      "temeos",
-      "temedles",
-      "temedlo",
-      "temedla",
-      "temedlos",
-      "temedlas",
-      "témanme",
-      "témanle",
-      "témannos",
-      "témanles",
-      "témanse",
-      "témanlo",
-      "témanla",
-      "témanlos",
-      "témanlas"
-    ]
-  },
-  {
-    "id": "silencio-n",
-    "lemma": "silencio",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "silence",
-        "rest"
-      ]
-    },
-    "count": 40993,
-    "inflections": [
-      "silencios"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "silencios"
-    }
-  },
-  {
-    "id": "triste-adj",
-    "lemma": "triste",
-    "posCandidates": [
-      "adj"
-    ],
-    "glosses": {
-      "adj": [
-        "sad, saddened, blue, gloomy, unhappy, joyless, triste",
-        "As a temporary state.",
-        "sad, saddened, blue, gloomy, unhappy, joyless, triste",
-        "As a trait."
-      ]
-    },
-    "count": 40987,
-    "inflections": [
-      "tristes",
-      "tristísimo"
-    ]
-  },
-  {
-    "id": "edificio-n",
-    "lemma": "edificio",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "building"
-      ]
-    },
-    "count": 40922,
-    "inflections": [
-      "edificios"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "edificios"
-    }
-  },
-  {
-    "id": "duda-n",
-    "lemma": "duda",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "doubt",
-        "question",
-        "second thought"
-      ]
-    },
-    "count": 40769,
-    "inflections": [
-      "dudas",
-      "dubda"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "dudas"
-    }
-  },
-  {
-    "id": "ventana-n",
-    "lemma": "ventana",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "window (opening for light and air)",
-        "window frame",
-        "window (area on a computer screen)",
-        "small gap or opening; forest clearing"
-      ]
-    },
-    "count": 40650,
-    "inflections": [
-      "ventanas"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "ventanas"
-    }
-  },
-  {
-    "id": "piso-n",
-    "lemma": "piso",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "floor, ground (surface of the earth)",
-        "floor, story, storey (level of a building)",
-        "flat, apartment",
-        "deck (level on a ship or vehicle)"
-      ]
-    },
-    "count": 40557,
-    "inflections": [
-      "pisos"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "pisos"
-    }
-  },
-  {
-    "id": "entregar-v",
-    "lemma": "entregar",
-    "posCandidates": [
-      "verb"
-    ],
-    "glosses": {
-      "verb": [
-        "to deliver, to hand over, to hand off",
-        "to submit",
-        "to turn in (e.g. homework), hand in",
-        "to surrender (oneself)"
-      ]
-    },
-    "count": 40508,
-    "inflections": [
-      "entrego",
-      "entregué",
-      "entregado",
-      "entregar",
-      "entregando",
-      "entregada",
-      "entregados",
-      "entregadas",
-      "entregas",
-      "entregás",
-      "entrega",
-      "entregamos",
-      "entregáis",
-      "entregan",
-      "entregaba",
-      "entregabas",
-      "entregábamos",
-      "entregabais",
-      "entregaban",
-      "entregaste",
-      "entregó",
-      "entregasteis",
-      "entregaron",
-      "entregaré",
-      "entregarás",
-      "entregará",
-      "entregaremos",
-      "entregaréis",
-      "entregarán",
-      "entregaría",
-      "entregarías",
-      "entregaríamos",
-      "entregaríais",
-      "entregarían",
-      "entregue",
-      "entregues",
-      "entregués",
-      "entreguemos",
-      "entreguéis",
-      "entreguen",
-      "entregara",
-      "entregaras",
-      "entregáramos",
-      "entregarais",
-      "entregaran",
-      "entregase",
-      "entregases",
-      "entregásemos",
-      "entregaseis",
-      "entregasen",
-      "entregare",
-      "entregares",
-      "entregáremos",
-      "entregareis",
-      "entregaren",
-      "entregá",
-      "entregad",
-      "entregarme",
-      "entregarte",
-      "entregarle",
-      "entregarse",
-      "entregarnos",
-      "entregaros",
-      "entregarles",
-      "entregarlo",
-      "entregarla",
-      "entregarlos",
-      "entregarlas",
-      "entregándome",
-      "entregándote",
-      "entregándole",
-      "entregándose",
-      "entregándonos",
-      "entregándoos",
-      "entregándoles",
-      "entregándolo",
-      "entregándola",
-      "entregándolos",
-      "entregándolas",
-      "entrégame",
-      "entrégate",
-      "entrégale",
-      "entréganos",
-      "entrégales",
-      "entrégalo",
-      "entrégala",
-      "entrégalos",
-      "entrégalas",
-      "entregame",
-      "entregate",
-      "entregale",
-      "entreganos",
-      "entregales",
-      "entregalo",
-      "entregala",
-      "entregalos",
-      "entregalas",
-      "entrégueme",
-      "entréguele",
-      "entréguese",
-      "entréguenos",
-      "entrégueles",
-      "entréguelo",
-      "entréguela",
-      "entréguelos",
-      "entréguelas",
-      "entreguémoste",
-      "entreguémosle",
-      "entreguémonos",
-      "entreguémoos",
-      "entreguémosles",
-      "entreguémoslo",
-      "entreguémosla",
-      "entreguémoslos",
-      "entreguémoslas",
-      "entregadme",
-      "entregadle",
-      "entregadnos",
-      "entregaos",
-      "entregadles",
-      "entregadlo",
-      "entregadla",
-      "entregadlos",
-      "entregadlas",
-      "entréguenme",
-      "entréguenle",
-      "entréguennos",
-      "entréguenles",
-      "entréguense",
-      "entréguenlo",
-      "entréguenla",
-      "entréguenlos",
-      "entréguenlas"
-    ]
-  },
-  {
-    "id": "busca-n",
-    "lemma": "busca",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "search (an attempt to find something)",
-        "pager (a wireless telecommunications device that receives text or voice messages)"
-      ]
-    },
-    "count": 40478,
-    "inflections": [
-      "buscas"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "buscas"
-    }
   }
 ]
