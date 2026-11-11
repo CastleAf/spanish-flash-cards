@@ -1,9 +1,9 @@
 # Spanish Flash Cards — Plan
 
-> Status: **Phase 0 done (design pending)** · Last updated: 2026-11-11
+> Status: **Phase 0 done** · Last updated: 2026-11-11
 > Owner: CastleAf · Repo: `CastleAf/spanish-flash-cards`
 
-A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, icons, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
+A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
 
 ---
 
@@ -21,10 +21,9 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 | Session modes | Daily review · Endless random practice · Practice by topic/level · Typed answer / quiz |
 | Dataset | Scripted pipeline: open sources + LLM enrichment, versioned JSON in repo |
 | Word unit | Lemmas + key irregular forms as their own cards (`hay`, `fue`, `voy`…) |
-| Card fields | Word + article/gender + part of speech + EN translation(s) + example sentence (ES+EN) + icon (when meaningful) + audio |
+| Card fields | Word + article/gender + part of speech + EN translation(s) + example sentence (ES+EN) + audio |
 | Audio | Pre-generated neural TTS (Azure Speech, es-ES), static MP3s, cached offline |
-| Icons | Commercial-safe sets only: OpenMoji (primary), Twemoji / Noto Emoji (fallback). No ARASAAC (non-commercial licence) |
-| Words without a meaningful icon | No icon; the layout still works without one |
+| Icons on cards | None (moved to the backlog, §2.9) |
 | Accents in typed answers | Accepted but flagged ("Mind the accent: canción"); a setting switches to strict |
 | New word order | By frequency (most common first) |
 | Grammar | Verb search + full tables (incl. *vosotros*), rules per tense, conjugation drills, general grammar topics |
@@ -32,7 +31,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 | Stack | Vite + React + TypeScript + Tailwind + `vite-plugin-pwa` + Dexie + `ts-fsrs` |
 | Hosting | Cloudflare Workers static assets (app; Pages is now part of Workers) + Cloudflare R2 (audio) |
 | Enrichment cost | Done in Claude Code batches (no API key), validated by scripts; Azure TTS free tier |
-| Visual style | To be decided: 2–3 mockups in Phase 0 before building the UI |
+| Visual style | "Pizarra viva": slate blue + apricot on near-white, Manrope, soft tinted shadows. Spec: `docs/superpowers/specs/2026-11-11-visual-design-design.md` |
 | MVP | Core loop (see Phase 2) |
 
 ### Defaults picked during planning (change any of these)
@@ -53,9 +52,9 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 ## 2. Functional requirements
 
 ### 2.1 Flashcards (core)
-- **F1** Card front shows the prompt (ES word + article + audio for ES→EN, or the EN meaning for EN→ES); a tap flips it.
-- **F2** Card back shows: the Spanish word with article (`el perro`), part of speech, EN translation(s), example sentence ES + EN (with its own audio), the icon if any, a CEFR level badge, and the topic.
-- **F3** Grade by swipe (left / right / up), with button fallbacks for accessibility. **Undo** the last grade.
+- **F1** Card front shows the prompt (ES word + article + audio for ES→EN, or the EN meaning for EN→ES); a tap anywhere on the card flips it, in either direction (buttons on the card, such as audio, keep their own action).
+- **F2** Card back shows: the Spanish word with article (`el perro`), part of speech, EN translation(s), example sentence ES + EN (with its own audio), the CEFR level, and the topic.
+- **F3** Grade by swipe (left / right / up), with button fallbacks for accessibility. **Undo** the last grade. Grading works from **either side**: a card can be swiped as soon as its front appears, without flipping, so known cards can be dismissed quickly. Revealing the back is optional (for the translation and example sentence). The grade buttons are therefore visible on the front too. Swiping right or up on the front moves straight to the next card; swiping **left (forgot)** on the front records the grade and then flips the card to show the answer, and the next swipe or tap moves on.
 - **F4** FSRS scheduling per (word, direction) card. Every review is logged.
 - **F5** Daily session = due reviews first (most overdue first), mixed with N new cards in frequency order, ending on a "Done for today" screen with a summary.
 - **F6** Option to **"I already know this"** on a new card: it is marked as known and pushed far out, which lets non-beginners skip basics quickly.
@@ -95,8 +94,11 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 - **F28** Variant switch es-ES ↔ Latin American Spanish (vocabulary differences such as `ordenador/computadora` and `coche/carro`, *ustedes* instead of *vosotros*, and a seseo voice).
 
 ### 2.8 Settings and data
-- **F29** Settings: new/day, max reviews, retention, audio autoplay, accent strictness, theme (light/dark/system), and an icon on/off toggle.
+- **F29** Settings: new/day, max reviews, retention, audio autoplay, accent strictness, and theme (light/dark/system).
 - **F30** Export/import all progress as a JSON file (the backup before sync exists). A reminder appears if no backup has been made in 14 days.
+
+### 2.9 Backlog (ideas, not planned)
+- **Icons on cards.** Dropped from the plan on 2026-11-11: they add little and risk cluttering the card. If revisited: commercial-safe sets only (OpenMoji, CC BY-SA 4.0, attribution required; Twemoji, CC BY 4.0; Noto Emoji, Apache 2.0 / OFL), never ARASAAC (non-commercial licence); only concrete nouns and actions would get one, matched by the LLM from OpenMoji's tags with a manual review pass, plus a setting to hide them.
 
 ---
 
@@ -145,7 +147,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
     domain/        scheduler.ts, session.ts, answerCheck.ts, types.ts
     db/            dexie schema + migrations
     data/          loaders for word chunks
-/pipeline          data scripts: fetch → lemmatise → enrich → icons → audio → build
+/pipeline          data scripts: fetch → lemmatise → enrich → audio → build
 /data
   raw/             downloaded sources (gitignored)
   enriched/        reviewed batch JSON (committed)
@@ -178,7 +180,6 @@ interface Word {
   topics: string[];        // from a fixed taxonomy (~40 topics)
   freqRank: number;        // 1 = most frequent
   example: { es: string; en: string };
-  icon?: { set: 'openmoji' | 'twemoji' | 'noto'; code: string };
   audio: { word: string; example: string };  // hashed file names on R2
   variant: 'es-ES';
   dataVersion: number;
@@ -210,7 +211,7 @@ interface ReviewLog {           // append-only event log; the source of truth fo
   at: string;                   // ISO timestamp
   deviceId: string;
 }
-interface Settings { newPerDay; maxReviews; retention; autoplay; accentMode; theme; showIcons; … }
+interface Settings { newPerDay; maxReviews; retention; autoplay; accentMode; theme; … }
 ```
 **Sync strategy (Phase 7):** events are append-only and globally unique. Sync means uploading/downloading events and **replaying FSRS** from them (in `at` order, skipping undone events) to rebuild card state. That gives conflict-free merging across devices with no "last write wins" bugs. Every action that changes a card (not just reviews) must therefore be an event, from Phase 2 onward.
 
@@ -225,9 +226,8 @@ The pipeline runs locally, and its output is committed so the build is determini
 3. **Base lexical data from Wiktionary (kaikki.org):** POS, gender, plural/feminine forms, and verb conjugations (used later for grammar).
 4. **LLM enrichment (Claude Code, batches of ~200):** EN translations, disambiguation, CEFR level, topics (from the fixed taxonomy), and one natural es-ES example sentence with its translation. Rules: Spain usage (`vosotros`, `ordenador`, `móvil`, `coche`), sentences of 5–12 words, and a vocabulary level of the sentence ≤ the word's level.
 5. **Validation (`pipeline/validate.ts`):** a zod schema, unique IDs, valid topic/CEFR values, an article/gender consistency check, the example must contain the word or a form of it, sentence length limits. Batches that fail are fixed before commit.
-6. **Icon matching:** search OpenMoji's tag/annotation data by EN translation and topic. The LLM picks the best icon **or none**, and a dev-only review page lets me approve/reject quickly. Only concrete nouns, actions and some adjectives get icons.
-7. **Audio (Azure Speech, es-ES neural voice, e.g. `es-ES-ElviraNeural`):** generate word and example MP3s (mono, 48 kbps); file name = hash(text + voice + settings), so regeneration is idempotent; upload to R2. Budget: ~10k words (~70k chars) plus ~10k sentences (~400k chars) is about 470k chars, close to the free tier's 500k/month, so it's spread over 2 months together with the extra irregular forms. The first 1,000 words fit easily.
-8. **Build:** emit `words-0001-1000.json`, `words-1001-2000.json`, … plus `index.json` (search index) into `public/data/`.
+6. **Audio (Azure Speech, es-ES neural voice, e.g. `es-ES-ElviraNeural`):** generate word and example MP3s (mono, 48 kbps); file name = hash(text + voice + settings), so regeneration is idempotent; upload to R2. Budget: ~10k words (~70k chars) plus ~10k sentences (~400k chars) is about 470k chars, close to the free tier's 500k/month, so it's spread over 2 months together with the extra irregular forms. The first 1,000 words fit easily.
+7. **Build:** emit `words-0001-1000.json`, `words-1001-2000.json`, … plus `index.json` (search index) into `public/data/`.
 
 ### 6.1 Scale plan
 1,000 (MVP) → 2,000 → 5,000 → 10,000 lemmas. Each step is a pipeline run, a review pass, and a data-version bump. Adding words never resets progress, because word IDs are stable. Word IDs are never deleted or renamed: a word that has to go is marked retired and hidden, so existing progress for it isn't orphaned.
@@ -241,7 +241,6 @@ Greetings & basics, people & family, body & health, food & drink, home, clothes,
 
 ### 6.4 Licensing (important for going public or paid)
 - **Wiktionary/kaikki** data is CC BY-SA. Anything derived from it is **share-alike**: the *word dataset* must stay CC BY-SA (with attribution), while the **app code can remain proprietary**. This is fine for a paid app, but the dataset itself can't be locked down.
-- **OpenMoji** is CC BY-SA 4.0 (attribution required). **Twemoji** graphics are CC BY 4.0, and **Noto Emoji** is Apache 2.0 / OFL.
 - **Frequency list:** licence to be checked before use.
 - **Azure TTS output:** commercial use is allowed under the Azure terms (to verify at that point).
 - LLM-generated translations and sentences: no third-party licence issues.
@@ -255,17 +254,17 @@ Each phase ends with a deploy to Cloudflare (Workers static assets) and a push t
 
 ### Phase 0 — Foundations
 - Scaffold Vite + React + TS + Tailwind + PWA; oxlint/Prettier; Vitest + Playwright; GitHub Actions CI; Cloudflare Workers static-assets auto-deploy.
-- **Design:** 2–3 visual directions (e.g. clean/minimal, playful, warm Spanish), shown as mockups of the card screen, the word list, and the done screen. I pick one, and it becomes the design tokens.
+- **Design:** 2–3 visual directions (e.g. clean/minimal, playful, warm Spanish), shown as mockups of the card screen, the word list, and the done screen. I pick one, and it becomes the design tokens. ✅ Chosen on 2026-11-11 after seven rounds: **G · Pizarra viva** (see the visual design spec).
 - ✅ Done when an empty shell is installable on the iPhone from the live URL and works offline.
 
 ### Phase 1 — Data pipeline v1
 - R2 bucket on a custom domain (the `r2.dev` URL is rate-limited and not for production) with CORS allowing the app origin; verified with the first real MP3, including offline playback on the iPhone.
-- Steps 1–8 of §6 for the **top 1,000 lemmas plus key irregular forms**, with icons and audio.
-- ✅ Done when `words-0001-1000.json` passes validation, the audio is on R2, and the icons have been reviewed.
+- Steps 1–7 of §6 for the **top 1,000 lemmas plus key irregular forms**, with audio.
+- ✅ Done when `words-0001-1000.json` passes validation and the audio is on R2.
 
 ### Phase 2 — MVP: core loop (first real daily use)
 - Dexie schema, FSRS scheduler wrapper, session builder (due + new, sibling burying, EN→ES unlock).
-- Card UI: flip, swipe left/right/up, undo, audio (autoplay + replay + slow), icon, example, gender/POS.
+- Card UI: flip, swipe left/right/up, undo, audio (autoplay + replay + slow), example, gender/POS.
 - "I already know this" on new cards; Done screen with a summary.
 - Word list with search, filters, statuses, and a detail page.
 - Settings and export/import; the iOS install sheet; `storage.persist()`.
@@ -321,7 +320,7 @@ Each phase ends with a deploy to Cloudflare (Workers static assets) and a push t
 | Risk | Mitigation |
 |---|---|
 | LLM data errors (wrong CEFR/translation) | Schema validation, spot checks, report button, iterative versions |
-| Licence surprises when going public | Track every source in `SOURCES.md` from day 1; commercial-safe icons only |
+| Licence surprises when going public | Track every source in `SOURCES.md` from day 1; commercial-safe sources only |
 | TTS free-tier limits | Hash-based idempotent generation; spread over months; only ~470k chars total |
 | iOS storage eviction | `persist()`, backup reminders, sync in Phase 7 |
 | Scope creep (it's a big feature list) | Strict phase gates; MVP first and used daily before moving on |

@@ -5,7 +5,8 @@
 ## Rules that are easy to break
 - **Phase gates:** build only the current phase (§7). Later-phase features are out of scope even if they look easy.
 - **Spain Spanish (es-ES):** vosotros, Peninsular vocabulary (`ordenador`, `móvil`, `coche`), es-ES voices.
-- **Licensing:** commercial-safe sources only (OpenMoji, Twemoji, Noto). Never ARASAAC. Record every new data source in `data/SOURCES.md` when it's added.
+- **Licensing:** commercial-safe sources only. Record every new data source in `data/SOURCES.md` when it's added.
+- **No icons on cards:** dropped from the plan (see `PLAN.md` §2.9 backlog). Don't add them back unprompted.
 - **Event log is the source of truth:** every action that changes a card (review, undo, mark known, reset, suspend) is appended as an event; `CardState` must be rebuildable by replay. Never update card state without logging an event.
 - **Word IDs are permanent:** never rename or delete one; retire it instead.
 - **Primary target is an installed PWA on iPhone Safari:** check §9 constraints before touching audio, storage, gestures or notifications.
