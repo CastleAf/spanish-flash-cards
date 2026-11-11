@@ -1,6 +1,6 @@
 # Spanish Flash Cards — Plan
 
-> Status: **Planning** · Last updated: 2026-11-01
+> Status: **Planning** · Last updated: 2026-11-11
 > Owner: CastleAf · Repo: `CastleAf/spanish-flash-cards`
 
 A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, icons, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
@@ -35,8 +35,10 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 | Visual style | To be decided: 2–3 mockups in Phase 0 before building the UI |
 | MVP | Core loop (see Phase 2) |
 
-### Defaults I picked (change any of these)
+### Defaults picked during planning (change any of these)
 - **New words per day:** 10 (setting: 0–50). **Max reviews per day:** unlimited (setting).
+- **Day boundary:** a study day rolls over at 04:00 local time (not midnight, not UTC). "Today" for new-card limits, sibling burying, streaks and the daily goal all use this boundary.
+- **"Known" status (word list):** a card is `known` when it is in FSRS `Review` state with a scheduled interval ≥ 21 days, or was marked known manually. `learning` = FSRS `Learning`/`Relearning`, or `Review` under 21 days.
 - **EN→ES card unlock:** the production card for a word is introduced only after its ES→EN card's first successful review, so beginners aren't overloaded.
 - **Sibling burying:** the two directions of the same word are never shown on the same day.
 - **Swipe → FSRS rating:** left = `Again`, right = `Good`, up = `Easy` (`Hard` is not used).
@@ -68,7 +70,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 
 ### 2.3 Word list
 - **F13** Browse every word, with search (accent-insensitive) and filters by CEFR, topic, POS, and status (`new` / `learning` / `known` / `suspended`).
-- **F14** Word detail page: all fields, both card states (next due, stability), review history, and a link to the conjugation table for verbs.
+- **F14** Word detail page: all fields, both card states (next due, stability), review history, and (once Phase 6 exists) a link to the conjugation table for verbs.
 - **F15** Manual actions: suspend, reset, mark as known.
 
 ### 2.4 Progress (Phase 4)
@@ -129,7 +131,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 ```
 
 ### 4.1 Tech stack
-- **App:** Vite, React 19, TypeScript (strict), Tailwind CSS, React Router, Zustand (UI state), Dexie + `dexie-react-hooks` (persistence), `ts-fsrs` (scheduling), `vite-plugin-pwa` / Workbox (offline), Framer Motion or `@use-gesture/react` (swipe).
+- **App:** Vite, React 19, TypeScript (strict), Tailwind CSS, React Router, Zustand (UI state), Dexie + `dexie-react-hooks` (persistence), `ts-fsrs` (scheduling), `vite-plugin-pwa` / Workbox (offline), Motion (formerly Framer Motion) or `@use-gesture/react` (swipe).
 - **Pipeline:** Node + TypeScript scripts (`tsx`), `zod` for schema validation, the Azure Speech SDK/REST for TTS, and the R2 upload via the S3-compatible API.
 - **Quality:** Vitest, Testing Library, Playwright (WebKit iPhone profile), ESLint, Prettier, GitHub Actions.
 - **Later:** Supabase (auth + Postgres + RLS), a Cloudflare Worker for Web Push (VAPID).
@@ -185,27 +187,32 @@ interface Word {
 
 ### 5.2 Progress (IndexedDB via Dexie)
 ```ts
-interface CardState {           // one per (word, direction)
+interface CardState {           // one per (word, direction); a cache, rebuildable from the event log
   id: string;                   // `${wordId}:${'es-en' | 'en-es'}`
   wordId: string;
   direction: 'es-en' | 'en-es';
-  status: 'new' | 'learning' | 'review' | 'relearning' | 'suspended' | 'known';
-  fsrs: FSRSCard;               // due, stability, difficulty, reps, lapses, state, last_review
-  leech: boolean;
+  fsrs: FSRSCard;               // due, stability, difficulty, reps, lapses, state (New/Learning/Review/Relearning), last_review
+  suspended: boolean;
+  markedKnown: boolean;         // "I already know this" / "mark as known"
+  leech: boolean;               // fsrs.lapses >= 8
 }
-interface ReviewLog {           // append-only; the source of truth for sync and stats
+// Word-list status (new / learning / known / suspended) is derived from the fields above (see §1 defaults), not stored.
+interface ReviewLog {           // append-only event log; the source of truth for sync and stats
   id: string;                   // uuid
   cardId: string;
-  rating: 'again' | 'good' | 'easy';
+  kind: 'review' | 'mark-known' | 'reset' | 'suspend' | 'unsuspend' | 'undo';
+  rating?: 'again' | 'good' | 'easy';   // kind = 'review'
+  undoes?: string;              // kind = 'undo': id of the event it cancels (F3 undo never deletes a row)
   mode: 'daily' | 'endless' | 'topic' | 'typed' | 'mc' | 'listening';
   scheduled: boolean;           // did it update FSRS?
+  retention: number;            // request_retention in effect, so replay reproduces the same due dates
   answerMs: number;
   at: string;                   // ISO timestamp
   deviceId: string;
 }
 interface Settings { newPerDay; maxReviews; retention; autoplay; accentMode; theme; showIcons; … }
 ```
-**Sync strategy (Phase 7):** review logs are append-only and globally unique. Sync means uploading/downloading logs and **replaying FSRS** from them to rebuild card state. That gives conflict-free merging across devices with no "last write wins" bugs.
+**Sync strategy (Phase 7):** events are append-only and globally unique. Sync means uploading/downloading events and **replaying FSRS** from them (in `at` order, skipping undone events) to rebuild card state. That gives conflict-free merging across devices with no "last write wins" bugs. Every action that changes a card (not just reviews) must therefore be an event, from Phase 2 onward.
 
 ---
 
@@ -223,7 +230,7 @@ The pipeline runs locally, and its output is committed so the build is determini
 8. **Build:** emit `words-0001-1000.json`, `words-1001-2000.json`, … plus `index.json` (search index) into `public/data/`.
 
 ### 6.1 Scale plan
-1,000 (MVP) → 2,000 → 5,000 → 10,000 lemmas. Each step is a pipeline run, a review pass, and a data-version bump. Adding words never resets progress, because word IDs are stable.
+1,000 (MVP) → 2,000 → 5,000 → 10,000 lemmas. Each step is a pipeline run, a review pass, and a data-version bump. Adding words never resets progress, because word IDs are stable. Word IDs are never deleted or renamed: a word that has to go is marked retired and hidden, so existing progress for it isn't orphaned.
 
 ### 6.2 Quality control
 - I spot-check about 10% of each batch, plus every A1/A2 word.
@@ -247,11 +254,12 @@ Greetings & basics, people & family, body & health, food & drink, home, clothes,
 Each phase ends with a deploy to Cloudflare Pages and a push to `main`.
 
 ### Phase 0 — Foundations
-- Scaffold Vite + React + TS + Tailwind + PWA; ESLint/Prettier; Vitest + Playwright; GitHub Actions CI; Cloudflare Pages auto-deploy; R2 bucket.
-- **Design:** 2–3 visual directions (e.g. clean/minimal, playful, warm Spanish), shown as mockups of the card screen, the word list, and the done screen. You pick one, and it becomes the design tokens.
+- Scaffold Vite + React + TS + Tailwind + PWA; ESLint/Prettier; Vitest + Playwright; GitHub Actions CI; Cloudflare Pages auto-deploy.
+- **Design:** 2–3 visual directions (e.g. clean/minimal, playful, warm Spanish), shown as mockups of the card screen, the word list, and the done screen. I pick one, and it becomes the design tokens.
 - ✅ Done when an empty shell is installable on the iPhone from the live URL and works offline.
 
 ### Phase 1 — Data pipeline v1
+- R2 bucket on a custom domain (the `r2.dev` URL is rate-limited and not for production) with CORS allowing the app origin; verified with the first real MP3, including offline playback on the iPhone.
 - Steps 1–8 of §6 for the **top 1,000 lemmas plus key irregular forms**, with icons and audio.
 - ✅ Done when `words-0001-1000.json` passes validation, the audio is on R2, and the icons have been reviewed.
 
@@ -302,6 +310,7 @@ Each phase ends with a deploy to Cloudflare Pages and a push to `main`.
 - **No install prompt.** Show a custom "Share → Add to Home Screen" guide.
 - **Storage:** Safari may clear site data for non-installed sites. Installed home-screen apps are more durable but not guaranteed, so request `persist()` and offer export.
 - **Audio autoplay** needs a user gesture. The first tap in a session unlocks audio; keep one shared `AudioContext`/`<audio>` element.
+- **Cached audio and Range requests:** Safari requests audio with `Range` headers, and a plain cached response fails to play offline. The audio runtime cache needs Workbox's `RangeRequestsPlugin`, and R2 must send CORS headers so cached responses aren't opaque. Test offline playback on a real iPhone in Phase 2.
 - **Web Push** only works when the app is installed to the Home Screen (iOS 16.4+), and it needs a push server.
 - **No vibration API** in iOS Safari, so swipe feedback is visual (and audio) only.
 - Keep `viewport-fit=cover` + safe-area insets, and 16px+ inputs to avoid zoom on focus.
