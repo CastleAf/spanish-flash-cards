@@ -7,10 +7,32 @@
     ]
   },
   {
+    "form": "una",
+    "count": 3846322,
+    "lemmas": [
+      "unir"
+    ]
+  },
+  {
+    "form": "para",
+    "count": 2832100,
+    "lemmas": [
+      "parar",
+      "parir"
+    ]
+  },
+  {
     "form": "está",
     "count": 2433246,
     "lemmas": [
       "estar"
+    ]
+  },
+  {
+    "form": "como",
+    "count": 1630651,
+    "lemmas": [
+      "comer"
     ]
   },
   {
@@ -25,6 +47,13 @@
     "count": 1071928,
     "lemmas": [
       "haber"
+    ]
+  },
+  {
+    "form": "vamos",
+    "count": 1049315,
+    "lemmas": [
+      "ir"
     ]
   },
   {
@@ -46,6 +75,21 @@
     "count": 917354,
     "lemmas": [
       "estar"
+    ]
+  },
+  {
+    "form": "sé",
+    "count": 911639,
+    "lemmas": [
+      "saber",
+      "ser"
+    ]
+  },
+  {
+    "form": "he",
+    "count": 820376,
+    "lemmas": [
+      "haber"
     ]
   },
   {
@@ -78,8 +122,22 @@
     ]
   },
   {
+    "form": "era",
+    "count": 765725,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
     "form": "soy",
     "count": 745166,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "son",
+    "count": 671394,
     "lemmas": [
       "ser"
     ]
@@ -107,6 +165,13 @@
     ]
   },
   {
+    "form": "sabes",
+    "count": 636739,
+    "lemmas": [
+      "saber"
+    ]
+  },
+  {
     "form": "estaba",
     "count": 636659,
     "lemmas": [
@@ -114,10 +179,31 @@
     ]
   },
   {
+    "form": "puede",
+    "count": 631326,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
     "form": "eres",
     "count": 630024,
     "lemmas": [
       "ser"
+    ]
+  },
+  {
+    "form": "casa",
+    "count": 587832,
+    "lemmas": [
+      "casar"
+    ]
+  },
+  {
+    "form": "va",
+    "count": 535397,
+    "lemmas": [
+      "ir"
     ]
   },
   {
@@ -133,6 +219,13 @@
     "lemmas": [
       "sentar",
       "sentir"
+    ]
+  },
+  {
+    "form": "hace",
+    "count": 495352,
+    "lemmas": [
+      "hacer"
     ]
   },
   {
@@ -171,10 +264,38 @@
     ]
   },
   {
+    "form": "uno",
+    "count": 393047,
+    "lemmas": [
+      "unir"
+    ]
+  },
+  {
+    "form": "hecho",
+    "count": 391011,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
     "form": "estamos",
     "count": 376563,
     "lemmas": [
       "estar"
+    ]
+  },
+  {
+    "form": "acuerdo",
+    "count": 367329,
+    "lemmas": [
+      "acordar"
+    ]
+  },
+  {
+    "form": "trabajo",
+    "count": 363747,
+    "lemmas": [
+      "trabajar"
     ]
   },
   {
@@ -189,6 +310,13 @@
     "count": 352790,
     "lemmas": [
       "ser"
+    ]
+  },
+  {
+    "form": "mira",
+    "count": 349779,
+    "lemmas": [
+      "mirar"
     ]
   },
   {
@@ -220,8 +348,37 @@
     ]
   },
   {
+    "form": "pasa",
+    "count": 315529,
+    "lemmas": [
+      "pasar"
+    ]
+  },
+  {
+    "form": "fuera",
+    "count": 311571,
+    "lemmas": [
+      "ir",
+      "ser"
+    ]
+  },
+  {
     "form": "han",
     "count": 308501,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "estado",
+    "count": 292015,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "había",
+    "count": 289157,
     "lemmas": [
       "haber"
     ]
@@ -257,10 +414,24 @@
     ]
   },
   {
+    "form": "espera",
+    "count": 270741,
+    "lemmas": [
+      "esperar"
+    ]
+  },
+  {
     "form": "sido",
     "count": 269505,
     "lemmas": [
       "ser"
+    ]
+  },
+  {
+    "form": "cosa",
+    "count": 269054,
+    "lemmas": [
+      "coser"
     ]
   },
   {
@@ -275,6 +446,20 @@
     "count": 237654,
     "lemmas": [
       "necesitar"
+    ]
+  },
+  {
+    "form": "dije",
+    "count": 235936,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "oye",
+    "count": 234324,
+    "lemmas": [
+      "oír"
     ]
   },
   {
@@ -299,6 +484,13 @@
     ]
   },
   {
+    "form": "parte",
+    "count": 229038,
+    "lemmas": [
+      "partir"
+    ]
+  },
+  {
     "form": "crees",
     "count": 225748,
     "lemmas": [
@@ -318,6 +510,13 @@
     "count": 209901,
     "lemmas": [
       "hacer"
+    ]
+  },
+  {
+    "form": "visto",
+    "count": 206949,
+    "lemmas": [
+      "ver"
     ]
   },
   {
@@ -357,11 +556,39 @@
     ]
   },
   {
+    "form": "tarde",
+    "count": 191883,
+    "lemmas": [
+      "tardar"
+    ]
+  },
+  {
+    "form": "dicho",
+    "count": 187895,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "entre",
+    "count": 181114,
+    "lemmas": [
+      "entrar"
+    ]
+  },
+  {
     "form": "ve",
     "count": 179427,
     "lemmas": [
       "ir",
       "ver"
+    ]
+  },
+  {
+    "form": "pasado",
+    "count": 178763,
+    "lemmas": [
+      "pasar"
     ]
   },
   {
@@ -372,10 +599,24 @@
     ]
   },
   {
+    "form": "cuenta",
+    "count": 169714,
+    "lemmas": [
+      "contar"
+    ]
+  },
+  {
     "form": "haces",
     "count": 166985,
     "lemmas": [
       "hacer"
+    ]
+  },
+  {
+    "form": "vaya",
+    "count": 162833,
+    "lemmas": [
+      "ir"
     ]
   },
   {
@@ -400,10 +641,31 @@
     ]
   },
   {
+    "form": "digo",
+    "count": 153149,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "van",
+    "count": 153024,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
     "form": "somos",
     "count": 151256,
     "lemmas": [
       "ser"
+    ]
+  },
+  {
+    "form": "forma",
+    "count": 150750,
+    "lemmas": [
+      "formar"
     ]
   },
   {
@@ -421,6 +683,13 @@
     ]
   },
   {
+    "form": "caso",
+    "count": 148273,
+    "lemmas": [
+      "casar"
+    ]
+  },
+  {
     "form": "pueden",
     "count": 148183,
     "lemmas": [
@@ -432,6 +701,13 @@
     "count": 145810,
     "lemmas": [
       "pasar"
+    ]
+  },
+  {
+    "form": "supuesto",
+    "count": 144428,
+    "lemmas": [
+      "suponer"
     ]
   },
   {
@@ -450,10 +726,31 @@
     ]
   },
   {
+    "form": "camino",
+    "count": 140092,
+    "lemmas": [
+      "caminar"
+    ]
+  },
+  {
     "form": "hablando",
     "count": 139007,
     "lemmas": [
       "hablar"
+    ]
+  },
+  {
+    "form": "muerto",
+    "count": 137301,
+    "lemmas": [
+      "morir"
+    ]
+  },
+  {
+    "form": "ayuda",
+    "count": 136155,
+    "lemmas": [
+      "ayudar"
     ]
   },
   {
@@ -507,6 +804,13 @@
     ]
   },
   {
+    "form": "deja",
+    "count": 120259,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
     "form": "vi",
     "count": 119856,
     "lemmas": [
@@ -549,6 +853,28 @@
     ]
   },
   {
+    "form": "venga",
+    "count": 114109,
+    "lemmas": [
+      "vengar",
+      "venir"
+    ]
+  },
+  {
+    "form": "cuidado",
+    "count": 111524,
+    "lemmas": [
+      "cuidar"
+    ]
+  },
+  {
+    "form": "bajo",
+    "count": 111241,
+    "lemmas": [
+      "bajar"
+    ]
+  },
+  {
     "form": "déjame",
     "count": 109679,
     "lemmas": [
@@ -556,10 +882,24 @@
     ]
   },
   {
+    "form": "escucha",
+    "count": 107286,
+    "lemmas": [
+      "escuchar"
+    ]
+  },
+  {
     "form": "sigue",
     "count": 106764,
     "lemmas": [
       "seguir"
+    ]
+  },
+  {
+    "form": "haya",
+    "count": 106729,
+    "lemmas": [
+      "haber"
     ]
   },
   {
@@ -591,6 +931,20 @@
     ]
   },
   {
+    "form": "llama",
+    "count": 102848,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "toma",
+    "count": 102733,
+    "lemmas": [
+      "tomar"
+    ]
+  },
+  {
     "form": "hiciste",
     "count": 102722,
     "lemmas": [
@@ -602,6 +956,13 @@
     "count": 101487,
     "lemmas": [
       "poder"
+    ]
+  },
+  {
+    "form": "vuelta",
+    "count": 99529,
+    "lemmas": [
+      "volver"
     ]
   },
   {
@@ -617,6 +978,13 @@
     "count": 99237,
     "lemmas": [
       "tener"
+    ]
+  },
+  {
+    "form": "juego",
+    "count": 99041,
+    "lemmas": [
+      "jugar"
     ]
   },
   {
@@ -685,6 +1053,13 @@
     ]
   },
   {
+    "form": "ido",
+    "count": 90670,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
     "form": "diciendo",
     "count": 90048,
     "lemmas": [
@@ -692,10 +1067,24 @@
     ]
   },
   {
+    "form": "habla",
+    "count": 90023,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
     "form": "esté",
     "count": 89826,
     "lemmas": [
       "estar"
+    ]
+  },
+  {
+    "form": "pregunta",
+    "count": 89617,
+    "lemmas": [
+      "preguntar"
     ]
   },
   {
@@ -720,10 +1109,24 @@
     ]
   },
   {
+    "form": "bebé",
+    "count": 88307,
+    "lemmas": [
+      "beber"
+    ]
+  },
+  {
     "form": "sabemos",
     "count": 87714,
     "lemmas": [
       "saber"
+    ]
+  },
+  {
+    "form": "comida",
+    "count": 87661,
+    "lemmas": [
+      "comer"
     ]
   },
   {
@@ -738,6 +1141,13 @@
     "count": 87200,
     "lemmas": [
       "dar"
+    ]
+  },
+  {
+    "form": "vino",
+    "count": 86406,
+    "lemmas": [
+      "venir"
     ]
   },
   {
@@ -777,6 +1187,13 @@
     ]
   },
   {
+    "form": "trata",
+    "count": 83906,
+    "lemmas": [
+      "tratar"
+    ]
+  },
+  {
     "form": "buscando",
     "count": 83655,
     "lemmas": [
@@ -788,6 +1205,13 @@
     "count": 83608,
     "lemmas": [
       "tener"
+    ]
+  },
+  {
+    "form": "amo",
+    "count": 83156,
+    "lemmas": [
+      "amar"
     ]
   },
   {
@@ -819,10 +1243,24 @@
     ]
   },
   {
+    "form": "sentido",
+    "count": 79686,
+    "lemmas": [
+      "sentir"
+    ]
+  },
+  {
     "form": "hagas",
     "count": 79398,
     "lemmas": [
       "hacer"
+    ]
+  },
+  {
+    "form": "arma",
+    "count": 78974,
+    "lemmas": [
+      "armar"
     ]
   },
   {
@@ -861,10 +1299,24 @@
     ]
   },
   {
+    "form": "queda",
+    "count": 76150,
+    "lemmas": [
+      "quedar"
+    ]
+  },
+  {
     "form": "iré",
     "count": 75521,
     "lemmas": [
       "ir"
+    ]
+  },
+  {
+    "form": "oído",
+    "count": 75123,
+    "lemmas": [
+      "oír"
     ]
   },
   {
@@ -889,10 +1341,24 @@
     ]
   },
   {
+    "form": "recuerdo",
+    "count": 74344,
+    "lemmas": [
+      "recordar"
+    ]
+  },
+  {
     "form": "siendo",
     "count": 74265,
     "lemmas": [
       "ser"
+    ]
+  },
+  {
+    "form": "acerca",
+    "count": 74051,
+    "lemmas": [
+      "acercar"
     ]
   },
   {
@@ -910,10 +1376,33 @@
     ]
   },
   {
+    "form": "di",
+    "count": 72555,
+    "lemmas": [
+      "dar",
+      "decir"
+    ]
+  },
+  {
+    "form": "dado",
+    "count": 71249,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
     "form": "murió",
     "count": 70466,
     "lemmas": [
       "morir"
+    ]
+  },
+  {
+    "form": "vivo",
+    "count": 70329,
+    "lemmas": [
+      "vivar",
+      "vivir"
     ]
   },
   {
@@ -924,10 +1413,24 @@
     ]
   },
   {
+    "form": "paso",
+    "count": 69865,
+    "lemmas": [
+      "pasar"
+    ]
+  },
+  {
     "form": "deberíamos",
     "count": 69574,
     "lemmas": [
       "deber"
+    ]
+  },
+  {
+    "form": "diga",
+    "count": 68941,
+    "lemmas": [
+      "decir"
     ]
   },
   {
@@ -946,10 +1449,39 @@
     ]
   },
   {
+    "form": "pienso",
+    "count": 67140,
+    "lemmas": [
+      "pensar",
+      "piensar"
+    ]
+  },
+  {
+    "form": "perdido",
+    "count": 66882,
+    "lemmas": [
+      "perder"
+    ]
+  },
+  {
     "form": "lleva",
     "count": 66407,
     "lemmas": [
       "llevar"
+    ]
+  },
+  {
+    "form": "maldito",
+    "count": 66025,
+    "lemmas": [
+      "maldecir"
+    ]
+  },
+  {
+    "form": "llamado",
+    "count": 65650,
+    "lemmas": [
+      "llamar"
     ]
   },
   {
@@ -967,6 +1499,13 @@
     ]
   },
   {
+    "form": "calle",
+    "count": 64675,
+    "lemmas": [
+      "callar"
+    ]
+  },
+  {
     "form": "acaba",
     "count": 64600,
     "lemmas": [
@@ -974,8 +1513,36 @@
     ]
   },
   {
+    "form": "prueba",
+    "count": 64593,
+    "lemmas": [
+      "probar"
+    ]
+  },
+  {
     "form": "queremos",
     "count": 63319,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "puesto",
+    "count": 62949,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "viaje",
+    "count": 62667,
+    "lemmas": [
+      "viajar"
+    ]
+  },
+  {
+    "form": "querida",
+    "count": 62549,
     "lemmas": [
       "querer"
     ]
@@ -1003,6 +1570,13 @@
     ]
   },
   {
+    "form": "querido",
+    "count": 62425,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
     "form": "diré",
     "count": 62193,
     "lemmas": [
@@ -1017,10 +1591,24 @@
     ]
   },
   {
+    "form": "cambio",
+    "count": 62106,
+    "lemmas": [
+      "cambiar"
+    ]
+  },
+  {
     "form": "habrá",
     "count": 61821,
     "lemmas": [
       "haber"
+    ]
+  },
+  {
+    "form": "llamada",
+    "count": 61791,
+    "lemmas": [
+      "llamar"
     ]
   },
   {
@@ -1073,6 +1661,13 @@
     ]
   },
   {
+    "form": "trato",
+    "count": 59469,
+    "lemmas": [
+      "tratar"
+    ]
+  },
+  {
     "form": "conoces",
     "count": 58941,
     "lemmas": [
@@ -1094,6 +1689,20 @@
     ]
   },
   {
+    "form": "encontrado",
+    "count": 57581,
+    "lemmas": [
+      "encontrar"
+    ]
+  },
+  {
+    "form": "odio",
+    "count": 57427,
+    "lemmas": [
+      "odiar"
+    ]
+  },
+  {
     "form": "decirle",
     "count": 57135,
     "lemmas": [
@@ -1108,6 +1717,13 @@
     ]
   },
   {
+    "form": "divertido",
+    "count": 56908,
+    "lemmas": [
+      "divertir"
+    ]
+  },
+  {
     "form": "armas",
     "count": 56785,
     "lemmas": [
@@ -1119,6 +1735,20 @@
     "count": 56669,
     "lemmas": [
       "recordar"
+    ]
+  },
+  {
+    "form": "acabo",
+    "count": 56586,
+    "lemmas": [
+      "acabar"
+    ]
+  },
+  {
+    "form": "cállate",
+    "count": 55856,
+    "lemmas": [
+      "callar"
     ]
   },
   {
@@ -1143,6 +1773,13 @@
     ]
   },
   {
+    "form": "largo",
+    "count": 53833,
+    "lemmas": [
+      "largar"
+    ]
+  },
+  {
     "form": "siente",
     "count": 53518,
     "lemmas": [
@@ -1162,6 +1799,13 @@
     "count": 53018,
     "lemmas": [
       "pensar"
+    ]
+  },
+  {
+    "form": "haz",
+    "count": 52344,
+    "lemmas": [
+      "hacer"
     ]
   },
   {
@@ -1200,6 +1844,13 @@
     ]
   },
   {
+    "form": "vuelto",
+    "count": 51505,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
     "form": "dile",
     "count": 51271,
     "lemmas": [
@@ -1235,6 +1886,20 @@
     ]
   },
   {
+    "form": "llegado",
+    "count": 50534,
+    "lemmas": [
+      "llegar"
+    ]
+  },
+  {
+    "form": "disculpe",
+    "count": 50520,
+    "lemmas": [
+      "disculpar"
+    ]
+  },
+  {
     "form": "estaría",
     "count": 50270,
     "lemmas": [
@@ -1250,6 +1915,13 @@
     ]
   },
   {
+    "form": "gusto",
+    "count": 50039,
+    "lemmas": [
+      "gustar"
+    ]
+  },
+  {
     "form": "mire",
     "count": 49575,
     "lemmas": [
@@ -1261,6 +1933,13 @@
     "count": 48956,
     "lemmas": [
       "funcionar"
+    ]
+  },
+  {
+    "form": "terminado",
+    "count": 48673,
+    "lemmas": [
+      "terminar"
     ]
   },
   {
@@ -1321,6 +2000,13 @@
     ]
   },
   {
+    "form": "viste",
+    "count": 47962,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
     "form": "llegó",
     "count": 47852,
     "lemmas": [
@@ -1335,6 +2021,13 @@
     ]
   },
   {
+    "form": "pase",
+    "count": 47622,
+    "lemmas": [
+      "pasar"
+    ]
+  },
+  {
     "form": "mejores",
     "count": 47509,
     "lemmas": [
@@ -1346,6 +2039,13 @@
     "count": 47494,
     "lemmas": [
       "creer"
+    ]
+  },
+  {
+    "form": "cena",
+    "count": 47357,
+    "lemmas": [
+      "cenar"
     ]
   },
   {
@@ -1371,10 +2071,24 @@
     ]
   },
   {
+    "form": "vista",
+    "count": 46461,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
     "form": "haremos",
     "count": 46119,
     "lemmas": [
       "hacer"
+    ]
+  },
+  {
+    "form": "dan",
+    "count": 46063,
+    "lemmas": [
+      "dar"
     ]
   },
   {
@@ -1385,10 +2099,31 @@
     ]
   },
   {
+    "form": "entendido",
+    "count": 45877,
+    "lemmas": [
+      "entender"
+    ]
+  },
+  {
+    "form": "salvo",
+    "count": 45755,
+    "lemmas": [
+      "salvar"
+    ]
+  },
+  {
     "form": "joe",
     "count": 45615,
     "lemmas": [
       "joder"
+    ]
+  },
+  {
+    "form": "mesa",
+    "count": 45409,
+    "lemmas": [
+      "mesar"
     ]
   },
   {
@@ -1413,6 +2148,13 @@
     ]
   },
   {
+    "form": "traje",
+    "count": 44234,
+    "lemmas": [
+      "traer"
+    ]
+  },
+  {
     "form": "dijeron",
     "count": 44151,
     "lemmas": [
@@ -1431,6 +2173,13 @@
     "count": 43656,
     "lemmas": [
       "tener"
+    ]
+  },
+  {
+    "form": "dejado",
+    "count": 43162,
+    "lemmas": [
+      "dejar"
     ]
   },
   {
@@ -1490,6 +2239,13 @@
     ]
   },
   {
+    "form": "sal",
+    "count": 41725,
+    "lemmas": [
+      "salir"
+    ]
+  },
+  {
     "form": "entra",
     "count": 41706,
     "lemmas": [
@@ -1508,6 +2264,13 @@
     "count": 41321,
     "lemmas": [
       "hacer"
+    ]
+  },
+  {
+    "form": "suelo",
+    "count": 41247,
+    "lemmas": [
+      "soler"
     ]
   },
   {
@@ -1588,6 +2351,13 @@
     ]
   },
   {
+    "form": "ataque",
+    "count": 39782,
+    "lemmas": [
+      "atacar"
+    ]
+  },
+  {
     "form": "das",
     "count": 39589,
     "lemmas": [
@@ -1609,6 +2379,13 @@
     ]
   },
   {
+    "form": "partes",
+    "count": 39255,
+    "lemmas": [
+      "partir"
+    ]
+  },
+  {
     "form": "ten",
     "count": 39243,
     "lemmas": [
@@ -1623,10 +2400,24 @@
     ]
   },
   {
+    "form": "deseo",
+    "count": 38627,
+    "lemmas": [
+      "desear"
+    ]
+  },
+  {
     "form": "vayas",
     "count": 38593,
     "lemmas": [
       "ir"
+    ]
+  },
+  {
+    "form": "sale",
+    "count": 38407,
+    "lemmas": [
+      "salir"
     ]
   },
   {
@@ -1644,10 +2435,31 @@
     ]
   },
   {
+    "form": "dale",
+    "count": 37876,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
     "form": "hazlo",
     "count": 37804,
     "lemmas": [
       "hacer"
+    ]
+  },
+  {
+    "form": "disculpa",
+    "count": 37801,
+    "lemmas": [
+      "disculpar"
+    ]
+  },
+  {
+    "form": "anda",
+    "count": 37779,
+    "lemmas": [
+      "andar"
     ]
   },
   {
@@ -1669,6 +2481,13 @@
     "count": 37403,
     "lemmas": [
       "alegrar"
+    ]
+  },
+  {
+    "form": "baja",
+    "count": 37298,
+    "lemmas": [
+      "bajar"
     ]
   },
   {
@@ -1718,6 +2537,20 @@
     "count": 36824,
     "lemmas": [
       "poder"
+    ]
+  },
+  {
+    "form": "conocido",
+    "count": 36564,
+    "lemmas": [
+      "conocer"
+    ]
+  },
+  {
+    "form": "intento",
+    "count": 36197,
+    "lemmas": [
+      "intentar"
     ]
   },
   {
@@ -1777,10 +2610,24 @@
     ]
   },
   {
+    "form": "corte",
+    "count": 35435,
+    "lemmas": [
+      "cortar"
+    ]
+  },
+  {
     "form": "sucedió",
     "count": 35426,
     "lemmas": [
       "suceder"
+    ]
+  },
+  {
+    "form": "busca",
+    "count": 35289,
+    "lemmas": [
+      "buscar"
     ]
   },
   {
@@ -1795,6 +2642,13 @@
     "count": 34863,
     "lemmas": [
       "hablar"
+    ]
+  },
+  {
+    "form": "baile",
+    "count": 34771,
+    "lemmas": [
+      "bailar"
     ]
   },
   {
@@ -1861,6 +2715,13 @@
     ]
   },
   {
+    "form": "cambiado",
+    "count": 34095,
+    "lemmas": [
+      "cambiar"
+    ]
+  },
+  {
     "form": "trae",
     "count": 34072,
     "lemmas": [
@@ -1904,10 +2765,24 @@
     ]
   },
   {
+    "form": "hablado",
+    "count": 33561,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
     "form": "hablamos",
     "count": 33532,
     "lemmas": [
       "hablar"
+    ]
+  },
+  {
+    "form": "tema",
+    "count": 33446,
+    "lemmas": [
+      "temer"
     ]
   },
   {
@@ -1929,6 +2804,20 @@
     "count": 33305,
     "lemmas": [
       "ver"
+    ]
+  },
+  {
+    "form": "partido",
+    "count": 33291,
+    "lemmas": [
+      "partir"
+    ]
+  },
+  {
+    "form": "causa",
+    "count": 33279,
+    "lemmas": [
+      "causar"
     ]
   },
   {
@@ -1960,10 +2849,24 @@
     ]
   },
   {
+    "form": "encuentro",
+    "count": 32557,
+    "lemmas": [
+      "encontrar"
+    ]
+  },
+  {
     "form": "encontró",
     "count": 32539,
     "lemmas": [
       "encontrar"
+    ]
+  },
+  {
+    "form": "pelea",
+    "count": 32497,
+    "lemmas": [
+      "pelear"
     ]
   },
   {
@@ -2001,6 +2904,13 @@
     "lemmas": [
       "podar",
       "poder"
+    ]
+  },
+  {
+    "form": "equivocado",
+    "count": 31851,
+    "lemmas": [
+      "equivocar"
     ]
   },
   {
@@ -2046,6 +2956,13 @@
     ]
   },
   {
+    "form": "calma",
+    "count": 31202,
+    "lemmas": [
+      "calmar"
+    ]
+  },
+  {
     "form": "volveré",
     "count": 31148,
     "lemmas": [
@@ -2071,6 +2988,27 @@
     "count": 30746,
     "lemmas": [
       "haber"
+    ]
+  },
+  {
+    "form": "verme",
+    "count": 30657,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "regreso",
+    "count": 30519,
+    "lemmas": [
+      "regresar"
+    ]
+  },
+  {
+    "form": "debido",
+    "count": 30518,
+    "lemmas": [
+      "deber"
     ]
   },
   {
@@ -2109,10 +3047,24 @@
     ]
   },
   {
+    "form": "veremos",
+    "count": 29783,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
     "form": "darme",
     "count": 29767,
     "lemmas": [
       "dar"
+    ]
+  },
+  {
+    "form": "ocupado",
+    "count": 29600,
+    "lemmas": [
+      "ocupar"
     ]
   },
   {
@@ -2155,6 +3107,13 @@
     "count": 29480,
     "lemmas": [
       "dar"
+    ]
+  },
+  {
+    "form": "salida",
+    "count": 29479,
+    "lemmas": [
+      "salir"
     ]
   },
   {
@@ -2214,10 +3173,24 @@
     ]
   },
   {
+    "form": "sepa",
+    "count": 28810,
+    "lemmas": [
+      "saber"
+    ]
+  },
+  {
     "form": "estarás",
     "count": 28804,
     "lemmas": [
       "estar"
+    ]
+  },
+  {
+    "form": "ganas",
+    "count": 28649,
+    "lemmas": [
+      "ganar"
     ]
   },
   {
@@ -2249,6 +3222,13 @@
     ]
   },
   {
+    "form": "matado",
+    "count": 28480,
+    "lemmas": [
+      "matar"
+    ]
+  },
+  {
     "form": "irte",
     "count": 28442,
     "lemmas": [
@@ -2267,6 +3247,13 @@
     "count": 28223,
     "lemmas": [
       "tener"
+    ]
+  },
+  {
+    "form": "río",
+    "count": 28133,
+    "lemmas": [
+      "reír"
     ]
   },
   {
@@ -2368,6 +3355,20 @@
     ]
   },
   {
+    "form": "acabado",
+    "count": 27494,
+    "lemmas": [
+      "acabar"
+    ]
+  },
+  {
+    "form": "marcha",
+    "count": 27262,
+    "lemmas": [
+      "marchar"
+    ]
+  },
+  {
     "form": "pareces",
     "count": 27231,
     "lemmas": [
@@ -2379,6 +3380,13 @@
     "count": 27153,
     "lemmas": [
       "hacer"
+    ]
+  },
+  {
+    "form": "vuelo",
+    "count": 27150,
+    "lemmas": [
+      "volar"
     ]
   },
   {
@@ -2407,6 +3415,13 @@
     "count": 26819,
     "lemmas": [
       "ir"
+    ]
+  },
+  {
+    "form": "entrada",
+    "count": 26809,
+    "lemmas": [
+      "entrar"
     ]
   },
   {
@@ -2445,6 +3460,13 @@
     ]
   },
   {
+    "form": "ama",
+    "count": 26468,
+    "lemmas": [
+      "amar"
+    ]
+  },
+  {
     "form": "serás",
     "count": 26457,
     "lemmas": [
@@ -2463,6 +3485,34 @@
     "count": 26358,
     "lemmas": [
       "perder"
+    ]
+  },
+  {
+    "form": "traído",
+    "count": 26331,
+    "lemmas": [
+      "traer"
+    ]
+  },
+  {
+    "form": "llegue",
+    "count": 26329,
+    "lemmas": [
+      "llegar"
+    ]
+  },
+  {
+    "form": "preparado",
+    "count": 26318,
+    "lemmas": [
+      "preparar"
+    ]
+  },
+  {
+    "form": "haberlo",
+    "count": 26304,
+    "lemmas": [
+      "haber"
     ]
   },
   {
@@ -2491,6 +3541,20 @@
     "count": 26144,
     "lemmas": [
       "cerrar"
+    ]
+  },
+  {
+    "form": "dejo",
+    "count": 26109,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "pedido",
+    "count": 25956,
+    "lemmas": [
+      "pedir"
     ]
   },
   {
@@ -2558,10 +3622,24 @@
     ]
   },
   {
+    "form": "salga",
+    "count": 25286,
+    "lemmas": [
+      "salir"
+    ]
+  },
+  {
     "form": "quedan",
     "count": 25181,
     "lemmas": [
       "quedar"
+    ]
+  },
+  {
+    "form": "visita",
+    "count": 25113,
+    "lemmas": [
+      "visitar"
     ]
   },
   {
@@ -2579,10 +3657,31 @@
     ]
   },
   {
+    "form": "ganado",
+    "count": 25106,
+    "lemmas": [
+      "ganar"
+    ]
+  },
+  {
+    "form": "tomado",
+    "count": 24901,
+    "lemmas": [
+      "tomar"
+    ]
+  },
+  {
     "form": "habías",
     "count": 24885,
     "lemmas": [
       "haber"
+    ]
+  },
+  {
+    "form": "toca",
+    "count": 24753,
+    "lemmas": [
+      "tocar"
     ]
   },
   {
@@ -2600,10 +3699,24 @@
     ]
   },
   {
+    "form": "salido",
+    "count": 24556,
+    "lemmas": [
+      "salir"
+    ]
+  },
+  {
     "form": "deberían",
     "count": 24391,
     "lemmas": [
       "deber"
+    ]
+  },
+  {
+    "form": "olvidado",
+    "count": 24378,
+    "lemmas": [
+      "olvidar"
     ]
   },
   {
@@ -2670,6 +3783,13 @@
     ]
   },
   {
+    "form": "beso",
+    "count": 23794,
+    "lemmas": [
+      "besar"
+    ]
+  },
+  {
     "form": "dejas",
     "count": 23660,
     "lemmas": [
@@ -2691,6 +3811,20 @@
     ]
   },
   {
+    "form": "casado",
+    "count": 23560,
+    "lemmas": [
+      "casar"
+    ]
+  },
+  {
+    "form": "muestra",
+    "count": 23509,
+    "lemmas": [
+      "mostrar"
+    ]
+  },
+  {
     "form": "encantaría",
     "count": 23397,
     "lemmas": [
@@ -2698,10 +3832,24 @@
     ]
   },
   {
+    "form": "preocupado",
+    "count": 23389,
+    "lemmas": [
+      "preocupar"
+    ]
+  },
+  {
     "form": "saliendo",
     "count": 23368,
     "lemmas": [
       "salir"
+    ]
+  },
+  {
+    "form": "escrito",
+    "count": 23334,
+    "lemmas": [
+      "escribir"
     ]
   },
   {
@@ -2726,6 +3874,13 @@
     ]
   },
   {
+    "form": "oiga",
+    "count": 23159,
+    "lemmas": [
+      "oír"
+    ]
+  },
+  {
     "form": "estén",
     "count": 23127,
     "lemmas": [
@@ -2737,6 +3892,13 @@
     "count": 23115,
     "lemmas": [
       "contar"
+    ]
+  },
+  {
+    "form": "decidido",
+    "count": 23006,
+    "lemmas": [
+      "decidir"
     ]
   },
   {
@@ -2754,10 +3916,31 @@
     ]
   },
   {
+    "form": "encantado",
+    "count": 22800,
+    "lemmas": [
+      "encantar"
+    ]
+  },
+  {
     "form": "llame",
     "count": 22752,
     "lemmas": [
       "llamar"
+    ]
+  },
+  {
+    "form": "detente",
+    "count": 22743,
+    "lemmas": [
+      "detener"
+    ]
+  },
+  {
+    "form": "lucha",
+    "count": 22712,
+    "lemmas": [
+      "luchar"
     ]
   },
   {
@@ -2793,6 +3976,13 @@
     "count": 22518,
     "lemmas": [
       "ir"
+    ]
+  },
+  {
+    "form": "pasada",
+    "count": 22393,
+    "lemmas": [
+      "pasar"
     ]
   },
   {
@@ -2857,6 +4047,20 @@
     "count": 21883,
     "lemmas": [
       "perder"
+    ]
+  },
+  {
+    "form": "sentado",
+    "count": 21849,
+    "lemmas": [
+      "sentar"
+    ]
+  },
+  {
+    "form": "bebe",
+    "count": 21749,
+    "lemmas": [
+      "beber"
     ]
   },
   {
@@ -2945,6 +4149,20 @@
     ]
   },
   {
+    "form": "oigan",
+    "count": 21109,
+    "lemmas": [
+      "oír"
+    ]
+  },
+  {
+    "form": "gana",
+    "count": 21078,
+    "lemmas": [
+      "ganar"
+    ]
+  },
+  {
     "form": "hable",
     "count": 21026,
     "lemmas": [
@@ -2959,10 +4177,24 @@
     ]
   },
   {
+    "form": "robo",
+    "count": 20955,
+    "lemmas": [
+      "robar"
+    ]
+  },
+  {
     "form": "permite",
     "count": 20946,
     "lemmas": [
       "permitir"
+    ]
+  },
+  {
+    "form": "roto",
+    "count": 20900,
+    "lemmas": [
+      "romper"
     ]
   },
   {
@@ -2994,10 +4226,24 @@
     ]
   },
   {
+    "form": "mando",
+    "count": 20743,
+    "lemmas": [
+      "mandar"
+    ]
+  },
+  {
     "form": "tenéis",
     "count": 20682,
     "lemmas": [
       "tener"
+    ]
+  },
+  {
+    "form": "tiro",
+    "count": 20610,
+    "lemmas": [
+      "tirar"
     ]
   },
   {
@@ -3019,6 +4265,13 @@
     "count": 20439,
     "lemmas": [
       "dejar"
+    ]
+  },
+  {
+    "form": "descanso",
+    "count": 20410,
+    "lemmas": [
+      "descansar"
     ]
   },
   {
@@ -3085,6 +4338,13 @@
     ]
   },
   {
+    "form": "abierto",
+    "count": 19934,
+    "lemmas": [
+      "abrir"
+    ]
+  },
+  {
     "form": "viviendo",
     "count": 19922,
     "lemmas": [
@@ -3141,10 +4401,24 @@
     ]
   },
   {
+    "form": "presente",
+    "count": 19563,
+    "lemmas": [
+      "presentar"
+    ]
+  },
+  {
     "form": "conocía",
     "count": 19553,
     "lemmas": [
       "conocer"
+    ]
+  },
+  {
+    "form": "uso",
+    "count": 19551,
+    "lemmas": [
+      "usar"
     ]
   },
   {
@@ -3225,6 +4499,13 @@
     ]
   },
   {
+    "form": "desaparecido",
+    "count": 19097,
+    "lemmas": [
+      "desaparecer"
+    ]
+  },
+  {
     "form": "debió",
     "count": 19085,
     "lemmas": [
@@ -3253,6 +4534,20 @@
     ]
   },
   {
+    "form": "paga",
+    "count": 19027,
+    "lemmas": [
+      "pagar"
+    ]
+  },
+  {
+    "form": "digamos",
+    "count": 19007,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
     "form": "dará",
     "count": 18969,
     "lemmas": [
@@ -3260,10 +4555,31 @@
     ]
   },
   {
+    "form": "leo",
+    "count": 18940,
+    "lemmas": [
+      "leer"
+    ]
+  },
+  {
     "form": "querría",
     "count": 18897,
     "lemmas": [
       "querer"
+    ]
+  },
+  {
+    "form": "conseguido",
+    "count": 18891,
+    "lemmas": [
+      "conseguir"
+    ]
+  },
+  {
+    "form": "peso",
+    "count": 18884,
+    "lemmas": [
+      "pesar"
     ]
   },
   {
@@ -3302,6 +4618,13 @@
     ]
   },
   {
+    "form": "siga",
+    "count": 18750,
+    "lemmas": [
+      "seguir"
+    ]
+  },
+  {
     "form": "comenzó",
     "count": 18749,
     "lemmas": [
@@ -3313,6 +4636,20 @@
     "count": 18683,
     "lemmas": [
       "regresar"
+    ]
+  },
+  {
+    "form": "mirada",
+    "count": 18665,
+    "lemmas": [
+      "mirar"
+    ]
+  },
+  {
+    "form": "abierta",
+    "count": 18639,
+    "lemmas": [
+      "abrir"
     ]
   },
   {
@@ -3421,6 +4758,13 @@
     ]
   },
   {
+    "form": "resultado",
+    "count": 18197,
+    "lemmas": [
+      "resultar"
+    ]
+  },
+  {
     "form": "recibido",
     "count": 18139,
     "lemmas": [
@@ -3435,6 +4779,13 @@
     ]
   },
   {
+    "form": "limpio",
+    "count": 18098,
+    "lemmas": [
+      "limpiar"
+    ]
+  },
+  {
     "form": "confía",
     "count": 18059,
     "lemmas": [
@@ -3446,6 +4797,13 @@
     "count": 18034,
     "lemmas": [
       "hacer"
+    ]
+  },
+  {
+    "form": "dormido",
+    "count": 18025,
+    "lemmas": [
+      "dormir"
     ]
   },
   {
@@ -3492,6 +4850,13 @@
     ]
   },
   {
+    "form": "pago",
+    "count": 17805,
+    "lemmas": [
+      "pagar"
+    ]
+  },
+  {
     "form": "pasé",
     "count": 17724,
     "lemmas": [
@@ -3520,6 +4885,20 @@
     ]
   },
   {
+    "form": "cerrado",
+    "count": 17604,
+    "lemmas": [
+      "cerrar"
+    ]
+  },
+  {
+    "form": "comienzo",
+    "count": 17585,
+    "lemmas": [
+      "comenzar"
+    ]
+  },
+  {
     "form": "olvidé",
     "count": 17575,
     "lemmas": [
@@ -3535,6 +4914,13 @@
     ]
   },
   {
+    "form": "quedo",
+    "count": 17549,
+    "lemmas": [
+      "quedar"
+    ]
+  },
+  {
     "form": "encontraste",
     "count": 17539,
     "lemmas": [
@@ -3542,10 +4928,24 @@
     ]
   },
   {
+    "form": "cuento",
+    "count": 17508,
+    "lemmas": [
+      "contar"
+    ]
+  },
+  {
     "form": "matarme",
     "count": 17449,
     "lemmas": [
       "matar"
+    ]
+  },
+  {
+    "form": "metido",
+    "count": 17436,
+    "lemmas": [
+      "meter"
     ]
   },
   {
@@ -3563,10 +4963,24 @@
     ]
   },
   {
+    "form": "ocurrido",
+    "count": 17285,
+    "lemmas": [
+      "ocurrir"
+    ]
+  },
+  {
     "form": "desapareció",
     "count": 17273,
     "lemmas": [
       "desaparecer"
+    ]
+  },
+  {
+    "form": "sabido",
+    "count": 17265,
+    "lemmas": [
+      "saber"
     ]
   },
   {
@@ -3613,6 +5027,13 @@
     ]
   },
   {
+    "form": "mata",
+    "count": 17178,
+    "lemmas": [
+      "matar"
+    ]
+  },
+  {
     "form": "gustó",
     "count": 17068,
     "lemmas": [
@@ -3632,6 +5053,13 @@
     "lemmas": [
       "pensar",
       "piensar"
+    ]
+  },
+  {
+    "form": "robado",
+    "count": 16955,
+    "lemmas": [
+      "robar"
     ]
   },
   {
@@ -3667,6 +5095,3526 @@
     "count": 16764,
     "lemmas": [
       "tomar"
+    ]
+  },
+  {
+    "form": "disculpas",
+    "count": 16739,
+    "lemmas": [
+      "disculpar"
+    ]
+  },
+  {
+    "form": "asustado",
+    "count": 16676,
+    "lemmas": [
+      "asustar"
+    ]
+  },
+  {
+    "form": "puedan",
+    "count": 16675,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "creemos",
+    "count": 16646,
+    "lemmas": [
+      "crear",
+      "creer"
+    ]
+  },
+  {
+    "form": "intenté",
+    "count": 16617,
+    "lemmas": [
+      "intentar"
+    ]
+  },
+  {
+    "form": "durmiendo",
+    "count": 16587,
+    "lemmas": [
+      "dormir"
+    ]
+  },
+  {
+    "form": "entero",
+    "count": 16547,
+    "lemmas": [
+      "enterar"
+    ]
+  },
+  {
+    "form": "pones",
+    "count": 16539,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "pongo",
+    "count": 16459,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "mataron",
+    "count": 16455,
+    "lemmas": [
+      "matar"
+    ]
+  },
+  {
+    "form": "vuelvas",
+    "count": 16439,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "toque",
+    "count": 16400,
+    "lemmas": [
+      "tocar"
+    ]
+  },
+  {
+    "form": "conocemos",
+    "count": 16393,
+    "lemmas": [
+      "conocer"
+    ]
+  },
+  {
+    "form": "hables",
+    "count": 16393,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
+    "form": "haberme",
+    "count": 16380,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "dejen",
+    "count": 16358,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "invitado",
+    "count": 16345,
+    "lemmas": [
+      "invitar"
+    ]
+  },
+  {
+    "form": "iban",
+    "count": 16271,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "pudiste",
+    "count": 16265,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "consigue",
+    "count": 16233,
+    "lemmas": [
+      "conseguir"
+    ]
+  },
+  {
+    "form": "olvides",
+    "count": 16229,
+    "lemmas": [
+      "olvidar"
+    ]
+  },
+  {
+    "form": "volviendo",
+    "count": 16220,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "coge",
+    "count": 16217,
+    "lemmas": [
+      "coger"
+    ]
+  },
+  {
+    "form": "llamaba",
+    "count": 16189,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "tendrán",
+    "count": 16153,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "disparo",
+    "count": 16133,
+    "lemmas": [
+      "disparar"
+    ]
+  },
+  {
+    "form": "encuentras",
+    "count": 16132,
+    "lemmas": [
+      "encontrar"
+    ]
+  },
+  {
+    "form": "querían",
+    "count": 16132,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "hablemos",
+    "count": 16131,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
+    "form": "enviado",
+    "count": 16125,
+    "lemmas": [
+      "enviar"
+    ]
+  },
+  {
+    "form": "pertenece",
+    "count": 16119,
+    "lemmas": [
+      "pertenecer"
+    ]
+  },
+  {
+    "form": "pensó",
+    "count": 16109,
+    "lemmas": [
+      "pensar"
+    ]
+  },
+  {
+    "form": "sienta",
+    "count": 16109,
+    "lemmas": [
+      "sentar",
+      "sentir"
+    ]
+  },
+  {
+    "form": "escuchen",
+    "count": 16058,
+    "lemmas": [
+      "escuchar"
+    ]
+  },
+  {
+    "form": "preguntaba",
+    "count": 16039,
+    "lemmas": [
+      "preguntar"
+    ]
+  },
+  {
+    "form": "mataste",
+    "count": 16012,
+    "lemmas": [
+      "matar"
+    ]
+  },
+  {
+    "form": "íbamos",
+    "count": 15997,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "pensamos",
+    "count": 15961,
+    "lemmas": [
+      "pensar"
+    ]
+  },
+  {
+    "form": "contó",
+    "count": 15928,
+    "lemmas": [
+      "contar"
+    ]
+  },
+  {
+    "form": "comprendo",
+    "count": 15901,
+    "lemmas": [
+      "comprender"
+    ]
+  },
+  {
+    "form": "preocupada",
+    "count": 15857,
+    "lemmas": [
+      "preocupar"
+    ]
+  },
+  {
+    "form": "escribió",
+    "count": 15839,
+    "lemmas": [
+      "escribir"
+    ]
+  },
+  {
+    "form": "llevamos",
+    "count": 15830,
+    "lemmas": [
+      "llevar"
+    ]
+  },
+  {
+    "form": "pide",
+    "count": 15715,
+    "lemmas": [
+      "pedir"
+    ]
+  },
+  {
+    "form": "saca",
+    "count": 15660,
+    "lemmas": [
+      "sacar"
+    ]
+  },
+  {
+    "form": "irás",
+    "count": 15652,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "veía",
+    "count": 15626,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "empezando",
+    "count": 15625,
+    "lemmas": [
+      "empezar"
+    ]
+  },
+  {
+    "form": "continúa",
+    "count": 15616,
+    "lemmas": [
+      "continuar"
+    ]
+  },
+  {
+    "form": "viniste",
+    "count": 15608,
+    "lemmas": [
+      "venir"
+    ]
+  },
+  {
+    "form": "contado",
+    "count": 15591,
+    "lemmas": [
+      "contar"
+    ]
+  },
+  {
+    "form": "tengamos",
+    "count": 15578,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "siéntese",
+    "count": 15537,
+    "lemmas": [
+      "sentar"
+    ]
+  },
+  {
+    "form": "tomo",
+    "count": 15518,
+    "lemmas": [
+      "tomar"
+    ]
+  },
+  {
+    "form": "vieron",
+    "count": 15470,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "vimos",
+    "count": 15427,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "pidiendo",
+    "count": 15425,
+    "lemmas": [
+      "pedir"
+    ]
+  },
+  {
+    "form": "casarse",
+    "count": 15390,
+    "lemmas": [
+      "casar"
+    ]
+  },
+  {
+    "form": "bebida",
+    "count": 15379,
+    "lemmas": [
+      "beber"
+    ]
+  },
+  {
+    "form": "tomaré",
+    "count": 15333,
+    "lemmas": [
+      "tomar"
+    ]
+  },
+  {
+    "form": "toques",
+    "count": 15293,
+    "lemmas": [
+      "tocar"
+    ]
+  },
+  {
+    "form": "llego",
+    "count": 15267,
+    "lemmas": [
+      "llegar"
+    ]
+  },
+  {
+    "form": "pareció",
+    "count": 15243,
+    "lemmas": [
+      "parecer"
+    ]
+  },
+  {
+    "form": "leído",
+    "count": 15140,
+    "lemmas": [
+      "leer"
+    ]
+  },
+  {
+    "form": "consiguió",
+    "count": 15111,
+    "lemmas": [
+      "conseguir"
+    ]
+  },
+  {
+    "form": "parecido",
+    "count": 15111,
+    "lemmas": [
+      "parecer"
+    ]
+  },
+  {
+    "form": "entera",
+    "count": 15096,
+    "lemmas": [
+      "enterar"
+    ]
+  },
+  {
+    "form": "corta",
+    "count": 15077,
+    "lemmas": [
+      "cortar"
+    ]
+  },
+  {
+    "form": "decirles",
+    "count": 15072,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "hablan",
+    "count": 15023,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
+    "form": "jodido",
+    "count": 14984,
+    "lemmas": [
+      "joder"
+    ]
+  },
+  {
+    "form": "guste",
+    "count": 14942,
+    "lemmas": [
+      "gustar"
+    ]
+  },
+  {
+    "form": "cae",
+    "count": 14940,
+    "lemmas": [
+      "caer"
+    ]
+  },
+  {
+    "form": "termine",
+    "count": 14918,
+    "lemmas": [
+      "terminar"
+    ]
+  },
+  {
+    "form": "corto",
+    "count": 14875,
+    "lemmas": [
+      "cortar"
+    ]
+  },
+  {
+    "form": "podías",
+    "count": 14856,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "mueve",
+    "count": 14810,
+    "lemmas": [
+      "mover"
+    ]
+  },
+  {
+    "form": "seguimos",
+    "count": 14793,
+    "lemmas": [
+      "seguir"
+    ]
+  },
+  {
+    "form": "hablaba",
+    "count": 14783,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
+    "form": "verle",
+    "count": 14781,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "cambió",
+    "count": 14741,
+    "lemmas": [
+      "cambiar"
+    ]
+  },
+  {
+    "form": "equivocada",
+    "count": 14730,
+    "lemmas": [
+      "equivocar"
+    ]
+  },
+  {
+    "form": "muriendo",
+    "count": 14679,
+    "lemmas": [
+      "morir"
+    ]
+  },
+  {
+    "form": "conocen",
+    "count": 14670,
+    "lemmas": [
+      "conocer"
+    ]
+  },
+  {
+    "form": "des",
+    "count": 14644,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "dirá",
+    "count": 14641,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "malditos",
+    "count": 14594,
+    "lemmas": [
+      "maldecir"
+    ]
+  },
+  {
+    "form": "robó",
+    "count": 14578,
+    "lemmas": [
+      "robar"
+    ]
+  },
+  {
+    "form": "escucho",
+    "count": 14574,
+    "lemmas": [
+      "escuchar"
+    ]
+  },
+  {
+    "form": "saldrá",
+    "count": 14470,
+    "lemmas": [
+      "salir"
+    ]
+  },
+  {
+    "form": "suponía",
+    "count": 14448,
+    "lemmas": [
+      "suponer"
+    ]
+  },
+  {
+    "form": "empezamos",
+    "count": 14432,
+    "lemmas": [
+      "empezar"
+    ]
+  },
+  {
+    "form": "molesto",
+    "count": 14398,
+    "lemmas": [
+      "molestar"
+    ]
+  },
+  {
+    "form": "acabamos",
+    "count": 14386,
+    "lemmas": [
+      "acabar"
+    ]
+  },
+  {
+    "form": "sabéis",
+    "count": 14385,
+    "lemmas": [
+      "saber"
+    ]
+  },
+  {
+    "form": "muevas",
+    "count": 14372,
+    "lemmas": [
+      "mover"
+    ]
+  },
+  {
+    "form": "quedas",
+    "count": 14328,
+    "lemmas": [
+      "quedar"
+    ]
+  },
+  {
+    "form": "esperamos",
+    "count": 14267,
+    "lemmas": [
+      "esperar"
+    ]
+  },
+  {
+    "form": "ocupada",
+    "count": 14267,
+    "lemmas": [
+      "ocupar"
+    ]
+  },
+  {
+    "form": "muévete",
+    "count": 14263,
+    "lemmas": [
+      "mover"
+    ]
+  },
+  {
+    "form": "convertido",
+    "count": 14248,
+    "lemmas": [
+      "convertir"
+    ]
+  },
+  {
+    "form": "disparó",
+    "count": 14228,
+    "lemmas": [
+      "disparar"
+    ]
+  },
+  {
+    "form": "conseguí",
+    "count": 14219,
+    "lemmas": [
+      "conseguir"
+    ]
+  },
+  {
+    "form": "podéis",
+    "count": 14124,
+    "lemmas": [
+      "podar",
+      "poder"
+    ]
+  },
+  {
+    "form": "trabajaba",
+    "count": 14117,
+    "lemmas": [
+      "trabajar"
+    ]
+  },
+  {
+    "form": "perdóname",
+    "count": 14085,
+    "lemmas": [
+      "perdonar"
+    ]
+  },
+  {
+    "form": "compré",
+    "count": 14070,
+    "lemmas": [
+      "comprar"
+    ]
+  },
+  {
+    "form": "dejamos",
+    "count": 14061,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "busco",
+    "count": 14053,
+    "lemmas": [
+      "buscar"
+    ]
+  },
+  {
+    "form": "trabajas",
+    "count": 14051,
+    "lemmas": [
+      "trabajar"
+    ]
+  },
+  {
+    "form": "cerrada",
+    "count": 14033,
+    "lemmas": [
+      "cerrar"
+    ]
+  },
+  {
+    "form": "desearía",
+    "count": 14033,
+    "lemmas": [
+      "desear"
+    ]
+  },
+  {
+    "form": "pregunté",
+    "count": 14002,
+    "lemmas": [
+      "preguntar"
+    ]
+  },
+  {
+    "form": "tuvieron",
+    "count": 13983,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "ayudarle",
+    "count": 13979,
+    "lemmas": [
+      "ayudar"
+    ]
+  },
+  {
+    "form": "llorando",
+    "count": 13957,
+    "lemmas": [
+      "llorar"
+    ]
+  },
+  {
+    "form": "duerme",
+    "count": 13931,
+    "lemmas": [
+      "dormir"
+    ]
+  },
+  {
+    "form": "dejarme",
+    "count": 13923,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "intentó",
+    "count": 13923,
+    "lemmas": [
+      "intentar"
+    ]
+  },
+  {
+    "form": "aparece",
+    "count": 13899,
+    "lemmas": [
+      "aparecer"
+    ]
+  },
+  {
+    "form": "viven",
+    "count": 13891,
+    "lemmas": [
+      "vivar",
+      "vivir"
+    ]
+  },
+  {
+    "form": "invitados",
+    "count": 13878,
+    "lemmas": [
+      "invitar"
+    ]
+  },
+  {
+    "form": "esperas",
+    "count": 13828,
+    "lemmas": [
+      "esperar"
+    ]
+  },
+  {
+    "form": "caído",
+    "count": 13819,
+    "lemmas": [
+      "caer"
+    ]
+  },
+  {
+    "form": "llevaron",
+    "count": 13798,
+    "lemmas": [
+      "llevar"
+    ]
+  },
+  {
+    "form": "habíamos",
+    "count": 13746,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "encontraremos",
+    "count": 13745,
+    "lemmas": [
+      "encontrar"
+    ]
+  },
+  {
+    "form": "dejan",
+    "count": 13733,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "casada",
+    "count": 13720,
+    "lemmas": [
+      "casar"
+    ]
+  },
+  {
+    "form": "llevarte",
+    "count": 13696,
+    "lemmas": [
+      "llevar"
+    ]
+  },
+  {
+    "form": "mataré",
+    "count": 13635,
+    "lemmas": [
+      "matar"
+    ]
+  },
+  {
+    "form": "llegaron",
+    "count": 13623,
+    "lemmas": [
+      "llegar"
+    ]
+  },
+  {
+    "form": "pondré",
+    "count": 13618,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "comido",
+    "count": 13610,
+    "lemmas": [
+      "comer"
+    ]
+  },
+  {
+    "form": "salgan",
+    "count": 13593,
+    "lemmas": [
+      "salir"
+    ]
+  },
+  {
+    "form": "empecé",
+    "count": 13581,
+    "lemmas": [
+      "empezar"
+    ]
+  },
+  {
+    "form": "pasan",
+    "count": 13578,
+    "lemmas": [
+      "pasar"
+    ]
+  },
+  {
+    "form": "limpia",
+    "count": 13540,
+    "lemmas": [
+      "limpiar"
+    ]
+  },
+  {
+    "form": "volví",
+    "count": 13540,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "confío",
+    "count": 13534,
+    "lemmas": [
+      "confiar"
+    ]
+  },
+  {
+    "form": "apareció",
+    "count": 13512,
+    "lemmas": [
+      "aparecer"
+    ]
+  },
+  {
+    "form": "vais",
+    "count": 13512,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "gustas",
+    "count": 13495,
+    "lemmas": [
+      "gustar"
+    ]
+  },
+  {
+    "form": "aseguro",
+    "count": 13486,
+    "lemmas": [
+      "asegurar"
+    ]
+  },
+  {
+    "form": "compras",
+    "count": 13458,
+    "lemmas": [
+      "comprar"
+    ]
+  },
+  {
+    "form": "hablaré",
+    "count": 13437,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
+    "form": "hacerse",
+    "count": 13428,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "estemos",
+    "count": 13377,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "preguntarte",
+    "count": 13348,
+    "lemmas": [
+      "preguntar"
+    ]
+  },
+  {
+    "form": "caminando",
+    "count": 13339,
+    "lemmas": [
+      "caminar"
+    ]
+  },
+  {
+    "form": "crea",
+    "count": 13333,
+    "lemmas": [
+      "crear",
+      "creer"
+    ]
+  },
+  {
+    "form": "importaría",
+    "count": 13331,
+    "lemmas": [
+      "importar"
+    ]
+  },
+  {
+    "form": "den",
+    "count": 13322,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "llegará",
+    "count": 13320,
+    "lemmas": [
+      "llegar"
+    ]
+  },
+  {
+    "form": "interesado",
+    "count": 13318,
+    "lemmas": [
+      "interesar"
+    ]
+  },
+  {
+    "form": "atrapado",
+    "count": 13310,
+    "lemmas": [
+      "atrapar"
+    ]
+  },
+  {
+    "form": "supiera",
+    "count": 13305,
+    "lemmas": [
+      "saber"
+    ]
+  },
+  {
+    "form": "matarlo",
+    "count": 13299,
+    "lemmas": [
+      "matar"
+    ]
+  },
+  {
+    "form": "amaba",
+    "count": 13281,
+    "lemmas": [
+      "amar"
+    ]
+  },
+  {
+    "form": "hablaremos",
+    "count": 13273,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
+    "form": "vueltas",
+    "count": 13199,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "encontrarlo",
+    "count": 13177,
+    "lemmas": [
+      "encontrar"
+    ]
+  },
+  {
+    "form": "preguntarle",
+    "count": 13170,
+    "lemmas": [
+      "preguntar"
+    ]
+  },
+  {
+    "form": "olvida",
+    "count": 13118,
+    "lemmas": [
+      "olvidar"
+    ]
+  },
+  {
+    "form": "descubierto",
+    "count": 13099,
+    "lemmas": [
+      "descubrir"
+    ]
+  },
+  {
+    "form": "convirtió",
+    "count": 13091,
+    "lemmas": [
+      "convertir"
+    ]
+  },
+  {
+    "form": "venía",
+    "count": 13074,
+    "lemmas": [
+      "venir"
+    ]
+  },
+  {
+    "form": "vives",
+    "count": 13062,
+    "lemmas": [
+      "vivar",
+      "vivir"
+    ]
+  },
+  {
+    "form": "rompió",
+    "count": 13041,
+    "lemmas": [
+      "romper"
+    ]
+  },
+  {
+    "form": "andando",
+    "count": 13028,
+    "lemmas": [
+      "andar"
+    ]
+  },
+  {
+    "form": "vean",
+    "count": 13023,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "conseguiste",
+    "count": 13020,
+    "lemmas": [
+      "conseguir"
+    ]
+  },
+  {
+    "form": "encargo",
+    "count": 13007,
+    "lemmas": [
+      "encargar"
+    ]
+  },
+  {
+    "form": "matarte",
+    "count": 12999,
+    "lemmas": [
+      "matar"
+    ]
+  },
+  {
+    "form": "convierte",
+    "count": 12995,
+    "lemmas": [
+      "convertir"
+    ]
+  },
+  {
+    "form": "pasamos",
+    "count": 12985,
+    "lemmas": [
+      "pasar"
+    ]
+  },
+  {
+    "form": "daría",
+    "count": 12978,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "piense",
+    "count": 12969,
+    "lemmas": [
+      "pensar",
+      "piensar"
+    ]
+  },
+  {
+    "form": "oigo",
+    "count": 12962,
+    "lemmas": [
+      "oír"
+    ]
+  },
+  {
+    "form": "sorprende",
+    "count": 12948,
+    "lemmas": [
+      "sorprender"
+    ]
+  },
+  {
+    "form": "dejaron",
+    "count": 12928,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "disculpen",
+    "count": 12923,
+    "lemmas": [
+      "disculpar"
+    ]
+  },
+  {
+    "form": "dejarte",
+    "count": 12884,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "poderes",
+    "count": 12877,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "acaban",
+    "count": 12874,
+    "lemmas": [
+      "acabar"
+    ]
+  },
+  {
+    "form": "siguiendo",
+    "count": 12857,
+    "lemmas": [
+      "seguir"
+    ]
+  },
+  {
+    "form": "mantiene",
+    "count": 12817,
+    "lemmas": [
+      "mantener"
+    ]
+  },
+  {
+    "form": "comiendo",
+    "count": 12783,
+    "lemmas": [
+      "comer"
+    ]
+  },
+  {
+    "form": "tira",
+    "count": 12715,
+    "lemmas": [
+      "tirar"
+    ]
+  },
+  {
+    "form": "fueran",
+    "count": 12701,
+    "lemmas": [
+      "ir",
+      "ser"
+    ]
+  },
+  {
+    "form": "quedará",
+    "count": 12655,
+    "lemmas": [
+      "quedar"
+    ]
+  },
+  {
+    "form": "quedaré",
+    "count": 12655,
+    "lemmas": [
+      "quedar"
+    ]
+  },
+  {
+    "form": "aléjate",
+    "count": 12653,
+    "lemmas": [
+      "alejar"
+    ]
+  },
+  {
+    "form": "preguntó",
+    "count": 12649,
+    "lemmas": [
+      "preguntar"
+    ]
+  },
+  {
+    "form": "usado",
+    "count": 12645,
+    "lemmas": [
+      "usar"
+    ]
+  },
+  {
+    "form": "parada",
+    "count": 12633,
+    "lemmas": [
+      "parar"
+    ]
+  },
+  {
+    "form": "funcionó",
+    "count": 12616,
+    "lemmas": [
+      "funcionar"
+    ]
+  },
+  {
+    "form": "odia",
+    "count": 12611,
+    "lemmas": [
+      "odiar"
+    ]
+  },
+  {
+    "form": "levanta",
+    "count": 12610,
+    "lemmas": [
+      "levantar"
+    ]
+  },
+  {
+    "form": "mires",
+    "count": 12606,
+    "lemmas": [
+      "mirar"
+    ]
+  },
+  {
+    "form": "respira",
+    "count": 12602,
+    "lemmas": [
+      "respirar"
+    ]
+  },
+  {
+    "form": "queréis",
+    "count": 12578,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "preguntando",
+    "count": 12574,
+    "lemmas": [
+      "preguntar"
+    ]
+  },
+  {
+    "form": "trabajado",
+    "count": 12563,
+    "lemmas": [
+      "trabajar"
+    ]
+  },
+  {
+    "form": "tratado",
+    "count": 12552,
+    "lemmas": [
+      "tratar"
+    ]
+  },
+  {
+    "form": "parado",
+    "count": 12529,
+    "lemmas": [
+      "parar"
+    ]
+  },
+  {
+    "form": "pedirle",
+    "count": 12491,
+    "lemmas": [
+      "pedir"
+    ]
+  },
+  {
+    "form": "vivía",
+    "count": 12487,
+    "lemmas": [
+      "vivir"
+    ]
+  },
+  {
+    "form": "compra",
+    "count": 12470,
+    "lemmas": [
+      "comprar"
+    ]
+  },
+  {
+    "form": "quedamos",
+    "count": 12464,
+    "lemmas": [
+      "quedar"
+    ]
+  },
+  {
+    "form": "estuvimos",
+    "count": 12442,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "consigo",
+    "count": 12419,
+    "lemmas": [
+      "conseguir"
+    ]
+  },
+  {
+    "form": "encuentre",
+    "count": 12408,
+    "lemmas": [
+      "encontrar"
+    ]
+  },
+  {
+    "form": "dijera",
+    "count": 12333,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "matando",
+    "count": 12326,
+    "lemmas": [
+      "matar"
+    ]
+  },
+  {
+    "form": "seres",
+    "count": 12321,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "llegando",
+    "count": 12306,
+    "lemmas": [
+      "llegar"
+    ]
+  },
+  {
+    "form": "volvamos",
+    "count": 12274,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "sabrá",
+    "count": 12265,
+    "lemmas": [
+      "saber"
+    ]
+  },
+  {
+    "form": "ponerme",
+    "count": 12239,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "quedé",
+    "count": 12220,
+    "lemmas": [
+      "quedar"
+    ]
+  },
+  {
+    "form": "pienses",
+    "count": 12167,
+    "lemmas": [
+      "pensar",
+      "piensar"
+    ]
+  },
+  {
+    "form": "llamarme",
+    "count": 12162,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "elegido",
+    "count": 12155,
+    "lemmas": [
+      "elegir"
+    ]
+  },
+  {
+    "form": "recibí",
+    "count": 12152,
+    "lemmas": [
+      "recibir"
+    ]
+  },
+  {
+    "form": "escuchas",
+    "count": 12140,
+    "lemmas": [
+      "escuchar"
+    ]
+  },
+  {
+    "form": "mirad",
+    "count": 12137,
+    "lemmas": [
+      "mirar"
+    ]
+  },
+  {
+    "form": "pierde",
+    "count": 12133,
+    "lemmas": [
+      "perder"
+    ]
+  },
+  {
+    "form": "trataba",
+    "count": 12127,
+    "lemmas": [
+      "tratar"
+    ]
+  },
+  {
+    "form": "llevando",
+    "count": 12119,
+    "lemmas": [
+      "llevar"
+    ]
+  },
+  {
+    "form": "regrese",
+    "count": 12097,
+    "lemmas": [
+      "regresar"
+    ]
+  },
+  {
+    "form": "dilo",
+    "count": 12094,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "iría",
+    "count": 12088,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "salí",
+    "count": 12083,
+    "lemmas": [
+      "salir"
+    ]
+  },
+  {
+    "form": "miras",
+    "count": 12075,
+    "lemmas": [
+      "mirar"
+    ]
+  },
+  {
+    "form": "salimos",
+    "count": 12028,
+    "lemmas": [
+      "salir"
+    ]
+  },
+  {
+    "form": "hecha",
+    "count": 12006,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "llegas",
+    "count": 11999,
+    "lemmas": [
+      "llegar"
+    ]
+  },
+  {
+    "form": "sacado",
+    "count": 11985,
+    "lemmas": [
+      "sacar"
+    ]
+  },
+  {
+    "form": "echo",
+    "count": 11980,
+    "lemmas": [
+      "echar"
+    ]
+  },
+  {
+    "form": "oíste",
+    "count": 11970,
+    "lemmas": [
+      "oír"
+    ]
+  },
+  {
+    "form": "dejando",
+    "count": 11951,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "estarías",
+    "count": 11950,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "asustada",
+    "count": 11945,
+    "lemmas": [
+      "asustar"
+    ]
+  },
+  {
+    "form": "seguido",
+    "count": 11937,
+    "lemmas": [
+      "seguir"
+    ]
+  },
+  {
+    "form": "seremos",
+    "count": 11936,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "despierto",
+    "count": 11899,
+    "lemmas": [
+      "despertar"
+    ]
+  },
+  {
+    "form": "casarme",
+    "count": 11871,
+    "lemmas": [
+      "casar"
+    ]
+  },
+  {
+    "form": "preparados",
+    "count": 11855,
+    "lemmas": [
+      "preparar"
+    ]
+  },
+  {
+    "form": "murieron",
+    "count": 11854,
+    "lemmas": [
+      "morir"
+    ]
+  },
+  {
+    "form": "pasaba",
+    "count": 11818,
+    "lemmas": [
+      "pasar"
+    ]
+  },
+  {
+    "form": "escuchaste",
+    "count": 11816,
+    "lemmas": [
+      "escuchar"
+    ]
+  },
+  {
+    "form": "sientas",
+    "count": 11813,
+    "lemmas": [
+      "sentar",
+      "sentir"
+    ]
+  },
+  {
+    "form": "juega",
+    "count": 11807,
+    "lemmas": [
+      "jugar"
+    ]
+  },
+  {
+    "form": "suéltame",
+    "count": 11794,
+    "lemmas": [
+      "soltar"
+    ]
+  },
+  {
+    "form": "perdida",
+    "count": 11748,
+    "lemmas": [
+      "perder"
+    ]
+  },
+  {
+    "form": "vinieron",
+    "count": 11737,
+    "lemmas": [
+      "venir"
+    ]
+  },
+  {
+    "form": "ayudarnos",
+    "count": 11733,
+    "lemmas": [
+      "ayudar"
+    ]
+  },
+  {
+    "form": "presento",
+    "count": 11727,
+    "lemmas": [
+      "presentar"
+    ]
+  },
+  {
+    "form": "hazme",
+    "count": 11718,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "leí",
+    "count": 11710,
+    "lemmas": [
+      "leer"
+    ]
+  },
+  {
+    "form": "lárgate",
+    "count": 11702,
+    "lemmas": [
+      "largar"
+    ]
+  },
+  {
+    "form": "sigan",
+    "count": 11701,
+    "lemmas": [
+      "seguir"
+    ]
+  },
+  {
+    "form": "compró",
+    "count": 11699,
+    "lemmas": [
+      "comprar"
+    ]
+  },
+  {
+    "form": "pongas",
+    "count": 11694,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "aprendido",
+    "count": 11677,
+    "lemmas": [
+      "aprender"
+    ]
+  },
+  {
+    "form": "daba",
+    "count": 11653,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "bebés",
+    "count": 11630,
+    "lemmas": [
+      "beber"
+    ]
+  },
+  {
+    "form": "responde",
+    "count": 11625,
+    "lemmas": [
+      "responder"
+    ]
+  },
+  {
+    "form": "vernos",
+    "count": 11625,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "llamaste",
+    "count": 11610,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "ponerse",
+    "count": 11604,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "sacó",
+    "count": 11602,
+    "lemmas": [
+      "sacar"
+    ]
+  },
+  {
+    "form": "esperan",
+    "count": 11589,
+    "lemmas": [
+      "esperar"
+    ]
+  },
+  {
+    "form": "vuelves",
+    "count": 11587,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "serlo",
+    "count": 11578,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "ponen",
+    "count": 11560,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "ayudará",
+    "count": 11535,
+    "lemmas": [
+      "ayudar"
+    ]
+  },
+  {
+    "form": "saco",
+    "count": 11515,
+    "lemmas": [
+      "sacar"
+    ]
+  },
+  {
+    "form": "viniendo",
+    "count": 11506,
+    "lemmas": [
+      "venir"
+    ]
+  },
+  {
+    "form": "vendría",
+    "count": 11503,
+    "lemmas": [
+      "venir"
+    ]
+  },
+  {
+    "form": "refiere",
+    "count": 11481,
+    "lemmas": [
+      "referir"
+    ]
+  },
+  {
+    "form": "llamamos",
+    "count": 11458,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "preferiría",
+    "count": 11439,
+    "lemmas": [
+      "preferir"
+    ]
+  },
+  {
+    "form": "recibió",
+    "count": 11430,
+    "lemmas": [
+      "recibir"
+    ]
+  },
+  {
+    "form": "perdiste",
+    "count": 11363,
+    "lemmas": [
+      "perder"
+    ]
+  },
+  {
+    "form": "salgamos",
+    "count": 11362,
+    "lemmas": [
+      "salir"
+    ]
+  },
+  {
+    "form": "ganó",
+    "count": 11351,
+    "lemmas": [
+      "ganar"
+    ]
+  },
+  {
+    "form": "encantada",
+    "count": 11350,
+    "lemmas": [
+      "encantar"
+    ]
+  },
+  {
+    "form": "tomamos",
+    "count": 11312,
+    "lemmas": [
+      "tomar"
+    ]
+  },
+  {
+    "form": "déjenme",
+    "count": 11307,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "cuida",
+    "count": 11269,
+    "lemmas": [
+      "cuidar"
+    ]
+  },
+  {
+    "form": "hubieran",
+    "count": 11263,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "vivido",
+    "count": 11235,
+    "lemmas": [
+      "vivir"
+    ]
+  },
+  {
+    "form": "perdimos",
+    "count": 11231,
+    "lemmas": [
+      "perder"
+    ]
+  },
+  {
+    "form": "entrega",
+    "count": 11229,
+    "lemmas": [
+      "entregar"
+    ]
+  },
+  {
+    "form": "decidí",
+    "count": 11223,
+    "lemmas": [
+      "decidir"
+    ]
+  },
+  {
+    "form": "volveremos",
+    "count": 11220,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "traigo",
+    "count": 11205,
+    "lemmas": [
+      "traer"
+    ]
+  },
+  {
+    "form": "seamos",
+    "count": 11160,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "guarda",
+    "count": 11159,
+    "lemmas": [
+      "guardar"
+    ]
+  },
+  {
+    "form": "vivimos",
+    "count": 11155,
+    "lemmas": [
+      "vivir"
+    ]
+  },
+  {
+    "form": "hagámoslo",
+    "count": 11150,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "trató",
+    "count": 11140,
+    "lemmas": [
+      "tratar"
+    ]
+  },
+  {
+    "form": "ayudando",
+    "count": 11133,
+    "lemmas": [
+      "ayudar"
+    ]
+  },
+  {
+    "form": "bebiendo",
+    "count": 11121,
+    "lemmas": [
+      "beber"
+    ]
+  },
+  {
+    "form": "ayudó",
+    "count": 11111,
+    "lemmas": [
+      "ayudar"
+    ]
+  },
+  {
+    "form": "jo",
+    "count": 11102,
+    "lemmas": [
+      "joder"
+    ]
+  },
+  {
+    "form": "llevarlo",
+    "count": 11043,
+    "lemmas": [
+      "llevar"
+    ]
+  },
+  {
+    "form": "vengas",
+    "count": 11036,
+    "lemmas": [
+      "vengar",
+      "venir"
+    ]
+  },
+  {
+    "form": "llevarme",
+    "count": 11015,
+    "lemmas": [
+      "llevar"
+    ]
+  },
+  {
+    "form": "pensaste",
+    "count": 11003,
+    "lemmas": [
+      "pensar"
+    ]
+  },
+  {
+    "form": "diles",
+    "count": 10995,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "muera",
+    "count": 10991,
+    "lemmas": [
+      "morir"
+    ]
+  },
+  {
+    "form": "coma",
+    "count": 10987,
+    "lemmas": [
+      "comer"
+    ]
+  },
+  {
+    "form": "creas",
+    "count": 10984,
+    "lemmas": [
+      "crear",
+      "creer"
+    ]
+  },
+  {
+    "form": "escribe",
+    "count": 10984,
+    "lemmas": [
+      "escribir"
+    ]
+  },
+  {
+    "form": "sentimos",
+    "count": 10984,
+    "lemmas": [
+      "sentir"
+    ]
+  },
+  {
+    "form": "preguntado",
+    "count": 10963,
+    "lemmas": [
+      "preguntar"
+    ]
+  },
+  {
+    "form": "queríamos",
+    "count": 10941,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "preocuparse",
+    "count": 10940,
+    "lemmas": [
+      "preocupar"
+    ]
+  },
+  {
+    "form": "decidió",
+    "count": 10910,
+    "lemmas": [
+      "decidir"
+    ]
+  },
+  {
+    "form": "encontraré",
+    "count": 10894,
+    "lemmas": [
+      "encontrar"
+    ]
+  },
+  {
+    "form": "dígale",
+    "count": 10885,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "casados",
+    "count": 10859,
+    "lemmas": [
+      "casar"
+    ]
+  },
+  {
+    "form": "ponerte",
+    "count": 10859,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "muévanse",
+    "count": 10850,
+    "lemmas": [
+      "mover"
+    ]
+  },
+  {
+    "form": "nació",
+    "count": 10843,
+    "lemmas": [
+      "nacer"
+    ]
+  },
+  {
+    "form": "mato",
+    "count": 10839,
+    "lemmas": [
+      "matar"
+    ]
+  },
+  {
+    "form": "conocimos",
+    "count": 10807,
+    "lemmas": [
+      "conocer"
+    ]
+  },
+  {
+    "form": "sucediendo",
+    "count": 10803,
+    "lemmas": [
+      "suceder"
+    ]
+  },
+  {
+    "form": "salen",
+    "count": 10774,
+    "lemmas": [
+      "salir"
+    ]
+  },
+  {
+    "form": "discúlpeme",
+    "count": 10772,
+    "lemmas": [
+      "disculpar"
+    ]
+  },
+  {
+    "form": "envía",
+    "count": 10750,
+    "lemmas": [
+      "enviar"
+    ]
+  },
+  {
+    "form": "mantén",
+    "count": 10743,
+    "lemmas": [
+      "mantener"
+    ]
+  },
+  {
+    "form": "verlos",
+    "count": 10735,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "escapó",
+    "count": 10701,
+    "lemmas": [
+      "escapar"
+    ]
+  },
+  {
+    "form": "traeré",
+    "count": 10697,
+    "lemmas": [
+      "traer"
+    ]
+  },
+  {
+    "form": "muero",
+    "count": 10676,
+    "lemmas": [
+      "morir"
+    ]
+  },
+  {
+    "form": "quítate",
+    "count": 10669,
+    "lemmas": [
+      "quitar"
+    ]
+  },
+  {
+    "form": "golpeó",
+    "count": 10660,
+    "lemmas": [
+      "golpear"
+    ]
+  },
+  {
+    "form": "preparada",
+    "count": 10640,
+    "lemmas": [
+      "preparar"
+    ]
+  },
+  {
+    "form": "comprado",
+    "count": 10635,
+    "lemmas": [
+      "comprar"
+    ]
+  },
+  {
+    "form": "parezca",
+    "count": 10633,
+    "lemmas": [
+      "parecer"
+    ]
+  },
+  {
+    "form": "llegaste",
+    "count": 10616,
+    "lemmas": [
+      "llegar"
+    ]
+  },
+  {
+    "form": "quieran",
+    "count": 10607,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "llegan",
+    "count": 10579,
+    "lemmas": [
+      "llegar"
+    ]
+  },
+  {
+    "form": "asegurarme",
+    "count": 10545,
+    "lemmas": [
+      "asegurar"
+    ]
+  },
+  {
+    "form": "asegúrate",
+    "count": 10543,
+    "lemmas": [
+      "asegurar"
+    ]
+  },
+  {
+    "form": "darles",
+    "count": 10542,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "abra",
+    "count": 10537,
+    "lemmas": [
+      "abrir"
+    ]
+  },
+  {
+    "form": "encantan",
+    "count": 10476,
+    "lemmas": [
+      "encantar"
+    ]
+  },
+  {
+    "form": "ayudarlo",
+    "count": 10470,
+    "lemmas": [
+      "ayudar"
+    ]
+  },
+  {
+    "form": "leyendo",
+    "count": 10467,
+    "lemmas": [
+      "leer"
+    ]
+  },
+  {
+    "form": "dispara",
+    "count": 10459,
+    "lemmas": [
+      "disparar"
+    ]
+  },
+  {
+    "form": "buscamos",
+    "count": 10457,
+    "lemmas": [
+      "buscar"
+    ]
+  },
+  {
+    "form": "funcionando",
+    "count": 10454,
+    "lemmas": [
+      "funcionar"
+    ]
+  },
+  {
+    "form": "traté",
+    "count": 10451,
+    "lemmas": [
+      "tratar"
+    ]
+  },
+  {
+    "form": "tomen",
+    "count": 10448,
+    "lemmas": [
+      "tomar"
+    ]
+  },
+  {
+    "form": "darnos",
+    "count": 10443,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "intentas",
+    "count": 10440,
+    "lemmas": [
+      "intentar"
+    ]
+  },
+  {
+    "form": "gustado",
+    "count": 10433,
+    "lemmas": [
+      "gustar"
+    ]
+  },
+  {
+    "form": "luchando",
+    "count": 10428,
+    "lemmas": [
+      "luchar"
+    ]
+  },
+  {
+    "form": "volando",
+    "count": 10418,
+    "lemmas": [
+      "volar"
+    ]
+  },
+  {
+    "form": "detenido",
+    "count": 10412,
+    "lemmas": [
+      "detener"
+    ]
+  },
+  {
+    "form": "usó",
+    "count": 10382,
+    "lemmas": [
+      "usar"
+    ]
+  },
+  {
+    "form": "buscas",
+    "count": 10378,
+    "lemmas": [
+      "buscar"
+    ]
+  },
+  {
+    "form": "salgo",
+    "count": 10371,
+    "lemmas": [
+      "salir"
+    ]
+  },
+  {
+    "form": "decirnos",
+    "count": 10370,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "enseñó",
+    "count": 10370,
+    "lemmas": [
+      "enseñar"
+    ]
+  },
+  {
+    "form": "mírate",
+    "count": 10368,
+    "lemmas": [
+      "mirar"
+    ]
+  },
+  {
+    "form": "debiste",
+    "count": 10365,
+    "lemmas": [
+      "deber"
+    ]
+  },
+  {
+    "form": "damos",
+    "count": 10337,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "pagado",
+    "count": 10333,
+    "lemmas": [
+      "pagar"
+    ]
+  },
+  {
+    "form": "acepto",
+    "count": 10322,
+    "lemmas": [
+      "aceptar"
+    ]
+  },
+  {
+    "form": "encuentran",
+    "count": 10308,
+    "lemmas": [
+      "encontrar"
+    ]
+  },
+  {
+    "form": "cubierta",
+    "count": 10300,
+    "lemmas": [
+      "cubrir"
+    ]
+  },
+  {
+    "form": "prometido",
+    "count": 10283,
+    "lemmas": [
+      "prometer"
+    ]
+  },
+  {
+    "form": "prometí",
+    "count": 10273,
+    "lemmas": [
+      "prometer"
+    ]
+  },
+  {
+    "form": "existen",
+    "count": 10267,
+    "lemmas": [
+      "existir"
+    ]
+  },
+  {
+    "form": "veas",
+    "count": 10262,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "dirige",
+    "count": 10249,
+    "lemmas": [
+      "dirigir"
+    ]
+  },
+  {
+    "form": "vuelvan",
+    "count": 10227,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "meta",
+    "count": 10225,
+    "lemmas": [
+      "meter"
+    ]
+  },
+  {
+    "form": "suelta",
+    "count": 10216,
+    "lemmas": [
+      "soltar"
+    ]
+  },
+  {
+    "form": "sucedido",
+    "count": 10207,
+    "lemmas": [
+      "suceder"
+    ]
+  },
+  {
+    "form": "gritando",
+    "count": 10172,
+    "lemmas": [
+      "gritar"
+    ]
+  },
+  {
+    "form": "pare",
+    "count": 10147,
+    "lemmas": [
+      "parar",
+      "parir"
+    ]
+  },
+  {
+    "form": "podían",
+    "count": 10128,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "sabían",
+    "count": 10128,
+    "lemmas": [
+      "saber"
+    ]
+  },
+  {
+    "form": "salvó",
+    "count": 10122,
+    "lemmas": [
+      "salvar"
+    ]
+  },
+  {
+    "form": "sales",
+    "count": 10091,
+    "lemmas": [
+      "salir"
+    ]
+  },
+  {
+    "form": "nacido",
+    "count": 10047,
+    "lemmas": [
+      "nacer"
+    ]
+  },
+  {
+    "form": "empezado",
+    "count": 10038,
+    "lemmas": [
+      "empezar"
+    ]
+  },
+  {
+    "form": "ayudarla",
+    "count": 10015,
+    "lemmas": [
+      "ayudar"
+    ]
+  },
+  {
+    "form": "echa",
+    "count": 9995,
+    "lemmas": [
+      "echar"
+    ]
+  },
+  {
+    "form": "digan",
+    "count": 9987,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "podíamos",
+    "count": 9980,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "dirás",
+    "count": 9956,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "pudieras",
+    "count": 9941,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "quita",
+    "count": 9914,
+    "lemmas": [
+      "quitar"
+    ]
+  },
+  {
+    "form": "mate",
+    "count": 9894,
+    "lemmas": [
+      "matar"
+    ]
+  },
+  {
+    "form": "pusieron",
+    "count": 9860,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "pagan",
+    "count": 9802,
+    "lemmas": [
+      "pagar"
+    ]
+  },
+  {
+    "form": "canta",
+    "count": 9780,
+    "lemmas": [
+      "cantar"
+    ]
+  },
+  {
+    "form": "estando",
+    "count": 9771,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "usan",
+    "count": 9761,
+    "lemmas": [
+      "usar"
+    ]
+  },
+  {
+    "form": "esperemos",
+    "count": 9756,
+    "lemmas": [
+      "esperar"
+    ]
+  },
+  {
+    "form": "preocuparte",
+    "count": 9752,
+    "lemmas": [
+      "preocupar"
+    ]
+  },
+  {
+    "form": "irán",
+    "count": 9750,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "miro",
+    "count": 9745,
+    "lemmas": [
+      "mirar"
+    ]
+  },
+  {
+    "form": "hablarle",
+    "count": 9743,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
+    "form": "regresó",
+    "count": 9704,
+    "lemmas": [
+      "regresar"
+    ]
+  },
+  {
+    "form": "terminamos",
+    "count": 9682,
+    "lemmas": [
+      "terminar"
+    ]
+  },
+  {
+    "form": "acabe",
+    "count": 9673,
+    "lemmas": [
+      "acabar"
+    ]
+  },
+  {
+    "form": "amado",
+    "count": 9672,
+    "lemmas": [
+      "amar"
+    ]
+  },
+  {
+    "form": "haberle",
+    "count": 9667,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "volvemos",
+    "count": 9637,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "tendrías",
+    "count": 9633,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "aprendí",
+    "count": 9624,
+    "lemmas": [
+      "aprender"
+    ]
+  },
+  {
+    "form": "escribí",
+    "count": 9599,
+    "lemmas": [
+      "escribir"
+    ]
+  },
+  {
+    "form": "estuvieron",
+    "count": 9593,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "intentaré",
+    "count": 9586,
+    "lemmas": [
+      "intentar"
+    ]
+  },
+  {
+    "form": "metió",
+    "count": 9575,
+    "lemmas": [
+      "meter"
+    ]
+  },
+  {
+    "form": "recuerde",
+    "count": 9561,
+    "lemmas": [
+      "recordar"
+    ]
+  },
+  {
+    "form": "explica",
+    "count": 9540,
+    "lemmas": [
+      "explicar"
+    ]
+  },
+  {
+    "form": "ocurra",
+    "count": 9513,
+    "lemmas": [
+      "ocurrir"
+    ]
+  },
+  {
+    "form": "entrado",
+    "count": 9510,
+    "lemmas": [
+      "entrar"
+    ]
+  },
+  {
+    "form": "llames",
+    "count": 9492,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "olvide",
+    "count": 9480,
+    "lemmas": [
+      "olvidar"
+    ]
+  },
+  {
+    "form": "intentaba",
+    "count": 9466,
+    "lemmas": [
+      "intentar"
+    ]
+  },
+  {
+    "form": "salvado",
+    "count": 9439,
+    "lemmas": [
+      "salvar"
+    ]
+  },
+  {
+    "form": "hablarte",
+    "count": 9416,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
+    "form": "cuéntame",
+    "count": 9411,
+    "lemmas": [
+      "contar"
+    ]
+  },
+  {
+    "form": "haberse",
+    "count": 9395,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "cuídate",
+    "count": 9376,
+    "lemmas": [
+      "cuidar"
+    ]
+  },
+  {
+    "form": "cierre",
+    "count": 9366,
+    "lemmas": [
+      "cerrar"
+    ]
+  },
+  {
+    "form": "tenerlo",
+    "count": 9353,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "conduce",
+    "count": 9339,
+    "lemmas": [
+      "conducir"
+    ]
+  },
+  {
+    "form": "estuvieras",
+    "count": 9338,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "déjala",
+    "count": 9331,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "casarte",
+    "count": 9322,
+    "lemmas": [
+      "casar"
+    ]
+  },
+  {
+    "form": "manda",
+    "count": 9321,
+    "lemmas": [
+      "mandar"
+    ]
+  },
+  {
+    "form": "echado",
+    "count": 9312,
+    "lemmas": [
+      "echar"
+    ]
+  },
+  {
+    "form": "trajiste",
+    "count": 9308,
+    "lemmas": [
+      "traer"
+    ]
+  },
+  {
+    "form": "dispararon",
+    "count": 9281,
+    "lemmas": [
+      "disparar"
+    ]
+  },
+  {
+    "form": "dejará",
+    "count": 9278,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "sabría",
+    "count": 9268,
+    "lemmas": [
+      "saber"
+    ]
+  },
+  {
+    "form": "abran",
+    "count": 9267,
+    "lemmas": [
+      "abrir"
+    ]
+  },
+  {
+    "form": "olvidó",
+    "count": 9246,
+    "lemmas": [
+      "olvidar"
+    ]
+  },
+  {
+    "form": "deme",
+    "count": 9231,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "buscan",
+    "count": 9200,
+    "lemmas": [
+      "buscar"
+    ]
+  },
+  {
+    "form": "enfrente",
+    "count": 9199,
+    "lemmas": [
+      "enfrentar"
+    ]
+  },
+  {
+    "form": "entendí",
+    "count": 9183,
+    "lemmas": [
+      "entender"
+    ]
+  },
+  {
+    "form": "metas",
+    "count": 9181,
+    "lemmas": [
+      "meter"
+    ]
+  },
+  {
+    "form": "puestos",
+    "count": 9175,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "entradas",
+    "count": 9148,
+    "lemmas": [
+      "entrar"
+    ]
+  },
+  {
+    "form": "pesado",
+    "count": 9140,
+    "lemmas": [
+      "pesar"
+    ]
+  },
+  {
+    "form": "calla",
+    "count": 9136,
+    "lemmas": [
+      "callar"
+    ]
+  },
+  {
+    "form": "deseas",
+    "count": 9096,
+    "lemmas": [
+      "desear"
+    ]
+  },
+  {
+    "form": "pasara",
+    "count": 9096,
+    "lemmas": [
+      "pasar"
+    ]
+  },
+  {
+    "form": "esperado",
+    "count": 9085,
+    "lemmas": [
+      "esperar"
+    ]
+  },
+  {
+    "form": "pondrá",
+    "count": 9081,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "muestras",
+    "count": 9078,
+    "lemmas": [
+      "mostrar"
+    ]
+  },
+  {
+    "form": "volverás",
+    "count": 9074,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "sentarse",
+    "count": 9058,
+    "lemmas": [
+      "sentar"
+    ]
+  },
+  {
+    "form": "encanto",
+    "count": 9046,
+    "lemmas": [
+      "encantar"
+    ]
+  },
+  {
+    "form": "escondido",
+    "count": 9035,
+    "lemmas": [
+      "esconder"
+    ]
+  },
+  {
+    "form": "pusiste",
+    "count": 9031,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "querrá",
+    "count": 9018,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "podrán",
+    "count": 9009,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "hablaste",
+    "count": 8989,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
+    "form": "vuelven",
+    "count": 8988,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "morirá",
+    "count": 8955,
+    "lemmas": [
+      "morir"
+    ]
+  },
+  {
+    "form": "sacaste",
+    "count": 8951,
+    "lemmas": [
+      "sacar"
+    ]
+  },
+  {
+    "form": "traiga",
+    "count": 8943,
+    "lemmas": [
+      "traer"
+    ]
+  },
+  {
+    "form": "sentada",
+    "count": 8942,
+    "lemmas": [
+      "sentar"
+    ]
+  },
+  {
+    "form": "mueva",
+    "count": 8936,
+    "lemmas": [
+      "mover"
+    ]
+  },
+  {
+    "form": "terminé",
+    "count": 8931,
+    "lemmas": [
+      "terminar"
+    ]
+  },
+  {
+    "form": "partida",
+    "count": 8919,
+    "lemmas": [
+      "partir"
+    ]
+  },
+  {
+    "form": "sabíamos",
+    "count": 8916,
+    "lemmas": [
+      "saber"
+    ]
+  },
+  {
+    "form": "parezco",
+    "count": 8915,
+    "lemmas": [
+      "parecer"
+    ]
+  },
+  {
+    "form": "asusta",
+    "count": 8890,
+    "lemmas": [
+      "asustar"
+    ]
+  },
+  {
+    "form": "trabajan",
+    "count": 8888,
+    "lemmas": [
+      "trabajar"
+    ]
+  },
+  {
+    "form": "pasaría",
+    "count": 8869,
+    "lemmas": [
+      "pasar"
+    ]
+  },
+  {
+    "form": "verán",
+    "count": 8864,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "cogido",
+    "count": 8847,
+    "lemmas": [
+      "coger"
+    ]
+  },
+  {
+    "form": "sed",
+    "count": 8845,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "trabajamos",
+    "count": 8833,
+    "lemmas": [
+      "trabajar"
+    ]
+  },
+  {
+    "form": "pediste",
+    "count": 8829,
+    "lemmas": [
+      "pedir"
+    ]
+  },
+  {
+    "form": "encontrarla",
+    "count": 8828,
+    "lemmas": [
+      "encontrar"
+    ]
+  },
+  {
+    "form": "gané",
+    "count": 8809,
+    "lemmas": [
+      "ganar"
+    ]
+  },
+  {
+    "form": "conseguimos",
+    "count": 8801,
+    "lemmas": [
+      "conseguir"
+    ]
+  },
+  {
+    "form": "arreglado",
+    "count": 8782,
+    "lemmas": [
+      "arreglar"
+    ]
+  },
+  {
+    "form": "descubrió",
+    "count": 8780,
+    "lemmas": [
+      "descubrir"
+    ]
+  },
+  {
+    "form": "disparado",
+    "count": 8778,
+    "lemmas": [
+      "disparar"
+    ]
+  },
+  {
+    "form": "entienden",
+    "count": 8769,
+    "lemmas": [
+      "entender"
+    ]
+  },
+  {
+    "form": "llamarte",
+    "count": 8762,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "entrando",
+    "count": 8758,
+    "lemmas": [
+      "entrar"
+    ]
+  },
+  {
+    "form": "tomará",
+    "count": 8751,
+    "lemmas": [
+      "tomar"
+    ]
+  },
+  {
+    "form": "visitas",
+    "count": 8749,
+    "lemmas": [
+      "visitar"
     ]
   }
 ]

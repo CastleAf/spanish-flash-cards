@@ -5,7 +5,7 @@ import { irregularCandidates } from './lib/irregulars.ts';
 import type { RankedLemma } from './lib/rank.ts';
 
 const TOP_LEMMAS = 1000;
-const MAX_SURFACE_RANK = 2000;
+const MAX_SURFACE_RANK = 3500;
 
 const freq = parseFrequencyList(readFileSync('data/raw/es_50k.txt', 'utf8'));
 const lexicon = await buildLexicon(readKaikki('data/raw/kaikki-es.jsonl'));
