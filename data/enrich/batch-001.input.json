@@ -3336,22 +3336,6 @@
     }
   },
   {
-    "id": "vamos-interj",
-    "lemma": "vamos",
-    "posCandidates": [
-      "interj"
-    ],
-    "glosses": {
-      "interj": [
-        "let's go!",
-        "come on! (not in the disbelief sense)",
-        "basically, in other words"
-      ]
-    },
-    "count": 1049315,
-    "inflections": []
-  },
-  {
     "id": "algo-pron",
     "lemma": "algo",
     "posCandidates": [
@@ -3409,24 +3393,6 @@
     "count": 931329,
     "inflections": [
       "quando"
-    ]
-  },
-  {
-    "id": "sé-interj",
-    "lemma": "sé",
-    "posCandidates": [
-      "interj"
-    ],
-    "glosses": {
-      "interj": [
-        "yes"
-      ]
-    },
-    "count": 918477,
-    "inflections": [
-      "c",
-      "se",
-      "ce"
     ]
   },
   {
@@ -3810,32 +3776,6 @@
     }
   },
   {
-    "id": "he-adv",
-    "lemma": "he",
-    "posCandidates": [
-      "adv",
-      "noun"
-    ],
-    "glosses": {
-      "adv": [
-        "here is",
-        "behold (+ aquí)"
-      ],
-      "noun": [
-        "he; the Hebrew letter ה"
-      ]
-    },
-    "count": 820376,
-    "inflections": [
-      "heis",
-      "hes"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "hes"
-    }
-  },
-  {
     "id": "vez-n",
     "lemma": "vez",
     "posCandidates": [
@@ -4068,29 +4008,6 @@
       "faular",
       "haular"
     ]
-  },
-  {
-    "id": "era-n",
-    "lemma": "era",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "era, age",
-        "era",
-        "threshing floor",
-        "tipple"
-      ]
-    },
-    "count": 788997,
-    "inflections": [
-      "eras"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "eras"
-    }
   },
   {
     "id": "creer-v",
@@ -4844,28 +4761,6 @@
       "nesesitar",
       "nesecitar"
     ]
-  },
-  {
-    "id": "son-n",
-    "lemma": "son",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "tone (pleasant sound)",
-        "son (Afro-Cuban musical form)",
-        "musical composition in this form"
-      ]
-    },
-    "count": 671394,
-    "inflections": [
-      "sones"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "sones"
-    }
   },
   {
     "id": "nuestro-pron",
@@ -6020,20 +5915,6 @@
     "forms": {
       "fem": "aquélla"
     }
-  },
-  {
-    "id": "va-interj",
-    "lemma": "va",
-    "posCandidates": [
-      "interj"
-    ],
-    "glosses": {
-      "interj": [
-        "okay"
-      ]
-    },
-    "count": 535397,
-    "inflections": []
   },
   {
     "id": "parecer-v",
@@ -8496,38 +8377,6 @@
     ]
   },
   {
-    "id": "hecho-adj",
-    "lemma": "hecho",
-    "posCandidates": [
-      "adj",
-      "noun"
-    ],
-    "glosses": {
-      "adj": [
-        "done, completed",
-        "made"
-      ],
-      "noun": [
-        "fact",
-        "act, deed",
-        "act of hatching a plan or an idea"
-      ]
-    },
-    "count": 409197,
-    "inflections": [
-      "hecha",
-      "hechos",
-      "hechas",
-      "fecho",
-      "facto"
-    ],
-    "gender": "m",
-    "forms": {
-      "fem": "hecha",
-      "plural": "hechos"
-    }
-  },
-  {
     "id": "antes-adv",
     "lemma": "antes",
     "posCandidates": [
@@ -10185,26 +10034,6 @@
     ]
   },
   {
-    "id": "pasa-n",
-    "lemma": "pasa",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "raisin"
-      ]
-    },
-    "count": 318389.3333333333,
-    "inflections": [
-      "pasas"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "pasas"
-    }
-  },
-  {
     "id": "momento-n",
     "lemma": "momento",
     "posCandidates": [
@@ -10252,25 +10081,6 @@
     "forms": {
       "plural": "madres"
     }
-  },
-  {
-    "id": "fuera-adv",
-    "lemma": "fuera",
-    "posCandidates": [
-      "adv",
-      "interj"
-    ],
-    "glosses": {
-      "adv": [
-        "outside, out",
-        "out"
-      ],
-      "interj": [
-        "out!, get out!"
-      ]
-    },
-    "count": 311571,
-    "inflections": []
   },
   {
     "id": "después-adv",
@@ -12150,5 +11960,664 @@
     "forms": {
       "plural": "tantos"
     }
+  },
+  {
+    "id": "entrar-v",
+    "lemma": "entrar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to enter; to come in; to get in; to go in; to get inside; to come on in",
+        "to break in",
+        "to join; to enter; to start",
+        "to access; to log in"
+      ]
+    },
+    "count": 236339.33333333334,
+    "inflections": [
+      "entro",
+      "entré",
+      "entrado",
+      "entrar",
+      "entrando",
+      "entrada",
+      "entrados",
+      "entradas",
+      "entras",
+      "entrás",
+      "entra",
+      "entramos",
+      "entráis",
+      "entran",
+      "entraba",
+      "entrabas",
+      "entrábamos",
+      "entrabais",
+      "entraban",
+      "entraste",
+      "entró",
+      "entrasteis",
+      "entraron",
+      "entraré",
+      "entrarás",
+      "entrará",
+      "entraremos",
+      "entraréis",
+      "entrarán",
+      "entraría",
+      "entrarías",
+      "entraríamos",
+      "entraríais",
+      "entrarían",
+      "entre",
+      "entres",
+      "entrés",
+      "entremos",
+      "entréis",
+      "entren",
+      "entrara",
+      "entraras",
+      "entráramos",
+      "entrarais",
+      "entraran",
+      "entrase",
+      "entrases",
+      "entrásemos",
+      "entraseis",
+      "entrasen",
+      "entrare",
+      "entrares",
+      "entráremos",
+      "entrareis",
+      "entraren",
+      "entrá",
+      "entrad",
+      "entrarme",
+      "entrarte",
+      "entrarle",
+      "entrarse",
+      "entrarnos",
+      "entraros",
+      "entrarles",
+      "entrarlo",
+      "entrarla",
+      "entrarlos",
+      "entrarlas",
+      "entrándome",
+      "entrándote",
+      "entrándole",
+      "entrándose",
+      "entrándonos",
+      "entrándoos",
+      "entrándoles",
+      "entrándolo",
+      "entrándola",
+      "entrándolos",
+      "entrándolas",
+      "éntrame",
+      "éntrate",
+      "éntrale",
+      "éntranos",
+      "éntrales",
+      "éntralo",
+      "éntrala",
+      "éntralos",
+      "éntralas",
+      "entrame",
+      "entrate",
+      "entrale",
+      "entranos",
+      "entrales",
+      "entralo",
+      "entrala",
+      "entralos",
+      "entralas",
+      "éntreme",
+      "éntrele",
+      "éntrese",
+      "éntrenos",
+      "éntreles",
+      "éntrelo",
+      "éntrela",
+      "éntrelos",
+      "éntrelas",
+      "entrémoste",
+      "entrémosle",
+      "entrémonos",
+      "entrémoos",
+      "entrémosles",
+      "entrémoslo",
+      "entrémosla",
+      "entrémoslos",
+      "entrémoslas",
+      "entradme",
+      "entradle",
+      "entradnos",
+      "entraos",
+      "entradles",
+      "entradlo",
+      "entradla",
+      "entradlos",
+      "entradlas",
+      "éntrenme",
+      "éntrenle",
+      "éntrennos",
+      "éntrenles",
+      "éntrense",
+      "éntrenlo",
+      "éntrenla",
+      "éntrenlos",
+      "éntrenlas"
+    ]
+  },
+  {
+    "id": "nombre-n",
+    "lemma": "nombre",
+    "posCandidates": [
+      "noun",
+      "interj"
+    ],
+    "glosses": {
+      "noun": [
+        "name",
+        "noun"
+      ],
+      "interj": [
+        "wow!",
+        "yikes, nope"
+      ]
+    },
+    "count": 234759,
+    "inflections": [
+      "nombres"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "nombres"
+    }
+  },
+  {
+    "id": "pedir-v",
+    "lemma": "pedir",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to ask for something",
+        "to request someone else to do something",
+        "to order something",
+        "to order"
+      ]
+    },
+    "count": 231929.5,
+    "inflections": [
+      "pido",
+      "pedí",
+      "pedido",
+      "pedir",
+      "pidiendo",
+      "pedida",
+      "pedidos",
+      "pedidas",
+      "pides",
+      "pedís",
+      "pide",
+      "pedimos",
+      "piden",
+      "pedía",
+      "pedías",
+      "pedíamos",
+      "pedíais",
+      "pedían",
+      "pediste",
+      "pidió",
+      "pedisteis",
+      "pidieron",
+      "pediré",
+      "pedirás",
+      "pedirá",
+      "pediremos",
+      "pediréis",
+      "pedirán",
+      "pediría",
+      "pedirías",
+      "pediríamos",
+      "pediríais",
+      "pedirían",
+      "pida",
+      "pidas",
+      "pidás",
+      "pidamos",
+      "pidáis",
+      "pidan",
+      "pidiera",
+      "pidieras",
+      "pidiéramos",
+      "pidierais",
+      "pidieran",
+      "pidiese",
+      "pidieses",
+      "pidiésemos",
+      "pidieseis",
+      "pidiesen",
+      "pidiere",
+      "pidieres",
+      "pidiéremos",
+      "pidiereis",
+      "pidieren",
+      "pedid",
+      "pedirme",
+      "pedirte",
+      "pedirle",
+      "pedirse",
+      "pedirnos",
+      "pediros",
+      "pedirles",
+      "pedirlo",
+      "pedirla",
+      "pedirlos",
+      "pedirlas",
+      "pidiéndome",
+      "pidiéndote",
+      "pidiéndole",
+      "pidiéndose",
+      "pidiéndonos",
+      "pidiéndoos",
+      "pidiéndoles",
+      "pidiéndolo",
+      "pidiéndola",
+      "pidiéndolos",
+      "pidiéndolas",
+      "pídeme",
+      "pídete",
+      "pídele",
+      "pídenos",
+      "pídeles",
+      "pídelo",
+      "pídela",
+      "pídelos",
+      "pídelas",
+      "pedime",
+      "pedite",
+      "pedile",
+      "pedinos",
+      "pediles",
+      "pedilo",
+      "pedila",
+      "pedilos",
+      "pedilas",
+      "pídame",
+      "pídale",
+      "pídase",
+      "pídanos",
+      "pídales",
+      "pídalo",
+      "pídala",
+      "pídalos",
+      "pídalas",
+      "pidámoste",
+      "pidámosle",
+      "pidámonos",
+      "pidámoos",
+      "pidámosles",
+      "pidámoslo",
+      "pidámosla",
+      "pidámoslos",
+      "pidámoslas",
+      "pedidme",
+      "pedidle",
+      "pedidnos",
+      "pedíos",
+      "pedidles",
+      "pedidlo",
+      "pedidla",
+      "pedidlos",
+      "pedidlas",
+      "pídanme",
+      "pídanle",
+      "pídannos",
+      "pídanles",
+      "pídanse",
+      "pídanlo",
+      "pídanla",
+      "pídanlos",
+      "pídanlas"
+    ]
+  },
+  {
+    "id": "acabar-v",
+    "lemma": "acabar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to finish; to end",
+        "to end up (eventually doing)",
+        "to have just; just (indicates recency)",
+        "to exhaust, to use up"
+      ]
+    },
+    "count": 229990,
+    "inflections": [
+      "acabo",
+      "acabé",
+      "acabado",
+      "acabar",
+      "acabando",
+      "acabada",
+      "acabados",
+      "acabadas",
+      "acabas",
+      "acabás",
+      "acaba",
+      "acabamos",
+      "acabáis",
+      "acaban",
+      "acababa",
+      "acababas",
+      "acabábamos",
+      "acababais",
+      "acababan",
+      "acabaste",
+      "acabó",
+      "acabasteis",
+      "acabaron",
+      "acabaré",
+      "acabarás",
+      "acabará",
+      "acabaremos",
+      "acabaréis",
+      "acabarán",
+      "acabaría",
+      "acabarías",
+      "acabaríamos",
+      "acabaríais",
+      "acabarían",
+      "acabe",
+      "acabes",
+      "acabés",
+      "acabemos",
+      "acabéis",
+      "acaben",
+      "acabara",
+      "acabaras",
+      "acabáramos",
+      "acabarais",
+      "acabaran",
+      "acabase",
+      "acabases",
+      "acabásemos",
+      "acabaseis",
+      "acabasen",
+      "acabare",
+      "acabares",
+      "acabáremos",
+      "acabareis",
+      "acabaren",
+      "acabá",
+      "acabad",
+      "acabarme",
+      "acabarte",
+      "acabarle",
+      "acabarse",
+      "acabarnos",
+      "acabaros",
+      "acabarles",
+      "acabarlo",
+      "acabarla",
+      "acabarlos",
+      "acabarlas",
+      "acabándome",
+      "acabándote",
+      "acabándole",
+      "acabándose",
+      "acabándonos",
+      "acabándoos",
+      "acabándoles",
+      "acabándolo",
+      "acabándola",
+      "acabándolos",
+      "acabándolas",
+      "acábame",
+      "acábate",
+      "acábale",
+      "acábanos",
+      "acábales",
+      "acábalo",
+      "acábala",
+      "acábalos",
+      "acábalas",
+      "acabame",
+      "acabate",
+      "acabale",
+      "acabanos",
+      "acabales",
+      "acabalo",
+      "acabala",
+      "acabalos",
+      "acabalas",
+      "acábeme",
+      "acábele",
+      "acábese",
+      "acábenos",
+      "acábeles",
+      "acábelo",
+      "acábela",
+      "acábelos",
+      "acábelas",
+      "acabémoste",
+      "acabémosle",
+      "acabémonos",
+      "acabémoos",
+      "acabémosles",
+      "acabémoslo",
+      "acabémosla",
+      "acabémoslos",
+      "acabémoslas",
+      "acabadme",
+      "acabadle",
+      "acabadnos",
+      "acabaos",
+      "acabadles",
+      "acabadlo",
+      "acabadla",
+      "acabadlos",
+      "acabadlas",
+      "acábenme",
+      "acábenle",
+      "acábennos",
+      "acábenles",
+      "acábense",
+      "acábenlo",
+      "acábenla",
+      "acábenlos",
+      "acábenlas",
+      "me acabo",
+      "te acabas",
+      "te acabás",
+      "se acaba",
+      "nos acabamos",
+      "os acabáis",
+      "se acaban",
+      "me acababa",
+      "te acababas",
+      "se acababa",
+      "nos acabábamos",
+      "os acababais",
+      "se acababan",
+      "me acabé",
+      "te acabaste",
+      "se acabó",
+      "os acabasteis",
+      "se acabaron",
+      "me acabaré",
+      "te acabarás",
+      "se acabará",
+      "nos acabaremos",
+      "os acabaréis",
+      "se acabarán",
+      "me acabaría",
+      "te acabarías",
+      "se acabaría",
+      "nos acabaríamos",
+      "os acabaríais",
+      "se acabarían",
+      "me acabe",
+      "te acabes",
+      "te acabés",
+      "se acabe",
+      "nos acabemos",
+      "os acabéis",
+      "se acaben",
+      "me acabara",
+      "te acabaras",
+      "se acabara",
+      "nos acabáramos",
+      "os acabarais",
+      "se acabaran",
+      "me acabase",
+      "te acabases",
+      "se acabase",
+      "nos acabásemos",
+      "os acabaseis",
+      "se acabasen",
+      "me acabare",
+      "te acabares",
+      "se acabare",
+      "nos acabáremos",
+      "os acabareis",
+      "se acabaren"
+    ]
+  },
+  {
+    "id": "parte-n",
+    "lemma": "parte",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "part; section; portion; share; piece; bit; cut; proportion",
+        "place; somewhere",
+        "side",
+        "party (e.g. a third party, state party, to be party to)"
+      ]
+    },
+    "count": 229038,
+    "inflections": [
+      "partes"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "partes"
+    }
+  },
+  {
+    "id": "mano-n",
+    "lemma": "mano",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "hand",
+        "front foot",
+        "round; hand",
+        "coat, lick"
+      ]
+    },
+    "count": 227586,
+    "inflections": [
+      "manos",
+      "mana",
+      "manas"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "manos",
+      "fem": "mana"
+    }
+  },
+  {
+    "id": "mío-pron",
+    "lemma": "mío",
+    "posCandidates": [
+      "pron",
+      "det"
+    ],
+    "glosses": {
+      "pron": [
+        "mine; of mine"
+      ],
+      "det": [
+        "mine, my; of mine"
+      ]
+    },
+    "count": 227166.5,
+    "inflections": [
+      "of singular masculine",
+      "míos",
+      "mía",
+      "mías"
+    ],
+    "forms": {
+      "fem": "mía"
+    }
+  },
+  {
+    "id": "mierda-n",
+    "lemma": "mierda",
+    "posCandidates": [
+      "noun",
+      "pron",
+      "interj",
+      "adv"
+    ],
+    "glosses": {
+      "noun": [
+        "shit (solid excretory product evacuated from the bowels; feces.)",
+        "shit (in expressions)",
+        "piece of shit; a bad thing; an object of poor quality.",
+        "thing"
+      ],
+      "pron": [
+        "nothing"
+      ],
+      "interj": [
+        "shit! fuck! (expression of worry, failure, shock, only for negative situations)"
+      ],
+      "adv": [
+        "the fuck"
+      ]
+    },
+    "count": 224903,
+    "inflections": [
+      "mierdas",
+      "mrd",
+      "mrda"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "mierdas"
+    }
+  },
+  {
+    "id": "conmigo-adv",
+    "lemma": "conmigo",
+    "posCandidates": [
+      "adv"
+    ],
+    "glosses": {
+      "adv": [
+        "with me",
+        "with myself"
+      ]
+    },
+    "count": 224527,
+    "inflections": []
   }
 ]

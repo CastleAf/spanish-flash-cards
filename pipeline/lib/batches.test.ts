@@ -48,6 +48,17 @@ describe('makeBatchItems', () => {
     expect(items.map((i) => i.id)).toEqual(['perro-n', 'gato-n']);
   });
 
+  test('a ranked lemma spelled like an irregular form is dropped, with back-fill', () => {
+    const withHomograph = [...lemmas, ranked('fue', 4), ranked('mesa', 5)];
+    const items = makeBatchItems(withHomograph, irregulars, 4);
+    expect(items.filter((i) => !i.formOf).map((i) => i.id)).toEqual([
+      'perro-n',
+      'ser-v',
+      'gato-n',
+      'mesa-n',
+    ]);
+  });
+
   test('irregular items are <form>-form, formOf <lemma>-v, inflections [form]', () => {
     const items = makeBatchItems(lemmas, irregulars, 1);
     expect(items[1]).toMatchObject({
