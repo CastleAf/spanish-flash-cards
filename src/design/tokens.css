@@ -92,6 +92,8 @@
   --shadow-cta: var(--ds-shadow-primary);
   --shadow-nav: var(--ds-shadow-nav);
 
+  --font-sans: 'Manrope Variable', system-ui, sans-serif;
+
   --radius-bubble: 32px;
   --radius-card: 28px;
   --radius-panel: 26px;

@@ -12,6 +12,28 @@ test('document is set up for iOS standalone', async ({ page }) => {
   ).toBeVisible();
 });
 
+test('uses self-hosted Manrope and never calls Google Fonts', async ({
+  page,
+}) => {
+  const external: string[] = [];
+  page.on('request', (r) => {
+    if (/fonts\.(googleapis|gstatic)\.com/.test(r.url()))
+      external.push(r.url());
+  });
+  await page.goto('/');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveCSS(
+    'font-family',
+    /^"?Manrope Variable"?/,
+  );
+  expect(
+    await page.evaluate(async () => {
+      await document.fonts.ready;
+      return document.fonts.check('700 16px "Manrope Variable"', 'ñ¿á');
+    }),
+  ).toBe(true);
+  expect(external).toEqual([]);
+});
+
 test.describe('smallest iPhone width', () => {
   test.use({ viewport: { width: 320, height: 568 } });
 

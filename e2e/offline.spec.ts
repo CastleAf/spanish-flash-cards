@@ -22,4 +22,12 @@ test('works offline after the first visit, including deep links and the manifest
   expect(
     await page.evaluate(async () => (await fetch('/manifest.webmanifest')).ok),
   ).toBe(true);
+
+  expect(
+    await page.evaluate(
+      async () =>
+        (await document.fonts.load('700 16px "Manrope Variable"', 'ñ¿á'))
+          .length,
+    ),
+  ).toBeGreaterThan(0);
 });
