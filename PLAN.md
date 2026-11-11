@@ -53,7 +53,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 
 ### 2.1 Flashcards (core)
 - **F1** Card front shows the prompt (ES word + article + audio for ES→EN, or the EN meaning for EN→ES); a tap anywhere on the card flips it, in either direction (buttons on the card, such as audio, keep their own action).
-- **F2** Card back shows: the Spanish word with article (`el perro`), part of speech, EN translation(s), example sentence ES + EN (with its own audio), the CEFR level, and the topic.
+- **F2** Card back shows: the Spanish word with article (`el perro`; noun cards also show the feminine counterpart when one exists, e.g. `el hermano / la hermana`, because predictable feminine person nouns get no card of their own), part of speech, EN translation(s), example sentence ES + EN (with its own audio), the CEFR level, and the topic.
 - **F3** Grade by swipe (left / right / up), with button fallbacks for accessibility. **Undo** the last grade. Grading works from **either side**: a card can be swiped as soon as its front appears, without flipping, so known cards can be dismissed quickly. Revealing the back is optional (for the translation and example sentence). The grade buttons are therefore visible on the front too. Swiping right or up on the front moves straight to the next card; swiping **left (forgot)** on the front records the grade and then flips the card to show the answer, and the next swipe or tap moves on.
 - **F4** FSRS scheduling per (word, direction) card. Every review is logged.
 - **F5** Daily session = due reviews first (most overdue first), mixed with N new cards in frequency order, ending on a "Done for today" screen with a summary.

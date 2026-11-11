@@ -1827,42 +1827,6 @@
     ]
   },
   {
-    "id": "veces-prep",
-    "lemma": "veces",
-    "posCandidates": [
-      "prep"
-    ],
-    "glosses": {
-      "prep": [
-        "by, times (multiplication)"
-      ]
-    },
-    "count": 195756,
-    "inflections": []
-  },
-  {
-    "id": "chica-n",
-    "lemma": "chica",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "female equivalent of chico: girl",
-        "gal, chick",
-        "A spice made from the Sobralia orchid."
-      ]
-    },
-    "count": 195576.75,
-    "inflections": [
-      "chicas"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "chicas"
-    }
-  },
-  {
     "id": "semana-n",
     "lemma": "semana",
     "posCandidates": [
@@ -3849,28 +3813,6 @@
     }
   },
   {
-    "id": "hija-n",
-    "lemma": "hija",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "daughter; female equivalent of hijo"
-      ]
-    },
-    "count": 156425,
-    "inflections": [
-      "hijas",
-      "hijo",
-      "hijos"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "hijas"
-    }
-  },
-  {
     "id": "ah-interj",
     "lemma": "ah",
     "posCandidates": [
@@ -4497,27 +4439,6 @@
     ]
   },
   {
-    "id": "primera-n",
-    "lemma": "primera",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "first gear (lowest gear in a motor vehicle)",
-        "first class"
-      ]
-    },
-    "count": 149285.5,
-    "inflections": [
-      "primeras"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "primeras"
-    }
-  },
-  {
     "id": "feliz-adj",
     "lemma": "feliz",
     "posCandidates": [
@@ -4906,26 +4827,6 @@
     "forms": {
       "fem": "supuesta",
       "plural": "supuestos"
-    }
-  },
-  {
-    "id": "nueva-n",
-    "lemma": "nueva",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "news, novelty"
-      ]
-    },
-    "count": 144906.5,
-    "inflections": [
-      "nuevas"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "nuevas"
     }
   },
   {
@@ -8001,53 +7902,6 @@
     ]
   },
   {
-    "id": "esposa-n",
-    "lemma": "esposa",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "wife",
-        "handcuff"
-      ]
-    },
-    "count": 115553.5,
-    "inflections": [
-      "esposas",
-      "esposo",
-      "esposos"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "esposas"
-    }
-  },
-  {
-    "id": "niña-n",
-    "lemma": "niña",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "girl, female equivalent of niño",
-        "pupil (of eye)",
-        "maiden (virgin)"
-      ]
-    },
-    "count": 115220.33333333333,
-    "inflections": [
-      "niñas",
-      "niño",
-      "niños"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "niñas"
-    }
-  },
-  {
     "id": "recibir-v",
     "lemma": "recibir",
     "posCandidates": [
@@ -9690,28 +9544,6 @@
     }
   },
   {
-    "id": "hermana-n",
-    "lemma": "hermana",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "sister; female equivalent of hermano (“brother”)"
-      ]
-    },
-    "count": 108527.16666666667,
-    "inflections": [
-      "hermanas",
-      "hermano",
-      "hermanos"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "hermanas"
-    }
-  },
-  {
     "id": "doctor-n",
     "lemma": "doctor",
     "posCandidates": [
@@ -10058,29 +9890,6 @@
     "inflections": [
       "quándo"
     ]
-  },
-  {
-    "id": "auto-n",
-    "lemma": "auto",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "car, automobile",
-        "a public deed or ceremony",
-        "order, writ, resolution",
-        "short play from the Middle Ages or the Renaissance"
-      ]
-    },
-    "count": 106829,
-    "inflections": [
-      "autos"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "autos"
-    }
   },
   {
     "id": "perdonar-v",
@@ -12342,5 +12151,206 @@
       "acéptenlas",
       "acceptar"
     ]
+  },
+  {
+    "id": "culpa-n",
+    "lemma": "culpa",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "fault",
+        "guilt",
+        "blame"
+      ]
+    },
+    "count": 92395,
+    "inflections": [
+      "culpas"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "culpas"
+    }
+  },
+  {
+    "id": "recuerdo-n",
+    "lemma": "recuerdo",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "memory (a specific thing that is remembered)",
+        "souvenir"
+      ]
+    },
+    "count": 92249,
+    "inflections": [
+      "recuerdos"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "recuerdos"
+    }
+  },
+  {
+    "id": "fácil-adj",
+    "lemma": "fácil",
+    "posCandidates": [
+      "adj",
+      "adv"
+    ],
+    "glosses": {
+      "adj": [
+        "easy, facile, simple (requiring little effort)",
+        "easy-to-use, user-friendly (clipping of fácil de usar)",
+        "easy (being readily available for sex)",
+        "gullible, credulous"
+      ],
+      "adv": [
+        "easily"
+      ]
+    },
+    "count": 91778,
+    "inflections": [
+      "fáciles",
+      "facilísimo"
+    ]
+  },
+  {
+    "id": "mes-n",
+    "lemma": "mes",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "month"
+      ]
+    },
+    "count": 91679,
+    "inflections": [
+      "meses"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "meses"
+    }
+  },
+  {
+    "id": "exactamente-adv",
+    "lemma": "exactamente",
+    "posCandidates": [
+      "adv"
+    ],
+    "glosses": {
+      "adv": [
+        "exactly"
+      ]
+    },
+    "count": 91598,
+    "inflections": []
+  },
+  {
+    "id": "correcto-adj",
+    "lemma": "correcto",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "correct, right",
+        "well-behaved"
+      ]
+    },
+    "count": 91316,
+    "inflections": [
+      "correcta",
+      "correctos",
+      "correctas"
+    ],
+    "forms": {
+      "fem": "correcta"
+    }
+  },
+  {
+    "id": "abajo-adv",
+    "lemma": "abajo",
+    "posCandidates": [
+      "adv",
+      "interj"
+    ],
+    "glosses": {
+      "adv": [
+        "down, downwards",
+        "downstairs",
+        "below"
+      ],
+      "interj": [
+        "down with, away with"
+      ]
+    },
+    "count": 91298,
+    "inflections": [
+      "abaxo"
+    ]
+  },
+  {
+    "id": "bonito-adj",
+    "lemma": "bonito",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "pretty, cute",
+        "nice, lovely, sweet, fine, charming, great"
+      ],
+      "noun": [
+        "tuna; bonito",
+        "skipjack"
+      ]
+    },
+    "count": 91240,
+    "inflections": [
+      "bonita",
+      "bonitos",
+      "bonitas"
+    ],
+    "gender": "m",
+    "forms": {
+      "fem": "bonita",
+      "plural": "bonitos"
+    }
+  },
+  {
+    "id": "ido-adj",
+    "lemma": "ido",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "away with the fairies; absent-minded",
+        "nuts; cuckoo; bonkers (crazy)"
+      ],
+      "noun": [
+        "Ido (language)"
+      ]
+    },
+    "count": 90945.33333333334,
+    "inflections": [
+      "ida",
+      "idos",
+      "idas"
+    ],
+    "gender": "m",
+    "forms": {
+      "fem": "ida"
+    }
   }
 ]

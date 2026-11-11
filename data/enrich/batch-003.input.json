@@ -1,206 +1,5 @@
 [
   {
-    "id": "culpa-n",
-    "lemma": "culpa",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "fault",
-        "guilt",
-        "blame"
-      ]
-    },
-    "count": 92395,
-    "inflections": [
-      "culpas"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "culpas"
-    }
-  },
-  {
-    "id": "recuerdo-n",
-    "lemma": "recuerdo",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "memory (a specific thing that is remembered)",
-        "souvenir"
-      ]
-    },
-    "count": 92249,
-    "inflections": [
-      "recuerdos"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "recuerdos"
-    }
-  },
-  {
-    "id": "fácil-adj",
-    "lemma": "fácil",
-    "posCandidates": [
-      "adj",
-      "adv"
-    ],
-    "glosses": {
-      "adj": [
-        "easy, facile, simple (requiring little effort)",
-        "easy-to-use, user-friendly (clipping of fácil de usar)",
-        "easy (being readily available for sex)",
-        "gullible, credulous"
-      ],
-      "adv": [
-        "easily"
-      ]
-    },
-    "count": 91778,
-    "inflections": [
-      "fáciles",
-      "facilísimo"
-    ]
-  },
-  {
-    "id": "mes-n",
-    "lemma": "mes",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "month"
-      ]
-    },
-    "count": 91679,
-    "inflections": [
-      "meses"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "meses"
-    }
-  },
-  {
-    "id": "exactamente-adv",
-    "lemma": "exactamente",
-    "posCandidates": [
-      "adv"
-    ],
-    "glosses": {
-      "adv": [
-        "exactly"
-      ]
-    },
-    "count": 91598,
-    "inflections": []
-  },
-  {
-    "id": "correcto-adj",
-    "lemma": "correcto",
-    "posCandidates": [
-      "adj"
-    ],
-    "glosses": {
-      "adj": [
-        "correct, right",
-        "well-behaved"
-      ]
-    },
-    "count": 91316,
-    "inflections": [
-      "correcta",
-      "correctos",
-      "correctas"
-    ],
-    "forms": {
-      "fem": "correcta"
-    }
-  },
-  {
-    "id": "abajo-adv",
-    "lemma": "abajo",
-    "posCandidates": [
-      "adv",
-      "interj"
-    ],
-    "glosses": {
-      "adv": [
-        "down, downwards",
-        "downstairs",
-        "below"
-      ],
-      "interj": [
-        "down with, away with"
-      ]
-    },
-    "count": 91298,
-    "inflections": [
-      "abaxo"
-    ]
-  },
-  {
-    "id": "bonito-adj",
-    "lemma": "bonito",
-    "posCandidates": [
-      "adj",
-      "noun"
-    ],
-    "glosses": {
-      "adj": [
-        "pretty, cute",
-        "nice, lovely, sweet, fine, charming, great"
-      ],
-      "noun": [
-        "tuna; bonito",
-        "skipjack"
-      ]
-    },
-    "count": 91240,
-    "inflections": [
-      "bonita",
-      "bonitos",
-      "bonitas"
-    ],
-    "gender": "m",
-    "forms": {
-      "fem": "bonita",
-      "plural": "bonitos"
-    }
-  },
-  {
-    "id": "ido-adj",
-    "lemma": "ido",
-    "posCandidates": [
-      "adj",
-      "noun"
-    ],
-    "glosses": {
-      "adj": [
-        "away with the fairies; absent-minded",
-        "nuts; cuckoo; bonkers (crazy)"
-      ],
-      "noun": [
-        "Ido (language)"
-      ]
-    },
-    "count": 90945.33333333334,
-    "inflections": [
-      "ida",
-      "idos",
-      "idas"
-    ],
-    "gender": "m",
-    "forms": {
-      "fem": "ida"
-    }
-  },
-  {
     "id": "amo-n",
     "lemma": "amo",
     "posCandidates": [
@@ -6089,28 +5888,6 @@
     ]
   },
   {
-    "id": "mala-n",
-    "lemma": "mala",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "suitcase",
-        "mailbag",
-        "mail, post"
-      ]
-    },
-    "count": 72324.5,
-    "inflections": [
-      "malas"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "malas"
-    }
-  },
-  {
     "id": "amar-v",
     "lemma": "amar",
     "posCandidates": [
@@ -7576,30 +7353,6 @@
       "protéjanlos",
       "protéjanlas"
     ]
-  },
-  {
-    "id": "querida-n",
-    "lemma": "querida",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "female equivalent of querido",
-        "dear, honey, darling",
-        "mistress"
-      ]
-    },
-    "count": 65288,
-    "inflections": [
-      "queridas",
-      "querido",
-      "queridos"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "queridas"
-    }
   },
   {
     "id": "llorar-v",
@@ -11093,5 +10846,391 @@
       "acérquenlos",
       "acérquenlas"
     ]
+  },
+  {
+    "id": "ley-n",
+    "lemma": "ley",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "law (a well-established characteristic of nature)",
+        "law (body of rules issued by a legislative body)",
+        "law (particular piece of legislation)",
+        "religion; credence; worship of a god"
+      ]
+    },
+    "count": 55667,
+    "inflections": [
+      "leyes"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "leyes"
+    }
+  },
+  {
+    "id": "mente-n",
+    "lemma": "mente",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "mind, intellect"
+      ]
+    },
+    "count": 55613,
+    "inflections": [
+      "mentes"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "mentes"
+    }
+  },
+  {
+    "id": "humano-adj",
+    "lemma": "humano",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "human",
+        "humane"
+      ],
+      "noun": [
+        "human, human being"
+      ]
+    },
+    "count": 55449,
+    "inflections": [
+      "humana",
+      "humanos",
+      "humanas"
+    ],
+    "gender": "m",
+    "forms": {
+      "fem": "humana",
+      "plural": "humanos"
+    }
+  },
+  {
+    "id": "cámara-n",
+    "lemma": "cámara",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "room",
+        "camera",
+        "chamber",
+        "legislature"
+      ]
+    },
+    "count": 55327,
+    "inflections": [
+      "cámaras"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "cámaras"
+    }
+  },
+  {
+    "id": "pena-n",
+    "lemma": "pena",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "punishment, sentence",
+        "pity (sympathy)",
+        "pity (sympathy)",
+        "used in dar pena"
+      ]
+    },
+    "count": 55242,
+    "inflections": [
+      "penas"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "penas"
+    }
+  },
+  {
+    "id": "invitar-v",
+    "lemma": "invitar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to invite",
+        "to be on, to assume or take responsibility for paying"
+      ]
+    },
+    "count": 55167.5,
+    "inflections": [
+      "invito",
+      "invité",
+      "invitado",
+      "invitar",
+      "invitando",
+      "invitada",
+      "invitados",
+      "invitadas",
+      "invitas",
+      "invitás",
+      "invita",
+      "invitamos",
+      "invitáis",
+      "invitan",
+      "invitaba",
+      "invitabas",
+      "invitábamos",
+      "invitabais",
+      "invitaban",
+      "invitaste",
+      "invitó",
+      "invitasteis",
+      "invitaron",
+      "invitaré",
+      "invitarás",
+      "invitará",
+      "invitaremos",
+      "invitaréis",
+      "invitarán",
+      "invitaría",
+      "invitarías",
+      "invitaríamos",
+      "invitaríais",
+      "invitarían",
+      "invite",
+      "invites",
+      "invités",
+      "invitemos",
+      "invitéis",
+      "inviten",
+      "invitara",
+      "invitaras",
+      "invitáramos",
+      "invitarais",
+      "invitaran",
+      "invitase",
+      "invitases",
+      "invitásemos",
+      "invitaseis",
+      "invitasen",
+      "invitare",
+      "invitares",
+      "invitáremos",
+      "invitareis",
+      "invitaren",
+      "invitá",
+      "invitad",
+      "invitarme",
+      "invitarte",
+      "invitarle",
+      "invitarse",
+      "invitarnos",
+      "invitaros",
+      "invitarles",
+      "invitarlo",
+      "invitarla",
+      "invitarlos",
+      "invitarlas",
+      "invitándome",
+      "invitándote",
+      "invitándole",
+      "invitándose",
+      "invitándonos",
+      "invitándoos",
+      "invitándoles",
+      "invitándolo",
+      "invitándola",
+      "invitándolos",
+      "invitándolas",
+      "invítame",
+      "invítate",
+      "invítale",
+      "invítanos",
+      "invítales",
+      "invítalo",
+      "invítala",
+      "invítalos",
+      "invítalas",
+      "invitame",
+      "invitate",
+      "invitale",
+      "invitanos",
+      "invitales",
+      "invitalo",
+      "invitala",
+      "invitalos",
+      "invitalas",
+      "invíteme",
+      "invítele",
+      "invítese",
+      "invítenos",
+      "invíteles",
+      "invítelo",
+      "invítela",
+      "invítelos",
+      "invítelas",
+      "invitémoste",
+      "invitémosle",
+      "invitémonos",
+      "invitémoos",
+      "invitémosles",
+      "invitémoslo",
+      "invitémosla",
+      "invitémoslos",
+      "invitémoslas",
+      "invitadme",
+      "invitadle",
+      "invitadnos",
+      "invitaos",
+      "invitadles",
+      "invitadlo",
+      "invitadla",
+      "invitadlos",
+      "invitadlas",
+      "invítenme",
+      "invítenle",
+      "invítennos",
+      "invítenles",
+      "invítense",
+      "invítenlo",
+      "invítenla",
+      "invítenlos",
+      "invítenlas"
+    ]
+  },
+  {
+    "id": "sino-n",
+    "lemma": "sino",
+    "posCandidates": [
+      "noun",
+      "conj"
+    ],
+    "glosses": {
+      "noun": [
+        "destiny, fate, lot"
+      ],
+      "conj": [
+        "but (rather) (after a negative clause)",
+        "except, apart from",
+        "only, solely (in a negative clause)"
+      ]
+    },
+    "count": 55136,
+    "inflections": [
+      "sinos"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "sinos"
+    }
+  },
+  {
+    "id": "oficial-adj",
+    "lemma": "oficial",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "official"
+      ],
+      "noun": [
+        "officer, official",
+        "clerk, functionary",
+        "office worker, skilled worker",
+        "journeyman"
+      ]
+    },
+    "count": 55122.5,
+    "inflections": [
+      "oficiales"
+    ],
+    "gender": "mf",
+    "forms": {
+      "plural": "oficiales"
+    }
+  },
+  {
+    "id": "boca-n",
+    "lemma": "boca",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "mouth, oral cavity",
+        "entrance, opening",
+        "estuary"
+      ]
+    },
+    "count": 55031,
+    "inflections": [
+      "bocas"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "bocas"
+    }
+  },
+  {
+    "id": "abogado-n",
+    "lemma": "abogado",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "lawyer, solicitor, counsel."
+      ]
+    },
+    "count": 54978.333333333336,
+    "inflections": [
+      "abogados",
+      "abogada",
+      "abogadas"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "abogados",
+      "fem": "abogada"
+    }
+  },
+  {
+    "id": "cita-n",
+    "lemma": "cita",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "date (romantic outing)",
+        "appointment",
+        "quote, quotation"
+      ]
+    },
+    "count": 54916.5,
+    "inflections": [
+      "citas"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "citas"
+    }
   }
 ]

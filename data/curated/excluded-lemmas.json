@@ -150,5 +150,73 @@
   {
     "lemma": "aquél",
     "reason": "accented demonstrative pronoun: outdated spelling per RAE 2010; covered by este/ese/aquel"
+  },
+  {
+    "lemma": "veces",
+    "reason": "inflected form of another lemma in the set"
+  },
+  {
+    "lemma": "nueva",
+    "reason": "inflected form of another lemma in the set"
+  },
+  {
+    "lemma": "primera",
+    "reason": "inflected form of another lemma in the set"
+  },
+  {
+    "lemma": "segunda",
+    "reason": "inflected form of another lemma in the set"
+  },
+  {
+    "lemma": "mala",
+    "reason": "inflected form of another lemma in the set"
+  },
+  {
+    "lemma": "loca",
+    "reason": "inflected form of another lemma in the set"
+  },
+  {
+    "lemma": "querida",
+    "reason": "inflected form of another lemma in the set"
+  },
+  {
+    "lemma": "perra",
+    "reason": "inflected form of another lemma in the set"
+  },
+  {
+    "lemma": "chica",
+    "reason": "predictable feminine of a person noun already in the set; shown on the masculine card"
+  },
+  {
+    "lemma": "hija",
+    "reason": "predictable feminine of a person noun already in the set; shown on the masculine card"
+  },
+  {
+    "lemma": "esposa",
+    "reason": "predictable feminine of a person noun already in the set; shown on the masculine card"
+  },
+  {
+    "lemma": "niña",
+    "reason": "predictable feminine of a person noun already in the set; shown on the masculine card"
+  },
+  {
+    "lemma": "hermana",
+    "reason": "predictable feminine of a person noun already in the set; shown on the masculine card"
+  },
+  {
+    "lemma": "novia",
+    "reason": "predictable feminine of a person noun already in the set; shown on the masculine card"
+  },
+  {
+    "lemma": "abuela",
+    "reason": "predictable feminine of a person noun already in the set; shown on the masculine card"
+  },
+  {
+    "lemma": "tía",
+    "reason": "predictable feminine of a person noun already in the set; shown on the masculine card"
+  },
+  {
+    "lemma": "auto",
+    "reason": "Latin American usage ('car'); Spain uses coche"
   }
 ]

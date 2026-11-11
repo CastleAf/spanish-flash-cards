@@ -1,391 +1,5 @@
 [
   {
-    "id": "ley-n",
-    "lemma": "ley",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "law (a well-established characteristic of nature)",
-        "law (body of rules issued by a legislative body)",
-        "law (particular piece of legislation)",
-        "religion; credence; worship of a god"
-      ]
-    },
-    "count": 55667,
-    "inflections": [
-      "leyes"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "leyes"
-    }
-  },
-  {
-    "id": "mente-n",
-    "lemma": "mente",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "mind, intellect"
-      ]
-    },
-    "count": 55613,
-    "inflections": [
-      "mentes"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "mentes"
-    }
-  },
-  {
-    "id": "humano-adj",
-    "lemma": "humano",
-    "posCandidates": [
-      "adj",
-      "noun"
-    ],
-    "glosses": {
-      "adj": [
-        "human",
-        "humane"
-      ],
-      "noun": [
-        "human, human being"
-      ]
-    },
-    "count": 55449,
-    "inflections": [
-      "humana",
-      "humanos",
-      "humanas"
-    ],
-    "gender": "m",
-    "forms": {
-      "fem": "humana",
-      "plural": "humanos"
-    }
-  },
-  {
-    "id": "cámara-n",
-    "lemma": "cámara",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "room",
-        "camera",
-        "chamber",
-        "legislature"
-      ]
-    },
-    "count": 55327,
-    "inflections": [
-      "cámaras"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "cámaras"
-    }
-  },
-  {
-    "id": "pena-n",
-    "lemma": "pena",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "punishment, sentence",
-        "pity (sympathy)",
-        "pity (sympathy)",
-        "used in dar pena"
-      ]
-    },
-    "count": 55242,
-    "inflections": [
-      "penas"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "penas"
-    }
-  },
-  {
-    "id": "invitar-v",
-    "lemma": "invitar",
-    "posCandidates": [
-      "verb"
-    ],
-    "glosses": {
-      "verb": [
-        "to invite",
-        "to be on, to assume or take responsibility for paying"
-      ]
-    },
-    "count": 55167.5,
-    "inflections": [
-      "invito",
-      "invité",
-      "invitado",
-      "invitar",
-      "invitando",
-      "invitada",
-      "invitados",
-      "invitadas",
-      "invitas",
-      "invitás",
-      "invita",
-      "invitamos",
-      "invitáis",
-      "invitan",
-      "invitaba",
-      "invitabas",
-      "invitábamos",
-      "invitabais",
-      "invitaban",
-      "invitaste",
-      "invitó",
-      "invitasteis",
-      "invitaron",
-      "invitaré",
-      "invitarás",
-      "invitará",
-      "invitaremos",
-      "invitaréis",
-      "invitarán",
-      "invitaría",
-      "invitarías",
-      "invitaríamos",
-      "invitaríais",
-      "invitarían",
-      "invite",
-      "invites",
-      "invités",
-      "invitemos",
-      "invitéis",
-      "inviten",
-      "invitara",
-      "invitaras",
-      "invitáramos",
-      "invitarais",
-      "invitaran",
-      "invitase",
-      "invitases",
-      "invitásemos",
-      "invitaseis",
-      "invitasen",
-      "invitare",
-      "invitares",
-      "invitáremos",
-      "invitareis",
-      "invitaren",
-      "invitá",
-      "invitad",
-      "invitarme",
-      "invitarte",
-      "invitarle",
-      "invitarse",
-      "invitarnos",
-      "invitaros",
-      "invitarles",
-      "invitarlo",
-      "invitarla",
-      "invitarlos",
-      "invitarlas",
-      "invitándome",
-      "invitándote",
-      "invitándole",
-      "invitándose",
-      "invitándonos",
-      "invitándoos",
-      "invitándoles",
-      "invitándolo",
-      "invitándola",
-      "invitándolos",
-      "invitándolas",
-      "invítame",
-      "invítate",
-      "invítale",
-      "invítanos",
-      "invítales",
-      "invítalo",
-      "invítala",
-      "invítalos",
-      "invítalas",
-      "invitame",
-      "invitate",
-      "invitale",
-      "invitanos",
-      "invitales",
-      "invitalo",
-      "invitala",
-      "invitalos",
-      "invitalas",
-      "invíteme",
-      "invítele",
-      "invítese",
-      "invítenos",
-      "invíteles",
-      "invítelo",
-      "invítela",
-      "invítelos",
-      "invítelas",
-      "invitémoste",
-      "invitémosle",
-      "invitémonos",
-      "invitémoos",
-      "invitémosles",
-      "invitémoslo",
-      "invitémosla",
-      "invitémoslos",
-      "invitémoslas",
-      "invitadme",
-      "invitadle",
-      "invitadnos",
-      "invitaos",
-      "invitadles",
-      "invitadlo",
-      "invitadla",
-      "invitadlos",
-      "invitadlas",
-      "invítenme",
-      "invítenle",
-      "invítennos",
-      "invítenles",
-      "invítense",
-      "invítenlo",
-      "invítenla",
-      "invítenlos",
-      "invítenlas"
-    ]
-  },
-  {
-    "id": "sino-n",
-    "lemma": "sino",
-    "posCandidates": [
-      "noun",
-      "conj"
-    ],
-    "glosses": {
-      "noun": [
-        "destiny, fate, lot"
-      ],
-      "conj": [
-        "but (rather) (after a negative clause)",
-        "except, apart from",
-        "only, solely (in a negative clause)"
-      ]
-    },
-    "count": 55136,
-    "inflections": [
-      "sinos"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "sinos"
-    }
-  },
-  {
-    "id": "oficial-adj",
-    "lemma": "oficial",
-    "posCandidates": [
-      "adj",
-      "noun"
-    ],
-    "glosses": {
-      "adj": [
-        "official"
-      ],
-      "noun": [
-        "officer, official",
-        "clerk, functionary",
-        "office worker, skilled worker",
-        "journeyman"
-      ]
-    },
-    "count": 55122.5,
-    "inflections": [
-      "oficiales"
-    ],
-    "gender": "mf",
-    "forms": {
-      "plural": "oficiales"
-    }
-  },
-  {
-    "id": "boca-n",
-    "lemma": "boca",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "mouth, oral cavity",
-        "entrance, opening",
-        "estuary"
-      ]
-    },
-    "count": 55031,
-    "inflections": [
-      "bocas"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "bocas"
-    }
-  },
-  {
-    "id": "abogado-n",
-    "lemma": "abogado",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "lawyer, solicitor, counsel."
-      ]
-    },
-    "count": 54978.333333333336,
-    "inflections": [
-      "abogados",
-      "abogada",
-      "abogadas"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "abogados",
-      "fem": "abogada"
-    }
-  },
-  {
-    "id": "cita-n",
-    "lemma": "cita",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "date (romantic outing)",
-        "appointment",
-        "quote, quotation"
-      ]
-    },
-    "count": 54916.5,
-    "inflections": [
-      "citas"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "citas"
-    }
-  },
-  {
     "id": "elegir-v",
     "lemma": "elegir",
     "posCandidates": [
@@ -1036,29 +650,6 @@
       "peléenlos",
       "peléenlas"
     ]
-  },
-  {
-    "id": "novia-n",
-    "lemma": "novia",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "female equivalent of novio, girlfriend",
-        "female equivalent of novio, fiancée",
-        "female equivalent of novio, bride",
-        "a type of sweet roll"
-      ]
-    },
-    "count": 54245.333333333336,
-    "inflections": [
-      "novias"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "novias"
-    }
   },
   {
     "id": "jamás-adv",
@@ -2840,29 +2431,6 @@
     "gender": "m",
     "forms": {
       "plural": "lamentos"
-    }
-  },
-  {
-    "id": "loca-n",
-    "lemma": "loca",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "a madwoman, female equivalent of loco",
-        "slut (usually said of a woman...)",
-        "an effeminate man or boy",
-        "a very flirtatious homosexual man or boy"
-      ]
-    },
-    "count": 51431,
-    "inflections": [
-      "locas"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "locas"
     }
   },
   {
@@ -8791,29 +8359,6 @@
     ]
   },
   {
-    "id": "abuela-n",
-    "lemma": "abuela",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "grandmother, female equivalent of abuelo",
-        "old woman"
-      ]
-    },
-    "count": 45262,
-    "inflections": [
-      "abuelas",
-      "abuelo",
-      "abuelos"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "abuelas"
-    }
-  },
-  {
     "id": "culo-n",
     "lemma": "culo",
     "posCandidates": [
@@ -12290,29 +11835,6 @@
     }
   },
   {
-    "id": "tía-n",
-    "lemma": "tía",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "female equivalent of tío: aunt; the sister, sister-in-law or female cousin or cousin-in-law of either parent",
-        "girl, woman, chick"
-      ]
-    },
-    "count": 41523.666666666664,
-    "inflections": [
-      "tías",
-      "tío",
-      "tíos"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "tías"
-    }
-  },
-  {
     "id": "acá-adv",
     "lemma": "acá",
     "posCandidates": [
@@ -13211,6 +12733,607 @@
     "gender": "f",
     "forms": {
       "plural": "buscas"
+    }
+  },
+  {
+    "id": "fondo-n",
+    "lemma": "fondo",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "bottom",
+        "back",
+        "fund, funding",
+        "ground (bottom of a body of water)"
+      ]
+    },
+    "count": 40461,
+    "inflections": [
+      "fondos"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "fondos"
+    }
+  },
+  {
+    "id": "tren-n",
+    "lemma": "tren",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "train",
+        "extravagance"
+      ]
+    },
+    "count": 40346.5,
+    "inflections": [
+      "trenes"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "trenes"
+    }
+  },
+  {
+    "id": "testigo-n",
+    "lemma": "testigo",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "witness (someone who sees something)",
+        "witness (one who is called upon to witness an event or action)",
+        "baton",
+        "control"
+      ]
+    },
+    "count": 40196,
+    "inflections": [
+      "testigos"
+    ],
+    "gender": "mf",
+    "forms": {
+      "plural": "testigos"
+    }
+  },
+  {
+    "id": "guardia-n",
+    "lemma": "guardia",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "custodian, warden (male)",
+        "guard, guardsman",
+        "watch, guard, guarding, guard duty, sentry duty",
+        "guard (unit or squad)"
+      ]
+    },
+    "count": 40040,
+    "inflections": [
+      "guardias"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "guardias"
+    }
+  },
+  {
+    "id": "espalda-n",
+    "lemma": "espalda",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "back",
+        "backstroke"
+      ]
+    },
+    "count": 40028,
+    "inflections": [
+      "espaldas"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "espaldas"
+    }
+  },
+  {
+    "id": "señal-n",
+    "lemma": "señal",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "sign",
+        "landmark",
+        "signal",
+        "reminder"
+      ]
+    },
+    "count": 40024.666666666664,
+    "inflections": [
+      "señales"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "señales"
+    }
+  },
+  {
+    "id": "media-n",
+    "lemma": "media",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "half (one of two equal parts of any whole)",
+        "synonym of cuarto, half-fanega (a traditional unit of dry measure equivalent to about 27.8 L)",
+        "stocking (long thin leggings worn by women)",
+        "pantyhose (stockings connected at the top and pulled up to the waist)"
+      ]
+    },
+    "count": 39998,
+    "inflections": [
+      "medias"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "medias"
+    }
+  },
+  {
+    "id": "director-n",
+    "lemma": "director",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "director",
+        "conductor (of a musical ensemble)",
+        "principal, headmaster",
+        "editor (person at a newspaper, publisher or similar institution who edits stories and/or decides which ones to publish)"
+      ]
+    },
+    "count": 39962,
+    "inflections": [
+      "directores",
+      "directora",
+      "directoras"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "directores",
+      "fem": "directora"
+    }
+  },
+  {
+    "id": "ocho-num",
+    "lemma": "ocho",
+    "posCandidates": [
+      "num",
+      "noun"
+    ],
+    "glosses": {
+      "num": [
+        "eight (8)"
+      ],
+      "noun": [
+        "eight",
+        "figure of eight (knot)",
+        "butthole; anus"
+      ]
+    },
+    "count": 39876,
+    "inflections": [
+      "ochos"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "ochos"
+    }
+  },
+  {
+    "id": "locura-n",
+    "lemma": "locura",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "madness, craziness",
+        "an act of madness (i.e., an act based on a lack of judgement or reasoning; an act causing surprise due to its anomalous ",
+        "nuts, crazy, insane (translatable as an interjection)"
+      ]
+    },
+    "count": 39869,
+    "inflections": [
+      "locuras"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "locuras"
+    }
+  },
+  {
+    "id": "anda-n",
+    "lemma": "anda",
+    "posCandidates": [
+      "noun",
+      "interj"
+    ],
+    "glosses": {
+      "noun": [
+        "a bier or small platform, when carried by people (usually 4 or more individuals) to move a corpse or religious image"
+      ],
+      "interj": [
+        "interjection to express surprise, wow, wait",
+        "come on"
+      ]
+    },
+    "count": 39840,
+    "inflections": [
+      "andas"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "andas"
+    }
+  },
+  {
+    "id": "armar-v",
+    "lemma": "armar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to arm (supply with weapons)",
+        "to arm (provide with tools or skills)",
+        "to assemble",
+        "to organize, get going"
+      ]
+    },
+    "count": 39818.666666666664,
+    "inflections": [
+      "armo",
+      "armé",
+      "armado",
+      "armar",
+      "armando",
+      "armada",
+      "armados",
+      "armadas",
+      "armas",
+      "armás",
+      "arma",
+      "armamos",
+      "armáis",
+      "arman",
+      "armaba",
+      "armabas",
+      "armábamos",
+      "armabais",
+      "armaban",
+      "armaste",
+      "armó",
+      "armasteis",
+      "armaron",
+      "armaré",
+      "armarás",
+      "armará",
+      "armaremos",
+      "armaréis",
+      "armarán",
+      "armaría",
+      "armarías",
+      "armaríamos",
+      "armaríais",
+      "armarían",
+      "arme",
+      "armes",
+      "armés",
+      "armemos",
+      "arméis",
+      "armen",
+      "armara",
+      "armaras",
+      "armáramos",
+      "armarais",
+      "armaran",
+      "armase",
+      "armases",
+      "armásemos",
+      "armaseis",
+      "armasen",
+      "armare",
+      "armares",
+      "armáremos",
+      "armareis",
+      "armaren",
+      "armá",
+      "armad",
+      "armarme",
+      "armarte",
+      "armarle",
+      "armarse",
+      "armarnos",
+      "armaros",
+      "armarles",
+      "armarlo",
+      "armarla",
+      "armarlos",
+      "armarlas",
+      "armándome",
+      "armándote",
+      "armándole",
+      "armándose",
+      "armándonos",
+      "armándoos",
+      "armándoles",
+      "armándolo",
+      "armándola",
+      "armándolos",
+      "armándolas",
+      "ármame",
+      "ármate",
+      "ármale",
+      "ármanos",
+      "ármales",
+      "ármalo",
+      "ármala",
+      "ármalos",
+      "ármalas",
+      "armame",
+      "armate",
+      "armale",
+      "armanos",
+      "armales",
+      "armalo",
+      "armala",
+      "armalos",
+      "armalas",
+      "ármeme",
+      "ármele",
+      "ármese",
+      "ármenos",
+      "ármeles",
+      "ármelo",
+      "ármela",
+      "ármelos",
+      "ármelas",
+      "armémoste",
+      "armémosle",
+      "armémonos",
+      "armémoos",
+      "armémosles",
+      "armémoslo",
+      "armémosla",
+      "armémoslos",
+      "armémoslas",
+      "armadme",
+      "armadle",
+      "armadnos",
+      "armaos",
+      "armadles",
+      "armadlo",
+      "armadla",
+      "armadlos",
+      "armadlas",
+      "ármenme",
+      "ármenle",
+      "ármennos",
+      "ármenles",
+      "ármense",
+      "ármenlo",
+      "ármenla",
+      "ármenlos",
+      "ármenlas"
+    ]
+  },
+  {
+    "id": "matrimonio-n",
+    "lemma": "matrimonio",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "matrimony (sacrament)",
+        "marriage",
+        "wedding (the ceremony)",
+        "married couple"
+      ]
+    },
+    "count": 39771,
+    "inflections": [
+      "matrimonios"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "matrimonios"
+    }
+  },
+  {
+    "id": "nacer-v",
+    "lemma": "nacer",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to be born, to sprout, to begin to grow; to hatch (out)",
+        "to grow; to rise, to have its source (river); to rise (sun); to have its roots; to arise",
+        "to feel a desire or an urge to do something without anyone asking you to"
+      ]
+    },
+    "count": 39751,
+    "inflections": [
+      "nazco",
+      "nací",
+      "nacido",
+      "nacer",
+      "naciendo",
+      "nacida",
+      "nacidos",
+      "nacidas",
+      "naces",
+      "nacés",
+      "nace",
+      "nacemos",
+      "nacéis",
+      "nacen",
+      "nacía",
+      "nacías",
+      "nacíamos",
+      "nacíais",
+      "nacían",
+      "naciste",
+      "nació",
+      "nacimos",
+      "nacisteis",
+      "nacieron",
+      "naceré",
+      "nacerás",
+      "nacerá",
+      "naceremos",
+      "naceréis",
+      "nacerán",
+      "nacería",
+      "nacerías",
+      "naceríamos",
+      "naceríais",
+      "nacerían",
+      "nazca",
+      "nazcas",
+      "nazcás",
+      "nazcamos",
+      "nazcáis",
+      "nazcan",
+      "naciera",
+      "nacieras",
+      "naciéramos",
+      "nacierais",
+      "nacieran",
+      "naciese",
+      "nacieses",
+      "naciésemos",
+      "nacieseis",
+      "naciesen",
+      "naciere",
+      "nacieres",
+      "naciéremos",
+      "naciereis",
+      "nacieren",
+      "nacé",
+      "naced",
+      "nacerme",
+      "nacerte",
+      "nacerle",
+      "nacerse",
+      "nacernos",
+      "naceros",
+      "nacerles",
+      "nacerlo",
+      "nacerla",
+      "nacerlos",
+      "nacerlas",
+      "naciéndome",
+      "naciéndote",
+      "naciéndole",
+      "naciéndose",
+      "naciéndonos",
+      "naciéndoos",
+      "naciéndoles",
+      "naciéndolo",
+      "naciéndola",
+      "naciéndolos",
+      "naciéndolas",
+      "náceme",
+      "nácete",
+      "nácele",
+      "nácenos",
+      "náceles",
+      "nácelo",
+      "nácela",
+      "nácelos",
+      "nácelas",
+      "naceme",
+      "nacete",
+      "nacele",
+      "nacenos",
+      "naceles",
+      "nacelo",
+      "nacela",
+      "nacelos",
+      "nacelas",
+      "názcame",
+      "názcale",
+      "názcase",
+      "názcanos",
+      "názcales",
+      "názcalo",
+      "názcala",
+      "názcalos",
+      "názcalas",
+      "nazcámoste",
+      "nazcámosle",
+      "nazcámonos",
+      "nazcámoos",
+      "nazcámosles",
+      "nazcámoslo",
+      "nazcámosla",
+      "nazcámoslos",
+      "nazcámoslas",
+      "nacedme",
+      "nacedle",
+      "nacednos",
+      "naceos",
+      "nacedles",
+      "nacedlo",
+      "nacedla",
+      "nacedlos",
+      "nacedlas",
+      "názcanme",
+      "názcanle",
+      "názcannos",
+      "názcanles",
+      "názcanse",
+      "názcanlo",
+      "názcanla",
+      "názcanlos",
+      "názcanlas"
+    ]
+  },
+  {
+    "id": "peligro-n",
+    "lemma": "peligro",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "danger, peril"
+      ]
+    },
+    "count": 39748,
+    "inflections": [
+      "peligros"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "peligros"
     }
   }
 ]
