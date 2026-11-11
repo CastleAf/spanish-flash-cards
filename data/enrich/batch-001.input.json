@@ -5104,42 +5104,6 @@
     }
   },
   {
-    "id": "éste-pron",
-    "lemma": "éste",
-    "posCandidates": [
-      "pron"
-    ],
-    "glosses": {
-      "pron": [
-        "this one",
-        "substitutes a noun one can't remember or can't remember the name of"
-      ]
-    },
-    "count": 592639.25,
-    "inflections": [
-      "ésta",
-      "esto",
-      "éstos",
-      "éstas",
-      "éste",
-      "ése",
-      "aquél",
-      "ésa",
-      "aquélla",
-      "eso",
-      "aquello",
-      "ésos",
-      "aquéllos",
-      "ésas",
-      "aquéllas",
-      "este",
-      "aqueste"
-    ],
-    "forms": {
-      "fem": "ésta"
-    }
-  },
-  {
     "id": "verdad-n",
     "lemma": "verdad",
     "posCandidates": [
@@ -5375,43 +5339,6 @@
     ],
     "forms": {
       "plural": "quiénes"
-    }
-  },
-  {
-    "id": "ése-pron",
-    "lemma": "ése",
-    "posCandidates": [
-      "pron"
-    ],
-    "glosses": {
-      "pron": [
-        "that one",
-        "the former",
-        "dude, guy, pal, man, buddy; (sometimes) asshole"
-      ]
-    },
-    "count": 564199.25,
-    "inflections": [
-      "ésa",
-      "eso",
-      "ésos",
-      "ésas",
-      "éste",
-      "ése",
-      "aquél",
-      "ésta",
-      "aquélla",
-      "esto",
-      "aquello",
-      "éstos",
-      "aquéllos",
-      "éstas",
-      "aquéllas",
-      "ese",
-      "aquese"
-    ],
-    "forms": {
-      "fem": "ésa"
     }
   },
   {
@@ -5878,42 +5805,6 @@
     "gender": "m",
     "forms": {
       "plural": "años"
-    }
-  },
-  {
-    "id": "aquél-pron",
-    "lemma": "aquél",
-    "posCandidates": [
-      "pron"
-    ],
-    "glosses": {
-      "pron": [
-        "that one (often with the meaning of \"over there\", sometimes contrasted with ése)",
-        "the former",
-        "anyone/anything"
-      ]
-    },
-    "count": 535826.25,
-    "inflections": [
-      "aquélla",
-      "aquello",
-      "aquéllos",
-      "aquéllas",
-      "éste",
-      "ése",
-      "aquél",
-      "ésta",
-      "ésa",
-      "esto",
-      "eso",
-      "éstos",
-      "ésos",
-      "éstas",
-      "ésas",
-      "aquel"
-    ],
-    "forms": {
-      "fem": "aquélla"
     }
   },
   {
@@ -12608,5 +12499,83 @@
       "plural": "manos",
       "fem": "mana"
     }
+  },
+  {
+    "id": "mío-pron",
+    "lemma": "mío",
+    "posCandidates": [
+      "pron",
+      "det"
+    ],
+    "glosses": {
+      "pron": [
+        "mine; of mine"
+      ],
+      "det": [
+        "mine, my; of mine"
+      ]
+    },
+    "count": 227166.5,
+    "inflections": [
+      "of singular masculine",
+      "míos",
+      "mía",
+      "mías"
+    ],
+    "forms": {
+      "fem": "mía"
+    }
+  },
+  {
+    "id": "mierda-n",
+    "lemma": "mierda",
+    "posCandidates": [
+      "noun",
+      "pron",
+      "interj",
+      "adv"
+    ],
+    "glosses": {
+      "noun": [
+        "shit (solid excretory product evacuated from the bowels; feces.)",
+        "shit (in expressions)",
+        "piece of shit; a bad thing; an object of poor quality.",
+        "thing"
+      ],
+      "pron": [
+        "nothing"
+      ],
+      "interj": [
+        "shit! fuck! (expression of worry, failure, shock, only for negative situations)"
+      ],
+      "adv": [
+        "the fuck"
+      ]
+    },
+    "count": 224903,
+    "inflections": [
+      "mierdas",
+      "mrd",
+      "mrda"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "mierdas"
+    }
+  },
+  {
+    "id": "conmigo-adv",
+    "lemma": "conmigo",
+    "posCandidates": [
+      "adv"
+    ],
+    "glosses": {
+      "adv": [
+        "with me",
+        "with myself"
+      ]
+    },
+    "count": 224527,
+    "inflections": []
   }
 ]

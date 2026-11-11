@@ -138,5 +138,17 @@
   {
     "lemma": "personarse",
     "reason": "rare verb whose regular forms are homographs of a common word's forms (frequency artifact)"
+  },
+  {
+    "lemma": "éste",
+    "reason": "accented demonstrative pronoun: outdated spelling per RAE 2010; covered by este/ese/aquel"
+  },
+  {
+    "lemma": "ése",
+    "reason": "accented demonstrative pronoun: outdated spelling per RAE 2010; covered by este/ese/aquel"
+  },
+  {
+    "lemma": "aquél",
+    "reason": "accented demonstrative pronoun: outdated spelling per RAE 2010; covered by este/ese/aquel"
   }
 ]
