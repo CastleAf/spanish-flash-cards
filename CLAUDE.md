@@ -11,5 +11,14 @@
 - **Primary target is an installed PWA on iPhone Safari:** check §9 constraints before touching audio, storage, gestures or notifications.
 - **Time:** domain logic takes `now` as a parameter (no `Date.now()` inside scheduler/session code) so tests are deterministic; the study day rolls over at 04:00 local.
 
+## Commands
+- `npm run dev`: start the Vite dev server
+- `npm run build`: typecheck and build to `dist/`
+- `npm run preview`: serve the production build
+- `npm run typecheck`: `tsc -b` (TypeScript 7)
+- `npm run lint`: oxlint
+- `npm run format` / `npm run format:check`: Prettier (Markdown is ignored)
+- `npm test`: Vitest unit tests (`src/**/*.test.{ts,tsx}`)
+
 ## Environment
 Windows 11 dev machine; Git Bash and PowerShell both available.

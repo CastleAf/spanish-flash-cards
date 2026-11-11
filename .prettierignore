@@ -1,0 +1,7 @@
+dist
+dev-dist
+playwright-report
+test-results
+package-lock.json
+*.md
+.superpowers

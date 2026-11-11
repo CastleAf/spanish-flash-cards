@@ -133,7 +133,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 ### 4.1 Tech stack
 - **App:** Vite, React 19, TypeScript (strict), Tailwind CSS, React Router, Zustand (UI state), Dexie + `dexie-react-hooks` (persistence), `ts-fsrs` (scheduling), `vite-plugin-pwa` / Workbox (offline), Motion (formerly Framer Motion) or `@use-gesture/react` (swipe).
 - **Pipeline:** Node + TypeScript scripts (`tsx`), `zod` for schema validation, the Azure Speech SDK/REST for TTS, and the R2 upload via the S3-compatible API.
-- **Quality:** Vitest, Testing Library, Playwright (WebKit iPhone profile), ESLint, Prettier, GitHub Actions.
+- **Quality:** Vitest, Testing Library, Playwright (WebKit iPhone profile), oxlint (typescript-eslint doesn't support TypeScript 7 yet), Prettier, GitHub Actions.
 - **Later:** Supabase (auth + Postgres + RLS), a Cloudflare Worker for Web Push (VAPID).
 
 ### 4.2 Repository layout (planned)
