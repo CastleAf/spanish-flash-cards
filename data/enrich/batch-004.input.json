@@ -1,20 +1,5 @@
 [
   {
-    "id": "jamás-adv",
-    "lemma": "jamás",
-    "posCandidates": [
-      "adv"
-    ],
-    "glosses": {
-      "adv": [
-        "never",
-        "ever"
-      ]
-    },
-    "count": 54158,
-    "inflections": []
-  },
-  {
     "id": "actuar-v",
     "lemma": "actuar",
     "posCandidates": [
@@ -13096,6 +13081,27 @@
     "forms": {
       "plural": "tenientes",
       "fem": "teniente"
+    }
+  },
+  {
+    "id": "rato-n",
+    "lemma": "rato",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "a while, bit (a short period of time)",
+        "time"
+      ]
+    },
+    "count": 38988.5,
+    "inflections": [
+      "ratos"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "ratos"
     }
   }
 ]

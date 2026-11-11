@@ -1,26 +1,5 @@
 [
   {
-    "id": "rato-n",
-    "lemma": "rato",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "a while, bit (a short period of time)",
-        "time"
-      ]
-    },
-    "count": 38988.5,
-    "inflections": [
-      "ratos"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "ratos"
-    }
-  },
-  {
     "id": "permiso-n",
     "lemma": "permiso",
     "posCandidates": [
@@ -10968,30 +10947,6 @@
     }
   },
   {
-    "id": "video-n",
-    "lemma": "video",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "video",
-        "VHS player, videocassette recorder, VCR",
-        "video rental shop"
-      ]
-    },
-    "count": 30781,
-    "inflections": [
-      "videos",
-      "vídeo",
-      "vidio"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "videos"
-    }
-  },
-  {
     "id": "río-n",
     "lemma": "río",
     "posCandidates": [
@@ -11620,6 +11575,187 @@
       "nos luciéremos",
       "os luciereis",
       "se lucieren"
+    ]
+  },
+  {
+    "id": "contento-adj",
+    "lemma": "contento",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "content",
+        "happy, glad",
+        "pleased, chuffed (British)",
+        "satisfied"
+      ],
+      "noun": [
+        "contentment; gladness"
+      ]
+    },
+    "count": 30360.5,
+    "inflections": [
+      "contenta",
+      "contentos",
+      "contentas"
+    ],
+    "gender": "m",
+    "forms": {
+      "fem": "contenta",
+      "plural": "contentos"
+    }
+  },
+  {
+    "id": "separar-v",
+    "lemma": "separar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to separate, to detach (to disunite from a group or mass; to disconnect)",
+        "to break up, to split up (a couple or group that the subject of the sentence is not a part of)",
+        "to break up, to split up, to separate (e.g. a relationship, a band, a fight)",
+        "to split off, to split up, to split apart, to separate"
+      ]
+    },
+    "count": 30342.5,
+    "inflections": [
+      "separo",
+      "separé",
+      "separado",
+      "separar",
+      "separando",
+      "separada",
+      "separados",
+      "separadas",
+      "separas",
+      "separás",
+      "separa",
+      "separamos",
+      "separáis",
+      "separan",
+      "separaba",
+      "separabas",
+      "separábamos",
+      "separabais",
+      "separaban",
+      "separaste",
+      "separó",
+      "separasteis",
+      "separaron",
+      "separaré",
+      "separarás",
+      "separará",
+      "separaremos",
+      "separaréis",
+      "separarán",
+      "separaría",
+      "separarías",
+      "separaríamos",
+      "separaríais",
+      "separarían",
+      "separe",
+      "separes",
+      "separés",
+      "separemos",
+      "separéis",
+      "separen",
+      "separara",
+      "separaras",
+      "separáramos",
+      "separarais",
+      "separaran",
+      "separase",
+      "separases",
+      "separásemos",
+      "separaseis",
+      "separasen",
+      "separare",
+      "separares",
+      "separáremos",
+      "separareis",
+      "separaren",
+      "separá",
+      "separad",
+      "separarme",
+      "separarte",
+      "separarle",
+      "separarse",
+      "separarnos",
+      "separaros",
+      "separarles",
+      "separarlo",
+      "separarla",
+      "separarlos",
+      "separarlas",
+      "separándome",
+      "separándote",
+      "separándole",
+      "separándose",
+      "separándonos",
+      "separándoos",
+      "separándoles",
+      "separándolo",
+      "separándola",
+      "separándolos",
+      "separándolas",
+      "sepárame",
+      "sepárate",
+      "sepárale",
+      "sepáranos",
+      "sepárales",
+      "sepáralo",
+      "sepárala",
+      "sepáralos",
+      "sepáralas",
+      "separame",
+      "separate",
+      "separale",
+      "separanos",
+      "separales",
+      "separalo",
+      "separala",
+      "separalos",
+      "separalas",
+      "sepáreme",
+      "sepárele",
+      "sepárese",
+      "sepárenos",
+      "sepáreles",
+      "sepárelo",
+      "sepárela",
+      "sepárelos",
+      "sepárelas",
+      "separémoste",
+      "separémosle",
+      "separémonos",
+      "separémoos",
+      "separémosles",
+      "separémoslo",
+      "separémosla",
+      "separémoslos",
+      "separémoslas",
+      "separadme",
+      "separadle",
+      "separadnos",
+      "separaos",
+      "separadles",
+      "separadlo",
+      "separadla",
+      "separadlos",
+      "separadlas",
+      "sepárenme",
+      "sepárenle",
+      "sepárennos",
+      "sepárenles",
+      "sepárense",
+      "sepárenlo",
+      "sepárenla",
+      "sepárenlos",
+      "sepárenlas"
     ]
   }
 ]

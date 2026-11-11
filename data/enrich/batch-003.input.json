@@ -8807,29 +8807,6 @@
     ]
   },
   {
-    "id": "encontrado-adj",
-    "lemma": "encontrado",
-    "posCandidates": [
-      "adj"
-    ],
-    "glosses": {
-      "adj": [
-        "found",
-        "facing; opposite",
-        "conflicting; opposing"
-      ]
-    },
-    "count": 60585.5,
-    "inflections": [
-      "encontrada",
-      "encontrados",
-      "encontradas"
-    ],
-    "forms": {
-      "fem": "encontrada"
-    }
-  },
-  {
     "id": "caminar-v",
     "lemma": "caminar",
     "posCandidates": [
@@ -11754,5 +11731,20 @@
       "peléenlos",
       "peléenlas"
     ]
+  },
+  {
+    "id": "jamás-adv",
+    "lemma": "jamás",
+    "posCandidates": [
+      "adv"
+    ],
+    "glosses": {
+      "adv": [
+        "never",
+        "ever"
+      ]
+    },
+    "count": 54158,
+    "inflections": []
   }
 ]

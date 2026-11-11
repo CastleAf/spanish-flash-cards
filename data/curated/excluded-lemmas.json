@@ -282,5 +282,13 @@
   {
     "lemma": "uh",
     "reason": "filler, not vocabulary"
+  },
+  {
+    "lemma": "encontrado",
+    "reason": "past participle ranked by compound-tense use; the verb card covers it"
+  },
+  {
+    "lemma": "video",
+    "reason": "Latin American spelling; Spain writes vídeo"
   }
 ]
