@@ -222,5 +222,65 @@
   {
     "lemma": "vetar",
     "reason": "rare verb whose regular forms are homographs of a common word's forms (frequency artifact)"
+  },
+  {
+    "lemma": "dado",
+    "reason": "past participle ranked by compound-tense use; the verb card covers it"
+  },
+  {
+    "lemma": "llegado",
+    "reason": "past participle ranked by compound-tense use; the verb card covers it"
+  },
+  {
+    "lemma": "terminado",
+    "reason": "past participle ranked by compound-tense use; the verb card covers it"
+  },
+  {
+    "lemma": "dejado",
+    "reason": "past participle ranked by compound-tense use; the verb card covers it"
+  },
+  {
+    "lemma": "cambiado",
+    "reason": "past participle ranked by compound-tense use; the verb card covers it"
+  },
+  {
+    "lemma": "hablado",
+    "reason": "past participle ranked by compound-tense use; the verb card covers it"
+  },
+  {
+    "lemma": "apuesto",
+    "reason": "ranked by 'te apuesto' (apostar); the adjective 'handsome' is rare"
+  },
+  {
+    "lemma": "amo",
+    "reason": "noun homograph of a frequent verb form; the verb card covers it"
+  },
+  {
+    "lemma": "trata",
+    "reason": "noun homograph of a frequent verb form; the verb card covers it"
+  },
+  {
+    "lemma": "lamento",
+    "reason": "noun homograph of a frequent verb form; the verb card covers it"
+  },
+  {
+    "lemma": "lindo",
+    "reason": "Latin American usage; Spain uses another word"
+  },
+  {
+    "lemma": "afuera",
+    "reason": "Latin American usage; Spain uses another word"
+  },
+  {
+    "lemma": "acá",
+    "reason": "Latin American usage; Spain uses another word"
+  },
+  {
+    "lemma": "sale",
+    "reason": "Latin American usage; Spain uses another word"
+  },
+  {
+    "lemma": "uh",
+    "reason": "filler, not vocabulary"
   }
 ]

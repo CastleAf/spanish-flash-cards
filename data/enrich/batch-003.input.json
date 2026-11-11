@@ -1,34 +1,5 @@
 [
   {
-    "id": "amo-n",
-    "lemma": "amo",
-    "posCandidates": [
-      "noun",
-      "interj"
-    ],
-    "glosses": {
-      "noun": [
-        "master (man who owns a slave)",
-        "owner, master, keeper (man who owns an animal)",
-        "boss, manager"
-      ],
-      "interj": [
-        "I like it"
-      ]
-    },
-    "count": 90614.5,
-    "inflections": [
-      "amos",
-      "ama",
-      "amas"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "amos",
-      "fem": "ama"
-    }
-  },
-  {
     "id": "modo-n",
     "lemma": "modo",
     "posCandidates": [
@@ -918,26 +889,6 @@
     "forms": {
       "fem": "alta",
       "plural": "altos"
-    }
-  },
-  {
-    "id": "trata-n",
-    "lemma": "trata",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "trafficking, trade, slave trade"
-      ]
-    },
-    "count": 87881.5,
-    "inflections": [
-      "tratas"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "tratas"
     }
   },
   {
@@ -4491,31 +4442,6 @@
     "gender": "m",
     "forms": {
       "plural": "reales"
-    }
-  },
-  {
-    "id": "dado-n",
-    "lemma": "dado",
-    "posCandidates": [
-      "noun",
-      "prep"
-    ],
-    "glosses": {
-      "noun": [
-        "a die or dice",
-        "socket of a wrench"
-      ],
-      "prep": [
-        "given, considering"
-      ]
-    },
-    "count": 75960.5,
-    "inflections": [
-      "dados"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "dados"
     }
   },
   {
@@ -8175,25 +8101,6 @@
     ]
   },
   {
-    "id": "afuera-adv",
-    "lemma": "afuera",
-    "posCandidates": [
-      "adv",
-      "interj"
-    ],
-    "glosses": {
-      "adv": [
-        "out, outside",
-        "peripheral"
-      ],
-      "interj": [
-        "get out!"
-      ]
-    },
-    "count": 63387,
-    "inflections": []
-  },
-  {
     "id": "fuerza-n",
     "lemma": "fuerza",
     "posCandidates": [
@@ -10158,29 +10065,6 @@
     ]
   },
   {
-    "id": "lindo-adj",
-    "lemma": "lindo",
-    "posCandidates": [
-      "adj"
-    ],
-    "glosses": {
-      "adj": [
-        "pretty",
-        "cute"
-      ]
-    },
-    "count": 58066.5,
-    "inflections": [
-      "linda",
-      "lindos",
-      "lindas",
-      "lindísimo"
-    ],
-    "forms": {
-      "fem": "linda"
-    }
-  },
-  {
     "id": "conducir-v",
     "lemma": "conducir",
     "posCandidates": [
@@ -10622,20 +10506,6 @@
       ]
     },
     "count": 56110,
-    "inflections": []
-  },
-  {
-    "id": "uh-interj",
-    "lemma": "uh",
-    "posCandidates": [
-      "interj"
-    ],
-    "glosses": {
-      "interj": [
-        "used to express disappointment or disdain"
-      ]
-    },
-    "count": 55996,
     "inflections": []
   },
   {
@@ -11232,5 +11102,657 @@
     "forms": {
       "plural": "citas"
     }
+  },
+  {
+    "id": "elegir-v",
+    "lemma": "elegir",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to choose",
+        "to elect"
+      ]
+    },
+    "count": 54806.5,
+    "inflections": [
+      "elijo",
+      "elegí",
+      "elegido",
+      "electo",
+      "elegir",
+      "eligiendo",
+      "elegida",
+      "electa",
+      "elegidos",
+      "electos",
+      "elegidas",
+      "electas",
+      "eliges",
+      "elegís",
+      "elige",
+      "elegimos",
+      "eligen",
+      "elegía",
+      "elegías",
+      "elegíamos",
+      "elegíais",
+      "elegían",
+      "elegiste",
+      "eligió",
+      "elegisteis",
+      "eligieron",
+      "elegiré",
+      "elegirás",
+      "elegirá",
+      "elegiremos",
+      "elegiréis",
+      "elegirán",
+      "elegiría",
+      "elegirías",
+      "elegiríamos",
+      "elegiríais",
+      "elegirían",
+      "elija",
+      "elijas",
+      "elijás",
+      "elijamos",
+      "elijáis",
+      "elijan",
+      "eligiera",
+      "eligieras",
+      "eligiéramos",
+      "eligierais",
+      "eligieran",
+      "eligiese",
+      "eligieses",
+      "eligiésemos",
+      "eligieseis",
+      "eligiesen",
+      "eligiere",
+      "eligieres",
+      "eligiéremos",
+      "eligiereis",
+      "eligieren",
+      "elegid",
+      "elegirme",
+      "elegirte",
+      "elegirle",
+      "elegirse",
+      "elegirnos",
+      "elegiros",
+      "elegirles",
+      "elegirlo",
+      "elegirla",
+      "elegirlos",
+      "elegirlas",
+      "eligiéndome",
+      "eligiéndote",
+      "eligiéndole",
+      "eligiéndose",
+      "eligiéndonos",
+      "eligiéndoos",
+      "eligiéndoles",
+      "eligiéndolo",
+      "eligiéndola",
+      "eligiéndolos",
+      "eligiéndolas",
+      "elígeme",
+      "elígete",
+      "elígele",
+      "elígenos",
+      "elígeles",
+      "elígelo",
+      "elígela",
+      "elígelos",
+      "elígelas",
+      "elegime",
+      "elegite",
+      "elegile",
+      "eleginos",
+      "elegiles",
+      "elegilo",
+      "elegila",
+      "elegilos",
+      "elegilas",
+      "elíjame",
+      "elíjale",
+      "elíjase",
+      "elíjanos",
+      "elíjales",
+      "elíjalo",
+      "elíjala",
+      "elíjalos",
+      "elíjalas",
+      "elijámoste",
+      "elijámosle",
+      "elijámonos",
+      "elijámoos",
+      "elijámosles",
+      "elijámoslo",
+      "elijámosla",
+      "elijámoslos",
+      "elijámoslas",
+      "elegidme",
+      "elegidle",
+      "elegidnos",
+      "elegíos",
+      "elegidles",
+      "elegidlo",
+      "elegidla",
+      "elegidlos",
+      "elegidlas",
+      "elíjanme",
+      "elíjanle",
+      "elíjannos",
+      "elíjanles",
+      "elíjanse",
+      "elíjanlo",
+      "elíjanla",
+      "elíjanlos",
+      "elíjanlas",
+      "eligir",
+      "esleer",
+      "esleír"
+    ]
+  },
+  {
+    "id": "lograr-v",
+    "lemma": "lograr",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to get, to obtain",
+        "to achieve, to manage to, to pull off",
+        "to be successful"
+      ]
+    },
+    "count": 54776,
+    "inflections": [
+      "logro",
+      "logré",
+      "logrado",
+      "lograr",
+      "logrando",
+      "lograda",
+      "logrados",
+      "logradas",
+      "logras",
+      "lográs",
+      "logra",
+      "logramos",
+      "lográis",
+      "logran",
+      "lograba",
+      "lograbas",
+      "lográbamos",
+      "lograbais",
+      "lograban",
+      "lograste",
+      "logró",
+      "lograsteis",
+      "lograron",
+      "lograré",
+      "lograrás",
+      "logrará",
+      "lograremos",
+      "lograréis",
+      "lograrán",
+      "lograría",
+      "lograrías",
+      "lograríamos",
+      "lograríais",
+      "lograrían",
+      "logre",
+      "logres",
+      "logrés",
+      "logremos",
+      "logréis",
+      "logren",
+      "lograra",
+      "lograras",
+      "lográramos",
+      "lograrais",
+      "lograran",
+      "lograse",
+      "lograses",
+      "lográsemos",
+      "lograseis",
+      "lograsen",
+      "lograre",
+      "lograres",
+      "lográremos",
+      "lograreis",
+      "lograren",
+      "lográ",
+      "lograd",
+      "lograrme",
+      "lograrte",
+      "lograrle",
+      "lograrse",
+      "lograrnos",
+      "lograros",
+      "lograrles",
+      "lograrlo",
+      "lograrla",
+      "lograrlos",
+      "lograrlas",
+      "lográndome",
+      "lográndote",
+      "lográndole",
+      "lográndose",
+      "lográndonos",
+      "lográndoos",
+      "lográndoles",
+      "lográndolo",
+      "lográndola",
+      "lográndolos",
+      "lográndolas",
+      "lógrame",
+      "lógrate",
+      "lógrale",
+      "lógranos",
+      "lógrales",
+      "lógralo",
+      "lógrala",
+      "lógralos",
+      "lógralas",
+      "lograme",
+      "lograte",
+      "lograle",
+      "logranos",
+      "lograles",
+      "logralo",
+      "lograla",
+      "logralos",
+      "logralas",
+      "lógreme",
+      "lógrele",
+      "lógrese",
+      "lógrenos",
+      "lógreles",
+      "lógrelo",
+      "lógrela",
+      "lógrelos",
+      "lógrelas",
+      "logrémoste",
+      "logrémosle",
+      "logrémonos",
+      "logrémoos",
+      "logrémosles",
+      "logrémoslo",
+      "logrémosla",
+      "logrémoslos",
+      "logrémoslas",
+      "logradme",
+      "logradle",
+      "logradnos",
+      "lograos",
+      "logradles",
+      "logradlo",
+      "logradla",
+      "logradlos",
+      "logradlas",
+      "lógrenme",
+      "lógrenle",
+      "lógrennos",
+      "lógrenles",
+      "lógrense",
+      "lógrenlo",
+      "lógrenla",
+      "lógrenlos",
+      "lógrenlas"
+    ]
+  },
+  {
+    "id": "aire-n",
+    "lemma": "aire",
+    "posCandidates": [
+      "noun",
+      "interj"
+    ],
+    "glosses": {
+      "noun": [
+        "air (the substance constituting earth's atmosphere)",
+        "air (the open space above the ground)",
+        "air; wind",
+        "air (a feeling or sense)"
+      ],
+      "interj": [
+        "get out; begone; away!"
+      ]
+    },
+    "count": 54653,
+    "inflections": [
+      "aires"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "aires"
+    }
+  },
+  {
+    "id": "decisión-n",
+    "lemma": "decisión",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "decision"
+      ]
+    },
+    "count": 54600,
+    "inflections": [
+      "decisiones"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "decisiones"
+    }
+  },
+  {
+    "id": "luchar-v",
+    "lemma": "luchar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to fight, to battle, to do battle",
+        "to struggle, to strive, to contend, to grapple",
+        "to wrestle"
+      ]
+    },
+    "count": 54464,
+    "inflections": [
+      "lucho",
+      "luché",
+      "luchado",
+      "luchar",
+      "luchando",
+      "luchada",
+      "luchados",
+      "luchadas",
+      "luchas",
+      "luchás",
+      "lucha",
+      "luchamos",
+      "lucháis",
+      "luchan",
+      "luchaba",
+      "luchabas",
+      "luchábamos",
+      "luchabais",
+      "luchaban",
+      "luchaste",
+      "luchó",
+      "luchasteis",
+      "lucharon",
+      "lucharé",
+      "lucharás",
+      "luchará",
+      "lucharemos",
+      "lucharéis",
+      "lucharán",
+      "lucharía",
+      "lucharías",
+      "lucharíamos",
+      "lucharíais",
+      "lucharían",
+      "luche",
+      "luches",
+      "luchés",
+      "luchemos",
+      "luchéis",
+      "luchen",
+      "luchara",
+      "lucharas",
+      "lucháramos",
+      "lucharais",
+      "lucharan",
+      "luchase",
+      "luchases",
+      "luchásemos",
+      "luchaseis",
+      "luchasen",
+      "luchare",
+      "luchares",
+      "lucháremos",
+      "luchareis",
+      "lucharen",
+      "luchá",
+      "luchad",
+      "lucharme",
+      "lucharte",
+      "lucharle",
+      "lucharse",
+      "lucharnos",
+      "lucharos",
+      "lucharles",
+      "lucharlo",
+      "lucharla",
+      "lucharlos",
+      "lucharlas",
+      "luchándome",
+      "luchándote",
+      "luchándole",
+      "luchándose",
+      "luchándonos",
+      "luchándoos",
+      "luchándoles",
+      "luchándolo",
+      "luchándola",
+      "luchándolos",
+      "luchándolas",
+      "lúchame",
+      "lúchate",
+      "lúchale",
+      "lúchanos",
+      "lúchales",
+      "lúchalo",
+      "lúchala",
+      "lúchalos",
+      "lúchalas",
+      "luchame",
+      "luchate",
+      "luchale",
+      "luchanos",
+      "luchales",
+      "luchalo",
+      "luchala",
+      "luchalos",
+      "luchalas",
+      "lúcheme",
+      "lúchele",
+      "lúchese",
+      "lúchenos",
+      "lúcheles",
+      "lúchelo",
+      "lúchela",
+      "lúchelos",
+      "lúchelas",
+      "luchémoste",
+      "luchémosle",
+      "luchémonos",
+      "luchémoos",
+      "luchémosles",
+      "luchémoslo",
+      "luchémosla",
+      "luchémoslos",
+      "luchémoslas",
+      "luchadme",
+      "luchadle",
+      "luchadnos",
+      "luchaos",
+      "luchadles",
+      "luchadlo",
+      "luchadla",
+      "luchadlos",
+      "luchadlas",
+      "lúchenme",
+      "lúchenle",
+      "lúchennos",
+      "lúchenles",
+      "lúchense",
+      "lúchenlo",
+      "lúchenla",
+      "lúchenlos",
+      "lúchenlas"
+    ]
+  },
+  {
+    "id": "pelear-v",
+    "lemma": "pelear",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to fight (to contend in physical conflict)",
+        "to fight, to argue",
+        "to fight for, to struggle against",
+        "to mutually fight"
+      ]
+    },
+    "count": 54334.5,
+    "inflections": [
+      "peleo",
+      "peleé",
+      "peleado",
+      "pelear",
+      "peleando",
+      "peleada",
+      "peleados",
+      "peleadas",
+      "peleas",
+      "peleás",
+      "pelea",
+      "peleamos",
+      "peleáis",
+      "pelean",
+      "peleaba",
+      "peleabas",
+      "peleábamos",
+      "peleabais",
+      "peleaban",
+      "peleaste",
+      "peleó",
+      "peleasteis",
+      "pelearon",
+      "pelearé",
+      "pelearás",
+      "peleará",
+      "pelearemos",
+      "pelearéis",
+      "pelearán",
+      "pelearía",
+      "pelearías",
+      "pelearíamos",
+      "pelearíais",
+      "pelearían",
+      "pelee",
+      "pelees",
+      "peleés",
+      "peleemos",
+      "peleéis",
+      "peleen",
+      "peleara",
+      "pelearas",
+      "peleáramos",
+      "pelearais",
+      "pelearan",
+      "pelease",
+      "peleases",
+      "peleásemos",
+      "peleaseis",
+      "peleasen",
+      "peleare",
+      "peleares",
+      "peleáremos",
+      "peleareis",
+      "pelearen",
+      "peleá",
+      "pelead",
+      "pelearme",
+      "pelearte",
+      "pelearle",
+      "pelearse",
+      "pelearnos",
+      "pelearos",
+      "pelearles",
+      "pelearlo",
+      "pelearla",
+      "pelearlos",
+      "pelearlas",
+      "peleándome",
+      "peleándote",
+      "peleándole",
+      "peleándose",
+      "peleándonos",
+      "peleándoos",
+      "peleándoles",
+      "peleándolo",
+      "peleándola",
+      "peleándolos",
+      "peleándolas",
+      "peléame",
+      "peléate",
+      "peléale",
+      "peléanos",
+      "peléales",
+      "peléalo",
+      "peléala",
+      "peléalos",
+      "peléalas",
+      "peleame",
+      "peleate",
+      "peleale",
+      "peleanos",
+      "peleales",
+      "pelealo",
+      "peleala",
+      "pelealos",
+      "pelealas",
+      "peléeme",
+      "peléele",
+      "peléese",
+      "peléenos",
+      "peléeles",
+      "peléelo",
+      "peléela",
+      "peléelos",
+      "peléelas",
+      "peleémoste",
+      "peleémosle",
+      "peleémonos",
+      "peleémoos",
+      "peleémosles",
+      "peleémoslo",
+      "peleémosla",
+      "peleémoslos",
+      "peleémoslas",
+      "peleadme",
+      "peleadle",
+      "peleadnos",
+      "peleaos",
+      "peleadles",
+      "peleadlo",
+      "peleadla",
+      "peleadlos",
+      "peleadlas",
+      "peléenme",
+      "peléenle",
+      "peléennos",
+      "peléenles",
+      "peléense",
+      "peléenlo",
+      "peléenla",
+      "peléenlos",
+      "peléenlas"
+    ]
   }
 ]
