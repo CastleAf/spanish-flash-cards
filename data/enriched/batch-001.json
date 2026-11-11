@@ -1253,20 +1253,6 @@
     "article": "la"
   },
   {
-    "id": "éste-pron",
-    "en": [
-      "this one"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "function-words"
-    ],
-    "example": {
-      "es": "Éste es mi hermano pequeño.",
-      "en": "This is my little brother."
-    }
-  },
-  {
     "id": "verdad-n",
     "en": [
       "truth"
@@ -1340,20 +1326,6 @@
     "example": {
       "es": "¿Quién es ese chico de la foto?",
       "en": "Who is that boy in the photo?"
-    }
-  },
-  {
-    "id": "ése-pron",
-    "en": [
-      "that one"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "function-words"
-    ],
-    "example": {
-      "es": "Ése es mi coche, el rojo.",
-      "en": "That one is my car, the red one."
     }
   },
   {
@@ -1461,20 +1433,6 @@
       "en": "My daughter is ten years old."
     },
     "article": "el"
-  },
-  {
-    "id": "aquél-pron",
-    "en": [
-      "that one (over there)"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "function-words"
-    ],
-    "example": {
-      "es": "Aquél es el edificio donde trabajo.",
-      "en": "That one over there is the building where I work."
-    }
   },
   {
     "id": "parecer-v",
@@ -3036,5 +2994,51 @@
       "en": "Wash your hands before eating."
     },
     "article": "la"
+  },
+  {
+    "id": "mío-pron",
+    "en": [
+      "mine"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Ese libro no es tuyo, es mío.",
+      "en": "That book isn't yours, it's mine."
+    }
+  },
+  {
+    "id": "mierda-n",
+    "en": [
+      "shit",
+      "crap"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "describing-things",
+      "communication"
+    ],
+    "example": {
+      "es": "Este móvil es una mierda, no funciona bien.",
+      "en": "This mobile is shit, it doesn't work properly."
+    },
+    "article": "la"
+  },
+  {
+    "id": "conmigo-adv",
+    "en": [
+      "with me"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "¿Quieres venir al cine conmigo?",
+      "en": "Do you want to come to the cinema with me?"
+    },
+    "pos": "pron"
   }
 ]
