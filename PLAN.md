@@ -236,8 +236,8 @@ The pipeline runs locally, and its output is committed so the build is determini
 - I spot-check about 10% of each batch, plus every A1/A2 word.
 - An in-app **"Report a problem"** button on each card writes to a local list, which can be exported into the next pipeline pass.
 
-### 6.3 Topic taxonomy (draft, ~40)
-Greetings & basics, people & family, body & health, food & drink, home, clothes, city & places, transport & travel, nature & weather, animals, time & dates, numbers, colours & shapes, work & jobs, school & education, shopping & money, sports & leisure, technology, emotions & character, communication, society & politics, abstract/function words, …
+### 6.3 Topic taxonomy
+The fixed taxonomy (28 topics) lives in `pipeline/taxonomy.ts`; each word has 1–3 of them.
 
 ### 6.4 Licensing (important for going public or paid)
 - **Wiktionary/kaikki** data is CC BY-SA. Anything derived from it is **share-alike**: the *word dataset* must stay CC BY-SA (with attribution), while the **app code can remain proprietary**. This is fine for a paid app, but the dataset itself can't be locked down.
