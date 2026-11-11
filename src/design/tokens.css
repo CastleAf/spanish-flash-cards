@@ -1,0 +1,104 @@
+/* Pizarra viva design tokens.
+   Source of truth: docs/superpowers/specs/2026-11-11-visual-design-design.md §2.
+   Components use the Tailwind utilities mapped in @theme below, never raw values. */
+
+:root {
+  color-scheme: light;
+
+  --ds-bg: #f5f6f8;
+  --ds-surface: #ffffff;
+  --ds-ink: #1c2233;
+  --ds-muted: #5b6375;
+  --ds-line: #e2e6ee;
+  --ds-header: #3d5c93;
+  --ds-header-text: #ffffff;
+  --ds-header-muted: #dce4f2;
+  --ds-header-track: rgba(255, 255, 255, 0.22);
+  --ds-primary: #34507f;
+  --ds-on-primary: #ffffff;
+  --ds-primary-soft: #e9eef7;
+  --ds-accent: #f0a07a;
+  --ds-on-accent: #3a1a0c;
+  --ds-accent-soft: #fdebe2;
+  --ds-accent-deep: #a4532f;
+
+  --ds-shadow-header: 0 12px 28px -24px rgba(37, 60, 110, 0.35);
+  --ds-shadow-card:
+    0 1px 0 rgba(28, 34, 51, 0.04), 0 22px 44px -28px rgba(37, 60, 110, 0.3);
+  --ds-shadow-button:
+    0 1px 0 rgba(28, 34, 51, 0.05), 0 8px 18px -12px rgba(37, 60, 110, 0.2);
+  --ds-shadow-raised:
+    0 1px 0 rgba(28, 34, 51, 0.04), 0 10px 24px -18px rgba(37, 60, 110, 0.24);
+  --ds-shadow-chip:
+    0 1px 0 rgba(28, 34, 51, 0.05), 0 4px 10px -8px rgba(37, 60, 110, 0.18);
+  --ds-shadow-primary: 0 10px 20px -12px rgba(52, 80, 127, 0.45);
+  --ds-shadow-nav: 0 12px 30px -14px rgba(37, 60, 110, 0.27);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --ds-bg: #11141b;
+  --ds-surface: #1a1f2a;
+  --ds-ink: #e9edf5;
+  --ds-muted: #a2aabb;
+  --ds-line: #2a3142;
+  --ds-header: #2b3e63;
+  --ds-header-text: #ffffff;
+  --ds-header-muted: #c9d3e6;
+  --ds-header-track: rgba(255, 255, 255, 0.18);
+  --ds-primary: #a9bceb;
+  --ds-on-primary: #11141b;
+  --ds-primary-soft: #222b3d;
+  --ds-accent: #f0a07a;
+  --ds-on-accent: #3a1a0c;
+  --ds-accent-soft: #3a2a22;
+  --ds-accent-deep: #f5b898;
+
+  --ds-shadow-header: none;
+  --ds-shadow-card: 0 22px 44px -28px rgba(0, 0, 0, 0.5);
+  --ds-shadow-button: 0 8px 18px -12px rgba(0, 0, 0, 0.4);
+  --ds-shadow-raised: 0 10px 24px -18px rgba(0, 0, 0, 0.45);
+  --ds-shadow-chip: 0 4px 10px -8px rgba(0, 0, 0, 0.4);
+  --ds-shadow-primary: 0 10px 20px -12px rgba(120, 150, 220, 0.28);
+  --ds-shadow-nav: 0 12px 30px -14px rgba(0, 0, 0, 0.55);
+}
+
+/* shadow-header → shadow-bubble and shadow-primary → shadow-cta, because
+   shadow-<colour> utilities already exist for every colour token. */
+@theme inline {
+  --color-bg: var(--ds-bg);
+  --color-surface: var(--ds-surface);
+  --color-ink: var(--ds-ink);
+  --color-muted: var(--ds-muted);
+  --color-line: var(--ds-line);
+  --color-header: var(--ds-header);
+  --color-header-text: var(--ds-header-text);
+  --color-header-muted: var(--ds-header-muted);
+  --color-header-track: var(--ds-header-track);
+  --color-primary: var(--ds-primary);
+  --color-on-primary: var(--ds-on-primary);
+  --color-primary-soft: var(--ds-primary-soft);
+  --color-accent: var(--ds-accent);
+  --color-on-accent: var(--ds-on-accent);
+  --color-accent-soft: var(--ds-accent-soft);
+  --color-accent-deep: var(--ds-accent-deep);
+
+  --shadow-bubble: var(--ds-shadow-header);
+  --shadow-card: var(--ds-shadow-card);
+  --shadow-button: var(--ds-shadow-button);
+  --shadow-raised: var(--ds-shadow-raised);
+  --shadow-chip: var(--ds-shadow-chip);
+  --shadow-cta: var(--ds-shadow-primary);
+  --shadow-nav: var(--ds-shadow-nav);
+
+  --radius-bubble: 32px;
+  --radius-card: 28px;
+  --radius-panel: 26px;
+  --radius-list: 24px;
+  --radius-streak: 22px;
+  --radius-nav: 26px;
+  --radius-nav-item: 20px;
+  --radius-control: 18px;
+  --radius-tile: 11px;
+}
