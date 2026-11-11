@@ -1,0 +1,3040 @@
+[
+  {
+    "id": "de-prep",
+    "en": [
+      "of",
+      "from"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Es la casa de mi abuela.",
+      "en": "It's my grandmother's house."
+    }
+  },
+  {
+    "id": "que-conj",
+    "en": [
+      "that",
+      "than"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Creo que mañana va a llover.",
+      "en": "I think that it is going to rain tomorrow."
+    }
+  },
+  {
+    "id": "no-adv",
+    "en": [
+      "no",
+      "not"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "No, gracias, no tengo hambre ahora.",
+      "en": "No, thanks, I'm not hungry now."
+    }
+  },
+  {
+    "id": "a-prep",
+    "en": [
+      "to",
+      "at"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Mañana voy a la playa con mis amigos.",
+      "en": "Tomorrow I'm going to the beach with my friends."
+    }
+  },
+  {
+    "id": "la-det",
+    "en": [
+      "the"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "La casa de mis abuelos es grande.",
+      "en": "My grandparents' house is big."
+    }
+  },
+  {
+    "id": "ser-v",
+    "en": [
+      "to be"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things",
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi hermana es médica en un hospital.",
+      "en": "My sister is a doctor in a hospital."
+    }
+  },
+  {
+    "id": "el-det",
+    "en": [
+      "the"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "El coche de mi padre es rojo.",
+      "en": "My father's car is red."
+    }
+  },
+  {
+    "id": "estar-v",
+    "en": [
+      "to be"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things",
+      "movement-position"
+    ],
+    "example": {
+      "es": "Estoy muy cansado después del trabajo.",
+      "en": "I'm very tired after work."
+    }
+  },
+  {
+    "id": "y-conj",
+    "en": [
+      "and"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Tengo un perro y dos gatos.",
+      "en": "I have a dog and two cats."
+    }
+  },
+  {
+    "id": "en-prep",
+    "en": [
+      "in",
+      "on",
+      "at"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Mis padres viven en un piso pequeño.",
+      "en": "My parents live in a small flat."
+    }
+  },
+  {
+    "id": "lo-det",
+    "en": [
+      "it",
+      "him"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "No lo sé, pregunta a tu padre.",
+      "en": "I don't know, ask your father."
+    },
+    "pos": "pron"
+  },
+  {
+    "id": "un-det",
+    "en": [
+      "a",
+      "an"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Tengo un perro muy simpático.",
+      "en": "I have a very friendly dog."
+    }
+  },
+  {
+    "id": "tener-v",
+    "en": [
+      "to have"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family",
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Tengo dos hermanos y una hermana.",
+      "en": "I have two brothers and a sister."
+    }
+  },
+  {
+    "id": "por-prep",
+    "en": [
+      "for",
+      "by",
+      "through"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Gracias por tu ayuda con la mudanza.",
+      "en": "Thanks for your help with the move."
+    }
+  },
+  {
+    "id": "qué-det",
+    "en": [
+      "what",
+      "which"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "¿Qué quieres comer esta noche?",
+      "en": "What do you want to eat tonight?"
+    }
+  },
+  {
+    "id": "me-pron",
+    "en": [
+      "me",
+      "myself"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Mi hermano me ayuda con los deberes.",
+      "en": "My brother helps me with my homework."
+    }
+  },
+  {
+    "id": "una-pron",
+    "en": [
+      "one"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Tengo muchas manzanas, ¿quieres una?",
+      "en": "I have lots of apples, do you want one?"
+    }
+  },
+  {
+    "id": "haber-v",
+    "en": [
+      "to have",
+      "there to be"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Hoy he comido con mis padres.",
+      "en": "I had lunch with my parents today."
+    }
+  },
+  {
+    "id": "e-conj",
+    "en": [
+      "and"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Hablo español e inglés en casa.",
+      "en": "I speak Spanish and English at home."
+    }
+  },
+  {
+    "id": "los-pron",
+    "en": [
+      "them",
+      "you"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Mis padres viven lejos, pero los visito mucho.",
+      "en": "My parents live far away, but I visit them a lot."
+    }
+  },
+  {
+    "id": "se-pron",
+    "en": [
+      "himself",
+      "herself",
+      "themselves"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Mi hermano se levanta muy temprano.",
+      "en": "My brother gets up very early."
+    }
+  },
+  {
+    "id": "te-pron",
+    "en": [
+      "you",
+      "yourself"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Te llamo mañana por la tarde.",
+      "en": "I'll call you tomorrow afternoon."
+    }
+  },
+  {
+    "id": "con-prep",
+    "en": [
+      "with"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Vivo con mis padres y mi hermana.",
+      "en": "I live with my parents and my sister."
+    }
+  },
+  {
+    "id": "hacer-v",
+    "en": [
+      "to do",
+      "to make"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "¿Qué haces este fin de semana?",
+      "en": "What are you doing this weekend?"
+    }
+  },
+  {
+    "id": "para-prep",
+    "en": [
+      "for",
+      "to",
+      "in order to"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Compro flores para mi madre.",
+      "en": "I buy flowers for my mother."
+    }
+  },
+  {
+    "id": "poder-v",
+    "en": [
+      "can",
+      "to be able to"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "¿Puedo abrir la ventana, por favor?",
+      "en": "Can I open the window, please?"
+    }
+  },
+  {
+    "id": "ir-v",
+    "en": [
+      "to go"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "movement-position",
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Mañana vamos al cine con unos amigos.",
+      "en": "Tomorrow we're going to the cinema with some friends."
+    }
+  },
+  {
+    "id": "mi-n",
+    "en": [
+      "my"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Mi casa está cerca del centro.",
+      "en": "My house is near the centre."
+    },
+    "pos": "det"
+  },
+  {
+    "id": "querer-v",
+    "en": [
+      "to want",
+      "to love"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Quiero un café con leche, por favor.",
+      "en": "I want a white coffee, please."
+    }
+  },
+  {
+    "id": "todo-det",
+    "en": [
+      "all",
+      "every",
+      "everything"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Todos mis amigos viven en el centro.",
+      "en": "All my friends live in the centre."
+    }
+  },
+  {
+    "id": "pero-conj",
+    "en": [
+      "but"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Quiero ir, pero no tengo tiempo.",
+      "en": "I want to go, but I don't have time."
+    }
+  },
+  {
+    "id": "sí-interj",
+    "en": [
+      "yes"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "greetings-basics"
+    ],
+    "example": {
+      "es": "Sí, quiero un café con leche.",
+      "en": "Yes, I want a white coffee."
+    }
+  },
+  {
+    "id": "si-conj",
+    "en": [
+      "if",
+      "whether"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Si llueve, nos quedamos en casa.",
+      "en": "If it rains, we stay at home."
+    }
+  },
+  {
+    "id": "decir-v",
+    "en": [
+      "to say",
+      "to tell"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Mi hermano siempre dice la verdad.",
+      "en": "My brother always tells the truth."
+    }
+  },
+  {
+    "id": "bien-adv",
+    "en": [
+      "well",
+      "fine",
+      "OK"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things",
+      "greetings-basics"
+    ],
+    "example": {
+      "es": "Mi hermana habla muy bien inglés.",
+      "en": "My sister speaks English very well."
+    }
+  },
+  {
+    "id": "su-det",
+    "en": [
+      "his",
+      "her",
+      "their"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Mi amigo vive con su madre.",
+      "en": "My friend lives with his mother."
+    }
+  },
+  {
+    "id": "las-det",
+    "en": [
+      "the"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Las tiendas cierran a las diez.",
+      "en": "The shops close at ten."
+    }
+  },
+  {
+    "id": "yo-pron",
+    "en": [
+      "I"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Yo trabajo en una tienda pequeña.",
+      "en": "I work in a small shop."
+    }
+  },
+  {
+    "id": "este-det",
+    "en": [
+      "this"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Este libro es muy interesante.",
+      "en": "This book is very interesting."
+    }
+  },
+  {
+    "id": "esto-pron",
+    "en": [
+      "this",
+      "this thing"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "¿Qué es esto que hay en la mesa?",
+      "en": "What is this on the table?"
+    }
+  },
+  {
+    "id": "aquí-adv",
+    "en": [
+      "here"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "Mis padres viven muy cerca de aquí.",
+      "en": "My parents live very close to here."
+    }
+  },
+  {
+    "id": "como-adv",
+    "en": [
+      "like",
+      "as"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Mi hermano habla como mi padre.",
+      "en": "My brother talks like my father."
+    }
+  },
+  {
+    "id": "ver-v",
+    "en": [
+      "to see",
+      "to watch"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "Esta noche vemos una película en casa.",
+      "en": "Tonight we're watching a film at home."
+    }
+  },
+  {
+    "id": "más-adv",
+    "en": [
+      "more",
+      "most"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "quantities-measures"
+    ],
+    "example": {
+      "es": "Necesito más tiempo para estudiar.",
+      "en": "I need more time to study."
+    }
+  },
+  {
+    "id": "solo-adj",
+    "en": [
+      "alone",
+      "only"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things",
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Vivo solo en un piso pequeño.",
+      "en": "I live alone in a small flat."
+    }
+  },
+  {
+    "id": "le-pron",
+    "en": [
+      "to him",
+      "to her",
+      "to you"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Le doy el libro a mi hermano.",
+      "en": "I give the book to my brother."
+    }
+  },
+  {
+    "id": "tú-pron",
+    "en": [
+      "you"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "¿Tú vienes a la fiesta esta noche?",
+      "en": "Are you coming to the party tonight?"
+    }
+  },
+  {
+    "id": "bueno-adj",
+    "en": [
+      "good",
+      "kind"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Este restaurante es muy bueno y barato.",
+      "en": "This restaurant is very good and cheap."
+    }
+  },
+  {
+    "id": "deber-v",
+    "en": [
+      "must",
+      "should",
+      "to owe"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "Debes estudiar más para el examen.",
+      "en": "You must study more for the exam."
+    }
+  },
+  {
+    "id": "ya-adv",
+    "en": [
+      "already",
+      "now",
+      "anymore"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Ya he terminado los deberes de hoy.",
+      "en": "I've already finished today's homework."
+    }
+  },
+  {
+    "id": "así-adv",
+    "en": [
+      "like this",
+      "like that",
+      "so"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "No me hables así, por favor.",
+      "en": "Don't talk to me like that, please."
+    }
+  },
+  {
+    "id": "él-pron",
+    "en": [
+      "he",
+      "him"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Él trabaja en un hospital.",
+      "en": "He works in a hospital."
+    }
+  },
+  {
+    "id": "ahora-adv",
+    "en": [
+      "now"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Ahora no puedo hablar, estoy ocupado.",
+      "en": "I can't talk now, I'm busy."
+    }
+  },
+  {
+    "id": "aquel-det",
+    "en": [
+      "that (over there)"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Aquel edificio es mi colegio.",
+      "en": "That building over there is my school."
+    }
+  },
+  {
+    "id": "saber-v",
+    "en": [
+      "to know",
+      "to know how to"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "No sé dónde está la estación.",
+      "en": "I don't know where the station is."
+    }
+  },
+  {
+    "id": "algo-pron",
+    "en": [
+      "something",
+      "anything"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "¿Quieres tomar algo en el bar?",
+      "en": "Do you want to have something at the bar?"
+    }
+  },
+  {
+    "id": "ella-pron",
+    "en": [
+      "she",
+      "her"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Ella es mi mejor amiga.",
+      "en": "She is my best friend."
+    }
+  },
+  {
+    "id": "cuando-adv",
+    "en": [
+      "when"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Cuando hace calor, vamos a la playa.",
+      "en": "When it's hot, we go to the beach."
+    }
+  },
+  {
+    "id": "ese-det",
+    "en": [
+      "that"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Ese coche es de mi hermano.",
+      "en": "That car is my brother's."
+    }
+  },
+  {
+    "id": "dar-v",
+    "en": [
+      "to give"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Mi abuela siempre me da caramelos.",
+      "en": "My grandmother always gives me sweets."
+    }
+  },
+  {
+    "id": "nada-pron",
+    "en": [
+      "nothing",
+      "anything"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "No tengo nada en la nevera.",
+      "en": "I don't have anything in the fridge."
+    }
+  },
+  {
+    "id": "nos-pron",
+    "en": [
+      "us",
+      "ourselves"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Nuestros padres nos llaman todos los domingos.",
+      "en": "Our parents call us every Sunday."
+    }
+  },
+  {
+    "id": "cómo-adv",
+    "en": [
+      "how"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "¿Cómo vas al trabajo cada día?",
+      "en": "How do you get to work every day?"
+    }
+  },
+  {
+    "id": "o-conj",
+    "en": [
+      "or"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "¿Quieres té o café con el desayuno?",
+      "en": "Do you want tea or coffee with breakfast?"
+    }
+  },
+  {
+    "id": "otro-det",
+    "en": [
+      "other",
+      "another"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "¿Me pones otro café, por favor?",
+      "en": "Can I have another coffee, please?"
+    }
+  },
+  {
+    "id": "mucho-det",
+    "en": [
+      "a lot of",
+      "much",
+      "many"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "quantities-measures"
+    ],
+    "example": {
+      "es": "Bebo mucha agua en verano.",
+      "en": "I drink a lot of water in summer."
+    }
+  },
+  {
+    "id": "vez-n",
+    "en": [
+      "time",
+      "turn"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Como fruta tres veces al día.",
+      "en": "I eat fruit three times a day."
+    },
+    "article": "la"
+  },
+  {
+    "id": "hablar-v",
+    "en": [
+      "to speak",
+      "to talk"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Hablo español y un poco de inglés.",
+      "en": "I speak Spanish and a little English."
+    }
+  },
+  {
+    "id": "creer-v",
+    "en": [
+      "to believe",
+      "to think"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "No te creo, dime la verdad.",
+      "en": "I don't believe you, tell me the truth."
+    }
+  },
+  {
+    "id": "gracias-interj",
+    "en": [
+      "thank you",
+      "thanks"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "greetings-basics"
+    ],
+    "example": {
+      "es": "Muchas gracias por tu ayuda, eres muy amable.",
+      "en": "Thank you very much for your help, you are very kind."
+    }
+  },
+  {
+    "id": "dejar-v",
+    "en": [
+      "to leave",
+      "to let"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Dejo el coche en el garaje.",
+      "en": "I leave the car in the garage."
+    }
+  },
+  {
+    "id": "venir-v",
+    "en": [
+      "to come"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "¿Vienes a cenar a casa esta noche?",
+      "en": "Are you coming to dinner at home tonight?"
+    }
+  },
+  {
+    "id": "porque-conj",
+    "en": [
+      "because"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "No salgo porque estoy muy cansado.",
+      "en": "I'm not going out because I'm very tired."
+    }
+  },
+  {
+    "id": "necesitar-v",
+    "en": [
+      "to need"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Necesito comprar pan para la cena.",
+      "en": "I need to buy bread for dinner."
+    }
+  },
+  {
+    "id": "nuestro-pron",
+    "en": [
+      "our",
+      "ours"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Nuestro piso tiene tres habitaciones.",
+      "en": "Our flat has three bedrooms."
+    },
+    "pos": "det"
+  },
+  {
+    "id": "día-n",
+    "en": [
+      "day"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Hoy es un día muy bonito.",
+      "en": "Today is a very nice day."
+    },
+    "article": "el"
+  },
+  {
+    "id": "sabes-interj",
+    "en": [
+      "you know?"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Hoy no quiero salir, ¿sabes?",
+      "en": "I don't want to go out today, you know?"
+    }
+  },
+  {
+    "id": "puede-interj",
+    "en": [
+      "maybe",
+      "could be"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "¿Vienes mañana? Puede, no lo sé.",
+      "en": "Are you coming tomorrow? Maybe, I don't know."
+    }
+  },
+  {
+    "id": "pensar-v",
+    "en": [
+      "to think",
+      "to intend"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "Pienso mucho en mi familia.",
+      "en": "I think about my family a lot."
+    }
+  },
+  {
+    "id": "usted-pron",
+    "en": [
+      "you (formal)"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Perdone, ¿usted sabe dónde está la estación?",
+      "en": "Excuse me, do you know where the station is?"
+    }
+  },
+  {
+    "id": "hombre-n",
+    "en": [
+      "man"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Ese hombre es mi profesor de inglés.",
+      "en": "That man is my English teacher."
+    },
+    "article": "el"
+  },
+  {
+    "id": "entonces-adv",
+    "en": [
+      "then",
+      "so"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Entonces, ¿vienes con nosotros o no?",
+      "en": "So, are you coming with us or not?"
+    }
+  },
+  {
+    "id": "hola-interj",
+    "en": [
+      "hello",
+      "hi"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "greetings-basics"
+    ],
+    "example": {
+      "es": "Hola, ¿qué tal estás hoy?",
+      "en": "Hi, how are you today?"
+    }
+  },
+  {
+    "id": "casa-n",
+    "en": [
+      "house",
+      "home"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "Mi casa está cerca del parque.",
+      "en": "My house is near the park."
+    },
+    "article": "la"
+  },
+  {
+    "id": "éste-pron",
+    "en": [
+      "this one"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Éste es mi hermano pequeño.",
+      "en": "This is my little brother."
+    }
+  },
+  {
+    "id": "verdad-n",
+    "en": [
+      "truth"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Mi hijo siempre me dice la verdad.",
+      "en": "My son always tells me the truth."
+    },
+    "article": "la"
+  },
+  {
+    "id": "tiempo-n",
+    "en": [
+      "time",
+      "weather"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates",
+      "nature-weather"
+    ],
+    "example": {
+      "es": "No tengo tiempo para comer hoy.",
+      "en": "I don't have time to eat today."
+    },
+    "article": "el"
+  },
+  {
+    "id": "crear-v",
+    "en": [
+      "to create"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "work-jobs",
+      "arts-culture"
+    ],
+    "example": {
+      "es": "Queremos crear una empresa pequeña.",
+      "en": "We want to create a small company."
+    }
+  },
+  {
+    "id": "tan-adv",
+    "en": [
+      "so",
+      "as"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "quantities-measures"
+    ],
+    "example": {
+      "es": "¡La película es tan aburrida!",
+      "en": "The film is so boring!"
+    }
+  },
+  {
+    "id": "quién-pron",
+    "en": [
+      "who"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "¿Quién es ese chico de la foto?",
+      "en": "Who is that boy in the photo?"
+    }
+  },
+  {
+    "id": "ése-pron",
+    "en": [
+      "that one"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Ése es mi coche, el rojo.",
+      "en": "That one is my car, the red one."
+    }
+  },
+  {
+    "id": "llevar-v",
+    "en": [
+      "to take",
+      "to carry",
+      "to wear"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "movement-position",
+      "clothes"
+    ],
+    "example": {
+      "es": "Te llevo a casa en coche.",
+      "en": "I'll take you home by car."
+    }
+  },
+  {
+    "id": "sus-det",
+    "en": [
+      "their",
+      "his",
+      "her"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Mis abuelos viven con sus dos perros.",
+      "en": "My grandparents live with their two dogs."
+    }
+  },
+  {
+    "id": "dos-num",
+    "en": [
+      "two"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "numbers"
+    ],
+    "example": {
+      "es": "Mis padres tienen dos coches.",
+      "en": "My parents have two cars."
+    }
+  },
+  {
+    "id": "nunca-adv",
+    "en": [
+      "never"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Nunca bebo café por la noche.",
+      "en": "I never drink coffee at night."
+    }
+  },
+  {
+    "id": "dónde-adv",
+    "en": [
+      "where"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "¿Dónde está el baño, por favor?",
+      "en": "Where is the toilet, please?"
+    }
+  },
+  {
+    "id": "pasar-v",
+    "en": [
+      "to happen",
+      "to pass",
+      "to spend"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "¿Qué te pasa? Tienes mala cara.",
+      "en": "What's wrong? You don't look well."
+    }
+  },
+  {
+    "id": "año-n",
+    "en": [
+      "year"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Mi hija tiene diez años.",
+      "en": "My daughter is ten years old."
+    },
+    "article": "el"
+  },
+  {
+    "id": "aquél-pron",
+    "en": [
+      "that one (over there)"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Aquél es el edificio donde trabajo.",
+      "en": "That one over there is the building where I work."
+    }
+  },
+  {
+    "id": "parecer-v",
+    "en": [
+      "to seem",
+      "to look like"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Tu hermano parece muy simpático.",
+      "en": "Your brother seems very nice."
+    }
+  },
+  {
+    "id": "oh-interj",
+    "en": [
+      "oh"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "¡Oh, qué bonito es tu jardín!",
+      "en": "Oh, how beautiful your garden is!"
+    }
+  },
+  {
+    "id": "favor-n",
+    "en": [
+      "favour"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "communication",
+      "greetings-basics"
+    ],
+    "example": {
+      "es": "¿Me haces un favor, por favor?",
+      "en": "Can you do me a favour, please?"
+    },
+    "article": "el"
+  },
+  {
+    "id": "señor-n",
+    "en": [
+      "sir",
+      "gentleman",
+      "Mr"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family",
+      "greetings-basics"
+    ],
+    "example": {
+      "es": "Perdone, señor, ¿sabe dónde está la farmacia?",
+      "en": "Excuse me, sir, do you know where the chemist is?"
+    },
+    "article": "el"
+  },
+  {
+    "id": "volver-v",
+    "en": [
+      "to return",
+      "to come back",
+      "to go back"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "Vuelvo a casa a las seis.",
+      "en": "I get back home at six."
+    }
+  },
+  {
+    "id": "mejor-adj",
+    "en": [
+      "better",
+      "best"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Este restaurante es mejor que el otro.",
+      "en": "This restaurant is better than the other one."
+    }
+  },
+  {
+    "id": "mí-pron",
+    "en": [
+      "me"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Este regalo es para mí.",
+      "en": "This present is for me."
+    }
+  },
+  {
+    "id": "gustar-v",
+    "en": [
+      "to like"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "emotions-character",
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "Me gusta mucho la música española.",
+      "en": "I really like Spanish music."
+    }
+  },
+  {
+    "id": "esperar-v",
+    "en": [
+      "to wait",
+      "to hope",
+      "to expect"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Te espero en la puerta del cine.",
+      "en": "I'll wait for you at the cinema entrance."
+    }
+  },
+  {
+    "id": "también-adv",
+    "en": [
+      "also",
+      "too",
+      "as well"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Yo también quiero un helado.",
+      "en": "I want an ice cream too."
+    }
+  },
+  {
+    "id": "noche-n",
+    "en": [
+      "night",
+      "evening"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Esta noche ceno con mis amigos.",
+      "en": "Tonight I'm having dinner with my friends."
+    },
+    "article": "la"
+  },
+  {
+    "id": "sentir-v",
+    "en": [
+      "to feel",
+      "to be sorry"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "emotions-character",
+      "body-health"
+    ],
+    "example": {
+      "es": "Siento un dolor fuerte en la espalda.",
+      "en": "I feel a strong pain in my back."
+    }
+  },
+  {
+    "id": "encontrar-v",
+    "en": [
+      "to find",
+      "to meet"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "No encuentro las llaves del coche.",
+      "en": "I can't find the car keys."
+    }
+  },
+  {
+    "id": "hace-prep",
+    "en": [
+      "ago"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Llegué a España hace dos años.",
+      "en": "I arrived in Spain two years ago."
+    }
+  },
+  {
+    "id": "mismo-adj",
+    "en": [
+      "same"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Tenemos el mismo coche que vosotros.",
+      "en": "We have the same car as you."
+    }
+  },
+  {
+    "id": "vida-n",
+    "en": [
+      "life"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi abuela tiene una vida muy tranquila.",
+      "en": "My grandmother has a very quiet life."
+    },
+    "article": "la"
+  },
+  {
+    "id": "dios-n",
+    "en": [
+      "god"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "arts-culture"
+    ],
+    "example": {
+      "es": "Mis abuelos creen mucho en Dios.",
+      "en": "My grandparents really believe in God."
+    },
+    "article": "el"
+  },
+  {
+    "id": "cosa-n",
+    "en": [
+      "thing"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Tengo muchas cosas que hacer hoy.",
+      "en": "I have a lot of things to do today."
+    },
+    "article": "la"
+  },
+  {
+    "id": "sobre-prep",
+    "en": [
+      "about",
+      "on",
+      "over"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Estoy leyendo un libro sobre la historia de España.",
+      "en": "I'm reading a book about the history of Spain."
+    }
+  },
+  {
+    "id": "sin-prep",
+    "en": [
+      "without"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Quiero un café sin azúcar, por favor.",
+      "en": "I want a coffee without sugar, please."
+    }
+  },
+  {
+    "id": "llamar-v",
+    "en": [
+      "to call"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Te llamo esta tarde por teléfono.",
+      "en": "I'll call you this afternoon."
+    }
+  },
+  {
+    "id": "poner-v",
+    "en": [
+      "to put",
+      "to place",
+      "to turn on"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "home",
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Pongo la leche en la nevera.",
+      "en": "I put the milk in the fridge."
+    }
+  },
+  {
+    "id": "alguien-pron",
+    "en": [
+      "someone",
+      "anyone"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Alguien ha llamado a la puerta.",
+      "en": "Someone has knocked at the door."
+    }
+  },
+  {
+    "id": "sentar-v",
+    "en": [
+      "to sit",
+      "to seat"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "Nos sentamos cerca de la ventana.",
+      "en": "We sit near the window."
+    }
+  },
+  {
+    "id": "poco-det",
+    "en": [
+      "little",
+      "few",
+      "not much"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "quantities-measures"
+    ],
+    "example": {
+      "es": "Tengo poco dinero este mes.",
+      "en": "I don't have much money this month."
+    }
+  },
+  {
+    "id": "conocer-v",
+    "en": [
+      "to know",
+      "to meet",
+      "to get to know"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "thinking-knowing",
+      "people-family"
+    ],
+    "example": {
+      "es": "Conozco un restaurante muy bueno aquí.",
+      "en": "I know a very good restaurant here."
+    }
+  },
+  {
+    "id": "grande-adj",
+    "en": [
+      "big",
+      "large",
+      "great"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Vivimos en una casa muy grande.",
+      "en": "We live in a very big house."
+    }
+  },
+  {
+    "id": "siempre-adv",
+    "en": [
+      "always"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Siempre desayuno café con tostadas.",
+      "en": "I always have coffee and toast for breakfast."
+    }
+  },
+  {
+    "id": "hasta-prep",
+    "en": [
+      "until",
+      "up to",
+      "as far as"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Trabajo hasta las ocho de la tarde.",
+      "en": "I work until eight in the evening."
+    }
+  },
+  {
+    "id": "ahí-adv",
+    "en": [
+      "there"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "Deja la bolsa ahí, en el suelo.",
+      "en": "Leave the bag there, on the floor."
+    }
+  },
+  {
+    "id": "alguno-det",
+    "en": [
+      "some",
+      "any"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "¿Tienes alguna pregunta sobre el examen?",
+      "en": "Do you have any questions about the exam?"
+    }
+  },
+  {
+    "id": "uno-num",
+    "en": [
+      "one"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "numbers"
+    ],
+    "example": {
+      "es": "Uno más uno son dos.",
+      "en": "One plus one is two."
+    }
+  },
+  {
+    "id": "seguir-v",
+    "en": [
+      "to follow",
+      "to continue",
+      "to keep"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "El perro me sigue por toda la casa.",
+      "en": "The dog follows me all around the house."
+    }
+  },
+  {
+    "id": "hecho-adj",
+    "en": [
+      "fact"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "El hecho es que no tengo dinero.",
+      "en": "The fact is that I don't have any money."
+    },
+    "article": "el",
+    "gender": "m",
+    "pos": "noun"
+  },
+  {
+    "id": "antes-adv",
+    "en": [
+      "before",
+      "earlier"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Antes vivía en un piso más pequeño.",
+      "en": "I used to live in a smaller flat before."
+    }
+  },
+  {
+    "id": "ni-conj",
+    "en": [
+      "nor",
+      "neither ... nor",
+      "not even"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "No tengo hermanos ni hermanas.",
+      "en": "I don't have brothers or sisters."
+    }
+  },
+  {
+    "id": "quedar-v",
+    "en": [
+      "to meet up",
+      "to be left",
+      "to stay"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "sports-leisure",
+      "communication"
+    ],
+    "example": {
+      "es": "¿Quedamos mañana para tomar un café?",
+      "en": "Shall we meet up tomorrow for a coffee?"
+    }
+  },
+  {
+    "id": "padre-n",
+    "en": [
+      "father"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi padre trabaja en un banco.",
+      "en": "My father works in a bank."
+    },
+    "article": "el"
+  },
+  {
+    "id": "seguro-adj",
+    "en": [
+      "sure",
+      "safe",
+      "certain"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "thinking-knowing",
+      "describing-things"
+    ],
+    "example": {
+      "es": "Estoy seguro de que viene mañana.",
+      "en": "I'm sure that he's coming tomorrow."
+    }
+  },
+  {
+    "id": "trabajo-n",
+    "en": [
+      "work",
+      "job"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Busco trabajo en una tienda de ropa.",
+      "en": "I'm looking for work in a clothes shop."
+    },
+    "article": "el"
+  },
+  {
+    "id": "salir-v",
+    "en": [
+      "to go out",
+      "to leave"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "sports-leisure",
+      "movement-position"
+    ],
+    "example": {
+      "es": "Los sábados salgo con mis amigos.",
+      "en": "On Saturdays I go out with my friends."
+    }
+  },
+  {
+    "id": "llegar-v",
+    "en": [
+      "to arrive",
+      "to get to",
+      "to reach"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "transport-travel",
+      "movement-position"
+    ],
+    "example": {
+      "es": "El tren llega a las diez.",
+      "en": "The train arrives at ten."
+    }
+  },
+  {
+    "id": "tomar-v",
+    "en": [
+      "to take",
+      "to have",
+      "to drink"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "transport-travel",
+      "food-drink"
+    ],
+    "example": {
+      "es": "Tomo el autobús todos los días.",
+      "en": "I take the bus every day."
+    }
+  },
+  {
+    "id": "acuerdo-n",
+    "en": [
+      "agreement"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication",
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "Estoy de acuerdo contigo en todo.",
+      "en": "I agree with you on everything."
+    },
+    "article": "el"
+  },
+  {
+    "id": "ayudar-v",
+    "en": [
+      "to help"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "¿Me ayudas con las maletas?",
+      "en": "Can you help me with the suitcases?"
+    }
+  },
+  {
+    "id": "nosotros-pron",
+    "en": [
+      "we",
+      "us"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Nosotros vivimos en el centro.",
+      "en": "We live in the centre."
+    }
+  },
+  {
+    "id": "gente-n",
+    "en": [
+      "people"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family",
+      "society-politics"
+    ],
+    "example": {
+      "es": "En verano hay mucha gente en la playa.",
+      "en": "In summer there are a lot of people on the beach."
+    },
+    "article": "la"
+  },
+  {
+    "id": "mira-n",
+    "en": [
+      "look",
+      "listen"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Mira, no tengo tiempo para eso.",
+      "en": "Look, I don't have time for that."
+    },
+    "pos": "interj"
+  },
+  {
+    "id": "mujer-n",
+    "en": [
+      "woman",
+      "wife"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Esa mujer es mi profesora de español.",
+      "en": "That woman is my Spanish teacher."
+    },
+    "article": "la"
+  },
+  {
+    "id": "matar-v",
+    "en": [
+      "to kill"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "nature-weather"
+    ],
+    "example": {
+      "es": "Este producto mata todos los mosquitos.",
+      "en": "This product kills all the mosquitoes."
+    }
+  },
+  {
+    "id": "nadie-pron",
+    "en": [
+      "nobody",
+      "no one",
+      "anyone"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "No hay nadie en la oficina.",
+      "en": "There's nobody in the office."
+    }
+  },
+  {
+    "id": "entender-v",
+    "en": [
+      "to understand"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "thinking-knowing",
+      "communication"
+    ],
+    "example": {
+      "es": "No entiendo esta palabra en inglés.",
+      "en": "I don't understand this word in English."
+    }
+  },
+  {
+    "id": "morir-v",
+    "en": [
+      "to die"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "body-health"
+    ],
+    "example": {
+      "es": "Mi abuelo murió hace dos años.",
+      "en": "My grandfather died two years ago."
+    }
+  },
+  {
+    "id": "amigo-n",
+    "en": [
+      "friend"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi mejor amigo vive cerca de aquí.",
+      "en": "My best friend lives near here."
+    },
+    "article": "el"
+  },
+  {
+    "id": "tal-adj",
+    "en": [
+      "such"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Nunca he visto tal cosa.",
+      "en": "I have never seen such a thing."
+    }
+  },
+  {
+    "id": "momento-n",
+    "en": [
+      "moment"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Un momento, por favor, ahora vuelvo.",
+      "en": "One moment, please, I'll be right back."
+    },
+    "article": "el"
+  },
+  {
+    "id": "madre-n",
+    "en": [
+      "mother"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi madre cocina muy bien.",
+      "en": "My mother cooks very well."
+    },
+    "article": "la"
+  },
+  {
+    "id": "fuera-adv",
+    "en": [
+      "outside",
+      "out"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "Hoy vamos a comer fuera.",
+      "en": "Today we're going to eat out."
+    }
+  },
+  {
+    "id": "después-adv",
+    "en": [
+      "after",
+      "later",
+      "afterwards"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Después de comer, doy un paseo.",
+      "en": "After lunch, I go for a walk."
+    }
+  },
+  {
+    "id": "problema-n",
+    "en": [
+      "problem"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "No hay ningún problema, de verdad.",
+      "en": "There's no problem at all, really."
+    },
+    "article": "el"
+  },
+  {
+    "id": "mirar-v",
+    "en": [
+      "to look at",
+      "to watch"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "Me gusta mirar el mar desde aquí.",
+      "en": "I like looking at the sea from here."
+    }
+  },
+  {
+    "id": "hora-n",
+    "en": [
+      "hour",
+      "time"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "La clase dura una hora.",
+      "en": "The class lasts an hour."
+    },
+    "article": "la"
+  },
+  {
+    "id": "nuevo-adj",
+    "en": [
+      "new"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Me he comprado un móvil nuevo.",
+      "en": "I've bought myself a new mobile."
+    }
+  },
+  {
+    "id": "estado-n",
+    "en": [
+      "state",
+      "condition"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "society-politics",
+      "describing-things"
+    ],
+    "example": {
+      "es": "El coche está en buen estado.",
+      "en": "The car is in good condition."
+    },
+    "article": "el"
+  },
+  {
+    "id": "desde-prep",
+    "en": [
+      "from",
+      "since"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Vivo en este piso desde enero.",
+      "en": "I've lived in this flat since January."
+    }
+  },
+  {
+    "id": "mundo-n",
+    "en": [
+      "world"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "nature-weather",
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Quiero viajar por todo el mundo.",
+      "en": "I want to travel all over the world."
+    },
+    "article": "el"
+  },
+  {
+    "id": "lugar-n",
+    "en": [
+      "place"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "city-places"
+    ],
+    "example": {
+      "es": "Este es un lugar muy tranquilo.",
+      "en": "This is a very quiet place."
+    },
+    "article": "el"
+  },
+  {
+    "id": "claro-adj",
+    "en": [
+      "clear",
+      "light",
+      "of course"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things",
+      "colours-shapes"
+    ],
+    "example": {
+      "es": "Tu explicación es muy clara, gracias.",
+      "en": "Your explanation is very clear, thanks."
+    }
+  },
+  {
+    "id": "hijo-n",
+    "en": [
+      "son",
+      "child"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi hijo tiene cinco años.",
+      "en": "My son is five years old."
+    },
+    "article": "el"
+  },
+  {
+    "id": "dinero-n",
+    "en": [
+      "money"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "shopping-money"
+    ],
+    "example": {
+      "es": "No tengo dinero para el cine.",
+      "en": "I don't have money for the cinema."
+    },
+    "article": "el"
+  },
+  {
+    "id": "tipo-n",
+    "en": [
+      "type",
+      "kind",
+      "guy"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "¿Qué tipo de música te gusta?",
+      "en": "What kind of music do you like?"
+    },
+    "article": "el"
+  },
+  {
+    "id": "había-v",
+    "en": [
+      "there was",
+      "there were",
+      "had"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Había mucha gente en el concierto.",
+      "en": "There were a lot of people at the concert."
+    }
+  },
+  {
+    "id": "les-det",
+    "en": [
+      "to them",
+      "them",
+      "to you"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Les escribo a mis abuelos cada semana.",
+      "en": "I write to my grandparents every week."
+    },
+    "pos": "pron"
+  },
+  {
+    "id": "trabajar-v",
+    "en": [
+      "to work"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Trabajo en una oficina del centro.",
+      "en": "I work in an office in the centre."
+    }
+  },
+  {
+    "id": "mañana-adv",
+    "en": [
+      "tomorrow",
+      "morning"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Mañana tengo un examen de inglés.",
+      "en": "Tomorrow I have an English exam."
+    }
+  },
+  {
+    "id": "buscar-v",
+    "en": [
+      "to look for",
+      "to search for",
+      "to pick up"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Busco mis gafas por toda la casa.",
+      "en": "I'm looking for my glasses all over the house."
+    }
+  },
+  {
+    "id": "vale-n",
+    "en": [
+      "OK",
+      "all right"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "greetings-basics",
+      "communication"
+    ],
+    "example": {
+      "es": "Vale, nos vemos a las ocho.",
+      "en": "OK, see you at eight."
+    },
+    "pos": "interj"
+  },
+  {
+    "id": "espera-n",
+    "en": [
+      "wait",
+      "waiting"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "time-dates",
+      "transport-travel"
+    ],
+    "example": {
+      "es": "La sala de espera está llena de gente.",
+      "en": "The waiting room is full of people."
+    },
+    "article": "la"
+  },
+  {
+    "id": "donde-adv",
+    "en": [
+      "where"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Esta es la casa donde vivo.",
+      "en": "This is the house where I live."
+    }
+  },
+  {
+    "id": "allí-adv",
+    "en": [
+      "there"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "Hay un banco allí, al lado del bar.",
+      "en": "There's a bank there, next to the bar."
+    }
+  },
+  {
+    "id": "escuchar-v",
+    "en": [
+      "to listen to",
+      "to hear"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "communication",
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "Me gusta escuchar música por la noche.",
+      "en": "I like listening to music at night."
+    }
+  },
+  {
+    "id": "menos-adv",
+    "en": [
+      "less",
+      "fewer",
+      "minus"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "quantities-measures"
+    ],
+    "example": {
+      "es": "Ahora como menos carne que antes.",
+      "en": "Now I eat less meat than before."
+    }
+  },
+  {
+    "id": "ninguno-det",
+    "en": [
+      "no",
+      "none",
+      "any"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "No tengo ningún problema con eso.",
+      "en": "I don't have any problem with that."
+    }
+  },
+  {
+    "id": "mal-adv",
+    "en": [
+      "badly",
+      "bad",
+      "wrong"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Hoy he dormido muy mal.",
+      "en": "I slept very badly last night."
+    }
+  },
+  {
+    "id": "importar-v",
+    "en": [
+      "to matter",
+      "to mind",
+      "to import"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "thinking-knowing",
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Eso no importa, de verdad.",
+      "en": "That doesn't matter, really."
+    }
+  },
+  {
+    "id": "perder-v",
+    "en": [
+      "to lose",
+      "to miss"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Siempre pierdo las llaves de casa.",
+      "en": "I always lose my house keys."
+    }
+  },
+  {
+    "id": "preguntar-v",
+    "en": [
+      "to ask"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Voy a preguntar el precio en la tienda.",
+      "en": "I'm going to ask the price in the shop."
+    }
+  },
+  {
+    "id": "mamá-n",
+    "en": [
+      "mum",
+      "mom"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mamá, ¿qué hay para cenar?",
+      "en": "Mum, what's for dinner?"
+    },
+    "article": "la"
+  },
+  {
+    "id": "intentar-v",
+    "en": [
+      "to try"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "Intento hablar español todos los días.",
+      "en": "I try to speak Spanish every day."
+    }
+  },
+  {
+    "id": "luego-adv",
+    "en": [
+      "later",
+      "then"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Hasta luego, nos vemos mañana.",
+      "en": "See you later, see you tomorrow."
+    }
+  },
+  {
+    "id": "papá-n",
+    "en": [
+      "dad"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Papá, ¿me llevas al colegio?",
+      "en": "Dad, will you take me to school?"
+    },
+    "article": "el"
+  },
+  {
+    "id": "hoy-adv",
+    "en": [
+      "today"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Hoy hace mucho calor en la ciudad.",
+      "en": "It's very hot in the city today."
+    }
+  },
+  {
+    "id": "tres-num",
+    "en": [
+      "three"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "numbers"
+    ],
+    "example": {
+      "es": "Mi hermana tiene tres hijos.",
+      "en": "My sister has three children."
+    }
+  },
+  {
+    "id": "tanto-det",
+    "en": [
+      "so much",
+      "so many",
+      "as much"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "quantities-measures"
+    ],
+    "example": {
+      "es": "Hoy tengo tanto trabajo en la oficina.",
+      "en": "Today I have so much work at the office."
+    }
+  },
+  {
+    "id": "entrar-v",
+    "en": [
+      "to enter",
+      "to go in",
+      "to come in"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "Puedes entrar, la puerta está abierta.",
+      "en": "You can come in, the door is open."
+    }
+  },
+  {
+    "id": "nombre-n",
+    "en": [
+      "name"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "greetings-basics"
+    ],
+    "example": {
+      "es": "¿Cuál es tu nombre completo?",
+      "en": "What is your full name?"
+    },
+    "article": "el"
+  },
+  {
+    "id": "oye-interj",
+    "en": [
+      "hey",
+      "listen"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Oye, ¿tienes un momento para hablar?",
+      "en": "Hey, do you have a moment to talk?"
+    }
+  },
+  {
+    "id": "pedir-v",
+    "en": [
+      "to ask for",
+      "to order"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "food-drink",
+      "communication"
+    ],
+    "example": {
+      "es": "Voy a pedir una pizza para cenar.",
+      "en": "I'm going to order a pizza for dinner."
+    }
+  },
+  {
+    "id": "acabar-v",
+    "en": [
+      "to finish",
+      "to end",
+      "to have just"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "La película acaba a las diez.",
+      "en": "The film finishes at ten."
+    }
+  },
+  {
+    "id": "parte-n",
+    "en": [
+      "part",
+      "side",
+      "place"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "quantities-measures"
+    ],
+    "example": {
+      "es": "Esta es la parte más bonita de la ciudad.",
+      "en": "This is the most beautiful part of the city."
+    },
+    "article": "la"
+  },
+  {
+    "id": "mano-n",
+    "en": [
+      "hand"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "body-health"
+    ],
+    "example": {
+      "es": "Lávate las manos antes de comer.",
+      "en": "Wash your hands before eating."
+    },
+    "article": "la"
+  }
+]
