@@ -1,0 +1,74 @@
+import type { POS } from './kaikki.ts';
+import type { IrregularForm } from './irregulars.ts';
+import type { RankedLemma } from './rank.ts';
+
+export const POS_CODE: Record<POS, string> = {
+  noun: 'n',
+  verb: 'v',
+  adj: 'adj',
+  adv: 'adv',
+  pron: 'pron',
+  prep: 'prep',
+  conj: 'conj',
+  det: 'det',
+  interj: 'interj',
+  num: 'num',
+  phrase: 'phr',
+};
+
+export const wordId = (lemma: string, pos: POS) => `${lemma}-${POS_CODE[pos]}`;
+
+export type BatchItem = {
+  id: string;
+  lemma: string;
+  posCandidates: POS[];
+  gender?: 'm' | 'f' | 'mf';
+  forms?: { fem?: string; plural?: string };
+  glosses: RankedLemma['glosses'];
+  count: number;
+  inflections: string[];
+  formOf?: { lemmaIds: string[]; description: string };
+};
+
+/** Top `lemmaCount` ranked lemmas in rank order, then the irregular-form cards by descending count. */
+export function makeBatchItems(
+  ranked: RankedLemma[],
+  irregulars: (IrregularForm & { count: number })[],
+  lemmaCount: number,
+): BatchItem[] {
+  const lemmaItems = ranked.slice(0, lemmaCount).map((r): BatchItem => {
+    const item: BatchItem = {
+      id: wordId(r.lemma, r.pos[0]!),
+      lemma: r.lemma,
+      posCandidates: r.pos,
+      glosses: r.glosses,
+      count: r.count,
+      inflections: r.inflections,
+    };
+    if (r.gender) item.gender = r.gender;
+    if (Object.keys(r.forms).length > 0) item.forms = r.forms;
+    return item;
+  });
+  const formItems = [...irregulars]
+    .sort((a, b) => b.count - a.count || (a.form < b.form ? -1 : 1))
+    .map((f): BatchItem => ({
+      id: `${f.form}-form`,
+      lemma: f.form,
+      posCandidates: ['verb'],
+      glosses: {},
+      count: f.count,
+      inflections: [f.form],
+      formOf: {
+        lemmaIds: f.lemmas.map((l) => wordId(l, 'verb')),
+        description: f.description,
+      },
+    }));
+  return [...lemmaItems, ...formItems];
+}
+
+export function splitBatches<T>(items: T[], size = 200): T[][] {
+  const batches: T[][] = [];
+  for (let i = 0; i < items.length; i += size)
+    batches.push(items.slice(i, i + size));
+  return batches;
+}

@@ -6,3 +6,7 @@ package-lock.json
 *.md
 .superpowers
 data/interim
+data/enrich
+data/enriched
+data/review
+public/data

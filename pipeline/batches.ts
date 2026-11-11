@@ -1,0 +1,36 @@
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { makeBatchItems, splitBatches } from './lib/batches.ts';
+import type { IrregularCandidate, IrregularForm } from './lib/irregulars.ts';
+import type { RankedLemma } from './lib/rank.ts';
+
+const LEMMA_COUNT = 1000;
+const read = <T>(path: string) => JSON.parse(readFileSync(path, 'utf8')) as T;
+
+const ranked = read<RankedLemma[]>('data/interim/ranked.json');
+const curated = read<IrregularForm[]>('data/curated/irregular-forms.json');
+const candidates = read<IrregularCandidate[]>(
+  'data/interim/irregular-candidates.json',
+);
+
+// Only `count` comes from the candidates; their `lemmas` carry homograph noise.
+const countOf = new Map(candidates.map((c) => [c.form, c.count]));
+const missing = curated.filter((f) => !countOf.has(f.form)).map((f) => f.form);
+if (missing.length > 0) {
+  console.error(
+    `curated irregular forms missing from irregular-candidates.json: ${missing.join(', ')}`,
+  );
+  process.exit(1);
+}
+const irregulars = curated.map((f) => ({ ...f, count: countOf.get(f.form)! }));
+
+const items = makeBatchItems(ranked, irregulars, LEMMA_COUNT);
+mkdirSync('data/enrich', { recursive: true });
+const batches = splitBatches(items);
+batches.forEach((batch, i) => {
+  const name = String(i + 1).padStart(3, '0');
+  writeFileSync(
+    `data/enrich/batch-${name}.input.json`,
+    JSON.stringify(batch, null, 2) + '\n',
+  );
+});
+console.log(`wrote ${batches.length} batches, ${items.length} items`);

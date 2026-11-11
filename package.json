@@ -16,7 +16,11 @@
     "icons": "pwa-assets-generator",
     "pipeline:fetch": "tsx pipeline/fetch.ts",
     "pipeline:rank": "tsx pipeline/rank.ts",
-    "pipeline:irregulars": "tsx pipeline/irregulars.ts"
+    "pipeline:irregulars": "tsx pipeline/irregulars.ts",
+    "pipeline:batches": "tsx pipeline/batches.ts",
+    "pipeline:validate-batch": "tsx pipeline/validate-batch.ts",
+    "pipeline:build": "tsx pipeline/build.ts",
+    "pipeline:review": "tsx pipeline/review.ts"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^5.3.0",

@@ -1,0 +1,67 @@
+import { describe, expect, test } from 'vitest';
+import { makeBatchItems, splitBatches, type BatchItem } from './batches.ts';
+import type { RankedLemma } from './rank.ts';
+
+const ranked = (
+  lemma: string,
+  rank: number,
+  over: Partial<RankedLemma> = {},
+): RankedLemma => ({
+  lemma,
+  count: 1000 - rank,
+  rank,
+  pos: ['noun'],
+  forms: {},
+  inflections: [],
+  glosses: {},
+  ...over,
+});
+
+describe('makeBatchItems', () => {
+  const lemmas = [
+    ranked('perro', 1, {
+      pos: ['noun', 'adj'],
+      gender: 'm',
+      inflections: ['perra'],
+    }),
+    ranked('ser', 2, { pos: ['verb'] }),
+    ranked('gato', 3),
+  ];
+  const irregulars = [
+    { form: 'fue', lemmas: ['ir', 'ser'], description: 'preterite', count: 50 },
+  ];
+
+  test('covers the top lemmaCount lemmas; id uses posCandidates[0]', () => {
+    const items = makeBatchItems(lemmas, [], 2);
+    expect(items.map((i) => i.id)).toEqual(['perro-n', 'ser-v']);
+    expect(items[0]).toMatchObject({
+      lemma: 'perro',
+      posCandidates: ['noun', 'adj'],
+      gender: 'm',
+      count: 999,
+      inflections: ['perra'],
+    });
+  });
+
+  test('irregular items are <form>-form, formOf <lemma>-v, inflections [form]', () => {
+    const items = makeBatchItems(lemmas, irregulars, 1);
+    expect(items[1]).toMatchObject({
+      id: 'fue-form',
+      lemma: 'fue',
+      posCandidates: ['verb'],
+      count: 50,
+      inflections: ['fue'],
+      formOf: { lemmaIds: ['ir-v', 'ser-v'], description: 'preterite' },
+    });
+  });
+});
+
+test('splitBatches keeps rank order in batches of 200', () => {
+  const items = Array.from(
+    { length: 450 },
+    (_, i) => ({ id: `w${i}` }) as BatchItem,
+  );
+  const batches = splitBatches(items);
+  expect(batches.map((b) => b.length)).toEqual([200, 200, 50]);
+  expect(batches[1]![0]!.id).toBe('w200');
+});

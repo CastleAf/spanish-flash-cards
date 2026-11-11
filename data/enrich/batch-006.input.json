@@ -1,0 +1,3451 @@
+[
+  {
+    "id": "es-form",
+    "lemma": "es",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 6993497,
+    "inflections": [
+      "es"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ser-v"
+      ],
+      "description": "3rd person singular present"
+    }
+  },
+  {
+    "id": "está-form",
+    "lemma": "está",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 2433246,
+    "inflections": [
+      "está"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "estar-v"
+      ],
+      "description": "3rd person singular present"
+    }
+  },
+  {
+    "id": "estoy-form",
+    "lemma": "estoy",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 1092574,
+    "inflections": [
+      "estoy"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "estar-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "ha-form",
+    "lemma": "ha",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 1071928,
+    "inflections": [
+      "ha"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "haber-v"
+      ],
+      "description": "3rd person singular present"
+    }
+  },
+  {
+    "id": "vamos-form",
+    "lemma": "vamos",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 1049315,
+    "inflections": [
+      "vamos"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v"
+      ],
+      "description": "1st person plural present"
+    }
+  },
+  {
+    "id": "hay-form",
+    "lemma": "hay",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 1014288,
+    "inflections": [
+      "hay"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "haber-v"
+      ],
+      "description": "impersonal present ('there is / there are')"
+    }
+  },
+  {
+    "id": "tengo-form",
+    "lemma": "tengo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 954371,
+    "inflections": [
+      "tengo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "estás-form",
+    "lemma": "estás",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 917354,
+    "inflections": [
+      "estás"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "estar-v"
+      ],
+      "description": "2nd person singular present"
+    }
+  },
+  {
+    "id": "sé-form",
+    "lemma": "sé",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 911639,
+    "inflections": [
+      "sé"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "saber-v",
+        "ser-v"
+      ],
+      "description": "1st person singular present (saber); 2nd person singular imperative (ser)"
+    }
+  },
+  {
+    "id": "he-form",
+    "lemma": "he",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 820376,
+    "inflections": [
+      "he"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "haber-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "tiene-form",
+    "lemma": "tiene",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 807065,
+    "inflections": [
+      "tiene"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "3rd person singular present"
+    }
+  },
+  {
+    "id": "puedo-form",
+    "lemma": "puedo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 806048,
+    "inflections": [
+      "puedo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poder-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "quiero-form",
+    "lemma": "quiero",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 798831,
+    "inflections": [
+      "quiero"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "querer-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "fue-form",
+    "lemma": "fue",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 781449,
+    "inflections": [
+      "fue"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v",
+        "ser-v"
+      ],
+      "description": "3rd person singular preterite"
+    }
+  },
+  {
+    "id": "era-form",
+    "lemma": "era",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 765725,
+    "inflections": [
+      "era"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ser-v"
+      ],
+      "description": "1st/3rd person singular imperfect"
+    }
+  },
+  {
+    "id": "soy-form",
+    "lemma": "soy",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 745166,
+    "inflections": [
+      "soy"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ser-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "son-form",
+    "lemma": "son",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 671394,
+    "inflections": [
+      "son"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ser-v"
+      ],
+      "description": "3rd person plural present"
+    }
+  },
+  {
+    "id": "tienes-form",
+    "lemma": "tienes",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 670767,
+    "inflections": [
+      "tienes"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "2nd person singular present"
+    }
+  },
+  {
+    "id": "voy-form",
+    "lemma": "voy",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 639418,
+    "inflections": [
+      "voy"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "eres-form",
+    "lemma": "eres",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 630024,
+    "inflections": [
+      "eres"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ser-v"
+      ],
+      "description": "2nd person singular present"
+    }
+  },
+  {
+    "id": "va-form",
+    "lemma": "va",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 535397,
+    "inflections": [
+      "va"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v"
+      ],
+      "description": "3rd person singular present"
+    }
+  },
+  {
+    "id": "quieres-form",
+    "lemma": "quieres",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 515465,
+    "inflections": [
+      "quieres"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "querer-v"
+      ],
+      "description": "2nd person singular present"
+    }
+  },
+  {
+    "id": "has-form",
+    "lemma": "has",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 492533,
+    "inflections": [
+      "has"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "haber-v"
+      ],
+      "description": "2nd person singular present"
+    }
+  },
+  {
+    "id": "están-form",
+    "lemma": "están",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 471887,
+    "inflections": [
+      "están"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "estar-v"
+      ],
+      "description": "3rd person plural present"
+    }
+  },
+  {
+    "id": "puedes-form",
+    "lemma": "puedes",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 463318,
+    "inflections": [
+      "puedes"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poder-v"
+      ],
+      "description": "2nd person singular present"
+    }
+  },
+  {
+    "id": "hecho-form",
+    "lemma": "hecho",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 391011,
+    "inflections": [
+      "hecho"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "past participle"
+    }
+  },
+  {
+    "id": "sea-form",
+    "lemma": "sea",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 352790,
+    "inflections": [
+      "sea"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ser-v"
+      ],
+      "description": "1st/3rd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "dijo-form",
+    "lemma": "dijo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 342900,
+    "inflections": [
+      "dijo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "3rd person singular preterite"
+    }
+  },
+  {
+    "id": "quiere-form",
+    "lemma": "quiere",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 332148,
+    "inflections": [
+      "quiere"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "querer-v"
+      ],
+      "description": "3rd person singular present"
+    }
+  },
+  {
+    "id": "podría-form",
+    "lemma": "podría",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 329332,
+    "inflections": [
+      "podría"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poder-v"
+      ],
+      "description": "1st/3rd person singular conditional"
+    }
+  },
+  {
+    "id": "vas-form",
+    "lemma": "vas",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 327127,
+    "inflections": [
+      "vas"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v"
+      ],
+      "description": "2nd person singular present"
+    }
+  },
+  {
+    "id": "fuera-form",
+    "lemma": "fuera",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 311571,
+    "inflections": [
+      "fuera"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v",
+        "ser-v"
+      ],
+      "description": "1st/3rd person singular imperfect subjunctive"
+    }
+  },
+  {
+    "id": "han-form",
+    "lemma": "han",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 308501,
+    "inflections": [
+      "han"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "haber-v"
+      ],
+      "description": "3rd person plural present"
+    }
+  },
+  {
+    "id": "dice-form",
+    "lemma": "dice",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 240795,
+    "inflections": [
+      "dice"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "3rd person singular present"
+    }
+  },
+  {
+    "id": "dije-form",
+    "lemma": "dije",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 235936,
+    "inflections": [
+      "dije"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "1st person singular preterite"
+    }
+  },
+  {
+    "id": "oye-form",
+    "lemma": "oye",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 234324,
+    "inflections": [
+      "oye"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "oír-v"
+      ],
+      "description": "3rd person singular present; 2nd person singular imperative"
+    }
+  },
+  {
+    "id": "visto-form",
+    "lemma": "visto",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 206949,
+    "inflections": [
+      "visto"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ver-v"
+      ],
+      "description": "past participle"
+    }
+  },
+  {
+    "id": "tienen-form",
+    "lemma": "tienen",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 200708,
+    "inflections": [
+      "tienen"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "3rd person plural present"
+    }
+  },
+  {
+    "id": "hemos-form",
+    "lemma": "hemos",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 200028,
+    "inflections": [
+      "hemos"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "haber-v"
+      ],
+      "description": "1st person plural present"
+    }
+  },
+  {
+    "id": "hizo-form",
+    "lemma": "hizo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 196192,
+    "inflections": [
+      "hizo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "3rd person singular preterite"
+    }
+  },
+  {
+    "id": "ven-form",
+    "lemma": "ven",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 193452,
+    "inflections": [
+      "ven"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "venir-v",
+        "ver-v"
+      ],
+      "description": "2nd person singular imperative (venir); 3rd person plural present (ver)"
+    }
+  },
+  {
+    "id": "dicho-form",
+    "lemma": "dicho",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 187895,
+    "inflections": [
+      "dicho"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "past participle"
+    }
+  },
+  {
+    "id": "ve-form",
+    "lemma": "ve",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 179427,
+    "inflections": [
+      "ve"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v",
+        "ver-v"
+      ],
+      "description": "2nd person singular imperative (ir); 3rd person singular present (ver)"
+    }
+  },
+  {
+    "id": "vaya-form",
+    "lemma": "vaya",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 162833,
+    "inflections": [
+      "vaya"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v"
+      ],
+      "description": "1st/3rd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "veo-form",
+    "lemma": "veo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 162326,
+    "inflections": [
+      "veo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ver-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "digo-form",
+    "lemma": "digo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 153149,
+    "inflections": [
+      "digo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "van-form",
+    "lemma": "van",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 153024,
+    "inflections": [
+      "van"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v"
+      ],
+      "description": "3rd person plural present"
+    }
+  },
+  {
+    "id": "somos-form",
+    "lemma": "somos",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 151256,
+    "inflections": [
+      "somos"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ser-v"
+      ],
+      "description": "1st person plural present"
+    }
+  },
+  {
+    "id": "pueden-form",
+    "lemma": "pueden",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 148183,
+    "inflections": [
+      "pueden"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poder-v"
+      ],
+      "description": "3rd person plural present"
+    }
+  },
+  {
+    "id": "hice-form",
+    "lemma": "hice",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 144174,
+    "inflections": [
+      "hice"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "1st person singular preterite"
+    }
+  },
+  {
+    "id": "muerto-form",
+    "lemma": "muerto",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 137301,
+    "inflections": [
+      "muerto"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "morir-v"
+      ],
+      "description": "past participle"
+    }
+  },
+  {
+    "id": "iba-form",
+    "lemma": "iba",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 135256,
+    "inflections": [
+      "iba"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v"
+      ],
+      "description": "1st/3rd person singular imperfect"
+    }
+  },
+  {
+    "id": "supongo-form",
+    "lemma": "supongo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 134885,
+    "inflections": [
+      "supongo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "suponer-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "vi-form",
+    "lemma": "vi",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 119856,
+    "inflections": [
+      "vi"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ver-v"
+      ],
+      "description": "1st person singular preterite"
+    }
+  },
+  {
+    "id": "dijiste-form",
+    "lemma": "dijiste",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 119038,
+    "inflections": [
+      "dijiste"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "2nd person singular preterite"
+    }
+  },
+  {
+    "id": "haré-form",
+    "lemma": "haré",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 117579,
+    "inflections": [
+      "haré"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "1st person singular future"
+    }
+  },
+  {
+    "id": "viene-form",
+    "lemma": "viene",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 114395,
+    "inflections": [
+      "viene"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "venir-v"
+      ],
+      "description": "3rd person singular present"
+    }
+  },
+  {
+    "id": "venga-form",
+    "lemma": "venga",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 114109,
+    "inflections": [
+      "venga"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "venir-v"
+      ],
+      "description": "1st/3rd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "haya-form",
+    "lemma": "haya",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 106729,
+    "inflections": [
+      "haya"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "haber-v"
+      ],
+      "description": "1st/3rd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "hubiera-form",
+    "lemma": "hubiera",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 104473,
+    "inflections": [
+      "hubiera"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "haber-v"
+      ],
+      "description": "1st/3rd person singular imperfect subjunctive"
+    }
+  },
+  {
+    "id": "hago-form",
+    "lemma": "hago",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 103901,
+    "inflections": [
+      "hago"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "dices-form",
+    "lemma": "dices",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 103279,
+    "inflections": [
+      "dices"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "2nd person singular present"
+    }
+  },
+  {
+    "id": "hiciste-form",
+    "lemma": "hiciste",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 102722,
+    "inflections": [
+      "hiciste"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "2nd person singular preterite"
+    }
+  },
+  {
+    "id": "pueda-form",
+    "lemma": "pueda",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 101487,
+    "inflections": [
+      "pueda"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poder-v"
+      ],
+      "description": "1st/3rd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "fui-form",
+    "lemma": "fui",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 99366,
+    "inflections": [
+      "fui"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v",
+        "ser-v"
+      ],
+      "description": "1st person singular preterite"
+    }
+  },
+  {
+    "id": "quieren-form",
+    "lemma": "quieren",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 94018,
+    "inflections": [
+      "quieren"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "querer-v"
+      ],
+      "description": "3rd person plural present"
+    }
+  },
+  {
+    "id": "vete-form",
+    "lemma": "vete",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 93782,
+    "inflections": [
+      "vete"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v"
+      ],
+      "description": "2nd person singular imperative + te"
+    }
+  },
+  {
+    "id": "diciendo-form",
+    "lemma": "diciendo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 90048,
+    "inflections": [
+      "diciendo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "gerund"
+    }
+  },
+  {
+    "id": "esté-form",
+    "lemma": "esté",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 89826,
+    "inflections": [
+      "esté"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "estar-v"
+      ],
+      "description": "1st/3rd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "eran-form",
+    "lemma": "eran",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 89418,
+    "inflections": [
+      "eran"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ser-v"
+      ],
+      "description": "3rd person plural imperfect"
+    }
+  },
+  {
+    "id": "conozco-form",
+    "lemma": "conozco",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 87429,
+    "inflections": [
+      "conozco"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "conocer-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "vino-form",
+    "lemma": "vino",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 86406,
+    "inflections": [
+      "vino"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "venir-v"
+      ],
+      "description": "3rd person singular preterite"
+    }
+  },
+  {
+    "id": "haga-form",
+    "lemma": "haga",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 85884,
+    "inflections": [
+      "haga"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "1st/3rd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "fueron-form",
+    "lemma": "fueron",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 84181,
+    "inflections": [
+      "fueron"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v",
+        "ser-v"
+      ],
+      "description": "3rd person plural preterite"
+    }
+  },
+  {
+    "id": "dime-form",
+    "lemma": "dime",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 84079,
+    "inflections": [
+      "dime"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "2nd person singular imperative + me"
+    }
+  },
+  {
+    "id": "tuve-form",
+    "lemma": "tuve",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 83608,
+    "inflections": [
+      "tuve"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "1st person singular preterite"
+    }
+  },
+  {
+    "id": "podrías-form",
+    "lemma": "podrías",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 82328,
+    "inflections": [
+      "podrías"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poder-v"
+      ],
+      "description": "2nd person singular conditional"
+    }
+  },
+  {
+    "id": "dicen-form",
+    "lemma": "dicen",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 80310,
+    "inflections": [
+      "dicen"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "3rd person plural present"
+    }
+  },
+  {
+    "id": "hagas-form",
+    "lemma": "hagas",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 79398,
+    "inflections": [
+      "hagas"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "2nd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "estuvo-form",
+    "lemma": "estuvo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 76639,
+    "inflections": [
+      "estuvo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "estar-v"
+      ],
+      "description": "3rd person singular preterite"
+    }
+  },
+  {
+    "id": "habría-form",
+    "lemma": "habría",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 74848,
+    "inflections": [
+      "habría"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "haber-v"
+      ],
+      "description": "1st/3rd person singular conditional"
+    }
+  },
+  {
+    "id": "dio-form",
+    "lemma": "dio",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 74745,
+    "inflections": [
+      "dio"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "dar-v"
+      ],
+      "description": "3rd person singular preterite"
+    }
+  },
+  {
+    "id": "tenga-form",
+    "lemma": "tenga",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 73994,
+    "inflections": [
+      "tenga"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "1st/3rd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "di-form",
+    "lemma": "di",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 72555,
+    "inflections": [
+      "di"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "dar-v",
+        "decir-v"
+      ],
+      "description": "1st person singular preterite (dar); 2nd person singular imperative (decir)"
+    }
+  },
+  {
+    "id": "murió-form",
+    "lemma": "murió",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 70466,
+    "inflections": [
+      "murió"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "morir-v"
+      ],
+      "description": "3rd person singular preterite"
+    }
+  },
+  {
+    "id": "diga-form",
+    "lemma": "diga",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 68941,
+    "inflections": [
+      "diga"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "1st/3rd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "digas-form",
+    "lemma": "digas",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 68227,
+    "inflections": [
+      "digas"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "2nd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "tuvo-form",
+    "lemma": "tuvo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 65130,
+    "inflections": [
+      "tuvo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "3rd person singular preterite"
+    }
+  },
+  {
+    "id": "puesto-form",
+    "lemma": "puesto",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 62949,
+    "inflections": [
+      "puesto"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poner-v"
+      ],
+      "description": "past participle"
+    }
+  },
+  {
+    "id": "haría-form",
+    "lemma": "haría",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 62547,
+    "inflections": [
+      "haría"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "1st/3rd person singular conditional"
+    }
+  },
+  {
+    "id": "diré-form",
+    "lemma": "diré",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 62193,
+    "inflections": [
+      "diré"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "1st person singular future"
+    }
+  },
+  {
+    "id": "habrá-form",
+    "lemma": "habrá",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 61821,
+    "inflections": [
+      "habrá"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "haber-v"
+      ],
+      "description": "3rd person singular future"
+    }
+  },
+  {
+    "id": "hará-form",
+    "lemma": "hará",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 59965,
+    "inflections": [
+      "hará"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "3rd person singular future"
+    }
+  },
+  {
+    "id": "quieras-form",
+    "lemma": "quieras",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 58704,
+    "inflections": [
+      "quieras"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "querer-v"
+      ],
+      "description": "2nd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "podríamos-form",
+    "lemma": "podríamos",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 58548,
+    "inflections": [
+      "podríamos"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poder-v"
+      ],
+      "description": "1st person plural conditional"
+    }
+  },
+  {
+    "id": "seas-form",
+    "lemma": "seas",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 54799,
+    "inflections": [
+      "seas"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ser-v"
+      ],
+      "description": "2nd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "haz-form",
+    "lemma": "haz",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 52344,
+    "inflections": [
+      "haz"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "2nd person singular imperative"
+    }
+  },
+  {
+    "id": "estuve-form",
+    "lemma": "estuve",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 51592,
+    "inflections": [
+      "estuve"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "estar-v"
+      ],
+      "description": "1st person singular preterite"
+    }
+  },
+  {
+    "id": "vuelto-form",
+    "lemma": "vuelto",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 51505,
+    "inflections": [
+      "vuelto"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "volver-v"
+      ],
+      "description": "past participle"
+    }
+  },
+  {
+    "id": "dile-form",
+    "lemma": "dile",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 51271,
+    "inflections": [
+      "dile"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "2nd person singular imperative + le"
+    }
+  },
+  {
+    "id": "vio-form",
+    "lemma": "vio",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 50756,
+    "inflections": [
+      "vio"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ver-v"
+      ],
+      "description": "3rd person singular preterite"
+    }
+  },
+  {
+    "id": "fuiste-form",
+    "lemma": "fuiste",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 50201,
+    "inflections": [
+      "fuiste"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v",
+        "ser-v"
+      ],
+      "description": "2nd person singular preterite"
+    }
+  },
+  {
+    "id": "quiera-form",
+    "lemma": "quiera",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 48299,
+    "inflections": [
+      "quiera"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "querer-v"
+      ],
+      "description": "1st/3rd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "viste-form",
+    "lemma": "viste",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 47962,
+    "inflections": [
+      "viste"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ver-v"
+      ],
+      "description": "2nd person singular preterite"
+    }
+  },
+  {
+    "id": "eras-form",
+    "lemma": "eras",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 46544,
+    "inflections": [
+      "eras"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ser-v"
+      ],
+      "description": "2nd person singular imperfect"
+    }
+  },
+  {
+    "id": "pudo-form",
+    "lemma": "pudo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 46533,
+    "inflections": [
+      "pudo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poder-v"
+      ],
+      "description": "3rd person singular preterite"
+    }
+  },
+  {
+    "id": "haremos-form",
+    "lemma": "haremos",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 46119,
+    "inflections": [
+      "haremos"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "1st person plural future"
+    }
+  },
+  {
+    "id": "pude-form",
+    "lemma": "pude",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 44614,
+    "inflections": [
+      "pude"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poder-v"
+      ],
+      "description": "1st person singular preterite"
+    }
+  },
+  {
+    "id": "traje-form",
+    "lemma": "traje",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 44234,
+    "inflections": [
+      "traje"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "traer-v"
+      ],
+      "description": "1st person singular preterite"
+    }
+  },
+  {
+    "id": "dijeron-form",
+    "lemma": "dijeron",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 44151,
+    "inflections": [
+      "dijeron"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "3rd person plural preterite"
+    }
+  },
+  {
+    "id": "sean-form",
+    "lemma": "sean",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 43979,
+    "inflections": [
+      "sean"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ser-v"
+      ],
+      "description": "3rd person plural present subjunctive"
+    }
+  },
+  {
+    "id": "tendrá-form",
+    "lemma": "tendrá",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 43656,
+    "inflections": [
+      "tendrá"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "3rd person singular future"
+    }
+  },
+  {
+    "id": "quisiera-form",
+    "lemma": "quisiera",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 42974,
+    "inflections": [
+      "quisiera"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "querer-v"
+      ],
+      "description": "1st/3rd person singular imperfect subjunctive"
+    }
+  },
+  {
+    "id": "hubo-form",
+    "lemma": "hubo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 42830,
+    "inflections": [
+      "hubo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "haber-v"
+      ],
+      "description": "3rd person singular preterite"
+    }
+  },
+  {
+    "id": "tengas-form",
+    "lemma": "tengas",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 42271,
+    "inflections": [
+      "tengas"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "2nd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "estés-form",
+    "lemma": "estés",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 42240,
+    "inflections": [
+      "estés"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "estar-v"
+      ],
+      "description": "2nd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "sal-form",
+    "lemma": "sal",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 41725,
+    "inflections": [
+      "sal"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "salir-v"
+      ],
+      "description": "2nd person singular imperative"
+    }
+  },
+  {
+    "id": "tendrás-form",
+    "lemma": "tendrás",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 41583,
+    "inflections": [
+      "tendrás"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "2nd person singular future"
+    }
+  },
+  {
+    "id": "hicieron-form",
+    "lemma": "hicieron",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 41321,
+    "inflections": [
+      "hicieron"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "3rd person plural preterite"
+    }
+  },
+  {
+    "id": "vámonos-form",
+    "lemma": "vámonos",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 40700,
+    "inflections": [
+      "vámonos"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v"
+      ],
+      "description": "1st person plural imperative + nos"
+    }
+  },
+  {
+    "id": "pudiera-form",
+    "lemma": "pudiera",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 39528,
+    "inflections": [
+      "pudiera"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poder-v"
+      ],
+      "description": "1st/3rd person singular imperfect subjunctive"
+    }
+  },
+  {
+    "id": "ten-form",
+    "lemma": "ten",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 39243,
+    "inflections": [
+      "ten"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "2nd person singular imperative"
+    }
+  },
+  {
+    "id": "diría-form",
+    "lemma": "diría",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 39163,
+    "inflections": [
+      "diría"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "1st/3rd person singular conditional"
+    }
+  },
+  {
+    "id": "vayas-form",
+    "lemma": "vayas",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 38593,
+    "inflections": [
+      "vayas"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v"
+      ],
+      "description": "2nd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "vine-form",
+    "lemma": "vine",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 38168,
+    "inflections": [
+      "vine"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "venir-v"
+      ],
+      "description": "1st person singular preterite"
+    }
+  },
+  {
+    "id": "hazlo-form",
+    "lemma": "hazlo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 37804,
+    "inflections": [
+      "hazlo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "2nd person singular imperative + lo"
+    }
+  },
+  {
+    "id": "tendré-form",
+    "lemma": "tendré",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 37662,
+    "inflections": [
+      "tendré"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "1st person singular future"
+    }
+  },
+  {
+    "id": "tendremos-form",
+    "lemma": "tendremos",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 37262,
+    "inflections": [
+      "tendremos"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "1st person plural future"
+    }
+  },
+  {
+    "id": "podrían-form",
+    "lemma": "podrían",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 36824,
+    "inflections": [
+      "podrían"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poder-v"
+      ],
+      "description": "3rd person plural conditional"
+    }
+  },
+  {
+    "id": "doy-form",
+    "lemma": "doy",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 36153,
+    "inflections": [
+      "doy"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "dar-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "hicimos-form",
+    "lemma": "hicimos",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 36096,
+    "inflections": [
+      "hicimos"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "1st person plural preterite"
+    }
+  },
+  {
+    "id": "vienen-form",
+    "lemma": "vienen",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 35533,
+    "inflections": [
+      "vienen"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "venir-v"
+      ],
+      "description": "3rd person plural present"
+    }
+  },
+  {
+    "id": "puedas-form",
+    "lemma": "puedas",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 34446,
+    "inflections": [
+      "puedas"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poder-v"
+      ],
+      "description": "2nd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "puso-form",
+    "lemma": "puso",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 34438,
+    "inflections": [
+      "puso"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poner-v"
+      ],
+      "description": "3rd person singular preterite"
+    }
+  },
+  {
+    "id": "harás-form",
+    "lemma": "harás",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 33809,
+    "inflections": [
+      "harás"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "2nd person singular future"
+    }
+  },
+  {
+    "id": "estuviera-form",
+    "lemma": "estuviera",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 33794,
+    "inflections": [
+      "estuviera"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "estar-v"
+      ],
+      "description": "1st/3rd person singular imperfect subjunctive"
+    }
+  },
+  {
+    "id": "tendría-form",
+    "lemma": "tendría",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 33574,
+    "inflections": [
+      "tendría"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "1st/3rd person singular conditional"
+    }
+  },
+  {
+    "id": "quise-form",
+    "lemma": "quise",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 32250,
+    "inflections": [
+      "quise"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "querer-v"
+      ],
+      "description": "1st person singular preterite"
+    }
+  },
+  {
+    "id": "vienes-form",
+    "lemma": "vienes",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 32150,
+    "inflections": [
+      "vienes"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "venir-v"
+      ],
+      "description": "2nd person singular present"
+    }
+  },
+  {
+    "id": "veamos-form",
+    "lemma": "veamos",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 31449,
+    "inflections": [
+      "veamos"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ver-v"
+      ],
+      "description": "1st person plural present subjunctive"
+    }
+  },
+  {
+    "id": "hayas-form",
+    "lemma": "hayas",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 29081,
+    "inflections": [
+      "hayas"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "haber-v"
+      ],
+      "description": "2nd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "sepa-form",
+    "lemma": "sepa",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 28810,
+    "inflections": [
+      "sepa"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "saber-v"
+      ],
+      "description": "1st/3rd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "tuvimos-form",
+    "lemma": "tuvimos",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 28633,
+    "inflections": [
+      "tuvimos"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "1st person plural preterite"
+    }
+  },
+  {
+    "id": "vea-form",
+    "lemma": "vea",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 27885,
+    "inflections": [
+      "vea"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ver-v"
+      ],
+      "description": "1st/3rd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "vayan-form",
+    "lemma": "vayan",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 27643,
+    "inflections": [
+      "vayan"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v"
+      ],
+      "description": "3rd person plural present subjunctive"
+    }
+  },
+  {
+    "id": "tuviera-form",
+    "lemma": "tuviera",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 26513,
+    "inflections": [
+      "tuviera"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "1st/3rd person singular imperfect subjunctive"
+    }
+  },
+  {
+    "id": "hagan-form",
+    "lemma": "hagan",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 26381,
+    "inflections": [
+      "hagan"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "3rd person plural present subjunctive"
+    }
+  },
+  {
+    "id": "fuimos-form",
+    "lemma": "fuimos",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 25657,
+    "inflections": [
+      "fuimos"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v",
+        "ser-v"
+      ],
+      "description": "1st person plural preterite"
+    }
+  },
+  {
+    "id": "salga-form",
+    "lemma": "salga",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 25286,
+    "inflections": [
+      "salga"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "salir-v"
+      ],
+      "description": "1st/3rd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "dieron-form",
+    "lemma": "dieron",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 24125,
+    "inflections": [
+      "dieron"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "dar-v"
+      ],
+      "description": "3rd person plural preterite"
+    }
+  },
+  {
+    "id": "podrá-form",
+    "lemma": "podrá",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 23914,
+    "inflections": [
+      "podrá"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poder-v"
+      ],
+      "description": "3rd person singular future"
+    }
+  },
+  {
+    "id": "estuviste-form",
+    "lemma": "estuviste",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 23886,
+    "inflections": [
+      "estuviste"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "estar-v"
+      ],
+      "description": "2nd person singular preterite"
+    }
+  },
+  {
+    "id": "escrito-form",
+    "lemma": "escrito",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 23334,
+    "inflections": [
+      "escrito"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "escribir-v"
+      ],
+      "description": "past participle"
+    }
+  },
+  {
+    "id": "estén-form",
+    "lemma": "estén",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 23127,
+    "inflections": [
+      "estén"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "estar-v"
+      ],
+      "description": "3rd person plural present subjunctive"
+    }
+  },
+  {
+    "id": "ibas-form",
+    "lemma": "ibas",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 22845,
+    "inflections": [
+      "ibas"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v"
+      ],
+      "description": "2nd person singular imperfect"
+    }
+  },
+  {
+    "id": "vayamos-form",
+    "lemma": "vayamos",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 22640,
+    "inflections": [
+      "vayamos"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v"
+      ],
+      "description": "1st person plural present subjunctive"
+    }
+  },
+  {
+    "id": "vendrá-form",
+    "lemma": "vendrá",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 22548,
+    "inflections": [
+      "vendrá"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "venir-v"
+      ],
+      "description": "3rd person singular future"
+    }
+  },
+  {
+    "id": "yendo-form",
+    "lemma": "yendo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 22518,
+    "inflections": [
+      "yendo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v"
+      ],
+      "description": "gerund"
+    }
+  },
+  {
+    "id": "hagamos-form",
+    "lemma": "hagamos",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 22349,
+    "inflections": [
+      "hagamos"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "1st person plural present subjunctive"
+    }
+  },
+  {
+    "id": "cayó-form",
+    "lemma": "cayó",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 22244,
+    "inflections": [
+      "cayó"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "caer-v"
+      ],
+      "description": "3rd person singular preterite"
+    }
+  },
+  {
+    "id": "vengan-form",
+    "lemma": "vengan",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 22202,
+    "inflections": [
+      "vengan"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "venir-v"
+      ],
+      "description": "3rd person plural present subjunctive"
+    }
+  },
+  {
+    "id": "hubiese-form",
+    "lemma": "hubiese",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 22099,
+    "inflections": [
+      "hubiese"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "haber-v"
+      ],
+      "description": "1st/3rd person singular imperfect subjunctive"
+    }
+  },
+  {
+    "id": "tuviste-form",
+    "lemma": "tuviste",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 22061,
+    "inflections": [
+      "tuviste"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "2nd person singular preterite"
+    }
+  },
+  {
+    "id": "sois-form",
+    "lemma": "sois",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 21542,
+    "inflections": [
+      "sois"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ser-v"
+      ],
+      "description": "2nd person plural present"
+    }
+  },
+  {
+    "id": "vengo-form",
+    "lemma": "vengo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 21415,
+    "inflections": [
+      "vengo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "venir-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "roto-form",
+    "lemma": "roto",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 20900,
+    "inflections": [
+      "roto"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "romper-v"
+      ],
+      "description": "past participle"
+    }
+  },
+  {
+    "id": "puse-form",
+    "lemma": "puse",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 20843,
+    "inflections": [
+      "puse"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poner-v"
+      ],
+      "description": "1st person singular preterite"
+    }
+  },
+  {
+    "id": "abierto-form",
+    "lemma": "abierto",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 19934,
+    "inflections": [
+      "abierto"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "abrir-v"
+      ],
+      "description": "past participle"
+    }
+  },
+  {
+    "id": "trajo-form",
+    "lemma": "trajo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 19847,
+    "inflections": [
+      "trajo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "traer-v"
+      ],
+      "description": "3rd person singular preterite"
+    }
+  },
+  {
+    "id": "tengan-form",
+    "lemma": "tengan",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 19713,
+    "inflections": [
+      "tengan"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "tener-v"
+      ],
+      "description": "3rd person plural present subjunctive"
+    }
+  },
+  {
+    "id": "diste-form",
+    "lemma": "diste",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 19621,
+    "inflections": [
+      "diste"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "dar-v"
+      ],
+      "description": "2nd person singular preterite"
+    }
+  },
+  {
+    "id": "hiciera-form",
+    "lemma": "hiciera",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 19472,
+    "inflections": [
+      "hiciera"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "hacer-v"
+      ],
+      "description": "1st/3rd person singular imperfect subjunctive"
+    }
+  },
+  {
+    "id": "agradezco-form",
+    "lemma": "agradezco",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 19454,
+    "inflections": [
+      "agradezco"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "agradecer-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "sepas-form",
+    "lemma": "sepas",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 19411,
+    "inflections": [
+      "sepas"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "saber-v"
+      ],
+      "description": "2nd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "supe-form",
+    "lemma": "supe",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 19311,
+    "inflections": [
+      "supe"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "saber-v"
+      ],
+      "description": "1st person singular preterite"
+    }
+  },
+  {
+    "id": "éramos-form",
+    "lemma": "éramos",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 19034,
+    "inflections": [
+      "éramos"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ser-v"
+      ],
+      "description": "1st person plural imperfect"
+    }
+  },
+  {
+    "id": "querría-form",
+    "lemma": "querría",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 18897,
+    "inflections": [
+      "querría"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "querer-v"
+      ],
+      "description": "1st/3rd person singular conditional"
+    }
+  },
+  {
+    "id": "podré-form",
+    "lemma": "podré",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 18777,
+    "inflections": [
+      "podré"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poder-v"
+      ],
+      "description": "1st person singular future"
+    }
+  },
+  {
+    "id": "pon-form",
+    "lemma": "pon",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 18533,
+    "inflections": [
+      "pon"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poner-v"
+      ],
+      "description": "2nd person singular imperative"
+    }
+  },
+  {
+    "id": "ponte-form",
+    "lemma": "ponte",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 18522,
+    "inflections": [
+      "ponte"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poner-v"
+      ],
+      "description": "2nd person singular imperative + te"
+    }
+  },
+  {
+    "id": "ponga-form",
+    "lemma": "ponga",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 18359,
+    "inflections": [
+      "ponga"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poner-v"
+      ],
+      "description": "1st/3rd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "dé-form",
+    "lemma": "dé",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 18308,
+    "inflections": [
+      "dé"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "dar-v"
+      ],
+      "description": "1st/3rd person singular present subjunctive"
+    }
+  },
+  {
+    "id": "huele-form",
+    "lemma": "huele",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 17863,
+    "inflections": [
+      "huele"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "oler-v"
+      ],
+      "description": "3rd person singular present"
+    }
+  },
+  {
+    "id": "dígame-form",
+    "lemma": "dígame",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 17694,
+    "inflections": [
+      "dígame"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "decir-v"
+      ],
+      "description": "3rd person singular (usted) imperative + me"
+    }
+  },
+  {
+    "id": "fuese-form",
+    "lemma": "fuese",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 17570,
+    "inflections": [
+      "fuese"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "ir-v",
+        "ser-v"
+      ],
+      "description": "1st/3rd person singular imperfect subjunctive"
+    }
+  },
+  {
+    "id": "quiso-form",
+    "lemma": "quiso",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 17405,
+    "inflections": [
+      "quiso"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "querer-v"
+      ],
+      "description": "3rd person singular preterite"
+    }
+  },
+  {
+    "id": "oyes-form",
+    "lemma": "oyes",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 17050,
+    "inflections": [
+      "oyes"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "oír-v"
+      ],
+      "description": "2nd person singular present"
+    }
+  },
+  {
+    "id": "pongo-form",
+    "lemma": "pongo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 16459,
+    "inflections": [
+      "pongo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "poner-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "oigo-form",
+    "lemma": "oigo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 12962,
+    "inflections": [
+      "oigo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "oír-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "traigo-form",
+    "lemma": "traigo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 11205,
+    "inflections": [
+      "traigo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "traer-v"
+      ],
+      "description": "1st person singular present"
+    }
+  },
+  {
+    "id": "salgo-form",
+    "lemma": "salgo",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {},
+    "count": 10371,
+    "inflections": [
+      "salgo"
+    ],
+    "formOf": {
+      "lemmaIds": [
+        "salir-v"
+      ],
+      "description": "1st person singular present"
+    }
+  }
+]
