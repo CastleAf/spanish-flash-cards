@@ -1,0 +1,817 @@
+[
+  {
+    "form": "es",
+    "lemmas": ["ser"],
+    "description": "3rd person singular present"
+  },
+  {
+    "form": "está",
+    "lemmas": ["estar"],
+    "description": "3rd person singular present"
+  },
+  {
+    "form": "estoy",
+    "lemmas": ["estar"],
+    "description": "1st person singular present"
+  },
+  {
+    "form": "ha",
+    "lemmas": ["haber"],
+    "description": "3rd person singular present"
+  },
+  {
+    "form": "hay",
+    "lemmas": ["haber"],
+    "description": "impersonal present ('there is / there are')"
+  },
+  {
+    "form": "tengo",
+    "lemmas": ["tener"],
+    "description": "1st person singular present"
+  },
+  {
+    "form": "estás",
+    "lemmas": ["estar"],
+    "description": "2nd person singular present"
+  },
+  {
+    "form": "tiene",
+    "lemmas": ["tener"],
+    "description": "3rd person singular present"
+  },
+  {
+    "form": "puedo",
+    "lemmas": ["poder"],
+    "description": "1st person singular present"
+  },
+  {
+    "form": "quiero",
+    "lemmas": ["querer"],
+    "description": "1st person singular present"
+  },
+  {
+    "form": "fue",
+    "lemmas": ["ir", "ser"],
+    "description": "3rd person singular preterite"
+  },
+  {
+    "form": "soy",
+    "lemmas": ["ser"],
+    "description": "1st person singular present"
+  },
+  {
+    "form": "tienes",
+    "lemmas": ["tener"],
+    "description": "2nd person singular present"
+  },
+  {
+    "form": "voy",
+    "lemmas": ["ir"],
+    "description": "1st person singular present"
+  },
+  {
+    "form": "eres",
+    "lemmas": ["ser"],
+    "description": "2nd person singular present"
+  },
+  {
+    "form": "quieres",
+    "lemmas": ["querer"],
+    "description": "2nd person singular present"
+  },
+  {
+    "form": "has",
+    "lemmas": ["haber"],
+    "description": "2nd person singular present"
+  },
+  {
+    "form": "están",
+    "lemmas": ["estar"],
+    "description": "3rd person plural present"
+  },
+  {
+    "form": "puedes",
+    "lemmas": ["poder"],
+    "description": "2nd person singular present"
+  },
+  {
+    "form": "sea",
+    "lemmas": ["ser"],
+    "description": "1st/3rd person singular present subjunctive"
+  },
+  {
+    "form": "dijo",
+    "lemmas": ["decir"],
+    "description": "3rd person singular preterite"
+  },
+  {
+    "form": "quiere",
+    "lemmas": ["querer"],
+    "description": "3rd person singular present"
+  },
+  {
+    "form": "podría",
+    "lemmas": ["poder"],
+    "description": "1st/3rd person singular conditional"
+  },
+  {
+    "form": "vas",
+    "lemmas": ["ir"],
+    "description": "2nd person singular present"
+  },
+  {
+    "form": "han",
+    "lemmas": ["haber"],
+    "description": "3rd person plural present"
+  },
+  {
+    "form": "dice",
+    "lemmas": ["decir"],
+    "description": "3rd person singular present"
+  },
+  {
+    "form": "tienen",
+    "lemmas": ["tener"],
+    "description": "3rd person plural present"
+  },
+  {
+    "form": "hemos",
+    "lemmas": ["haber"],
+    "description": "1st person plural present"
+  },
+  {
+    "form": "hizo",
+    "lemmas": ["hacer"],
+    "description": "3rd person singular preterite"
+  },
+  {
+    "form": "ven",
+    "lemmas": ["venir", "ver"],
+    "description": "2nd person singular imperative (venir); 3rd person plural present (ver)"
+  },
+  {
+    "form": "ve",
+    "lemmas": ["ir", "ver"],
+    "description": "2nd person singular imperative (ir); 3rd person singular present (ver)"
+  },
+  {
+    "form": "veo",
+    "lemmas": ["ver"],
+    "description": "1st person singular present"
+  },
+  {
+    "form": "somos",
+    "lemmas": ["ser"],
+    "description": "1st person plural present"
+  },
+  {
+    "form": "pueden",
+    "lemmas": ["poder"],
+    "description": "3rd person plural present"
+  },
+  {
+    "form": "hice",
+    "lemmas": ["hacer"],
+    "description": "1st person singular preterite"
+  },
+  {
+    "form": "iba",
+    "lemmas": ["ir"],
+    "description": "1st/3rd person singular imperfect"
+  },
+  {
+    "form": "supongo",
+    "lemmas": ["suponer"],
+    "description": "1st person singular present"
+  },
+  {
+    "form": "vi",
+    "lemmas": ["ver"],
+    "description": "1st person singular preterite"
+  },
+  {
+    "form": "dijiste",
+    "lemmas": ["decir"],
+    "description": "2nd person singular preterite"
+  },
+  {
+    "form": "haré",
+    "lemmas": ["hacer"],
+    "description": "1st person singular future"
+  },
+  {
+    "form": "viene",
+    "lemmas": ["venir"],
+    "description": "3rd person singular present"
+  },
+  {
+    "form": "hubiera",
+    "lemmas": ["haber"],
+    "description": "1st/3rd person singular imperfect subjunctive"
+  },
+  {
+    "form": "hago",
+    "lemmas": ["hacer"],
+    "description": "1st person singular present"
+  },
+  {
+    "form": "dices",
+    "lemmas": ["decir"],
+    "description": "2nd person singular present"
+  },
+  {
+    "form": "hiciste",
+    "lemmas": ["hacer"],
+    "description": "2nd person singular preterite"
+  },
+  {
+    "form": "pueda",
+    "lemmas": ["poder"],
+    "description": "1st/3rd person singular present subjunctive"
+  },
+  {
+    "form": "fui",
+    "lemmas": ["ir", "ser"],
+    "description": "1st person singular preterite"
+  },
+  {
+    "form": "quieren",
+    "lemmas": ["querer"],
+    "description": "3rd person plural present"
+  },
+  {
+    "form": "vete",
+    "lemmas": ["ir"],
+    "description": "2nd person singular imperative + te"
+  },
+  {
+    "form": "diciendo",
+    "lemmas": ["decir"],
+    "description": "gerund"
+  },
+  {
+    "form": "esté",
+    "lemmas": ["estar"],
+    "description": "1st/3rd person singular present subjunctive"
+  },
+  {
+    "form": "eran",
+    "lemmas": ["ser"],
+    "description": "3rd person plural imperfect"
+  },
+  {
+    "form": "conozco",
+    "lemmas": ["conocer"],
+    "description": "1st person singular present"
+  },
+  {
+    "form": "haga",
+    "lemmas": ["hacer"],
+    "description": "1st/3rd person singular present subjunctive"
+  },
+  {
+    "form": "fueron",
+    "lemmas": ["ir", "ser"],
+    "description": "3rd person plural preterite"
+  },
+  {
+    "form": "dime",
+    "lemmas": ["decir"],
+    "description": "2nd person singular imperative + me"
+  },
+  {
+    "form": "tuve",
+    "lemmas": ["tener"],
+    "description": "1st person singular preterite"
+  },
+  {
+    "form": "podrías",
+    "lemmas": ["poder"],
+    "description": "2nd person singular conditional"
+  },
+  {
+    "form": "dicen",
+    "lemmas": ["decir"],
+    "description": "3rd person plural present"
+  },
+  {
+    "form": "hagas",
+    "lemmas": ["hacer"],
+    "description": "2nd person singular present subjunctive"
+  },
+  {
+    "form": "estuvo",
+    "lemmas": ["estar"],
+    "description": "3rd person singular preterite"
+  },
+  {
+    "form": "habría",
+    "lemmas": ["haber"],
+    "description": "1st/3rd person singular conditional"
+  },
+  {
+    "form": "dio",
+    "lemmas": ["dar"],
+    "description": "3rd person singular preterite"
+  },
+  {
+    "form": "tenga",
+    "lemmas": ["tener"],
+    "description": "1st/3rd person singular present subjunctive"
+  },
+  {
+    "form": "murió",
+    "lemmas": ["morir"],
+    "description": "3rd person singular preterite"
+  },
+  {
+    "form": "digas",
+    "lemmas": ["decir"],
+    "description": "2nd person singular present subjunctive"
+  },
+  {
+    "form": "tuvo",
+    "lemmas": ["tener"],
+    "description": "3rd person singular preterite"
+  },
+  {
+    "form": "haría",
+    "lemmas": ["hacer"],
+    "description": "1st/3rd person singular conditional"
+  },
+  {
+    "form": "diré",
+    "lemmas": ["decir"],
+    "description": "1st person singular future"
+  },
+  {
+    "form": "habrá",
+    "lemmas": ["haber"],
+    "description": "3rd person singular future"
+  },
+  {
+    "form": "hará",
+    "lemmas": ["hacer"],
+    "description": "3rd person singular future"
+  },
+  {
+    "form": "quieras",
+    "lemmas": ["querer"],
+    "description": "2nd person singular present subjunctive"
+  },
+  {
+    "form": "podríamos",
+    "lemmas": ["poder"],
+    "description": "1st person plural conditional"
+  },
+  {
+    "form": "seas",
+    "lemmas": ["ser"],
+    "description": "2nd person singular present subjunctive"
+  },
+  {
+    "form": "estuve",
+    "lemmas": ["estar"],
+    "description": "1st person singular preterite"
+  },
+  {
+    "form": "dile",
+    "lemmas": ["decir"],
+    "description": "2nd person singular imperative + le"
+  },
+  {
+    "form": "vio",
+    "lemmas": ["ver"],
+    "description": "3rd person singular preterite"
+  },
+  {
+    "form": "fuiste",
+    "lemmas": ["ir", "ser"],
+    "description": "2nd person singular preterite"
+  },
+  {
+    "form": "quiera",
+    "lemmas": ["querer"],
+    "description": "1st/3rd person singular present subjunctive"
+  },
+  {
+    "form": "eras",
+    "lemmas": ["ser"],
+    "description": "2nd person singular imperfect"
+  },
+  {
+    "form": "pudo",
+    "lemmas": ["poder"],
+    "description": "3rd person singular preterite"
+  },
+  {
+    "form": "haremos",
+    "lemmas": ["hacer"],
+    "description": "1st person plural future"
+  },
+  {
+    "form": "pude",
+    "lemmas": ["poder"],
+    "description": "1st person singular preterite"
+  },
+  {
+    "form": "dijeron",
+    "lemmas": ["decir"],
+    "description": "3rd person plural preterite"
+  },
+  {
+    "form": "sean",
+    "lemmas": ["ser"],
+    "description": "3rd person plural present subjunctive"
+  },
+  {
+    "form": "tendrá",
+    "lemmas": ["tener"],
+    "description": "3rd person singular future"
+  },
+  {
+    "form": "quisiera",
+    "lemmas": ["querer"],
+    "description": "1st/3rd person singular imperfect subjunctive"
+  },
+  {
+    "form": "hubo",
+    "lemmas": ["haber"],
+    "description": "3rd person singular preterite"
+  },
+  {
+    "form": "tengas",
+    "lemmas": ["tener"],
+    "description": "2nd person singular present subjunctive"
+  },
+  {
+    "form": "estés",
+    "lemmas": ["estar"],
+    "description": "2nd person singular present subjunctive"
+  },
+  {
+    "form": "tendrás",
+    "lemmas": ["tener"],
+    "description": "2nd person singular future"
+  },
+  {
+    "form": "hicieron",
+    "lemmas": ["hacer"],
+    "description": "3rd person plural preterite"
+  },
+  {
+    "form": "vámonos",
+    "lemmas": ["ir"],
+    "description": "1st person plural imperative + nos"
+  },
+  {
+    "form": "pudiera",
+    "lemmas": ["poder"],
+    "description": "1st/3rd person singular imperfect subjunctive"
+  },
+  {
+    "form": "ten",
+    "lemmas": ["tener"],
+    "description": "2nd person singular imperative"
+  },
+  {
+    "form": "diría",
+    "lemmas": ["decir"],
+    "description": "1st/3rd person singular conditional"
+  },
+  {
+    "form": "vayas",
+    "lemmas": ["ir"],
+    "description": "2nd person singular present subjunctive"
+  },
+  {
+    "form": "vine",
+    "lemmas": ["venir"],
+    "description": "1st person singular preterite"
+  },
+  {
+    "form": "hazlo",
+    "lemmas": ["hacer"],
+    "description": "2nd person singular imperative + lo"
+  },
+  {
+    "form": "tendré",
+    "lemmas": ["tener"],
+    "description": "1st person singular future"
+  },
+  {
+    "form": "tendremos",
+    "lemmas": ["tener"],
+    "description": "1st person plural future"
+  },
+  {
+    "form": "podrían",
+    "lemmas": ["poder"],
+    "description": "3rd person plural conditional"
+  },
+  {
+    "form": "doy",
+    "lemmas": ["dar"],
+    "description": "1st person singular present"
+  },
+  {
+    "form": "hicimos",
+    "lemmas": ["hacer"],
+    "description": "1st person plural preterite"
+  },
+  {
+    "form": "vienen",
+    "lemmas": ["venir"],
+    "description": "3rd person plural present"
+  },
+  {
+    "form": "puedas",
+    "lemmas": ["poder"],
+    "description": "2nd person singular present subjunctive"
+  },
+  {
+    "form": "puso",
+    "lemmas": ["poner"],
+    "description": "3rd person singular preterite"
+  },
+  {
+    "form": "harás",
+    "lemmas": ["hacer"],
+    "description": "2nd person singular future"
+  },
+  {
+    "form": "estuviera",
+    "lemmas": ["estar"],
+    "description": "1st/3rd person singular imperfect subjunctive"
+  },
+  {
+    "form": "tendría",
+    "lemmas": ["tener"],
+    "description": "1st/3rd person singular conditional"
+  },
+  {
+    "form": "quise",
+    "lemmas": ["querer"],
+    "description": "1st person singular preterite"
+  },
+  {
+    "form": "vienes",
+    "lemmas": ["venir"],
+    "description": "2nd person singular present"
+  },
+  {
+    "form": "veamos",
+    "lemmas": ["ver"],
+    "description": "1st person plural present subjunctive"
+  },
+  {
+    "form": "hayas",
+    "lemmas": ["haber"],
+    "description": "2nd person singular present subjunctive"
+  },
+  {
+    "form": "tuvimos",
+    "lemmas": ["tener"],
+    "description": "1st person plural preterite"
+  },
+  {
+    "form": "vea",
+    "lemmas": ["ver"],
+    "description": "1st/3rd person singular present subjunctive"
+  },
+  {
+    "form": "vayan",
+    "lemmas": ["ir"],
+    "description": "3rd person plural present subjunctive"
+  },
+  {
+    "form": "tuviera",
+    "lemmas": ["tener"],
+    "description": "1st/3rd person singular imperfect subjunctive"
+  },
+  {
+    "form": "hagan",
+    "lemmas": ["hacer"],
+    "description": "3rd person plural present subjunctive"
+  },
+  {
+    "form": "fuimos",
+    "lemmas": ["ir", "ser"],
+    "description": "1st person plural preterite"
+  },
+  {
+    "form": "dieron",
+    "lemmas": ["dar"],
+    "description": "3rd person plural preterite"
+  },
+  {
+    "form": "podrá",
+    "lemmas": ["poder"],
+    "description": "3rd person singular future"
+  },
+  {
+    "form": "estuviste",
+    "lemmas": ["estar"],
+    "description": "2nd person singular preterite"
+  },
+  {
+    "form": "estén",
+    "lemmas": ["estar"],
+    "description": "3rd person plural present subjunctive"
+  },
+  {
+    "form": "ibas",
+    "lemmas": ["ir"],
+    "description": "2nd person singular imperfect"
+  },
+  {
+    "form": "muere",
+    "lemmas": ["morir"],
+    "description": "3rd person singular present"
+  },
+  {
+    "form": "vayamos",
+    "lemmas": ["ir"],
+    "description": "1st person plural present subjunctive"
+  },
+  {
+    "form": "vendrá",
+    "lemmas": ["venir"],
+    "description": "3rd person singular future"
+  },
+  {
+    "form": "yendo",
+    "lemmas": ["ir"],
+    "description": "gerund"
+  },
+  {
+    "form": "hagamos",
+    "lemmas": ["hacer"],
+    "description": "1st person plural present subjunctive"
+  },
+  {
+    "form": "cayó",
+    "lemmas": ["caer"],
+    "description": "3rd person singular preterite"
+  },
+  {
+    "form": "vengan",
+    "lemmas": ["venir"],
+    "description": "3rd person plural present subjunctive"
+  },
+  {
+    "form": "hubiese",
+    "lemmas": ["haber"],
+    "description": "1st/3rd person singular imperfect subjunctive"
+  },
+  {
+    "form": "tuviste",
+    "lemmas": ["tener"],
+    "description": "2nd person singular preterite"
+  },
+  {
+    "form": "sois",
+    "lemmas": ["ser"],
+    "description": "2nd person plural present"
+  },
+  {
+    "form": "vengo",
+    "lemmas": ["venir"],
+    "description": "1st person singular present"
+  },
+  {
+    "form": "puse",
+    "lemmas": ["poner"],
+    "description": "1st person singular preterite"
+  },
+  {
+    "form": "podrás",
+    "lemmas": ["poder"],
+    "description": "2nd person singular future"
+  },
+  {
+    "form": "trajo",
+    "lemmas": ["traer"],
+    "description": "3rd person singular preterite"
+  },
+  {
+    "form": "tengan",
+    "lemmas": ["tener"],
+    "description": "3rd person plural present subjunctive"
+  },
+  {
+    "form": "diste",
+    "lemmas": ["dar"],
+    "description": "2nd person singular preterite"
+  },
+  {
+    "form": "hiciera",
+    "lemmas": ["hacer"],
+    "description": "1st/3rd person singular imperfect subjunctive"
+  },
+  {
+    "form": "agradezco",
+    "lemmas": ["agradecer"],
+    "description": "1st person singular present"
+  },
+  {
+    "form": "sepas",
+    "lemmas": ["saber"],
+    "description": "2nd person singular present subjunctive"
+  },
+  {
+    "form": "supe",
+    "lemmas": ["saber"],
+    "description": "1st person singular preterite"
+  },
+  {
+    "form": "hubieras",
+    "lemmas": ["haber"],
+    "description": "2nd person singular imperfect subjunctive"
+  },
+  {
+    "form": "éramos",
+    "lemmas": ["ser"],
+    "description": "1st person plural imperfect"
+  },
+  {
+    "form": "querría",
+    "lemmas": ["querer"],
+    "description": "1st/3rd person singular conditional"
+  },
+  {
+    "form": "podré",
+    "lemmas": ["poder"],
+    "description": "1st person singular future"
+  },
+  {
+    "form": "pon",
+    "lemmas": ["poner"],
+    "description": "2nd person singular imperative"
+  },
+  {
+    "form": "ponte",
+    "lemmas": ["poner"],
+    "description": "2nd person singular imperative + te"
+  },
+  {
+    "form": "podremos",
+    "lemmas": ["poder"],
+    "description": "1st person plural future"
+  },
+  {
+    "form": "ponga",
+    "lemmas": ["poner"],
+    "description": "1st/3rd person singular present subjunctive"
+  },
+  {
+    "form": "dé",
+    "lemmas": ["dar"],
+    "description": "1st/3rd person singular present subjunctive"
+  },
+  {
+    "form": "harán",
+    "lemmas": ["hacer"],
+    "description": "3rd person plural future"
+  },
+  {
+    "form": "huele",
+    "lemmas": ["oler"],
+    "description": "3rd person singular present"
+  },
+  {
+    "form": "dígame",
+    "lemmas": ["decir"],
+    "description": "3rd person singular (usted) imperative + me"
+  },
+  {
+    "form": "fuese",
+    "lemmas": ["ir", "ser"],
+    "description": "1st/3rd person singular imperfect subjunctive"
+  },
+  {
+    "form": "quiso",
+    "lemmas": ["querer"],
+    "description": "3rd person singular preterite"
+  },
+  {
+    "form": "hayan",
+    "lemmas": ["haber"],
+    "description": "3rd person plural present subjunctive"
+  },
+  {
+    "form": "fueras",
+    "lemmas": ["ir", "ser"],
+    "description": "2nd person singular imperfect subjunctive"
+  },
+  {
+    "form": "oyes",
+    "lemmas": ["oír"],
+    "description": "2nd person singular present"
+  },
+  {
+    "form": "harías",
+    "lemmas": ["hacer"],
+    "description": "2nd person singular conditional"
+  }
+]

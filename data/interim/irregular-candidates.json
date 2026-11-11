@@ -1,0 +1,3672 @@
+[
+  {
+    "form": "es",
+    "count": 6993497,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "está",
+    "count": 2433246,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "estoy",
+    "count": 1092574,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "ha",
+    "count": 1071928,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "hay",
+    "count": 1014288,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "tengo",
+    "count": 954371,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "estás",
+    "count": 917354,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "tiene",
+    "count": 807065,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "puedo",
+    "count": 806048,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "quiero",
+    "count": 798831,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "fue",
+    "count": 781449,
+    "lemmas": [
+      "ir",
+      "ser"
+    ]
+  },
+  {
+    "form": "soy",
+    "count": 745166,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "tienes",
+    "count": 670767,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "creo",
+    "count": 651433,
+    "lemmas": [
+      "crear",
+      "creer"
+    ]
+  },
+  {
+    "form": "voy",
+    "count": 639418,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "estaba",
+    "count": 636659,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "eres",
+    "count": 630024,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "quieres",
+    "count": 515465,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "siento",
+    "count": 512907,
+    "lemmas": [
+      "sentar",
+      "sentir"
+    ]
+  },
+  {
+    "form": "has",
+    "count": 492533,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "tenemos",
+    "count": 473895,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "están",
+    "count": 471887,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "puedes",
+    "count": 463318,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "cosas",
+    "count": 424801,
+    "lemmas": [
+      "coser"
+    ]
+  },
+  {
+    "form": "estamos",
+    "count": 376563,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "parece",
+    "count": 355615,
+    "lemmas": [
+      "parecer"
+    ]
+  },
+  {
+    "form": "sea",
+    "count": 352790,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "dijo",
+    "count": 342900,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "quiere",
+    "count": 332148,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "podría",
+    "count": 329332,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "vas",
+    "count": 327127,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "han",
+    "count": 308501,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "tenía",
+    "count": 282966,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "haciendo",
+    "count": 278317,
+    "lemmas": [
+      "hacendar",
+      "hacer"
+    ]
+  },
+  {
+    "form": "sabe",
+    "count": 273895,
+    "lemmas": [
+      "saber"
+    ]
+  },
+  {
+    "form": "podemos",
+    "count": 272425,
+    "lemmas": [
+      "podar",
+      "poder"
+    ]
+  },
+  {
+    "form": "sido",
+    "count": 269505,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "dice",
+    "count": 240795,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "necesito",
+    "count": 237654,
+    "lemmas": [
+      "necesitar"
+    ]
+  },
+  {
+    "form": "gusta",
+    "count": 233367,
+    "lemmas": [
+      "gustar"
+    ]
+  },
+  {
+    "form": "quería",
+    "count": 230602,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "será",
+    "count": 230159,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "crees",
+    "count": 225748,
+    "lemmas": [
+      "crear",
+      "creer"
+    ]
+  },
+  {
+    "form": "debe",
+    "count": 218223,
+    "lemmas": [
+      "deber"
+    ]
+  },
+  {
+    "form": "hacerlo",
+    "count": 209901,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "importa",
+    "count": 203118,
+    "lemmas": [
+      "importar"
+    ]
+  },
+  {
+    "form": "tienen",
+    "count": 200708,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "hemos",
+    "count": 200028,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "hizo",
+    "count": 196192,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "ven",
+    "count": 193452,
+    "lemmas": [
+      "venir",
+      "ver"
+    ]
+  },
+  {
+    "form": "ve",
+    "count": 179427,
+    "lemmas": [
+      "ir",
+      "ver"
+    ]
+  },
+  {
+    "form": "debería",
+    "count": 175394,
+    "lemmas": [
+      "deber"
+    ]
+  },
+  {
+    "form": "haces",
+    "count": 166985,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "veo",
+    "count": 162326,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "pensé",
+    "count": 159438,
+    "lemmas": [
+      "pensar"
+    ]
+  },
+  {
+    "form": "sabía",
+    "count": 156439,
+    "lemmas": [
+      "saber"
+    ]
+  },
+  {
+    "form": "somos",
+    "count": 151256,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "debo",
+    "count": 148975,
+    "lemmas": [
+      "deber"
+    ]
+  },
+  {
+    "form": "sería",
+    "count": 148309,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "pueden",
+    "count": 148183,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "pasó",
+    "count": 145810,
+    "lemmas": [
+      "pasar"
+    ]
+  },
+  {
+    "form": "hice",
+    "count": 144174,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "personas",
+    "count": 141945,
+    "lemmas": [
+      "persona",
+      "personarse"
+    ]
+  },
+  {
+    "form": "hablando",
+    "count": 139007,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
+    "form": "iba",
+    "count": 135256,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "supongo",
+    "count": 134885,
+    "lemmas": [
+      "suponer"
+    ]
+  },
+  {
+    "form": "entiendo",
+    "count": 134138,
+    "lemmas": [
+      "entender"
+    ]
+  },
+  {
+    "form": "ves",
+    "count": 133094,
+    "lemmas": [
+      "ir",
+      "ver"
+    ]
+  },
+  {
+    "form": "significa",
+    "count": 130774,
+    "lemmas": [
+      "significar"
+    ]
+  },
+  {
+    "form": "espero",
+    "count": 129454,
+    "lemmas": [
+      "esperar"
+    ]
+  },
+  {
+    "form": "gustaría",
+    "count": 124196,
+    "lemmas": [
+      "gustar"
+    ]
+  },
+  {
+    "form": "vi",
+    "count": 119856,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "da",
+    "count": 119199,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "dijiste",
+    "count": 119038,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "haré",
+    "count": 117579,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "debes",
+    "count": 114812,
+    "lemmas": [
+      "deber"
+    ]
+  },
+  {
+    "form": "viene",
+    "count": 114395,
+    "lemmas": [
+      "venir"
+    ]
+  },
+  {
+    "form": "déjame",
+    "count": 109679,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "sigue",
+    "count": 106764,
+    "lemmas": [
+      "seguir"
+    ]
+  },
+  {
+    "form": "necesita",
+    "count": 105889,
+    "lemmas": [
+      "necesitar"
+    ]
+  },
+  {
+    "form": "hubiera",
+    "count": 104473,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "hago",
+    "count": 103901,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "dices",
+    "count": 103279,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "hiciste",
+    "count": 102722,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "pueda",
+    "count": 101487,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "fui",
+    "count": 99366,
+    "lemmas": [
+      "ir",
+      "ser"
+    ]
+  },
+  {
+    "form": "tenido",
+    "count": 99237,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "deberías",
+    "count": 98960,
+    "lemmas": [
+      "deber"
+    ]
+  },
+  {
+    "form": "cree",
+    "count": 95859,
+    "lemmas": [
+      "crear",
+      "creer"
+    ]
+  },
+  {
+    "form": "podía",
+    "count": 95527,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "debemos",
+    "count": 95445,
+    "lemmas": [
+      "deber"
+    ]
+  },
+  {
+    "form": "necesitamos",
+    "count": 94964,
+    "lemmas": [
+      "necesitar"
+    ]
+  },
+  {
+    "form": "estabas",
+    "count": 94097,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "quieren",
+    "count": 94018,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "vete",
+    "count": 93782,
+    "lemmas": [
+      "ir",
+      "ver"
+    ]
+  },
+  {
+    "form": "meses",
+    "count": 92062,
+    "lemmas": [
+      "mesar"
+    ]
+  },
+  {
+    "form": "diciendo",
+    "count": 90048,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "esté",
+    "count": 89826,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "eran",
+    "count": 89418,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "unas",
+    "count": 89043,
+    "lemmas": [
+      "unir"
+    ]
+  },
+  {
+    "form": "pasando",
+    "count": 88887,
+    "lemmas": [
+      "pasar"
+    ]
+  },
+  {
+    "form": "sabemos",
+    "count": 87714,
+    "lemmas": [
+      "saber"
+    ]
+  },
+  {
+    "form": "conozco",
+    "count": 87429,
+    "lemmas": [
+      "conocer"
+    ]
+  },
+  {
+    "form": "dame",
+    "count": 87200,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "haga",
+    "count": 85884,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "necesitas",
+    "count": 85706,
+    "lemmas": [
+      "necesitar"
+    ]
+  },
+  {
+    "form": "pensando",
+    "count": 84438,
+    "lemmas": [
+      "pensar"
+    ]
+  },
+  {
+    "form": "fueron",
+    "count": 84181,
+    "lemmas": [
+      "ir",
+      "ser"
+    ]
+  },
+  {
+    "form": "dime",
+    "count": 84079,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "buscando",
+    "count": 83655,
+    "lemmas": [
+      "buscar"
+    ]
+  },
+  {
+    "form": "tuve",
+    "count": 83608,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "podrías",
+    "count": 82328,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "hacen",
+    "count": 81807,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "dicen",
+    "count": 80310,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "saben",
+    "count": 79988,
+    "lemmas": [
+      "saber"
+    ]
+  },
+  {
+    "form": "hagas",
+    "count": 79398,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "estaban",
+    "count": 76916,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "maldita",
+    "count": 76765,
+    "lemmas": [
+      "maldecir"
+    ]
+  },
+  {
+    "form": "estuvo",
+    "count": 76639,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "preocupes",
+    "count": 76606,
+    "lemmas": [
+      "preocupar"
+    ]
+  },
+  {
+    "form": "esperando",
+    "count": 76353,
+    "lemmas": [
+      "esperar"
+    ]
+  },
+  {
+    "form": "iré",
+    "count": 75521,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "habría",
+    "count": 74848,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "estará",
+    "count": 74836,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "dio",
+    "count": 74745,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "siendo",
+    "count": 74265,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "tenga",
+    "count": 73994,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "verte",
+    "count": 73227,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "murió",
+    "count": 70466,
+    "lemmas": [
+      "morir"
+    ]
+  },
+  {
+    "form": "venido",
+    "count": 70151,
+    "lemmas": [
+      "venir"
+    ]
+  },
+  {
+    "form": "deberíamos",
+    "count": 69574,
+    "lemmas": [
+      "deber"
+    ]
+  },
+  {
+    "form": "piensa",
+    "count": 68552,
+    "lemmas": [
+      "pensar",
+      "piensar"
+    ]
+  },
+  {
+    "form": "digas",
+    "count": 68227,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "lleva",
+    "count": 66407,
+    "lemmas": [
+      "llevar"
+    ]
+  },
+  {
+    "form": "hacemos",
+    "count": 65535,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "tuvo",
+    "count": 65130,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "acaba",
+    "count": 64600,
+    "lemmas": [
+      "acabar"
+    ]
+  },
+  {
+    "form": "queremos",
+    "count": 63319,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "haría",
+    "count": 62547,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "preguntas",
+    "count": 62505,
+    "lemmas": [
+      "preguntar"
+    ]
+  },
+  {
+    "form": "piensas",
+    "count": 62433,
+    "lemmas": [
+      "pensar",
+      "piensar"
+    ]
+  },
+  {
+    "form": "diré",
+    "count": 62193,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "suena",
+    "count": 62170,
+    "lemmas": [
+      "sonar"
+    ]
+  },
+  {
+    "form": "habrá",
+    "count": 61821,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "vemos",
+    "count": 61545,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "irme",
+    "count": 60622,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "vuelve",
+    "count": 60172,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "hará",
+    "count": 59965,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "entiendes",
+    "count": 59914,
+    "lemmas": [
+      "entender"
+    ]
+  },
+  {
+    "form": "trabajando",
+    "count": 59674,
+    "lemmas": [
+      "trabajar"
+    ]
+  },
+  {
+    "form": "tratando",
+    "count": 59643,
+    "lemmas": [
+      "tratar"
+    ]
+  },
+  {
+    "form": "conoces",
+    "count": 58941,
+    "lemmas": [
+      "conocer"
+    ]
+  },
+  {
+    "form": "quieras",
+    "count": 58704,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "podríamos",
+    "count": 58548,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "decirle",
+    "count": 57135,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "estaré",
+    "count": 57085,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "armas",
+    "count": 56785,
+    "lemmas": [
+      "armar"
+    ]
+  },
+  {
+    "form": "recuerdas",
+    "count": 56669,
+    "lemmas": [
+      "recordar"
+    ]
+  },
+  {
+    "form": "sucede",
+    "count": 55572,
+    "lemmas": [
+      "suceder"
+    ]
+  },
+  {
+    "form": "seas",
+    "count": 54799,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "dejó",
+    "count": 54435,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "siente",
+    "count": 53518,
+    "lemmas": [
+      "sentar",
+      "sentir"
+    ]
+  },
+  {
+    "form": "decirte",
+    "count": 53207,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "pensaba",
+    "count": 53018,
+    "lemmas": [
+      "pensar"
+    ]
+  },
+  {
+    "form": "deben",
+    "count": 52297,
+    "lemmas": [
+      "deber"
+    ]
+  },
+  {
+    "form": "supone",
+    "count": 52250,
+    "lemmas": [
+      "suponer"
+    ]
+  },
+  {
+    "form": "estábamos",
+    "count": 52003,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "estuve",
+    "count": 51592,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "encontré",
+    "count": 51507,
+    "lemmas": [
+      "encontrar"
+    ]
+  },
+  {
+    "form": "dile",
+    "count": 51271,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "encanta",
+    "count": 51240,
+    "lemmas": [
+      "encantar"
+    ]
+  },
+  {
+    "form": "darle",
+    "count": 51120,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "verlo",
+    "count": 50765,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "vio",
+    "count": 50756,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "estaría",
+    "count": 50270,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "fuiste",
+    "count": 50201,
+    "lemmas": [
+      "ir",
+      "ser"
+    ]
+  },
+  {
+    "form": "mire",
+    "count": 49575,
+    "lemmas": [
+      "mirar"
+    ]
+  },
+  {
+    "form": "funciona",
+    "count": 48956,
+    "lemmas": [
+      "funcionar"
+    ]
+  },
+  {
+    "form": "hablas",
+    "count": 48652,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
+    "form": "mató",
+    "count": 48583,
+    "lemmas": [
+      "matar"
+    ]
+  },
+  {
+    "form": "llamo",
+    "count": 48473,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "sientes",
+    "count": 48410,
+    "lemmas": [
+      "sentar",
+      "sentir"
+    ]
+  },
+  {
+    "form": "ocurre",
+    "count": 48364,
+    "lemmas": [
+      "ocurrir"
+    ]
+  },
+  {
+    "form": "recuerda",
+    "count": 48335,
+    "lemmas": [
+      "recordar"
+    ]
+  },
+  {
+    "form": "quiera",
+    "count": 48299,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "tenías",
+    "count": 48183,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "llegó",
+    "count": 47852,
+    "lemmas": [
+      "llegar"
+    ]
+  },
+  {
+    "form": "conoce",
+    "count": 47688,
+    "lemmas": [
+      "conocer"
+    ]
+  },
+  {
+    "form": "mejores",
+    "count": 47509,
+    "lemmas": [
+      "mejorar"
+    ]
+  },
+  {
+    "form": "creí",
+    "count": 47494,
+    "lemmas": [
+      "creer"
+    ]
+  },
+  {
+    "form": "eras",
+    "count": 46544,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "pudo",
+    "count": 46533,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "vive",
+    "count": 46462,
+    "lemmas": [
+      "vivar",
+      "vivir"
+    ]
+  },
+  {
+    "form": "haremos",
+    "count": 46119,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "quédate",
+    "count": 46054,
+    "lemmas": [
+      "quedar"
+    ]
+  },
+  {
+    "form": "joe",
+    "count": 45615,
+    "lemmas": [
+      "joder"
+    ]
+  },
+  {
+    "form": "pruebas",
+    "count": 44861,
+    "lemmas": [
+      "probar"
+    ]
+  },
+  {
+    "form": "gustan",
+    "count": 44761,
+    "lemmas": [
+      "gustar"
+    ]
+  },
+  {
+    "form": "pude",
+    "count": 44614,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "dijeron",
+    "count": 44151,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "sean",
+    "count": 43979,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "tendrá",
+    "count": 43656,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "quisiera",
+    "count": 42974,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "hubo",
+    "count": 42830,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "decirme",
+    "count": 42378,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "tengas",
+    "count": 42271,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "hacía",
+    "count": 42256,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "estés",
+    "count": 42240,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "llevo",
+    "count": 42084,
+    "lemmas": [
+      "llevar"
+    ]
+  },
+  {
+    "form": "espere",
+    "count": 42008,
+    "lemmas": [
+      "esperar"
+    ]
+  },
+  {
+    "form": "entra",
+    "count": 41706,
+    "lemmas": [
+      "entrar"
+    ]
+  },
+  {
+    "form": "tendrás",
+    "count": 41583,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "hicieron",
+    "count": 41321,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "siéntate",
+    "count": 40993,
+    "lemmas": [
+      "sentar"
+    ]
+  },
+  {
+    "form": "decía",
+    "count": 40982,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "intentando",
+    "count": 40706,
+    "lemmas": [
+      "intentar"
+    ]
+  },
+  {
+    "form": "vámonos",
+    "count": 40700,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "muerta",
+    "count": 40660,
+    "lemmas": [
+      "morir"
+    ]
+  },
+  {
+    "form": "salió",
+    "count": 40377,
+    "lemmas": [
+      "salir"
+    ]
+  },
+  {
+    "form": "temo",
+    "count": 40288,
+    "lemmas": [
+      "temer"
+    ]
+  },
+  {
+    "form": "prometo",
+    "count": 40224,
+    "lemmas": [
+      "prometer"
+    ]
+  },
+  {
+    "form": "llamó",
+    "count": 39922,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "muertos",
+    "count": 39809,
+    "lemmas": [
+      "morir"
+    ]
+  },
+  {
+    "form": "querías",
+    "count": 39797,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "das",
+    "count": 39589,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "pudiera",
+    "count": 39528,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "acabó",
+    "count": 39429,
+    "lemmas": [
+      "acabar"
+    ]
+  },
+  {
+    "form": "ten",
+    "count": 39243,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "diría",
+    "count": 39163,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "vayas",
+    "count": 38593,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "vine",
+    "count": 38168,
+    "lemmas": [
+      "venir"
+    ]
+  },
+  {
+    "form": "encontramos",
+    "count": 37952,
+    "lemmas": [
+      "encontrar"
+    ]
+  },
+  {
+    "form": "hazlo",
+    "count": 37804,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "tendré",
+    "count": 37662,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "saberlo",
+    "count": 37540,
+    "lemmas": [
+      "saber"
+    ]
+  },
+  {
+    "form": "alegro",
+    "count": 37403,
+    "lemmas": [
+      "alegrar"
+    ]
+  },
+  {
+    "form": "tendremos",
+    "count": 37262,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "encuentra",
+    "count": 37241,
+    "lemmas": [
+      "encontrar"
+    ]
+  },
+  {
+    "form": "esperaba",
+    "count": 37031,
+    "lemmas": [
+      "esperar"
+    ]
+  },
+  {
+    "form": "mirando",
+    "count": 37030,
+    "lemmas": [
+      "mirar"
+    ]
+  },
+  {
+    "form": "miren",
+    "count": 37000,
+    "lemmas": [
+      "mirar"
+    ]
+  },
+  {
+    "form": "pensado",
+    "count": 36904,
+    "lemmas": [
+      "pensar"
+    ]
+  },
+  {
+    "form": "podrían",
+    "count": 36824,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "doy",
+    "count": 36153,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "hicimos",
+    "count": 36096,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "llamas",
+    "count": 35985,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "abre",
+    "count": 35915,
+    "lemmas": [
+      "abrir"
+    ]
+  },
+  {
+    "form": "viendo",
+    "count": 35814,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "pone",
+    "count": 35812,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "pregunto",
+    "count": 35802,
+    "lemmas": [
+      "preguntar"
+    ]
+  },
+  {
+    "form": "vienen",
+    "count": 35533,
+    "lemmas": [
+      "venir"
+    ]
+  },
+  {
+    "form": "sucedió",
+    "count": 35426,
+    "lemmas": [
+      "suceder"
+    ]
+  },
+  {
+    "form": "parecía",
+    "count": 35223,
+    "lemmas": [
+      "parecer"
+    ]
+  },
+  {
+    "form": "hablo",
+    "count": 34863,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
+    "form": "trabaja",
+    "count": 34740,
+    "lemmas": [
+      "trabajar"
+    ]
+  },
+  {
+    "form": "ayudarte",
+    "count": 34637,
+    "lemmas": [
+      "ayudar"
+    ]
+  },
+  {
+    "form": "deje",
+    "count": 34568,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "daré",
+    "count": 34496,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "sabías",
+    "count": 34453,
+    "lemmas": [
+      "saber"
+    ]
+  },
+  {
+    "form": "puedas",
+    "count": 34446,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "puso",
+    "count": 34438,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "creía",
+    "count": 34319,
+    "lemmas": [
+      "creer"
+    ]
+  },
+  {
+    "form": "llega",
+    "count": 34263,
+    "lemmas": [
+      "llegar"
+    ]
+  },
+  {
+    "form": "trae",
+    "count": 34072,
+    "lemmas": [
+      "traer"
+    ]
+  },
+  {
+    "form": "verás",
+    "count": 34007,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "harás",
+    "count": 33809,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "estuviera",
+    "count": 33794,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "creen",
+    "count": 33728,
+    "lemmas": [
+      "crear",
+      "creer"
+    ]
+  },
+  {
+    "form": "tendría",
+    "count": 33574,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "hablamos",
+    "count": 33532,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
+    "form": "vuelva",
+    "count": 33350,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "ocurrió",
+    "count": 33319,
+    "lemmas": [
+      "ocurrir"
+    ]
+  },
+  {
+    "form": "veré",
+    "count": 33305,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "llevó",
+    "count": 32910,
+    "lemmas": [
+      "llevar"
+    ]
+  },
+  {
+    "form": "existe",
+    "count": 32874,
+    "lemmas": [
+      "existir"
+    ]
+  },
+  {
+    "form": "solía",
+    "count": 32665,
+    "lemmas": [
+      "soler"
+    ]
+  },
+  {
+    "form": "irse",
+    "count": 32623,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "encontró",
+    "count": 32539,
+    "lemmas": [
+      "encontrar"
+    ]
+  },
+  {
+    "form": "quise",
+    "count": 32250,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "viva",
+    "count": 32204,
+    "lemmas": [
+      "vivar",
+      "vivir"
+    ]
+  },
+  {
+    "form": "vienes",
+    "count": 32150,
+    "lemmas": [
+      "venir"
+    ]
+  },
+  {
+    "form": "necesitan",
+    "count": 32121,
+    "lemmas": [
+      "necesitar"
+    ]
+  },
+  {
+    "form": "podamos",
+    "count": 31904,
+    "lemmas": [
+      "podar",
+      "poder"
+    ]
+  },
+  {
+    "form": "irnos",
+    "count": 31731,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "veamos",
+    "count": 31449,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "teníamos",
+    "count": 31438,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "formas",
+    "count": 31423,
+    "lemmas": [
+      "formar"
+    ]
+  },
+  {
+    "form": "escúchame",
+    "count": 31386,
+    "lemmas": [
+      "escuchar"
+    ]
+  },
+  {
+    "form": "lee",
+    "count": 31272,
+    "lemmas": [
+      "leer"
+    ]
+  },
+  {
+    "form": "volveré",
+    "count": 31148,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "iremos",
+    "count": 30871,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "unidos",
+    "count": 30863,
+    "lemmas": [
+      "unir"
+    ]
+  },
+  {
+    "form": "habían",
+    "count": 30746,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "seré",
+    "count": 30505,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "tenían",
+    "count": 30390,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "dejé",
+    "count": 30321,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "pidió",
+    "count": 30100,
+    "lemmas": [
+      "pedir"
+    ]
+  },
+  {
+    "form": "duele",
+    "count": 29808,
+    "lemmas": [
+      "doler"
+    ]
+  },
+  {
+    "form": "darme",
+    "count": 29767,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "sigues",
+    "count": 29572,
+    "lemmas": [
+      "seguir"
+    ]
+  },
+  {
+    "form": "corre",
+    "count": 29570,
+    "lemmas": [
+      "correr"
+    ]
+  },
+  {
+    "form": "podido",
+    "count": 29555,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "dejes",
+    "count": 29536,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "habéis",
+    "count": 29518,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "darte",
+    "count": 29480,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "decirlo",
+    "count": 29456,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "hacerte",
+    "count": 29424,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "necesitaba",
+    "count": 29377,
+    "lemmas": [
+      "necesitar"
+    ]
+  },
+  {
+    "form": "hayas",
+    "count": 29081,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "jugando",
+    "count": 28967,
+    "lemmas": [
+      "jugar"
+    ]
+  },
+  {
+    "form": "llevas",
+    "count": 28896,
+    "lemmas": [
+      "llevar"
+    ]
+  },
+  {
+    "form": "alegra",
+    "count": 28887,
+    "lemmas": [
+      "alegrar"
+    ]
+  },
+  {
+    "form": "oí",
+    "count": 28863,
+    "lemmas": [
+      "oír"
+    ]
+  },
+  {
+    "form": "estarás",
+    "count": 28804,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "tuvimos",
+    "count": 28633,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "verla",
+    "count": 28616,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "volvió",
+    "count": 28609,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "serán",
+    "count": 28588,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "irte",
+    "count": 28442,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "molesta",
+    "count": 28230,
+    "lemmas": [
+      "molestar"
+    ]
+  },
+  {
+    "form": "teniendo",
+    "count": 28223,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "sigo",
+    "count": 28033,
+    "lemmas": [
+      "seguir"
+    ]
+  },
+  {
+    "form": "vea",
+    "count": 27885,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "estados",
+    "count": 27876,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "estáis",
+    "count": 27855,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "preocupa",
+    "count": 27847,
+    "lemmas": [
+      "preocupar"
+    ]
+  },
+  {
+    "form": "tomó",
+    "count": 27846,
+    "lemmas": [
+      "tomar"
+    ]
+  },
+  {
+    "form": "empieza",
+    "count": 27717,
+    "lemmas": [
+      "empezar"
+    ]
+  },
+  {
+    "form": "empezó",
+    "count": 27667,
+    "lemmas": [
+      "empezar"
+    ]
+  },
+  {
+    "form": "vayan",
+    "count": 27643,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "llaman",
+    "count": 27639,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "perdona",
+    "count": 27596,
+    "lemmas": [
+      "perdonar"
+    ]
+  },
+  {
+    "form": "vuelvo",
+    "count": 27583,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "quedarme",
+    "count": 27529,
+    "lemmas": [
+      "quedar"
+    ]
+  },
+  {
+    "form": "llamaré",
+    "count": 27497,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "pareces",
+    "count": 27231,
+    "lemmas": [
+      "parecer"
+    ]
+  },
+  {
+    "form": "hacerle",
+    "count": 27153,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "estaremos",
+    "count": 27050,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "debía",
+    "count": 26858,
+    "lemmas": [
+      "deber"
+    ]
+  },
+  {
+    "form": "bromeando",
+    "count": 26828,
+    "lemmas": [
+      "bromear"
+    ]
+  },
+  {
+    "form": "irá",
+    "count": 26819,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "dejaré",
+    "count": 26734,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "conocí",
+    "count": 26576,
+    "lemmas": [
+      "conocer"
+    ]
+  },
+  {
+    "form": "tome",
+    "count": 26557,
+    "lemmas": [
+      "tomar"
+    ]
+  },
+  {
+    "form": "tuviera",
+    "count": 26513,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "escuché",
+    "count": 26474,
+    "lemmas": [
+      "escuchar"
+    ]
+  },
+  {
+    "form": "serás",
+    "count": 26457,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "hagan",
+    "count": 26381,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "perdí",
+    "count": 26358,
+    "lemmas": [
+      "perder"
+    ]
+  },
+  {
+    "form": "usa",
+    "count": 26278,
+    "lemmas": [
+      "usar"
+    ]
+  },
+  {
+    "form": "ayudarme",
+    "count": 26237,
+    "lemmas": [
+      "ayudar"
+    ]
+  },
+  {
+    "form": "dando",
+    "count": 26212,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "cierra",
+    "count": 26144,
+    "lemmas": [
+      "cerrar"
+    ]
+  },
+  {
+    "form": "larga",
+    "count": 25955,
+    "lemmas": [
+      "largar"
+    ]
+  },
+  {
+    "form": "entiende",
+    "count": 25917,
+    "lemmas": [
+      "entender"
+    ]
+  },
+  {
+    "form": "despierta",
+    "count": 25791,
+    "lemmas": [
+      "despertar"
+    ]
+  },
+  {
+    "form": "pido",
+    "count": 25720,
+    "lemmas": [
+      "pedir"
+    ]
+  },
+  {
+    "form": "refiero",
+    "count": 25660,
+    "lemmas": [
+      "referir"
+    ]
+  },
+  {
+    "form": "fuimos",
+    "count": 25657,
+    "lemmas": [
+      "ir",
+      "ser"
+    ]
+  },
+  {
+    "form": "déjalo",
+    "count": 25614,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "intenta",
+    "count": 25538,
+    "lemmas": [
+      "intentar"
+    ]
+  },
+  {
+    "form": "hacerme",
+    "count": 25312,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "quedan",
+    "count": 25181,
+    "lemmas": [
+      "quedar"
+    ]
+  },
+  {
+    "form": "parís",
+    "count": 25111,
+    "lemmas": [
+      "parir"
+    ]
+  },
+  {
+    "form": "usando",
+    "count": 25109,
+    "lemmas": [
+      "usar"
+    ]
+  },
+  {
+    "form": "habías",
+    "count": 24885,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "esperen",
+    "count": 24616,
+    "lemmas": [
+      "esperar"
+    ]
+  },
+  {
+    "form": "terminó",
+    "count": 24592,
+    "lemmas": [
+      "terminar"
+    ]
+  },
+  {
+    "form": "deberían",
+    "count": 24391,
+    "lemmas": [
+      "deber"
+    ]
+  },
+  {
+    "form": "resulta",
+    "count": 24353,
+    "lemmas": [
+      "resultar"
+    ]
+  },
+  {
+    "form": "tomando",
+    "count": 24154,
+    "lemmas": [
+      "tomar"
+    ]
+  },
+  {
+    "form": "dieron",
+    "count": 24125,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "parecen",
+    "count": 24063,
+    "lemmas": [
+      "parecer"
+    ]
+  },
+  {
+    "form": "quedarse",
+    "count": 23947,
+    "lemmas": [
+      "quedar"
+    ]
+  },
+  {
+    "form": "podrá",
+    "count": 23914,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "estuviste",
+    "count": 23886,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "come",
+    "count": 23861,
+    "lemmas": [
+      "comer"
+    ]
+  },
+  {
+    "form": "ayúdame",
+    "count": 23854,
+    "lemmas": [
+      "ayudar"
+    ]
+  },
+  {
+    "form": "dejas",
+    "count": 23660,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "interesa",
+    "count": 23602,
+    "lemmas": [
+      "interesar"
+    ]
+  },
+  {
+    "form": "refieres",
+    "count": 23567,
+    "lemmas": [
+      "referir"
+    ]
+  },
+  {
+    "form": "encantaría",
+    "count": 23397,
+    "lemmas": [
+      "encantar"
+    ]
+  },
+  {
+    "form": "saliendo",
+    "count": 23368,
+    "lemmas": [
+      "salir"
+    ]
+  },
+  {
+    "form": "cálmate",
+    "count": 23322,
+    "lemmas": [
+      "calmar"
+    ]
+  },
+  {
+    "form": "llevaré",
+    "count": 23274,
+    "lemmas": [
+      "llevar"
+    ]
+  },
+  {
+    "form": "prefiero",
+    "count": 23230,
+    "lemmas": [
+      "preferir"
+    ]
+  },
+  {
+    "form": "estén",
+    "count": 23127,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "cuentas",
+    "count": 23115,
+    "lemmas": [
+      "contar"
+    ]
+  },
+  {
+    "form": "volverá",
+    "count": 22878,
+    "lemmas": [
+      "volver"
+    ]
+  },
+  {
+    "form": "ibas",
+    "count": 22845,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "llame",
+    "count": 22752,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "muere",
+    "count": 22695,
+    "lemmas": [
+      "morir"
+    ]
+  },
+  {
+    "form": "vayamos",
+    "count": 22640,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "vendrá",
+    "count": 22548,
+    "lemmas": [
+      "venir"
+    ]
+  },
+  {
+    "form": "corriendo",
+    "count": 22534,
+    "lemmas": [
+      "correr"
+    ]
+  },
+  {
+    "form": "yendo",
+    "count": 22518,
+    "lemmas": [
+      "ir"
+    ]
+  },
+  {
+    "form": "hagamos",
+    "count": 22349,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "llegamos",
+    "count": 22327,
+    "lemmas": [
+      "llegar"
+    ]
+  },
+  {
+    "form": "cayó",
+    "count": 22244,
+    "lemmas": [
+      "caer"
+    ]
+  },
+  {
+    "form": "vengan",
+    "count": 22202,
+    "lemmas": [
+      "vengar",
+      "venir"
+    ]
+  },
+  {
+    "form": "pasará",
+    "count": 22111,
+    "lemmas": [
+      "pasar"
+    ]
+  },
+  {
+    "form": "hubiese",
+    "count": 22099,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "tuviste",
+    "count": 22061,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "sentí",
+    "count": 21974,
+    "lemmas": [
+      "sentir"
+    ]
+  },
+  {
+    "form": "perdió",
+    "count": 21883,
+    "lemmas": [
+      "perder"
+    ]
+  },
+  {
+    "form": "mírame",
+    "count": 21736,
+    "lemmas": [
+      "mirar"
+    ]
+  },
+  {
+    "form": "quedó",
+    "count": 21686,
+    "lemmas": [
+      "quedar"
+    ]
+  },
+  {
+    "form": "escuche",
+    "count": 21649,
+    "lemmas": [
+      "escuchar"
+    ]
+  },
+  {
+    "form": "quedarte",
+    "count": 21600,
+    "lemmas": [
+      "quedar"
+    ]
+  },
+  {
+    "form": "pedí",
+    "count": 21552,
+    "lemmas": [
+      "pedir"
+    ]
+  },
+  {
+    "form": "sois",
+    "count": 21542,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "encontraron",
+    "count": 21470,
+    "lemmas": [
+      "encontrar"
+    ]
+  },
+  {
+    "form": "vengo",
+    "count": 21415,
+    "lemmas": [
+      "vengar",
+      "venir"
+    ]
+  },
+  {
+    "form": "sirve",
+    "count": 21373,
+    "lemmas": [
+      "servir"
+    ]
+  },
+  {
+    "form": "déjeme",
+    "count": 21323,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "haberte",
+    "count": 21198,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "debí",
+    "count": 21196,
+    "lemmas": [
+      "deber"
+    ]
+  },
+  {
+    "form": "hable",
+    "count": 21026,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
+    "form": "gustaba",
+    "count": 21015,
+    "lemmas": [
+      "gustar"
+    ]
+  },
+  {
+    "form": "permite",
+    "count": 20946,
+    "lemmas": [
+      "permitir"
+    ]
+  },
+  {
+    "form": "puse",
+    "count": 20843,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "conocerte",
+    "count": 20819,
+    "lemmas": [
+      "conocer"
+    ]
+  },
+  {
+    "form": "preocupe",
+    "count": 20779,
+    "lemmas": [
+      "preocupar"
+    ]
+  },
+  {
+    "form": "perdone",
+    "count": 20775,
+    "lemmas": [
+      "perdonar"
+    ]
+  },
+  {
+    "form": "tenéis",
+    "count": 20682,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "olvídalo",
+    "count": 20576,
+    "lemmas": [
+      "olvidar"
+    ]
+  },
+  {
+    "form": "desea",
+    "count": 20441,
+    "lemmas": [
+      "desear"
+    ]
+  },
+  {
+    "form": "dejarlo",
+    "count": 20439,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "sube",
+    "count": 20325,
+    "lemmas": [
+      "subir"
+    ]
+  },
+  {
+    "form": "dejaste",
+    "count": 20322,
+    "lemmas": [
+      "dejar"
+    ]
+  },
+  {
+    "form": "acabas",
+    "count": 20315,
+    "lemmas": [
+      "acabar"
+    ]
+  },
+  {
+    "form": "verá",
+    "count": 20295,
+    "lemmas": [
+      "ver"
+    ]
+  },
+  {
+    "form": "llevaba",
+    "count": 20253,
+    "lemmas": [
+      "llevar"
+    ]
+  },
+  {
+    "form": "casas",
+    "count": 20193,
+    "lemmas": [
+      "casar"
+    ]
+  },
+  {
+    "form": "estarán",
+    "count": 20164,
+    "lemmas": [
+      "estar"
+    ]
+  },
+  {
+    "form": "podrás",
+    "count": 20047,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "llamadas",
+    "count": 19977,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "viviendo",
+    "count": 19922,
+    "lemmas": [
+      "vivir"
+    ]
+  },
+  {
+    "form": "envió",
+    "count": 19919,
+    "lemmas": [
+      "enviar"
+    ]
+  },
+  {
+    "form": "trajo",
+    "count": 19847,
+    "lemmas": [
+      "traer"
+    ]
+  },
+  {
+    "form": "hechos",
+    "count": 19742,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "tengan",
+    "count": 19713,
+    "lemmas": [
+      "tener"
+    ]
+  },
+  {
+    "form": "quede",
+    "count": 19709,
+    "lemmas": [
+      "quedar"
+    ]
+  },
+  {
+    "form": "diste",
+    "count": 19621,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "lleve",
+    "count": 19572,
+    "lemmas": [
+      "llevar"
+    ]
+  },
+  {
+    "form": "conocía",
+    "count": 19553,
+    "lemmas": [
+      "conocer"
+    ]
+  },
+  {
+    "form": "sentía",
+    "count": 19508,
+    "lemmas": [
+      "sentir"
+    ]
+  },
+  {
+    "form": "date",
+    "count": 19473,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "hablé",
+    "count": 19472,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
+    "form": "hiciera",
+    "count": 19472,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "agradezco",
+    "count": 19454,
+    "lemmas": [
+      "agradecer"
+    ]
+  },
+  {
+    "form": "sepas",
+    "count": 19411,
+    "lemmas": [
+      "saber"
+    ]
+  },
+  {
+    "form": "ayude",
+    "count": 19348,
+    "lemmas": [
+      "ayudar"
+    ]
+  },
+  {
+    "form": "supe",
+    "count": 19311,
+    "lemmas": [
+      "saber"
+    ]
+  },
+  {
+    "form": "tardes",
+    "count": 19219,
+    "lemmas": [
+      "tardar"
+    ]
+  },
+  {
+    "form": "llegué",
+    "count": 19194,
+    "lemmas": [
+      "llegar"
+    ]
+  },
+  {
+    "form": "acuerdas",
+    "count": 19130,
+    "lemmas": [
+      "acordar"
+    ]
+  },
+  {
+    "form": "debió",
+    "count": 19085,
+    "lemmas": [
+      "deber"
+    ]
+  },
+  {
+    "form": "hubieras",
+    "count": 19078,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "éramos",
+    "count": 19034,
+    "lemmas": [
+      "ser"
+    ]
+  },
+  {
+    "form": "habló",
+    "count": 19032,
+    "lemmas": [
+      "hablar"
+    ]
+  },
+  {
+    "form": "dará",
+    "count": 18969,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "querría",
+    "count": 18897,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "termina",
+    "count": 18800,
+    "lemmas": [
+      "terminar"
+    ]
+  },
+  {
+    "form": "escuchado",
+    "count": 18797,
+    "lemmas": [
+      "escuchar"
+    ]
+  },
+  {
+    "form": "llevan",
+    "count": 18778,
+    "lemmas": [
+      "llevar"
+    ]
+  },
+  {
+    "form": "podré",
+    "count": 18777,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "llevado",
+    "count": 18750,
+    "lemmas": [
+      "llevar"
+    ]
+  },
+  {
+    "form": "comenzó",
+    "count": 18749,
+    "lemmas": [
+      "comenzar"
+    ]
+  },
+  {
+    "form": "regresa",
+    "count": 18683,
+    "lemmas": [
+      "regresar"
+    ]
+  },
+  {
+    "form": "llámame",
+    "count": 18616,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "siguen",
+    "count": 18607,
+    "lemmas": [
+      "seguir"
+    ]
+  },
+  {
+    "form": "cambia",
+    "count": 18593,
+    "lemmas": [
+      "cambiar"
+    ]
+  },
+  {
+    "form": "pon",
+    "count": 18533,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "ponte",
+    "count": 18522,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "podremos",
+    "count": 18514,
+    "lemmas": [
+      "poder"
+    ]
+  },
+  {
+    "form": "tomé",
+    "count": 18506,
+    "lemmas": [
+      "tomar"
+    ]
+  },
+  {
+    "form": "merece",
+    "count": 18449,
+    "lemmas": [
+      "merecer"
+    ]
+  },
+  {
+    "form": "mintiendo",
+    "count": 18424,
+    "lemmas": [
+      "mentir"
+    ]
+  },
+  {
+    "form": "imagino",
+    "count": 18413,
+    "lemmas": [
+      "imaginar"
+    ]
+  },
+  {
+    "form": "creerlo",
+    "count": 18393,
+    "lemmas": [
+      "creer"
+    ]
+  },
+  {
+    "form": "llamé",
+    "count": 18365,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "ponga",
+    "count": 18359,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "dé",
+    "count": 18308,
+    "lemmas": [
+      "dar"
+    ]
+  },
+  {
+    "form": "entró",
+    "count": 18211,
+    "lemmas": [
+      "entrar"
+    ]
+  },
+  {
+    "form": "recibido",
+    "count": 18139,
+    "lemmas": [
+      "recibir"
+    ]
+  },
+  {
+    "form": "habido",
+    "count": 18114,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "confía",
+    "count": 18059,
+    "lemmas": [
+      "confiar"
+    ]
+  },
+  {
+    "form": "harán",
+    "count": 18034,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "quedado",
+    "count": 17999,
+    "lemmas": [
+      "quedar"
+    ]
+  },
+  {
+    "form": "calles",
+    "count": 17991,
+    "lemmas": [
+      "callar"
+    ]
+  },
+  {
+    "form": "créeme",
+    "count": 17988,
+    "lemmas": [
+      "crear",
+      "creer"
+    ]
+  },
+  {
+    "form": "escuchando",
+    "count": 17897,
+    "lemmas": [
+      "escuchar"
+    ]
+  },
+  {
+    "form": "amas",
+    "count": 17874,
+    "lemmas": [
+      "amar"
+    ]
+  },
+  {
+    "form": "huele",
+    "count": 17863,
+    "lemmas": [
+      "oler"
+    ]
+  },
+  {
+    "form": "pasé",
+    "count": 17724,
+    "lemmas": [
+      "pasar"
+    ]
+  },
+  {
+    "form": "dígame",
+    "count": 17694,
+    "lemmas": [
+      "decir"
+    ]
+  },
+  {
+    "form": "levántate",
+    "count": 17665,
+    "lemmas": [
+      "levantar"
+    ]
+  },
+  {
+    "form": "llamando",
+    "count": 17605,
+    "lemmas": [
+      "llamar"
+    ]
+  },
+  {
+    "form": "olvidé",
+    "count": 17575,
+    "lemmas": [
+      "olvidar"
+    ]
+  },
+  {
+    "form": "fuese",
+    "count": 17570,
+    "lemmas": [
+      "ir",
+      "ser"
+    ]
+  },
+  {
+    "form": "encontraste",
+    "count": 17539,
+    "lemmas": [
+      "encontrar"
+    ]
+  },
+  {
+    "form": "matarme",
+    "count": 17449,
+    "lemmas": [
+      "matar"
+    ]
+  },
+  {
+    "form": "quiso",
+    "count": 17405,
+    "lemmas": [
+      "querer"
+    ]
+  },
+  {
+    "form": "intentado",
+    "count": 17331,
+    "lemmas": [
+      "intentar"
+    ]
+  },
+  {
+    "form": "desapareció",
+    "count": 17273,
+    "lemmas": [
+      "desaparecer"
+    ]
+  },
+  {
+    "form": "comienza",
+    "count": 17253,
+    "lemmas": [
+      "comenzar"
+    ]
+  },
+  {
+    "form": "intentarlo",
+    "count": 17231,
+    "lemmas": [
+      "intentar"
+    ]
+  },
+  {
+    "form": "perdiendo",
+    "count": 17215,
+    "lemmas": [
+      "perder"
+    ]
+  },
+  {
+    "form": "hayan",
+    "count": 17207,
+    "lemmas": [
+      "haber"
+    ]
+  },
+  {
+    "form": "fueras",
+    "count": 17190,
+    "lemmas": [
+      "ir",
+      "ser"
+    ]
+  },
+  {
+    "form": "resultados",
+    "count": 17185,
+    "lemmas": [
+      "resultar"
+    ]
+  },
+  {
+    "form": "gustó",
+    "count": 17068,
+    "lemmas": [
+      "gustar"
+    ]
+  },
+  {
+    "form": "oyes",
+    "count": 17050,
+    "lemmas": [
+      "oír"
+    ]
+  },
+  {
+    "form": "piensan",
+    "count": 17014,
+    "lemmas": [
+      "pensar",
+      "piensar"
+    ]
+  },
+  {
+    "form": "maté",
+    "count": 16940,
+    "lemmas": [
+      "matar"
+    ]
+  },
+  {
+    "form": "poniendo",
+    "count": 16844,
+    "lemmas": [
+      "poner"
+    ]
+  },
+  {
+    "form": "llevará",
+    "count": 16823,
+    "lemmas": [
+      "llevar"
+    ]
+  },
+  {
+    "form": "harías",
+    "count": 16773,
+    "lemmas": [
+      "hacer"
+    ]
+  },
+  {
+    "form": "tomas",
+    "count": 16764,
+    "lemmas": [
+      "tomar"
+    ]
+  }
+]
