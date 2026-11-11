@@ -1,0 +1,2853 @@
+[
+  {
+    "id": "es-form",
+    "en": [
+      "he/she/it is"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family",
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Mi padre es profesor en un colegio.",
+      "en": "My father is a teacher at a school."
+    }
+  },
+  {
+    "id": "está-form",
+    "en": [
+      "he/she/it is"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "city-places"
+    ],
+    "example": {
+      "es": "La farmacia está al lado del banco.",
+      "en": "The pharmacy is next to the bank."
+    }
+  },
+  {
+    "id": "estoy-form",
+    "en": [
+      "I am",
+      "I'm"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Hoy estoy muy cansado después del trabajo.",
+      "en": "Today I'm very tired after work."
+    }
+  },
+  {
+    "id": "ha-form",
+    "en": [
+      "he/she has",
+      "has"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi hermana ha comprado un coche nuevo.",
+      "en": "My sister has bought a new car."
+    }
+  },
+  {
+    "id": "vamos-form",
+    "en": [
+      "we go",
+      "we're going",
+      "let's go"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "Los sábados vamos al cine con los niños.",
+      "en": "On Saturdays we go to the cinema with the kids."
+    }
+  },
+  {
+    "id": "hay-form",
+    "en": [
+      "there is",
+      "there are"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "city-places"
+    ],
+    "example": {
+      "es": "Hay un supermercado cerca de mi casa.",
+      "en": "There is a supermarket near my house."
+    }
+  },
+  {
+    "id": "tengo-form",
+    "en": [
+      "I have"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Tengo dos hermanos y una hermana.",
+      "en": "I have two brothers and a sister."
+    }
+  },
+  {
+    "id": "estás-form",
+    "en": [
+      "you are",
+      "you're"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "greetings-basics"
+    ],
+    "example": {
+      "es": "¿Cómo estás? Yo estoy muy bien, gracias.",
+      "en": "How are you? I'm very well, thanks."
+    }
+  },
+  {
+    "id": "sé-form",
+    "en": [
+      "I know",
+      "be! (imperative of ser)"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "No sé dónde están mis llaves.",
+      "en": "I don't know where my keys are."
+    }
+  },
+  {
+    "id": "he-form",
+    "en": [
+      "I have",
+      "I've"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "daily-routine",
+      "people-family"
+    ],
+    "example": {
+      "es": "Hoy he comido en casa de mis padres.",
+      "en": "Today I've had lunch at my parents' house."
+    }
+  },
+  {
+    "id": "tiene-form",
+    "en": [
+      "he/she has",
+      "it has"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "El piso tiene tres habitaciones y dos baños.",
+      "en": "The flat has three bedrooms and two bathrooms."
+    }
+  },
+  {
+    "id": "puedo-form",
+    "en": [
+      "I can",
+      "I may"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "¿Puedo abrir la ventana? Hace calor.",
+      "en": "Can I open the window? It's hot."
+    }
+  },
+  {
+    "id": "quiero-form",
+    "en": [
+      "I want",
+      "I love"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "Quiero un café con leche, por favor.",
+      "en": "I want a coffee with milk, please."
+    }
+  },
+  {
+    "id": "fue-form",
+    "en": [
+      "he/she/it was",
+      "he/she went"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "La fiesta de ayer fue muy divertida.",
+      "en": "Yesterday's party was really fun."
+    }
+  },
+  {
+    "id": "era-form",
+    "en": [
+      "I was",
+      "he/she/it was",
+      "I used to be"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Cuando era niño, vivía en un pueblo.",
+      "en": "When I was a child, I lived in a village."
+    }
+  },
+  {
+    "id": "soy-form",
+    "en": [
+      "I am",
+      "I'm"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "greetings-basics"
+    ],
+    "example": {
+      "es": "Hola, soy el nuevo vecino del tercero.",
+      "en": "Hi, I'm the new neighbour from the third floor."
+    }
+  },
+  {
+    "id": "son-form",
+    "en": [
+      "they are",
+      "are"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mis abuelos son muy simpáticos.",
+      "en": "My grandparents are very nice."
+    }
+  },
+  {
+    "id": "tienes-form",
+    "en": [
+      "you have"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "¿Tienes hermanos o eres hijo único?",
+      "en": "Do you have any siblings or are you an only child?"
+    }
+  },
+  {
+    "id": "voy-form",
+    "en": [
+      "I go",
+      "I'm going"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "transport-travel",
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Voy al trabajo en metro todos los días.",
+      "en": "I go to work by metro every day."
+    }
+  },
+  {
+    "id": "eres-form",
+    "en": [
+      "you are",
+      "you're"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Eres muy simpático, me gusta hablar contigo.",
+      "en": "You're very nice, I like talking to you."
+    }
+  },
+  {
+    "id": "va-form",
+    "en": [
+      "he/she goes",
+      "he/she is going"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "Mi hermano va al gimnasio por la tarde.",
+      "en": "My brother goes to the gym in the afternoon."
+    }
+  },
+  {
+    "id": "quieres-form",
+    "en": [
+      "you want"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "¿Quieres venir a cenar a mi casa?",
+      "en": "Do you want to come to dinner at my place?"
+    }
+  },
+  {
+    "id": "has-form",
+    "en": [
+      "you have",
+      "you've"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "¿Has comido ya o tienes hambre?",
+      "en": "Have you eaten yet or are you hungry?"
+    }
+  },
+  {
+    "id": "están-form",
+    "en": [
+      "they are",
+      "are"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Los niños están en el parque con su abuela.",
+      "en": "The children are at the park with their grandmother."
+    }
+  },
+  {
+    "id": "puedes-form",
+    "en": [
+      "you can"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "¿Puedes ayudarme con estas bolsas, por favor?",
+      "en": "Can you help me with these bags, please?"
+    }
+  },
+  {
+    "id": "hecho-form",
+    "en": [
+      "done",
+      "made"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "¿Ya has hecho los deberes de hoy?",
+      "en": "Have you done today's homework yet?"
+    }
+  },
+  {
+    "id": "sea-form",
+    "en": [
+      "(that) he/she/it is",
+      "(that) I am"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Espero que el examen sea fácil mañana.",
+      "en": "I hope the exam is easy tomorrow."
+    }
+  },
+  {
+    "id": "dijo-form",
+    "en": [
+      "he/she said",
+      "he/she told"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Mi jefe dijo que la reunión es mañana.",
+      "en": "My boss said that the meeting is tomorrow."
+    }
+  },
+  {
+    "id": "quiere-form",
+    "en": [
+      "he/she wants",
+      "he/she loves"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family",
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Mi hija quiere ser médica de mayor.",
+      "en": "My daughter wants to be a doctor when she grows up."
+    }
+  },
+  {
+    "id": "podría-form",
+    "en": [
+      "could",
+      "I could",
+      "he/she could"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "¿Podría traerme otro vaso de agua, por favor?",
+      "en": "Could you bring me another glass of water, please?"
+    }
+  },
+  {
+    "id": "vas-form",
+    "en": [
+      "you go",
+      "you're going"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "¿Vas a la playa este fin de semana?",
+      "en": "Are you going to the beach this weekend?"
+    }
+  },
+  {
+    "id": "fuera-form",
+    "en": [
+      "(if) I were",
+      "(if) he/she/it were",
+      "(if) I went"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "shopping-money"
+    ],
+    "example": {
+      "es": "Si yo fuera tú, no compraría ese coche.",
+      "en": "If I were you, I wouldn't buy that car."
+    }
+  },
+  {
+    "id": "han-form",
+    "en": [
+      "they have",
+      "have"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "Mis amigos han llegado ya al restaurante.",
+      "en": "My friends have already arrived at the restaurant."
+    }
+  },
+  {
+    "id": "dice-form",
+    "en": [
+      "he/she says",
+      "he/she tells"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "nature-weather"
+    ],
+    "example": {
+      "es": "Mi abuela dice que mañana va a llover.",
+      "en": "My grandmother says it's going to rain tomorrow."
+    }
+  },
+  {
+    "id": "dije-form",
+    "en": [
+      "I said",
+      "I told"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Yo no dije eso, fue mi hermano.",
+      "en": "I didn't say that, it was my brother."
+    }
+  },
+  {
+    "id": "oye-form",
+    "en": [
+      "he/she hears",
+      "hey!",
+      "listen!"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "body-health"
+    ],
+    "example": {
+      "es": "Mi abuelo ya no oye muy bien.",
+      "en": "My grandfather doesn't hear very well any more."
+    }
+  },
+  {
+    "id": "visto-form",
+    "en": [
+      "seen"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "arts-culture"
+    ],
+    "example": {
+      "es": "Nunca he visto una película tan aburrida.",
+      "en": "I've never seen such a boring film."
+    }
+  },
+  {
+    "id": "tienen-form",
+    "en": [
+      "they have"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "animals"
+    ],
+    "example": {
+      "es": "Mis vecinos tienen un perro muy grande.",
+      "en": "My neighbours have a very big dog."
+    }
+  },
+  {
+    "id": "hemos-form",
+    "en": [
+      "we have",
+      "we've"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Este verano hemos ido a la playa.",
+      "en": "This summer we've been to the beach."
+    }
+  },
+  {
+    "id": "hizo-form",
+    "en": [
+      "he/she did",
+      "he/she made"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "¿Qué hizo tu hermano el fin de semana?",
+      "en": "What did your brother do at the weekend?"
+    }
+  },
+  {
+    "id": "ven-form",
+    "en": [
+      "come!",
+      "they see"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "Ven aquí, quiero enseñarte una cosa.",
+      "en": "Come here, I want to show you something."
+    }
+  },
+  {
+    "id": "dicho-form",
+    "en": [
+      "said",
+      "told"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "body-health"
+    ],
+    "example": {
+      "es": "¿Qué te ha dicho el médico?",
+      "en": "What has the doctor said to you?"
+    }
+  },
+  {
+    "id": "ve-form",
+    "en": [
+      "go! (imperative of ir)",
+      "he/she sees"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "Ve a la cocina y trae los vasos.",
+      "en": "Go to the kitchen and bring the glasses."
+    }
+  },
+  {
+    "id": "vaya-form",
+    "en": [
+      "(that) he/she goes",
+      "(that) I go"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Quiero que mi hijo vaya a la universidad.",
+      "en": "I want my son to go to university."
+    }
+  },
+  {
+    "id": "veo-form",
+    "en": [
+      "I see",
+      "I watch"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "body-health"
+    ],
+    "example": {
+      "es": "No veo bien sin mis gafas.",
+      "en": "I can't see well without my glasses."
+    }
+  },
+  {
+    "id": "digo-form",
+    "en": [
+      "I say",
+      "I tell"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Yo siempre digo lo que pienso.",
+      "en": "I always say what I think."
+    }
+  },
+  {
+    "id": "van-form",
+    "en": [
+      "they go",
+      "they're going"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "school-education",
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Mis hijos van al colegio en autobús.",
+      "en": "My children go to school by bus."
+    }
+  },
+  {
+    "id": "somos-form",
+    "en": [
+      "we are"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family",
+      "numbers"
+    ],
+    "example": {
+      "es": "Somos cuatro en mi familia.",
+      "en": "There are four of us in my family."
+    }
+  },
+  {
+    "id": "pueden-form",
+    "en": [
+      "they can"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "Los niños pueden jugar en el jardín.",
+      "en": "The children can play in the garden."
+    }
+  },
+  {
+    "id": "hice-form",
+    "en": [
+      "I did",
+      "I made"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "school-education",
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Ayer hice los deberes antes de cenar.",
+      "en": "Yesterday I did my homework before dinner."
+    }
+  },
+  {
+    "id": "muerto-form",
+    "en": [
+      "died"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family",
+      "body-health"
+    ],
+    "example": {
+      "es": "Su abuelo ha muerto esta mañana en el hospital.",
+      "en": "His grandfather died this morning in hospital."
+    }
+  },
+  {
+    "id": "iba-form",
+    "en": [
+      "I used to go",
+      "I was going",
+      "he/she used to go"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Cuando era pequeño, iba al colegio andando.",
+      "en": "When I was little, I used to walk to school."
+    }
+  },
+  {
+    "id": "supongo-form",
+    "en": [
+      "I suppose",
+      "I guess"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "Supongo que llegarán tarde por el tráfico.",
+      "en": "I suppose they'll be late because of the traffic."
+    }
+  },
+  {
+    "id": "vi-form",
+    "en": [
+      "I saw",
+      "I watched"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "city-places"
+    ],
+    "example": {
+      "es": "Ayer vi a tu hermana en el supermercado.",
+      "en": "Yesterday I saw your sister at the supermarket."
+    }
+  },
+  {
+    "id": "dijiste-form",
+    "en": [
+      "you said",
+      "you told"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "¿Qué me dijiste ayer sobre el examen?",
+      "en": "What did you say to me yesterday about the exam?"
+    }
+  },
+  {
+    "id": "haré-form",
+    "en": [
+      "I'll do",
+      "I'll make"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "shopping-money",
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Mañana haré la compra después del trabajo.",
+      "en": "Tomorrow I'll do the shopping after work."
+    }
+  },
+  {
+    "id": "viene-form",
+    "en": [
+      "he/she comes",
+      "he/she is coming"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi prima viene a cenar el sábado.",
+      "en": "My cousin is coming to dinner on Saturday."
+    }
+  },
+  {
+    "id": "venga-form",
+    "en": [
+      "(that) he/she comes",
+      "(that) I come"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "Espero que tu hermano venga a la fiesta.",
+      "en": "I hope your brother comes to the party."
+    }
+  },
+  {
+    "id": "haya-form",
+    "en": [
+      "(that) there is",
+      "(that) he/she has"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "city-places"
+    ],
+    "example": {
+      "es": "No creo que haya mucha gente hoy.",
+      "en": "I don't think there are many people today."
+    }
+  },
+  {
+    "id": "hubiera-form",
+    "en": [
+      "(if) I had",
+      "(if) he/she had"
+    ],
+    "cefr": "B2",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "Si hubiera sabido eso, no habría venido.",
+      "en": "If I had known that, I wouldn't have come."
+    }
+  },
+  {
+    "id": "hago-form",
+    "en": [
+      "I do",
+      "I make"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "Los domingos hago deporte con mis amigos.",
+      "en": "On Sundays I do sport with my friends."
+    }
+  },
+  {
+    "id": "dices-form",
+    "en": [
+      "you say",
+      "you tell"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "¿Qué dices? No te entiendo bien.",
+      "en": "What are you saying? I don't understand you well."
+    }
+  },
+  {
+    "id": "hiciste-form",
+    "en": [
+      "you did",
+      "you made"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "¿Qué hiciste el sábado por la noche?",
+      "en": "What did you do on Saturday night?"
+    }
+  },
+  {
+    "id": "pueda-form",
+    "en": [
+      "(that) I can",
+      "(that) he/she can"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Te llamo cuando pueda, ahora estoy ocupado.",
+      "en": "I'll call you when I can, I'm busy now."
+    }
+  },
+  {
+    "id": "fui-form",
+    "en": [
+      "I went",
+      "I was"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "transport-travel"
+    ],
+    "example": {
+      "es": "El verano pasado fui a la playa con amigos.",
+      "en": "Last summer I went to the beach with friends."
+    }
+  },
+  {
+    "id": "quieren-form",
+    "en": [
+      "they want",
+      "they love"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "Los niños quieren ir al parque ahora.",
+      "en": "The kids want to go to the park now."
+    }
+  },
+  {
+    "id": "vete-form",
+    "en": [
+      "go!",
+      "go away!"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Vete a la cama, ya es muy tarde.",
+      "en": "Go to bed, it's very late now."
+    }
+  },
+  {
+    "id": "diciendo-form",
+    "en": [
+      "saying",
+      "telling"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "¿Qué estás diciendo? No te oigo bien.",
+      "en": "What are you saying? I can't hear you well."
+    }
+  },
+  {
+    "id": "esté-form",
+    "en": [
+      "(that) he/she/it is",
+      "(that) I am"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "Espero que la comida esté lista pronto.",
+      "en": "I hope the food is ready soon."
+    }
+  },
+  {
+    "id": "eran-form",
+    "en": [
+      "they were",
+      "they used to be"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mis abuelos eran de un pueblo pequeño.",
+      "en": "My grandparents were from a small village."
+    }
+  },
+  {
+    "id": "conozco-form",
+    "en": [
+      "I know",
+      "I'm familiar with"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family",
+      "city-places"
+    ],
+    "example": {
+      "es": "No conozco a nadie en esta ciudad.",
+      "en": "I don't know anyone in this city."
+    }
+  },
+  {
+    "id": "vino-form",
+    "en": [
+      "he/she came"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family",
+      "body-health"
+    ],
+    "example": {
+      "es": "Mi hermano vino a verme al hospital.",
+      "en": "My brother came to see me in hospital."
+    }
+  },
+  {
+    "id": "haga-form",
+    "en": [
+      "(that) he/she does",
+      "(that) I do",
+      "(that) he/she makes"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Quiero que mi hijo haga los deberes.",
+      "en": "I want my son to do his homework."
+    }
+  },
+  {
+    "id": "fueron-form",
+    "en": [
+      "they went",
+      "they were"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "Ayer mis padres fueron al cine juntos.",
+      "en": "Yesterday my parents went to the cinema together."
+    }
+  },
+  {
+    "id": "dime-form",
+    "en": [
+      "tell me"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Dime la verdad, ¿qué ha pasado?",
+      "en": "Tell me the truth, what's happened?"
+    }
+  },
+  {
+    "id": "tuve-form",
+    "en": [
+      "I had"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Ayer tuve un día muy largo en el trabajo.",
+      "en": "Yesterday I had a very long day at work."
+    }
+  },
+  {
+    "id": "podrías-form",
+    "en": [
+      "could you",
+      "you could"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "¿Podrías cerrar la puerta, por favor?",
+      "en": "Could you close the door, please?"
+    }
+  },
+  {
+    "id": "dicen-form",
+    "en": [
+      "they say",
+      "they tell"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "Dicen que este restaurante es muy bueno.",
+      "en": "They say this restaurant is very good."
+    }
+  },
+  {
+    "id": "hagas-form",
+    "en": [
+      "(that) you do",
+      "(that) you make"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "sports-leisure",
+      "body-health"
+    ],
+    "example": {
+      "es": "Es importante que hagas ejercicio todos los días.",
+      "en": "It's important that you do exercise every day."
+    }
+  },
+  {
+    "id": "estuvo-form",
+    "en": [
+      "he/she/it was"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "arts-culture"
+    ],
+    "example": {
+      "es": "La película estuvo muy bien, me encantó.",
+      "en": "The film was really good, I loved it."
+    }
+  },
+  {
+    "id": "habría-form",
+    "en": [
+      "I would have",
+      "he/she would have",
+      "there would be"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "Yo habría hecho lo mismo en tu lugar.",
+      "en": "I would have done the same in your place."
+    }
+  },
+  {
+    "id": "dio-form",
+    "en": [
+      "he/she gave"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "shopping-money"
+    ],
+    "example": {
+      "es": "Mi abuela me dio dinero para el cine.",
+      "en": "My grandmother gave me money for the cinema."
+    }
+  },
+  {
+    "id": "tenga-form",
+    "en": [
+      "(that) he/she has",
+      "(that) I have"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Ojalá mi hermano tenga suerte en el examen.",
+      "en": "I hope my brother has good luck in the exam."
+    }
+  },
+  {
+    "id": "di-form",
+    "en": [
+      "I gave",
+      "say! (imperative of decir)",
+      "tell!"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Ayer le di un regalo a mi madre.",
+      "en": "Yesterday I gave my mother a present."
+    }
+  },
+  {
+    "id": "murió-form",
+    "en": [
+      "he/she died"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi abuelo murió hace dos años.",
+      "en": "My grandfather died two years ago."
+    }
+  },
+  {
+    "id": "diga-form",
+    "en": [
+      "(that) he/she says",
+      "(that) I say",
+      "hello? (on the phone)"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "No me importa lo que diga la gente.",
+      "en": "I don't care what people say."
+    }
+  },
+  {
+    "id": "digas-form",
+    "en": [
+      "(that) you say",
+      "(that) you tell"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "No quiero que digas nada a nadie.",
+      "en": "I don't want you to say anything to anyone."
+    }
+  },
+  {
+    "id": "tuvo-form",
+    "en": [
+      "he/she had"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi hermana tuvo un bebé en marzo.",
+      "en": "My sister had a baby in March."
+    }
+  },
+  {
+    "id": "puesto-form",
+    "en": [
+      "put",
+      "put on"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "¿Dónde has puesto las llaves del coche?",
+      "en": "Where have you put the car keys?"
+    }
+  },
+  {
+    "id": "haría-form",
+    "en": [
+      "I would do",
+      "he/she would do",
+      "I would make"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "Yo no haría eso si fuera tú.",
+      "en": "I wouldn't do that if I were you."
+    }
+  },
+  {
+    "id": "diré-form",
+    "en": [
+      "I'll say",
+      "I'll tell"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "No diré nada a nadie, te lo prometo.",
+      "en": "I won't say anything to anyone, I promise."
+    }
+  },
+  {
+    "id": "habrá-form",
+    "en": [
+      "there will be",
+      "he/she will have"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "city-places",
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Mañana habrá mucho tráfico en el centro.",
+      "en": "Tomorrow there will be a lot of traffic in the centre."
+    }
+  },
+  {
+    "id": "hará-form",
+    "en": [
+      "he/she will make",
+      "he/she will do"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "Mi padre hará la cena esta noche.",
+      "en": "My father will make dinner tonight."
+    }
+  },
+  {
+    "id": "quieras-form",
+    "en": [
+      "(that) you want"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "Puedes venir cuando quieras, siempre estoy en casa.",
+      "en": "You can come whenever you want, I'm always at home."
+    }
+  },
+  {
+    "id": "podríamos-form",
+    "en": [
+      "we could"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "Podríamos ir al cine esta noche, ¿no?",
+      "en": "We could go to the cinema tonight, couldn't we?"
+    }
+  },
+  {
+    "id": "seas-form",
+    "en": [
+      "(that) you are"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "emotions-character",
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Quiero que seas feliz en tu nuevo trabajo.",
+      "en": "I want you to be happy in your new job."
+    }
+  },
+  {
+    "id": "haz-form",
+    "en": [
+      "do!",
+      "make!"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Haz los deberes antes de ver la tele.",
+      "en": "Do your homework before watching TV."
+    }
+  },
+  {
+    "id": "estuve-form",
+    "en": [
+      "I was"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "Ayer estuve todo el día en casa.",
+      "en": "Yesterday I was at home all day."
+    }
+  },
+  {
+    "id": "vuelto-form",
+    "en": [
+      "returned",
+      "come back"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Mi hermana ha vuelto de sus vacaciones hoy.",
+      "en": "My sister has returned from her holiday today."
+    }
+  },
+  {
+    "id": "dile-form",
+    "en": [
+      "tell him",
+      "tell her"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Dile a tu madre que la llamo luego.",
+      "en": "Tell your mother I'll call her later."
+    }
+  },
+  {
+    "id": "vio-form",
+    "en": [
+      "he/she saw",
+      "he/she watched"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "city-places"
+    ],
+    "example": {
+      "es": "Nadie vio el accidente en la calle.",
+      "en": "Nobody saw the accident in the street."
+    }
+  },
+  {
+    "id": "fuiste-form",
+    "en": [
+      "you went",
+      "you were"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "transport-travel"
+    ],
+    "example": {
+      "es": "¿Adónde fuiste de vacaciones el año pasado?",
+      "en": "Where did you go on holiday last year?"
+    }
+  },
+  {
+    "id": "quiera-form",
+    "en": [
+      "(that) he/she wants",
+      "(that) I want"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "Mi hijo puede comer lo que quiera.",
+      "en": "My son can eat whatever he wants."
+    }
+  },
+  {
+    "id": "viste-form",
+    "en": [
+      "you saw",
+      "you watched"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "¿Viste el partido de fútbol anoche?",
+      "en": "Did you see the football match last night?"
+    }
+  },
+  {
+    "id": "eras-form",
+    "en": [
+      "you were",
+      "you used to be"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "¿Cómo eras cuando eras pequeño?",
+      "en": "What were you like when you were little?"
+    }
+  },
+  {
+    "id": "pudo-form",
+    "en": [
+      "he/she could",
+      "he/she managed to"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi hermano no pudo venir a la boda.",
+      "en": "My brother couldn't come to the wedding."
+    }
+  },
+  {
+    "id": "haremos-form",
+    "en": [
+      "we'll do",
+      "we'll make"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "shopping-money"
+    ],
+    "example": {
+      "es": "Mañana haremos la compra en el mercado.",
+      "en": "Tomorrow we'll do the shopping at the market."
+    }
+  },
+  {
+    "id": "pude-form",
+    "en": [
+      "I could",
+      "I managed to"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Anoche no pude dormir por el ruido.",
+      "en": "Last night I couldn't sleep because of the noise."
+    }
+  },
+  {
+    "id": "traje-form",
+    "en": [
+      "I brought"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Te traje un regalo de mi viaje.",
+      "en": "I brought you a present from my trip."
+    }
+  },
+  {
+    "id": "dijeron-form",
+    "en": [
+      "they said",
+      "they told"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "body-health"
+    ],
+    "example": {
+      "es": "Los médicos dijeron que estaba bien.",
+      "en": "The doctors said he was fine."
+    }
+  },
+  {
+    "id": "sean-form",
+    "en": [
+      "(that) they are"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Espero que las vacaciones sean tranquilas.",
+      "en": "I hope the holidays are relaxing."
+    }
+  },
+  {
+    "id": "tendrá-form",
+    "en": [
+      "he/she/it will have"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "El nuevo piso tendrá una terraza grande.",
+      "en": "The new flat will have a big terrace."
+    }
+  },
+  {
+    "id": "quisiera-form",
+    "en": [
+      "I would like",
+      "he/she would like"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "Quisiera reservar una mesa para dos personas.",
+      "en": "I'd like to book a table for two people."
+    }
+  },
+  {
+    "id": "hubo-form",
+    "en": [
+      "there was",
+      "there were"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Ayer hubo un accidente en la autopista.",
+      "en": "Yesterday there was an accident on the motorway."
+    }
+  },
+  {
+    "id": "tengas-form",
+    "en": [
+      "(that) you have"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "greetings-basics"
+    ],
+    "example": {
+      "es": "Espero que tengas un buen día.",
+      "en": "I hope you have a good day."
+    }
+  },
+  {
+    "id": "estés-form",
+    "en": [
+      "(that) you are"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "body-health",
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Me alegro de que estés mejor.",
+      "en": "I'm glad that you're better."
+    }
+  },
+  {
+    "id": "sal-form",
+    "en": [
+      "get out!",
+      "go out!",
+      "leave!"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Sal de la cama, que llegas tarde.",
+      "en": "Get out of bed, you're going to be late."
+    }
+  },
+  {
+    "id": "tendrás-form",
+    "en": [
+      "you will have"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Mañana tendrás más tiempo para estudiar.",
+      "en": "Tomorrow you'll have more time to study."
+    }
+  },
+  {
+    "id": "hicieron-form",
+    "en": [
+      "they did",
+      "they made"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "¿Qué hicieron tus padres ayer por la tarde?",
+      "en": "What did your parents do yesterday afternoon?"
+    }
+  },
+  {
+    "id": "vámonos-form",
+    "en": [
+      "let's go",
+      "let's leave"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "Vámonos ya, que es muy tarde.",
+      "en": "Let's go now, it's very late."
+    }
+  },
+  {
+    "id": "pudiera-form",
+    "en": [
+      "(if) I could",
+      "(if) he/she could"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "home",
+      "nature-weather"
+    ],
+    "example": {
+      "es": "Si pudiera, viviría cerca del mar.",
+      "en": "If I could, I would live near the sea."
+    }
+  },
+  {
+    "id": "ten-form",
+    "en": [
+      "have!",
+      "here, take this!"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Ten paciencia, el autobús llega en cinco minutos.",
+      "en": "Have patience, the bus will be here in five minutes."
+    }
+  },
+  {
+    "id": "diría-form",
+    "en": [
+      "I would say",
+      "he/she would say"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "nature-weather"
+    ],
+    "example": {
+      "es": "Yo diría que va a llover esta tarde.",
+      "en": "I'd say it's going to rain this afternoon."
+    }
+  },
+  {
+    "id": "vayas-form",
+    "en": [
+      "(that) you go"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "city-places"
+    ],
+    "example": {
+      "es": "No quiero que vayas solo por la noche.",
+      "en": "I don't want you to go alone at night."
+    }
+  },
+  {
+    "id": "vine-form",
+    "en": [
+      "I came"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "city-places"
+    ],
+    "example": {
+      "es": "Vine a esta ciudad hace tres años.",
+      "en": "I came to this city three years ago."
+    }
+  },
+  {
+    "id": "hazlo-form",
+    "en": [
+      "do it!"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Si quieres aprender, hazlo todos los días.",
+      "en": "If you want to learn, do it every day."
+    }
+  },
+  {
+    "id": "tendré-form",
+    "en": [
+      "I will have"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "work-jobs"
+    ],
+    "example": {
+      "es": "El año que viene tendré más vacaciones.",
+      "en": "Next year I'll have more holidays."
+    }
+  },
+  {
+    "id": "tendremos-form",
+    "en": [
+      "we will have"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Mañana tendremos una reunión con el jefe.",
+      "en": "Tomorrow we'll have a meeting with the boss."
+    }
+  },
+  {
+    "id": "podrían-form",
+    "en": [
+      "they could"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mis padres podrían venir el domingo.",
+      "en": "My parents could come on Sunday."
+    }
+  },
+  {
+    "id": "doy-form",
+    "en": [
+      "I give"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "animals"
+    ],
+    "example": {
+      "es": "Siempre le doy agua fresca a mi perro.",
+      "en": "I always give my dog fresh water."
+    }
+  },
+  {
+    "id": "hicimos-form",
+    "en": [
+      "we did",
+      "we made"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Ayer hicimos los ejercicios en clase.",
+      "en": "Yesterday we did the exercises in class."
+    }
+  },
+  {
+    "id": "vienen-form",
+    "en": [
+      "they come",
+      "they're coming"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family",
+      "food-drink"
+    ],
+    "example": {
+      "es": "Mis primos vienen a comer el domingo.",
+      "en": "My cousins are coming for lunch on Sunday."
+    }
+  },
+  {
+    "id": "puedas-form",
+    "en": [
+      "(that) you can"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Llámame cuando puedas, no es urgente.",
+      "en": "Call me when you can, it's not urgent."
+    }
+  },
+  {
+    "id": "puso-form",
+    "en": [
+      "he/she put",
+      "he/she put on"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "Mi madre puso las flores en la mesa.",
+      "en": "My mother put the flowers on the table."
+    }
+  },
+  {
+    "id": "harás-form",
+    "en": [
+      "you will do",
+      "you will make"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "¿Qué harás este fin de semana?",
+      "en": "What will you do this weekend?"
+    }
+  },
+  {
+    "id": "estuviera-form",
+    "en": [
+      "(if) I were",
+      "(if) he/she/it were"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "Si estuviera en tu lugar, hablaría con él.",
+      "en": "If I were in your place, I would talk to him."
+    }
+  },
+  {
+    "id": "tendría-form",
+    "en": [
+      "I would have",
+      "he/she would have"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "Con más dinero, tendría una casa en el campo.",
+      "en": "With more money, I would have a house in the countryside."
+    }
+  },
+  {
+    "id": "quise-form",
+    "en": [
+      "I wanted",
+      "I tried"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "technology"
+    ],
+    "example": {
+      "es": "Quise llamarte, pero no tenía batería.",
+      "en": "I wanted to call you, but my battery was dead."
+    }
+  },
+  {
+    "id": "vienes-form",
+    "en": [
+      "you come",
+      "you're coming"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "shopping-money"
+    ],
+    "example": {
+      "es": "¿Vienes conmigo al supermercado esta tarde?",
+      "en": "Are you coming with me to the supermarket this afternoon?"
+    }
+  },
+  {
+    "id": "veamos-form",
+    "en": [
+      "let's see",
+      "(that) we see"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "Veamos qué hay en la nevera para cenar.",
+      "en": "Let's see what there is in the fridge for dinner."
+    }
+  },
+  {
+    "id": "hayas-form",
+    "en": [
+      "(that) you have"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Me alegro de que hayas venido a la fiesta.",
+      "en": "I'm glad that you've come to the party."
+    }
+  },
+  {
+    "id": "sepa-form",
+    "en": [
+      "(that) he/she knows",
+      "(that) I know"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "No creo que mi hermano sepa cocinar.",
+      "en": "I don't think my brother knows how to cook."
+    }
+  },
+  {
+    "id": "tuvimos-form",
+    "en": [
+      "we had"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Ayer tuvimos un examen muy difícil.",
+      "en": "Yesterday we had a very difficult exam."
+    }
+  },
+  {
+    "id": "vea-form",
+    "en": [
+      "(that) he/she sees",
+      "(that) I see"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "body-health"
+    ],
+    "example": {
+      "es": "Quiero que el médico vea esta herida.",
+      "en": "I want the doctor to see this wound."
+    }
+  },
+  {
+    "id": "vayan-form",
+    "en": [
+      "(that) they go"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Prefiero que los niños vayan al colegio andando.",
+      "en": "I prefer the children to walk to school."
+    }
+  },
+  {
+    "id": "tuviera-form",
+    "en": [
+      "(if) I had",
+      "(if) he/she had"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "sports-leisure",
+      "arts-culture"
+    ],
+    "example": {
+      "es": "Si tuviera más tiempo, aprendería a tocar la guitarra.",
+      "en": "If I had more time, I would learn to play the guitar."
+    }
+  },
+  {
+    "id": "hagan-form",
+    "en": [
+      "(that) they do",
+      "(that) they make"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "El profesor quiere que hagan los ejercicios en casa.",
+      "en": "The teacher wants them to do the exercises at home."
+    }
+  },
+  {
+    "id": "fuimos-form",
+    "en": [
+      "we went",
+      "we were"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "nature-weather"
+    ],
+    "example": {
+      "es": "El domingo fuimos al campo con los niños.",
+      "en": "On Sunday we went to the countryside with the kids."
+    }
+  },
+  {
+    "id": "salga-form",
+    "en": [
+      "(that) I go out",
+      "(that) he/she goes out",
+      "(that) he/she leaves"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Mi madre no quiere que salga tan tarde.",
+      "en": "My mother doesn't want me to go out so late."
+    }
+  },
+  {
+    "id": "dieron-form",
+    "en": [
+      "they gave"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "technology"
+    ],
+    "example": {
+      "es": "Mis padres me dieron un móvil por mi cumpleaños.",
+      "en": "My parents gave me a mobile for my birthday."
+    }
+  },
+  {
+    "id": "podrá-form",
+    "en": [
+      "he/she will be able to"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "Mi hermano no podrá venir a la cena.",
+      "en": "My brother won't be able to come to dinner."
+    }
+  },
+  {
+    "id": "estuviste-form",
+    "en": [
+      "you were"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "¿Dónde estuviste ayer por la tarde?",
+      "en": "Where were you yesterday afternoon?"
+    }
+  },
+  {
+    "id": "escrito-form",
+    "en": [
+      "written"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "work-jobs",
+      "communication"
+    ],
+    "example": {
+      "es": "¿Has escrito ya el correo a tu jefe?",
+      "en": "Have you written the email to your boss yet?"
+    }
+  },
+  {
+    "id": "estén-form",
+    "en": [
+      "(that) they are"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Espero que tus padres estén bien.",
+      "en": "I hope your parents are well."
+    }
+  },
+  {
+    "id": "ibas-form",
+    "en": [
+      "you were going",
+      "you used to go"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "¿Adónde ibas tan rápido esta mañana?",
+      "en": "Where were you going so fast this morning?"
+    }
+  },
+  {
+    "id": "vayamos-form",
+    "en": [
+      "(that) we go",
+      "let's go"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Es mejor que vayamos en tren, no en coche.",
+      "en": "It's better for us to go by train, not by car."
+    }
+  },
+  {
+    "id": "vendrá-form",
+    "en": [
+      "he/she will come"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi abuela vendrá a vernos en verano.",
+      "en": "My grandmother will come to see us in the summer."
+    }
+  },
+  {
+    "id": "yendo-form",
+    "en": [
+      "going"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Yendo en bici, llego antes al trabajo.",
+      "en": "Going by bike, I get to work sooner."
+    }
+  },
+  {
+    "id": "hagamos-form",
+    "en": [
+      "(that) we do",
+      "let's do",
+      "let's make"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "¿Qué quieres que hagamos esta noche?",
+      "en": "What do you want us to do tonight?"
+    }
+  },
+  {
+    "id": "cayó-form",
+    "en": [
+      "he/she/it fell"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "El niño se cayó de la bicicleta.",
+      "en": "The boy fell off his bike."
+    }
+  },
+  {
+    "id": "vengan-form",
+    "en": [
+      "(that) they come"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Quiero que mis amigos vengan a mi boda.",
+      "en": "I want my friends to come to my wedding."
+    }
+  },
+  {
+    "id": "hubiese-form",
+    "en": [
+      "(if) he/she had",
+      "(if) I had"
+    ],
+    "cefr": "B2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Si me hubiese llamado, habría ido con él.",
+      "en": "If he had called me, I would have gone with him."
+    }
+  },
+  {
+    "id": "tuviste-form",
+    "en": [
+      "you had"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "transport-travel"
+    ],
+    "example": {
+      "es": "¿Qué tal? ¿Tuviste un buen viaje?",
+      "en": "How was it? Did you have a good trip?"
+    }
+  },
+  {
+    "id": "sois-form",
+    "en": [
+      "you are (vosotros)"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family",
+      "home"
+    ],
+    "example": {
+      "es": "¿Vosotros sois los nuevos vecinos del quinto?",
+      "en": "Are you the new neighbours on the fifth floor?"
+    }
+  },
+  {
+    "id": "vengo-form",
+    "en": [
+      "I come",
+      "I'm coming"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "food-drink",
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Vengo a esta cafetería todas las mañanas.",
+      "en": "I come to this café every morning."
+    }
+  },
+  {
+    "id": "roto-form",
+    "en": [
+      "broken"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "technology"
+    ],
+    "example": {
+      "es": "Se me ha roto el móvil otra vez.",
+      "en": "My mobile has broken again."
+    }
+  },
+  {
+    "id": "puse-form",
+    "en": [
+      "I put",
+      "I put on"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "¿Dónde puse las llaves? No las encuentro.",
+      "en": "Where did I put the keys? I can't find them."
+    }
+  },
+  {
+    "id": "abierto-form",
+    "en": [
+      "opened",
+      "open"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "¿Quién ha abierto la ventana? Hace frío.",
+      "en": "Who has opened the window? It's cold."
+    }
+  },
+  {
+    "id": "trajo-form",
+    "en": [
+      "he/she brought"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "Mi vecino me trajo una tarta de chocolate.",
+      "en": "My neighbour brought me a chocolate cake."
+    }
+  },
+  {
+    "id": "tengan-form",
+    "en": [
+      "(that) they have"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "nature-weather"
+    ],
+    "example": {
+      "es": "Ojalá tengan buen tiempo en sus vacaciones.",
+      "en": "I hope they have good weather on their holiday."
+    }
+  },
+  {
+    "id": "diste-form",
+    "en": [
+      "you gave"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "¿Le diste el regalo a tu madre?",
+      "en": "Did you give the present to your mother?"
+    }
+  },
+  {
+    "id": "hiciera-form",
+    "en": [
+      "(that) I did",
+      "(that) he/she did",
+      "(that) I made"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Me pidió que hiciera los deberes con él.",
+      "en": "He asked me to do the homework with him."
+    }
+  },
+  {
+    "id": "agradezco-form",
+    "en": [
+      "I thank",
+      "I'm grateful for",
+      "I appreciate"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "greetings-basics",
+      "communication"
+    ],
+    "example": {
+      "es": "Te agradezco mucho tu ayuda.",
+      "en": "I thank you very much for your help."
+    }
+  },
+  {
+    "id": "sepas-form",
+    "en": [
+      "(that) you know"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Quiero que sepas que puedes contar conmigo.",
+      "en": "I want you to know that you can count on me."
+    }
+  },
+  {
+    "id": "supe-form",
+    "en": [
+      "I knew",
+      "I found out"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication",
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "No supe qué decir en ese momento.",
+      "en": "I didn't know what to say at that moment."
+    }
+  },
+  {
+    "id": "éramos-form",
+    "en": [
+      "we were",
+      "we used to be"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Cuando éramos niños, jugábamos en la calle.",
+      "en": "When we were children, we used to play in the street."
+    }
+  },
+  {
+    "id": "querría-form",
+    "en": [
+      "I would like",
+      "he/she would like"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "work-jobs",
+      "communication"
+    ],
+    "example": {
+      "es": "Querría hablar con el director, por favor.",
+      "en": "I would like to speak to the manager, please."
+    }
+  },
+  {
+    "id": "podré-form",
+    "en": [
+      "I will be able to"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Mañana no podré ir a clase.",
+      "en": "Tomorrow I won't be able to go to class."
+    }
+  },
+  {
+    "id": "pon-form",
+    "en": [
+      "put!",
+      "put on!",
+      "turn on!"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "food-drink",
+      "home"
+    ],
+    "example": {
+      "es": "Pon la leche en la nevera, por favor.",
+      "en": "Put the milk in the fridge, please."
+    }
+  },
+  {
+    "id": "ponte-form",
+    "en": [
+      "put on!"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "clothes",
+      "nature-weather"
+    ],
+    "example": {
+      "es": "Ponte el abrigo, hace mucho frío fuera.",
+      "en": "Put your coat on, it's very cold outside."
+    }
+  },
+  {
+    "id": "ponga-form",
+    "en": [
+      "(that) I put",
+      "(that) he/she puts"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "transport-travel",
+      "home"
+    ],
+    "example": {
+      "es": "¿Dónde quieres que ponga las maletas?",
+      "en": "Where do you want me to put the suitcases?"
+    }
+  },
+  {
+    "id": "dé-form",
+    "en": [
+      "(that) he/she gives",
+      "(that) I give"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "communication",
+      "technology"
+    ],
+    "example": {
+      "es": "Dile que me dé su número de teléfono.",
+      "en": "Tell him to give me his phone number."
+    }
+  },
+  {
+    "id": "huele-form",
+    "en": [
+      "he/she/it smells"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "Esta comida huele muy bien, ¿qué es?",
+      "en": "This food smells really good, what is it?"
+    }
+  },
+  {
+    "id": "dígame-form",
+    "en": [
+      "tell me",
+      "hello? (on the phone)"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Dígame su nombre, por favor.",
+      "en": "Tell me your name, please."
+    }
+  },
+  {
+    "id": "fuese-form",
+    "en": [
+      "(if) he/she/it were",
+      "(if) I were",
+      "(if) he/she went"
+    ],
+    "cefr": "B2",
+    "topics": [
+      "home",
+      "shopping-money"
+    ],
+    "example": {
+      "es": "Aunque fuese caro, compraría ese piso.",
+      "en": "Even if it were expensive, I would buy that flat."
+    }
+  },
+  {
+    "id": "quiso-form",
+    "en": [
+      "he/she wanted",
+      "he/she tried"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "Mi hijo no quiso comer la verdura.",
+      "en": "My son didn't want to eat his vegetables."
+    }
+  },
+  {
+    "id": "oyes-form",
+    "en": [
+      "you hear"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "¿Oyes la música de los vecinos?",
+      "en": "Can you hear the neighbours' music?"
+    }
+  },
+  {
+    "id": "pongo-form",
+    "en": [
+      "I put",
+      "I put on"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "Siempre pongo las llaves en la mesa.",
+      "en": "I always put the keys on the table."
+    }
+  },
+  {
+    "id": "oigo-form",
+    "en": [
+      "I hear"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "No te oigo bien, habla más alto.",
+      "en": "I can't hear you well, speak louder."
+    }
+  },
+  {
+    "id": "traigo-form",
+    "en": [
+      "I bring"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Mañana te traigo el libro que me dejaste.",
+      "en": "Tomorrow I'll bring you the book you lent me."
+    }
+  },
+  {
+    "id": "salgo-form",
+    "en": [
+      "I leave",
+      "I go out"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Salgo de casa a las ocho cada mañana.",
+      "en": "I leave home at eight every morning."
+    }
+  }
+]
