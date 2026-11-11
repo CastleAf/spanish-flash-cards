@@ -1,0 +1,3124 @@
+[
+  {
+    "id": "actuar-v",
+    "en": [
+      "to act",
+      "to behave"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Tenemos que actuar rápido en esta situación.",
+      "en": "We have to act quickly in this situation."
+    }
+  },
+  {
+    "id": "víctima-n",
+    "en": [
+      "victim"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "society-politics"
+    ],
+    "example": {
+      "es": "La policía habló con la víctima del robo.",
+      "en": "The police spoke to the victim of the robbery."
+    },
+    "article": "la"
+  },
+  {
+    "id": "situación-n",
+    "en": [
+      "situation"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "La situación es difícil, pero tiene solución.",
+      "en": "The situation is difficult, but it can be solved."
+    },
+    "article": "la"
+  },
+  {
+    "id": "resultar-v",
+    "en": [
+      "to turn out",
+      "to prove"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "El examen resultó más fácil de lo esperado.",
+      "en": "The exam turned out easier than expected."
+    }
+  },
+  {
+    "id": "mil-num",
+    "en": [
+      "thousand",
+      "one thousand"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "numbers"
+    ],
+    "example": {
+      "es": "Este ordenador nuevo cuesta casi mil euros.",
+      "en": "This new computer costs almost a thousand euros."
+    }
+  },
+  {
+    "id": "noticia-n",
+    "en": [
+      "news",
+      "piece of news"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Tengo una buena noticia para vosotros.",
+      "en": "I have some good news for you."
+    },
+    "article": "la"
+  },
+  {
+    "id": "obtener-v",
+    "en": [
+      "to obtain",
+      "to get"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Ella obtuvo la mejor nota de la clase.",
+      "en": "She got the best mark in the class."
+    }
+  },
+  {
+    "id": "atrapar-v",
+    "en": [
+      "to catch",
+      "to trap"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "animals",
+      "movement-position"
+    ],
+    "example": {
+      "es": "El gato atrapó un ratón en el jardín.",
+      "en": "The cat caught a mouse in the garden."
+    }
+  },
+  {
+    "id": "averiguar-v",
+    "en": [
+      "to find out",
+      "to work out"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "Tengo que averiguar a qué hora sale el tren.",
+      "en": "I have to find out what time the train leaves."
+    }
+  },
+  {
+    "id": "asustar-v",
+    "en": [
+      "to scare",
+      "to frighten"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Ese ruido tan fuerte asustó a los niños.",
+      "en": "That loud noise scared the children."
+    }
+  },
+  {
+    "id": "hotel-n",
+    "en": [
+      "hotel"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "transport-travel",
+      "city-places"
+    ],
+    "example": {
+      "es": "Nuestro hotel está muy cerca de la playa.",
+      "en": "Our hotel is very close to the beach."
+    },
+    "article": "el"
+  },
+  {
+    "id": "pelo-n",
+    "en": [
+      "hair"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "body-health"
+    ],
+    "example": {
+      "es": "Mi hermana tiene el pelo largo y rubio.",
+      "en": "My sister has long blonde hair."
+    },
+    "article": "el"
+  },
+  {
+    "id": "gusto-n",
+    "en": [
+      "taste",
+      "pleasure"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Tienes muy buen gusto para la ropa.",
+      "en": "You have very good taste in clothes."
+    },
+    "article": "el"
+  },
+  {
+    "id": "compañía-n",
+    "en": [
+      "company"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Mi padre trabaja en una compañía muy grande.",
+      "en": "My father works for a very big company."
+    },
+    "article": "la"
+  },
+  {
+    "id": "ofrecer-v",
+    "en": [
+      "to offer"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication",
+      "food-drink"
+    ],
+    "example": {
+      "es": "El camarero nos ofreció un café después de comer.",
+      "en": "The waiter offered us a coffee after the meal."
+    }
+  },
+  {
+    "id": "edad-n",
+    "en": [
+      "age"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family",
+      "time-dates"
+    ],
+    "example": {
+      "es": "¿Qué edad tiene tu hermano pequeño?",
+      "en": "How old is your little brother?"
+    },
+    "article": "la"
+  },
+  {
+    "id": "devolver-v",
+    "en": [
+      "to give back",
+      "to return"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "shopping-money"
+    ],
+    "example": {
+      "es": "Mañana te devuelvo el libro que me dejaste.",
+      "en": "I'll give you back the book you lent me tomorrow."
+    }
+  },
+  {
+    "id": "maldecir-v",
+    "en": [
+      "to curse"
+    ],
+    "cefr": "B2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Maldijo su mala suerte al perder el tren.",
+      "en": "He cursed his bad luck when he missed the train."
+    }
+  },
+  {
+    "id": "ay-interj",
+    "en": [
+      "ow",
+      "oh"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "emotions-character",
+      "communication"
+    ],
+    "example": {
+      "es": "¡Ay, me he cortado el dedo!",
+      "en": "Ow, I've cut my finger!"
+    }
+  },
+  {
+    "id": "barco-n",
+    "en": [
+      "boat",
+      "ship"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Fuimos a la isla en barco.",
+      "en": "We went to the island by boat."
+    },
+    "article": "el"
+  },
+  {
+    "id": "alrededor-n",
+    "en": [
+      "around"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "Nos sentamos alrededor de la mesa para cenar.",
+      "en": "We sat around the table to have dinner."
+    },
+    "pos": "adv"
+  },
+  {
+    "id": "soler-v",
+    "en": [
+      "to usually do",
+      "to tend to"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Suelo desayunar en casa antes de ir a trabajar.",
+      "en": "I usually have breakfast at home before going to work."
+    }
+  },
+  {
+    "id": "merecer-v",
+    "en": [
+      "to deserve"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Has trabajado mucho y mereces unas vacaciones.",
+      "en": "You've worked hard and you deserve a holiday."
+    }
+  },
+  {
+    "id": "dulce-adj",
+    "en": [
+      "sweet"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "food-drink",
+      "describing-things"
+    ],
+    "example": {
+      "es": "Este pastel está demasiado dulce para mí.",
+      "en": "This cake is too sweet for me."
+    }
+  },
+  {
+    "id": "vieja-n",
+    "en": [
+      "old woman"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Una vieja muy simpática vive en el primer piso.",
+      "en": "A very nice old woman lives on the first floor."
+    },
+    "article": "la"
+  },
+  {
+    "id": "suyo-pron",
+    "en": [
+      "his",
+      "hers",
+      "theirs"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Este libro no es mío, es suyo.",
+      "en": "This book isn't mine, it's hers."
+    }
+  },
+  {
+    "id": "comprender-v",
+    "en": [
+      "to understand"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "No comprendo por qué estás tan enfadado.",
+      "en": "I don't understand why you're so angry."
+    }
+  },
+  {
+    "id": "reír-v",
+    "en": [
+      "to laugh"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Los niños se ríen mucho con ese programa.",
+      "en": "The children laugh a lot at that programme."
+    }
+  },
+  {
+    "id": "capaz-adj",
+    "en": [
+      "able",
+      "capable"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Eres capaz de hacerlo sin ayuda.",
+      "en": "You're able to do it without help."
+    }
+  },
+  {
+    "id": "cortar-v",
+    "en": [
+      "to cut"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "food-drink",
+      "home"
+    ],
+    "example": {
+      "es": "Corta el pan en trozos pequeños, por favor.",
+      "en": "Cut the bread into small pieces, please."
+    }
+  },
+  {
+    "id": "cargo-n",
+    "en": [
+      "position",
+      "post",
+      "charge"
+    ],
+    "cefr": "B2",
+    "topics": [
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Mi madre tiene un cargo importante en la empresa.",
+      "en": "My mother has an important position at the company."
+    },
+    "article": "el"
+  },
+  {
+    "id": "adónde-adv",
+    "en": [
+      "where to",
+      "where"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words",
+      "movement-position"
+    ],
+    "example": {
+      "es": "¿Adónde vais este fin de semana?",
+      "en": "Where are you going this weekend?"
+    }
+  },
+  {
+    "id": "lleno-adj",
+    "en": [
+      "full"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things",
+      "quantities-measures"
+    ],
+    "example": {
+      "es": "El autobús iba lleno esta mañana.",
+      "en": "The bus was full this morning."
+    }
+  },
+  {
+    "id": "disculpe-interj",
+    "en": [
+      "excuse me",
+      "sorry"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "greetings-basics"
+    ],
+    "example": {
+      "es": "Disculpe, ¿sabe dónde está la estación?",
+      "en": "Excuse me, do you know where the station is?"
+    }
+  },
+  {
+    "id": "reunión-n",
+    "en": [
+      "meeting"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Tengo una reunión importante a las diez.",
+      "en": "I have an important meeting at ten."
+    },
+    "article": "la"
+  },
+  {
+    "id": "pase-n",
+    "en": [
+      "pass"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "El jugador hizo un pase perfecto a su compañero.",
+      "en": "The player made a perfect pass to his teammate."
+    },
+    "article": "el"
+  },
+  {
+    "id": "evitar-v",
+    "en": [
+      "to avoid",
+      "to prevent"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "daily-routine",
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Salimos temprano para evitar el tráfico.",
+      "en": "We left early to avoid the traffic."
+    }
+  },
+  {
+    "id": "traje-n",
+    "en": [
+      "suit",
+      "costume"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "clothes"
+    ],
+    "example": {
+      "es": "Mi padre lleva traje para ir a trabajar.",
+      "en": "My father wears a suit to go to work."
+    },
+    "article": "el"
+  },
+  {
+    "id": "atacar-v",
+    "en": [
+      "to attack"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "society-politics",
+      "animals"
+    ],
+    "example": {
+      "es": "El perro atacó a un hombre en el parque.",
+      "en": "The dog attacked a man in the park."
+    }
+  },
+  {
+    "id": "recuperar-v",
+    "en": [
+      "to recover",
+      "to get back"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "body-health"
+    ],
+    "example": {
+      "es": "Mi abuelo recuperó la salud después de la operación.",
+      "en": "My grandfather recovered his health after the operation."
+    }
+  },
+  {
+    "id": "recoger-v",
+    "en": [
+      "to pick up",
+      "to collect",
+      "to tidy up"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "daily-routine",
+      "home"
+    ],
+    "example": {
+      "es": "Voy a recoger a los niños del colegio.",
+      "en": "I'm going to pick the children up from school."
+    }
+  },
+  {
+    "id": "boda-n",
+    "en": [
+      "wedding"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "La boda de mi prima es en junio.",
+      "en": "My cousin's wedding is in June."
+    },
+    "article": "la"
+  },
+  {
+    "id": "necesario-adj",
+    "en": [
+      "necessary"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "No es necesario llevar el pasaporte para este viaje.",
+      "en": "It isn't necessary to take your passport on this trip."
+    }
+  },
+  {
+    "id": "esconder-v",
+    "en": [
+      "to hide"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "Mi hermano escondió los regalos debajo de la cama.",
+      "en": "My brother hid the presents under the bed."
+    }
+  },
+  {
+    "id": "deseo-n",
+    "en": [
+      "wish",
+      "desire"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Cierra los ojos y pide un deseo.",
+      "en": "Close your eyes and make a wish."
+    },
+    "article": "el"
+  },
+  {
+    "id": "agradecer-v",
+    "en": [
+      "to thank",
+      "to be grateful for"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "communication",
+      "greetings-basics"
+    ],
+    "example": {
+      "es": "Te agradezco mucho tu ayuda con la mudanza.",
+      "en": "Thank you very much for your help with the move."
+    }
+  },
+  {
+    "id": "volar-v",
+    "en": [
+      "to fly"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "transport-travel",
+      "animals"
+    ],
+    "example": {
+      "es": "Los pájaros vuelan hacia el sur en invierno.",
+      "en": "Birds fly south in winter."
+    }
+  },
+  {
+    "id": "marchar-v",
+    "en": [
+      "to leave",
+      "to go"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "Ya es tarde, me marcho a casa.",
+      "en": "It's late now, I'm leaving for home."
+    }
+  },
+  {
+    "id": "odiar-v",
+    "en": [
+      "to hate"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Odio levantarme temprano los lunes.",
+      "en": "I hate getting up early on Mondays."
+    }
+  },
+  {
+    "id": "tras-prep",
+    "en": [
+      "after",
+      "behind"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "function-words",
+      "time-dates"
+    ],
+    "example": {
+      "es": "Tras la cena, salimos a dar un paseo.",
+      "en": "After dinner, we went out for a walk."
+    }
+  },
+  {
+    "id": "placer-v",
+    "en": [
+      "pleasure"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Es un placer conocerte por fin.",
+      "en": "It's a pleasure to meet you at last."
+    },
+    "article": "el",
+    "pos": "noun"
+  },
+  {
+    "id": "tienda-n",
+    "en": [
+      "shop",
+      "store",
+      "tent"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "shopping-money",
+      "city-places"
+    ],
+    "example": {
+      "es": "Hay una tienda de ropa al lado de mi casa.",
+      "en": "There's a clothes shop next to my house."
+    },
+    "article": "la"
+  },
+  {
+    "id": "ocupar-v",
+    "en": [
+      "to occupy",
+      "to take up"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "home",
+      "movement-position"
+    ],
+    "example": {
+      "es": "Este sofá ocupa demasiado espacio en el salón.",
+      "en": "This sofa takes up too much space in the living room."
+    }
+  },
+  {
+    "id": "brazo-n",
+    "en": [
+      "arm"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "body-health"
+    ],
+    "example": {
+      "es": "Me duele el brazo después del partido.",
+      "en": "My arm hurts after the match."
+    },
+    "article": "el"
+  },
+  {
+    "id": "accidente-n",
+    "en": [
+      "accident"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "transport-travel",
+      "body-health"
+    ],
+    "example": {
+      "es": "Hubo un accidente de tráfico cerca de mi casa.",
+      "en": "There was a traffic accident near my house."
+    },
+    "article": "el"
+  },
+  {
+    "id": "público-adj",
+    "en": [
+      "public"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "society-politics",
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Siempre voy al trabajo en transporte público.",
+      "en": "I always go to work by public transport."
+    }
+  },
+  {
+    "id": "divertir-v",
+    "en": [
+      "to have fun",
+      "to amuse"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "sports-leisure",
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Nos divertimos mucho en la fiesta de anoche.",
+      "en": "We had a lot of fun at the party last night."
+    }
+  },
+  {
+    "id": "cantar-v",
+    "en": [
+      "to sing"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "arts-culture",
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "Mi hermana canta muy bien en la ducha.",
+      "en": "My sister sings very well in the shower."
+    }
+  },
+  {
+    "id": "soltar-v",
+    "en": [
+      "to let go of",
+      "to release"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "No sueltes la cuerda hasta que yo te diga.",
+      "en": "Don't let go of the rope until I tell you."
+    }
+  },
+  {
+    "id": "mitad-n",
+    "en": [
+      "half"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "quantities-measures"
+    ],
+    "example": {
+      "es": "Me comí la mitad de la pizza.",
+      "en": "I ate half of the pizza."
+    },
+    "article": "la"
+  },
+  {
+    "id": "bienvenido-adj",
+    "en": [
+      "welcome"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "greetings-basics"
+    ],
+    "example": {
+      "es": "Bienvenidos a casa, os estábamos esperando.",
+      "en": "Welcome home, we were waiting for you."
+    }
+  },
+  {
+    "id": "avión-n",
+    "en": [
+      "plane",
+      "aeroplane"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "transport-travel"
+    ],
+    "example": {
+      "es": "El avión sale a las siete de la mañana.",
+      "en": "The plane leaves at seven in the morning."
+    },
+    "article": "el"
+  },
+  {
+    "id": "novio-n",
+    "en": [
+      "boyfriend",
+      "fiancé",
+      "groom"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi hermana viene a cenar con su novio.",
+      "en": "My sister is coming to dinner with her boyfriend."
+    },
+    "article": "el"
+  },
+  {
+    "id": "cena-n",
+    "en": [
+      "dinner",
+      "supper"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "La cena está lista, venid a la mesa.",
+      "en": "Dinner is ready, come to the table."
+    },
+    "article": "la"
+  },
+  {
+    "id": "normal-adj",
+    "en": [
+      "normal",
+      "usual"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Es normal estar nervioso antes de un examen.",
+      "en": "It's normal to be nervous before an exam."
+    }
+  },
+  {
+    "id": "broma-n",
+    "en": [
+      "joke",
+      "prank"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication",
+      "emotions-character"
+    ],
+    "example": {
+      "es": "No te enfades, solo era una broma.",
+      "en": "Don't get angry, it was only a joke."
+    },
+    "article": "la"
+  },
+  {
+    "id": "compañero-n",
+    "en": [
+      "mate",
+      "colleague",
+      "classmate"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family",
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Mi compañero de piso cocina muy bien.",
+      "en": "My flatmate cooks really well."
+    },
+    "article": "el"
+  },
+  {
+    "id": "centro-n",
+    "en": [
+      "centre",
+      "middle"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "city-places"
+    ],
+    "example": {
+      "es": "Vivimos en el centro de la ciudad.",
+      "en": "We live in the city centre."
+    },
+    "article": "el"
+  },
+  {
+    "id": "detective-n",
+    "en": [
+      "detective"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "work-jobs"
+    ],
+    "example": {
+      "es": "La detective resolvió el caso en dos días.",
+      "en": "The detective solved the case in two days."
+    }
+  },
+  {
+    "id": "destruir-v",
+    "en": [
+      "to destroy"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "nature-weather"
+    ],
+    "example": {
+      "es": "El incendio destruyó gran parte del bosque.",
+      "en": "The fire destroyed a large part of the forest."
+    }
+  },
+  {
+    "id": "interesar-v",
+    "en": [
+      "to interest",
+      "to be interested in"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "thinking-knowing",
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Me interesa mucho la historia de España.",
+      "en": "Spanish history interests me a lot."
+    }
+  },
+  {
+    "id": "mesa-n",
+    "en": [
+      "table",
+      "desk"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "Deja las llaves encima de la mesa.",
+      "en": "Leave the keys on the table."
+    },
+    "article": "la"
+  },
+  {
+    "id": "horrible-adj",
+    "en": [
+      "horrible",
+      "awful"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things",
+      "nature-weather"
+    ],
+    "example": {
+      "es": "Hace un tiempo horrible para ir a la playa.",
+      "en": "The weather is horrible for going to the beach."
+    }
+  },
+  {
+    "id": "montón-n",
+    "en": [
+      "pile",
+      "heap",
+      "loads"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "quantities-measures"
+    ],
+    "example": {
+      "es": "Hay un montón de ropa sucia en el suelo.",
+      "en": "There's a pile of dirty clothes on the floor."
+    },
+    "article": "el"
+  },
+  {
+    "id": "dirigir-v",
+    "en": [
+      "to run",
+      "to direct",
+      "to lead"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Mi tía dirige un pequeño hotel en la costa.",
+      "en": "My aunt runs a small hotel on the coast."
+    }
+  },
+  {
+    "id": "gracioso-adj",
+    "en": [
+      "funny",
+      "amusing"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Tu hermano es muy gracioso, siempre nos hace reír.",
+      "en": "Your brother is very funny, he always makes us laugh."
+    }
+  },
+  {
+    "id": "peligroso-adj",
+    "en": [
+      "dangerous"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Es peligroso cruzar la calle sin mirar.",
+      "en": "It's dangerous to cross the street without looking."
+    }
+  },
+  {
+    "id": "través-n",
+    "en": [
+      "through",
+      "across"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "function-words",
+      "movement-position"
+    ],
+    "example": {
+      "es": "Me enteré de la noticia a través de un amigo.",
+      "en": "I found out about the news through a friend."
+    },
+    "pos": "prep"
+  },
+  {
+    "id": "vista-n",
+    "en": [
+      "view",
+      "sight",
+      "eyesight"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things",
+      "nature-weather"
+    ],
+    "example": {
+      "es": "Desde mi ventana hay una vista preciosa del mar.",
+      "en": "From my window there's a lovely view of the sea."
+    },
+    "article": "la"
+  },
+  {
+    "id": "principio-n",
+    "en": [
+      "beginning",
+      "start",
+      "principle"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Al principio no entendía nada de español.",
+      "en": "At the beginning I didn't understand any Spanish."
+    },
+    "article": "el"
+  },
+  {
+    "id": "callar-v",
+    "en": [
+      "to be quiet",
+      "to keep quiet"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Los alumnos se callaron cuando entró la profesora.",
+      "en": "The students went quiet when the teacher came in."
+    }
+  },
+  {
+    "id": "ellas-pron",
+    "en": [
+      "they",
+      "them"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Ellas son mis amigas del colegio.",
+      "en": "They are my friends from school."
+    }
+  },
+  {
+    "id": "andar-v",
+    "en": [
+      "to walk",
+      "to go"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "Me gusta andar por el parque después de cenar.",
+      "en": "I like walking in the park after dinner."
+    }
+  },
+  {
+    "id": "salvo-adj",
+    "en": [
+      "except",
+      "apart from"
+    ],
+    "cefr": "B2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Abrimos todos los días salvo los domingos.",
+      "en": "We are open every day except Sundays."
+    },
+    "pos": "adv"
+  },
+  {
+    "id": "calmar-v",
+    "en": [
+      "to calm",
+      "to soothe"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Intenté calmar al niño, pero seguía llorando.",
+      "en": "I tried to calm the child, but he kept crying."
+    }
+  },
+  {
+    "id": "carrera-n",
+    "en": [
+      "degree",
+      "race",
+      "career"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Mi hermano está terminando la carrera de medicina.",
+      "en": "My brother is finishing his medicine degree."
+    },
+    "article": "la"
+  },
+  {
+    "id": "bromear-v",
+    "en": [
+      "to joke",
+      "to kid"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "No te preocupes, solo estaba bromeando.",
+      "en": "Don't worry, I was only joking."
+    }
+  },
+  {
+    "id": "dirección-n",
+    "en": [
+      "address",
+      "direction",
+      "management"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication",
+      "city-places"
+    ],
+    "example": {
+      "es": "¿Me das tu dirección para enviarte el paquete?",
+      "en": "Can you give me your address so I can send you the parcel?"
+    },
+    "article": "la"
+  },
+  {
+    "id": "equivocar-v",
+    "en": [
+      "to make a mistake",
+      "to be wrong"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "Todos nos equivocamos alguna vez.",
+      "en": "We all make mistakes sometimes."
+    }
+  },
+  {
+    "id": "interesante-adj",
+    "en": [
+      "interesting"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Este libro es muy interesante y fácil.",
+      "en": "This book is very interesting and easy."
+    }
+  },
+  {
+    "id": "imposible-adj",
+    "en": [
+      "impossible"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Es imposible aparcar en el centro los sábados.",
+      "en": "It's impossible to park in the centre on Saturdays."
+    }
+  },
+  {
+    "id": "enfermo-adj",
+    "en": [
+      "ill",
+      "sick"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "body-health"
+    ],
+    "example": {
+      "es": "Hoy no voy a clase porque estoy enfermo.",
+      "en": "I'm not going to class today because I'm ill."
+    }
+  },
+  {
+    "id": "sol-n",
+    "en": [
+      "sun",
+      "sunshine"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "nature-weather"
+    ],
+    "example": {
+      "es": "Hoy hace sol y mucho calor.",
+      "en": "Today it's sunny and very hot."
+    },
+    "article": "el"
+  },
+  {
+    "id": "disculpa-n",
+    "en": [
+      "apology",
+      "excuse"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Te debo una disculpa por lo de ayer.",
+      "en": "I owe you an apology for yesterday."
+    },
+    "article": "la"
+  },
+  {
+    "id": "nave-n",
+    "en": [
+      "ship",
+      "spaceship",
+      "industrial unit"
+    ],
+    "cefr": "B2",
+    "topics": [
+      "transport-travel"
+    ],
+    "example": {
+      "es": "La nave cruzó el océano en solo cinco días.",
+      "en": "The ship crossed the ocean in only five days."
+    },
+    "article": "la"
+  },
+  {
+    "id": "entendido-adj",
+    "en": [
+      "understood",
+      "got it"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Entendido, mañana te llamo a las nueve.",
+      "en": "Understood, I'll call you tomorrow at nine."
+    },
+    "pos": "interj"
+  },
+  {
+    "id": "regalo-n",
+    "en": [
+      "present",
+      "gift"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "shopping-money",
+      "people-family"
+    ],
+    "example": {
+      "es": "Le compré un regalo a mi madre por su cumpleaños.",
+      "en": "I bought my mother a present for her birthday."
+    },
+    "article": "el"
+  },
+  {
+    "id": "terrible-adj",
+    "en": [
+      "terrible",
+      "awful"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Anoche tuve un dolor de cabeza terrible.",
+      "en": "Last night I had a terrible headache."
+    }
+  },
+  {
+    "id": "crimen-n",
+    "en": [
+      "crime",
+      "murder"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "society-politics"
+    ],
+    "example": {
+      "es": "La policía todavía investiga el crimen.",
+      "en": "The police are still investigating the crime."
+    },
+    "article": "el"
+  },
+  {
+    "id": "dama-n",
+    "en": [
+      "lady",
+      "queen"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Buenas noches, damas y caballeros, bienvenidos al teatro.",
+      "en": "Good evening, ladies and gentlemen, welcome to the theatre."
+    },
+    "article": "la"
+  },
+  {
+    "id": "controlar-v",
+    "en": [
+      "to control",
+      "to check"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Tienes que aprender a controlar los nervios.",
+      "en": "You have to learn to control your nerves."
+    }
+  },
+  {
+    "id": "caballo-n",
+    "en": [
+      "horse",
+      "knight"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "animals"
+    ],
+    "example": {
+      "es": "Mi prima monta a caballo todos los fines de semana.",
+      "en": "My cousin rides a horse every weekend."
+    },
+    "article": "el"
+  },
+  {
+    "id": "mandar-v",
+    "en": [
+      "to send",
+      "to order"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Te mando las fotos por el móvil esta noche.",
+      "en": "I'll send you the photos on my phone tonight."
+    }
+  },
+  {
+    "id": "caballero-n",
+    "en": [
+      "gentleman",
+      "knight"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi abuelo es un caballero muy educado.",
+      "en": "My grandfather is a very polite gentleman."
+    },
+    "article": "el"
+  },
+  {
+    "id": "hambre-n",
+    "en": [
+      "hunger"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "Tengo mucha hambre, ¿vamos a comer ya?",
+      "en": "I'm really hungry, shall we go and eat now?"
+    },
+    "article": "el"
+  },
+  {
+    "id": "paciente-adj",
+    "en": [
+      "patient"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Hay que ser paciente con los niños pequeños.",
+      "en": "You have to be patient with small children."
+    }
+  },
+  {
+    "id": "programa-n",
+    "en": [
+      "programme",
+      "show"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "technology",
+      "arts-culture"
+    ],
+    "example": {
+      "es": "Esta noche ponen mi programa favorito en la tele.",
+      "en": "My favourite programme is on TV tonight."
+    },
+    "article": "el"
+  },
+  {
+    "id": "completamente-adv",
+    "en": [
+      "completely"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Estoy completamente de acuerdo contigo.",
+      "en": "I completely agree with you."
+    }
+  },
+  {
+    "id": "revisar-v",
+    "en": [
+      "to check",
+      "to review",
+      "to revise"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "school-education",
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Revisa bien el examen antes de entregarlo.",
+      "en": "Check the exam carefully before handing it in."
+    }
+  },
+  {
+    "id": "culo-n",
+    "en": [
+      "bum",
+      "arse",
+      "bottom"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "body-health"
+    ],
+    "example": {
+      "es": "Me he caído y me duele el culo.",
+      "en": "I fell over and my bum hurts."
+    },
+    "article": "el"
+  },
+  {
+    "id": "sal-n",
+    "en": [
+      "salt"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "¿Me pasas la sal, por favor?",
+      "en": "Can you pass me the salt, please?"
+    },
+    "article": "la"
+  },
+  {
+    "id": "totalmente-adv",
+    "en": [
+      "totally",
+      "completely"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Es totalmente diferente a lo que esperaba.",
+      "en": "It's totally different from what I expected."
+    }
+  },
+  {
+    "id": "disfrutar-v",
+    "en": [
+      "to enjoy"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "sports-leisure",
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Disfrutamos mucho de las vacaciones en la playa.",
+      "en": "We really enjoyed the holiday at the beach."
+    }
+  },
+  {
+    "id": "amable-adj",
+    "en": [
+      "kind",
+      "nice"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Muchas gracias por todo, eres muy amable.",
+      "en": "Thank you very much for everything, you're very kind."
+    }
+  },
+  {
+    "id": "carajo-n",
+    "en": [
+      "damn",
+      "bloody hell"
+    ],
+    "cefr": "B2",
+    "topics": [
+      "communication",
+      "emotions-character"
+    ],
+    "example": {
+      "es": "¡Carajo, se me ha olvidado otra vez el móvil!",
+      "en": "Damn, I've forgotten my phone again!"
+    },
+    "pos": "interj"
+  },
+  {
+    "id": "universidad-n",
+    "en": [
+      "university"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Mi hermano estudia derecho en la universidad.",
+      "en": "My brother studies law at university."
+    },
+    "article": "la"
+  },
+  {
+    "id": "crecer-v",
+    "en": [
+      "to grow",
+      "to grow up"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family",
+      "nature-weather"
+    ],
+    "example": {
+      "es": "Tu hijo ha crecido mucho este año.",
+      "en": "Your son has grown a lot this year."
+    }
+  },
+  {
+    "id": "siete-num",
+    "en": [
+      "seven"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "numbers"
+    ],
+    "example": {
+      "es": "Mi hermana pequeña tiene siete años.",
+      "en": "My little sister is seven years old."
+    }
+  },
+  {
+    "id": "investigación-n",
+    "en": [
+      "research",
+      "investigation"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "school-education",
+      "society-politics"
+    ],
+    "example": {
+      "es": "Trabaja en un centro de investigación médica.",
+      "en": "She works at a medical research centre."
+    },
+    "article": "la"
+  },
+  {
+    "id": "gritar-v",
+    "en": [
+      "to shout",
+      "to scream"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "No hace falta gritar, te oigo perfectamente.",
+      "en": "There's no need to shout, I can hear you perfectly."
+    }
+  },
+  {
+    "id": "club-n",
+    "en": [
+      "club"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "Me he apuntado a un club de lectura.",
+      "en": "I've joined a book club."
+    },
+    "article": "el"
+  },
+  {
+    "id": "largar-v",
+    "en": [
+      "to clear off",
+      "to leave",
+      "to let go"
+    ],
+    "cefr": "B2",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "Me largo, ya estoy harto de esperar.",
+      "en": "I'm clearing off, I'm fed up with waiting."
+    }
+  },
+  {
+    "id": "llave-n",
+    "en": [
+      "key",
+      "spanner"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "No encuentro la llave de casa.",
+      "en": "I can't find the house key."
+    },
+    "article": "la"
+  },
+  {
+    "id": "mejorar-v",
+    "en": [
+      "to improve",
+      "to get better"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Quiero mejorar mi español este verano.",
+      "en": "I want to improve my Spanish this summer."
+    }
+  },
+  {
+    "id": "ataque-n",
+    "en": [
+      "attack"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "body-health",
+      "society-politics"
+    ],
+    "example": {
+      "es": "Mi tío sufrió un ataque al corazón el año pasado.",
+      "en": "My uncle had a heart attack last year."
+    },
+    "article": "el"
+  },
+  {
+    "id": "contacto-n",
+    "en": [
+      "contact"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Seguimos en contacto por correo electrónico.",
+      "en": "We stay in contact by email."
+    },
+    "article": "el"
+  },
+  {
+    "id": "trasero-adj",
+    "en": [
+      "back",
+      "rear"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "describing-things",
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Los niños van siempre en el asiento trasero.",
+      "en": "The children always sit in the back seat."
+    }
+  },
+  {
+    "id": "alejar-v",
+    "en": [
+      "to move away",
+      "to distance"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "No te alejes mucho de nosotros en el parque.",
+      "en": "Don't move too far away from us in the park."
+    }
+  },
+  {
+    "id": "engañar-v",
+    "en": [
+      "to deceive",
+      "to trick",
+      "to cheat on"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "No me engañes, sé que estuviste allí.",
+      "en": "Don't deceive me, I know you were there."
+    }
+  },
+  {
+    "id": "enterar-v",
+    "en": [
+      "to find out",
+      "to hear about"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "thinking-knowing",
+      "communication"
+    ],
+    "example": {
+      "es": "Me enteré de la noticia por la radio.",
+      "en": "I found out about the news on the radio."
+    }
+  },
+  {
+    "id": "sala-n",
+    "en": [
+      "room",
+      "hall"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "home",
+      "city-places"
+    ],
+    "example": {
+      "es": "La sala de reuniones está en el tercer piso.",
+      "en": "The meeting room is on the third floor."
+    },
+    "article": "la"
+  },
+  {
+    "id": "consejo-n",
+    "en": [
+      "piece of advice",
+      "advice",
+      "council"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Mi madre siempre me da buenos consejos.",
+      "en": "My mother always gives me good advice."
+    },
+    "article": "el"
+  },
+  {
+    "id": "abandonar-v",
+    "en": [
+      "to abandon",
+      "to leave",
+      "to give up"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "animals",
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Nunca debes abandonar a un animal en la calle.",
+      "en": "You must never abandon an animal in the street."
+    }
+  },
+  {
+    "id": "cualquiera-pron",
+    "en": [
+      "anyone",
+      "anybody"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Eso lo puede hacer cualquiera, es muy fácil.",
+      "en": "Anyone can do that, it's very easy."
+    }
+  },
+  {
+    "id": "prisa-n",
+    "en": [
+      "hurry",
+      "rush"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "daily-routine",
+      "time-dates"
+    ],
+    "example": {
+      "es": "Lo siento, tengo mucha prisa esta mañana.",
+      "en": "Sorry, I'm in a big hurry this morning."
+    },
+    "article": "la"
+  },
+  {
+    "id": "guardar-v",
+    "en": [
+      "to keep",
+      "to save",
+      "to put away"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "home",
+      "technology"
+    ],
+    "example": {
+      "es": "Guardo las fotos antiguas en una caja.",
+      "en": "I keep the old photos in a box."
+    }
+  },
+  {
+    "id": "cumpleaños-n",
+    "en": [
+      "birthday"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates",
+      "people-family"
+    ],
+    "example": {
+      "es": "Mañana es el cumpleaños de mi madre.",
+      "en": "Tomorrow is my mother's birthday."
+    },
+    "article": "el"
+  },
+  {
+    "id": "doler-v",
+    "en": [
+      "to hurt",
+      "to ache"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "body-health"
+    ],
+    "example": {
+      "es": "Me duele mucho la cabeza desde esta mañana.",
+      "en": "My head has been hurting a lot since this morning."
+    }
+  },
+  {
+    "id": "conocido-adj",
+    "en": [
+      "well-known",
+      "familiar",
+      "known"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Es un actor muy conocido en España.",
+      "en": "He's a very well-known actor in Spain."
+    }
+  },
+  {
+    "id": "don-n",
+    "en": [
+      "Mr"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "people-family",
+      "greetings-basics"
+    ],
+    "example": {
+      "es": "Buenos días, don Antonio, ¿qué tal está usted?",
+      "en": "Good morning, Mr Antonio, how are you?"
+    },
+    "article": "el"
+  },
+  {
+    "id": "reunir-v",
+    "en": [
+      "to gather",
+      "to bring together"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Nos reunimos toda la familia en Navidad.",
+      "en": "The whole family gathers at Christmas."
+    }
+  },
+  {
+    "id": "suelo-n",
+    "en": [
+      "floor",
+      "ground",
+      "soil"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "Se me cayó el vaso al suelo.",
+      "en": "I dropped the glass on the floor."
+    },
+    "article": "el"
+  },
+  {
+    "id": "equivocado-adj",
+    "en": [
+      "wrong",
+      "mistaken"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "Creo que estás equivocado, no fue así.",
+      "en": "I think you're wrong, it wasn't like that."
+    }
+  },
+  {
+    "id": "cárcel-n",
+    "en": [
+      "prison",
+      "jail"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "society-politics"
+    ],
+    "example": {
+      "es": "El ladrón pasó dos años en la cárcel.",
+      "en": "The thief spent two years in prison."
+    },
+    "article": "la"
+  },
+  {
+    "id": "vestido-adj",
+    "en": [
+      "dress"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "clothes"
+    ],
+    "example": {
+      "es": "Me gusta mucho tu vestido rojo.",
+      "en": "I really like your red dress."
+    },
+    "article": "el",
+    "pos": "noun"
+  },
+  {
+    "id": "acordar-v",
+    "en": [
+      "to remember",
+      "to agree"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "No me acuerdo de su nombre.",
+      "en": "I don't remember his name."
+    }
+  },
+  {
+    "id": "alma-n",
+    "en": [
+      "soul"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Te quiero con toda mi alma.",
+      "en": "I love you with all my soul."
+    },
+    "article": "el"
+  },
+  {
+    "id": "gobierno-n",
+    "en": [
+      "government"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "society-politics"
+    ],
+    "example": {
+      "es": "El gobierno ha anunciado nuevas medidas económicas.",
+      "en": "The government has announced new economic measures."
+    },
+    "article": "el"
+  },
+  {
+    "id": "limpiar-v",
+    "en": [
+      "to clean"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "home",
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Los sábados limpiamos la casa entre todos.",
+      "en": "On Saturdays we all clean the house together."
+    }
+  },
+  {
+    "id": "utilizar-v",
+    "en": [
+      "to use"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "technology"
+    ],
+    "example": {
+      "es": "Utilizo el ordenador para trabajar todos los días.",
+      "en": "I use the computer for work every day."
+    }
+  },
+  {
+    "id": "cenar-v",
+    "en": [
+      "to have dinner",
+      "to have supper"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "food-drink",
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Esta noche cenamos en casa de mis abuelos.",
+      "en": "Tonight we're having dinner at my grandparents' house."
+    }
+  },
+  {
+    "id": "navidad-n",
+    "en": [
+      "Christmas"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "En Navidad siempre vamos a casa de mis abuelos.",
+      "en": "At Christmas we always go to my grandparents' house."
+    },
+    "article": "la"
+  },
+  {
+    "id": "reconocer-v",
+    "en": [
+      "to recognise",
+      "to admit"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "No te reconocí con el pelo tan corto.",
+      "en": "I didn't recognise you with your hair so short."
+    }
+  },
+  {
+    "id": "oler-v",
+    "en": [
+      "to smell"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "food-drink",
+      "body-health"
+    ],
+    "example": {
+      "es": "¡Qué bien huele la sopa de tu madre!",
+      "en": "Your mother's soup smells so good!"
+    }
+  },
+  {
+    "id": "embargo-n",
+    "en": [
+      "however",
+      "nevertheless"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Hacía frío; sin embargo, salimos a pasear.",
+      "en": "It was cold; however, we went out for a walk."
+    },
+    "pos": "adv"
+  },
+  {
+    "id": "estrella-n",
+    "en": [
+      "star"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "nature-weather"
+    ],
+    "example": {
+      "es": "Esta noche se ven muchas estrellas en el cielo.",
+      "en": "Tonight you can see lots of stars in the sky."
+    },
+    "article": "la"
+  },
+  {
+    "id": "manejar-v",
+    "en": [
+      "to handle",
+      "to manage"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Sabe manejar muy bien las situaciones difíciles.",
+      "en": "She knows how to handle difficult situations very well."
+    }
+  },
+  {
+    "id": "escena-n",
+    "en": [
+      "scene",
+      "stage"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "arts-culture"
+    ],
+    "example": {
+      "es": "La última escena de la película es muy triste.",
+      "en": "The last scene of the film is very sad."
+    },
+    "article": "la"
+  },
+  {
+    "id": "sorpresa-n",
+    "en": [
+      "surprise"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Le preparamos una fiesta sorpresa a mi padre.",
+      "en": "We organised a surprise party for my father."
+    },
+    "article": "la"
+  },
+  {
+    "id": "ejército-n",
+    "en": [
+      "army"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "society-politics"
+    ],
+    "example": {
+      "es": "Mi abuelo estuvo dos años en el ejército.",
+      "en": "My grandfather was in the army for two years."
+    },
+    "article": "el"
+  },
+  {
+    "id": "maldición-n",
+    "en": [
+      "curse"
+    ],
+    "cefr": "B2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Dicen que el castillo tiene una antigua maldición.",
+      "en": "They say the castle has an ancient curse."
+    },
+    "article": "la"
+  },
+  {
+    "id": "mentira-n",
+    "en": [
+      "lie"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Eso es mentira, yo no dije nada.",
+      "en": "That's a lie, I didn't say anything."
+    },
+    "article": "la"
+  },
+  {
+    "id": "besar-v",
+    "en": [
+      "to kiss"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family",
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Mi abuela me besa siempre al llegar.",
+      "en": "My grandmother always kisses me when she arrives."
+    }
+  },
+  {
+    "id": "inteligente-adj",
+    "en": [
+      "intelligent",
+      "clever",
+      "smart"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Tu hija es muy inteligente y trabajadora.",
+      "en": "Your daughter is very intelligent and hard-working."
+    }
+  },
+  {
+    "id": "temer-v",
+    "en": [
+      "to fear",
+      "to be afraid"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Me temo que no podemos ir a la fiesta.",
+      "en": "I'm afraid we can't go to the party."
+    }
+  },
+  {
+    "id": "silencio-n",
+    "en": [
+      "silence",
+      "quiet"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "communication"
+    ],
+    "example": {
+      "es": "Por favor, silencio en la biblioteca.",
+      "en": "Silence in the library, please."
+    },
+    "article": "el"
+  },
+  {
+    "id": "triste-adj",
+    "en": [
+      "sad"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Hoy estoy un poco triste porque llueve.",
+      "en": "Today I'm a bit sad because it's raining."
+    }
+  },
+  {
+    "id": "edificio-n",
+    "en": [
+      "building"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "city-places"
+    ],
+    "example": {
+      "es": "Vivimos en un edificio de ocho pisos.",
+      "en": "We live in an eight-storey building."
+    },
+    "article": "el"
+  },
+  {
+    "id": "duda-n",
+    "en": [
+      "doubt",
+      "query"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "Sin duda, es el mejor restaurante del barrio.",
+      "en": "Without a doubt, it's the best restaurant in the area."
+    },
+    "article": "la"
+  },
+  {
+    "id": "ventana-n",
+    "en": [
+      "window"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "Abre la ventana, hace mucho calor aquí.",
+      "en": "Open the window, it's very hot in here."
+    },
+    "article": "la"
+  },
+  {
+    "id": "piso-n",
+    "en": [
+      "flat",
+      "floor",
+      "storey"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "Mi piso tiene dos dormitorios y un balcón.",
+      "en": "My flat has two bedrooms and a balcony."
+    },
+    "article": "el"
+  },
+  {
+    "id": "entregar-v",
+    "en": [
+      "to hand in",
+      "to deliver",
+      "to hand over"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "school-education",
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Tenemos que entregar los deberes el lunes.",
+      "en": "We have to hand in the homework on Monday."
+    }
+  },
+  {
+    "id": "busca-n",
+    "en": [
+      "search"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "work-jobs",
+      "transport-travel"
+    ],
+    "example": {
+      "es": "Muchos jóvenes se van al extranjero en busca de trabajo.",
+      "en": "Many young people go abroad in search of work."
+    },
+    "article": "la"
+  },
+  {
+    "id": "fondo-n",
+    "en": [
+      "bottom",
+      "back",
+      "fund"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "describing-things",
+      "movement-position"
+    ],
+    "example": {
+      "es": "Las llaves están en el fondo del bolso.",
+      "en": "The keys are at the bottom of the bag."
+    },
+    "article": "el"
+  },
+  {
+    "id": "tren-n",
+    "en": [
+      "train"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "transport-travel"
+    ],
+    "example": {
+      "es": "El tren sale a las ocho en punto.",
+      "en": "The train leaves at eight o'clock sharp."
+    },
+    "article": "el"
+  },
+  {
+    "id": "testigo-n",
+    "en": [
+      "witness"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "society-politics"
+    ],
+    "example": {
+      "es": "Fue testigo del accidente y llamó a la policía.",
+      "en": "She was a witness to the accident and called the police."
+    }
+  },
+  {
+    "id": "guardia-n",
+    "en": [
+      "guard",
+      "police officer"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "work-jobs",
+      "society-politics"
+    ],
+    "example": {
+      "es": "El guardia nos pidió el pasaporte en la frontera.",
+      "en": "The guard asked us for our passports at the border."
+    },
+    "article": "el"
+  },
+  {
+    "id": "espalda-n",
+    "en": [
+      "back"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "body-health"
+    ],
+    "example": {
+      "es": "Me duele la espalda de estar sentado.",
+      "en": "My back hurts from sitting down."
+    },
+    "article": "la"
+  },
+  {
+    "id": "señal-n",
+    "en": [
+      "signal",
+      "sign"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "technology",
+      "communication"
+    ],
+    "example": {
+      "es": "Aquí no hay señal para el móvil.",
+      "en": "There's no phone signal here."
+    },
+    "article": "la"
+  },
+  {
+    "id": "media-n",
+    "en": [
+      "half",
+      "average"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates",
+      "quantities-measures"
+    ],
+    "example": {
+      "es": "Quedamos a las cinco y media en la plaza.",
+      "en": "Let's meet at half past five in the square."
+    },
+    "article": "la"
+  },
+  {
+    "id": "director-n",
+    "en": [
+      "director",
+      "manager",
+      "head teacher"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "work-jobs",
+      "arts-culture"
+    ],
+    "example": {
+      "es": "El director de la película ganó un premio.",
+      "en": "The director of the film won an award."
+    },
+    "article": "el"
+  },
+  {
+    "id": "ocho-num",
+    "en": [
+      "eight"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "numbers"
+    ],
+    "example": {
+      "es": "Me levanto a las ocho todos los días.",
+      "en": "I get up at eight every day."
+    }
+  },
+  {
+    "id": "locura-n",
+    "en": [
+      "madness",
+      "craziness"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Conducir con tanta nieve es una locura.",
+      "en": "Driving in so much snow is madness."
+    },
+    "article": "la"
+  },
+  {
+    "id": "anda-n",
+    "en": [
+      "wow",
+      "come on"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "communication",
+      "emotions-character"
+    ],
+    "example": {
+      "es": "¡Anda, qué casualidad verte por aquí!",
+      "en": "Wow, what a coincidence seeing you here!"
+    },
+    "pos": "interj"
+  },
+  {
+    "id": "armar-v",
+    "en": [
+      "to cause",
+      "to arm",
+      "to assemble"
+    ],
+    "cefr": "B2",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "Los niños armaron un buen lío en el salón.",
+      "en": "The children caused a real mess in the living room."
+    }
+  },
+  {
+    "id": "matrimonio-n",
+    "en": [
+      "marriage",
+      "married couple"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Llevan veinte años de matrimonio y siguen muy felices.",
+      "en": "They've had twenty years of marriage and are still very happy."
+    },
+    "article": "el"
+  },
+  {
+    "id": "nacer-v",
+    "en": [
+      "to be born"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family",
+      "time-dates"
+    ],
+    "example": {
+      "es": "Nací en un pueblo pequeño cerca del mar.",
+      "en": "I was born in a small village near the sea."
+    }
+  },
+  {
+    "id": "peligro-n",
+    "en": [
+      "danger"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Tranquilo, aquí no hay ningún peligro.",
+      "en": "Relax, there's no danger here."
+    },
+    "article": "el"
+  },
+  {
+    "id": "encargar-v",
+    "en": [
+      "to take care of",
+      "to order",
+      "to entrust"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "work-jobs",
+      "shopping-money"
+    ],
+    "example": {
+      "es": "Yo me encargo de comprar las bebidas.",
+      "en": "I'll take care of buying the drinks."
+    }
+  },
+  {
+    "id": "maestro-n",
+    "en": [
+      "teacher",
+      "master"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "school-education",
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Mi madre es maestra en un colegio público.",
+      "en": "My mother is a teacher at a state school."
+    },
+    "article": "el"
+  },
+  {
+    "id": "cerebro-n",
+    "en": [
+      "brain"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "body-health"
+    ],
+    "example": {
+      "es": "El cerebro necesita dormir para funcionar bien.",
+      "en": "The brain needs sleep to work properly."
+    },
+    "article": "el"
+  },
+  {
+    "id": "cerveza-n",
+    "en": [
+      "beer"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "food-drink"
+    ],
+    "example": {
+      "es": "¿Nos tomamos una cerveza después del trabajo?",
+      "en": "Shall we have a beer after work?"
+    },
+    "article": "la"
+  },
+  {
+    "id": "baja-n",
+    "en": [
+      "sick leave",
+      "drop"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "work-jobs",
+      "body-health"
+    ],
+    "example": {
+      "es": "Mi compañera está de baja por una gripe.",
+      "en": "My colleague is on sick leave with the flu."
+    },
+    "article": "la"
+  },
+  {
+    "id": "abuelo-n",
+    "en": [
+      "grandfather",
+      "grandad"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi abuelo tiene ochenta años y está muy bien.",
+      "en": "My grandfather is eighty and very well."
+    },
+    "article": "el"
+  },
+  {
+    "id": "precioso-adj",
+    "en": [
+      "beautiful",
+      "lovely",
+      "precious"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Qué vestido tan precioso llevas hoy.",
+      "en": "What a beautiful dress you're wearing today."
+    }
+  },
+  {
+    "id": "banco-n",
+    "en": [
+      "bank",
+      "bench"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "shopping-money",
+      "city-places"
+    ],
+    "example": {
+      "es": "Tengo que ir al banco a sacar dinero.",
+      "en": "I have to go to the bank to take out money."
+    },
+    "article": "el"
+  },
+  {
+    "id": "espacio-n",
+    "en": [
+      "space",
+      "room"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things",
+      "quantities-measures"
+    ],
+    "example": {
+      "es": "No hay espacio para otra cama en la habitación.",
+      "en": "There's no space for another bed in the room."
+    },
+    "article": "el"
+  },
+  {
+    "id": "formar-v",
+    "en": [
+      "to form",
+      "to make up",
+      "to train"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Los alumnos formaron grupos de cuatro personas.",
+      "en": "The students formed groups of four people."
+    }
+  },
+  {
+    "id": "teniente-n",
+    "en": [
+      "lieutenant"
+    ],
+    "cefr": "B2",
+    "topics": [
+      "work-jobs",
+      "society-politics"
+    ],
+    "example": {
+      "es": "El teniente dio órdenes a sus soldados.",
+      "en": "The lieutenant gave orders to his soldiers."
+    },
+    "article": "el"
+  },
+  {
+    "id": "rato-n",
+    "en": [
+      "while",
+      "short time"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Espérame un rato, ahora mismo vuelvo.",
+      "en": "Wait for me a while, I'll be right back."
+    },
+    "article": "el"
+  }
+]
