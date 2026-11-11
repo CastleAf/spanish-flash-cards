@@ -14,7 +14,8 @@
     "test": "vitest run",
     "test:e2e": "playwright test",
     "icons": "pwa-assets-generator",
-    "pipeline:fetch": "tsx pipeline/fetch.ts"
+    "pipeline:fetch": "tsx pipeline/fetch.ts",
+    "pipeline:rank": "tsx pipeline/rank.ts"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^5.3.0",
