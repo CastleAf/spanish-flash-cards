@@ -29,7 +29,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 | Grammar | Verb search + full tables (incl. *vosotros*), rules per tense, conjugation drills, general grammar topics |
 | Progress | Streak + daily goal, stats dashboard, word list with status, daily reminders (later phase) |
 | Stack | Vite + React + TypeScript + Tailwind + `vite-plugin-pwa` + Dexie + `ts-fsrs` |
-| Hosting | Cloudflare Workers static assets (app; Pages is now part of Workers) + Cloudflare R2 (audio) |
+| Hosting | Cloudflare Workers static assets (app; Pages is now part of Workers). Audio is served as static assets with the app until the 20,000-file limit nears (around 10k words, Phase 5), then moves to Cloudflare R2 on a custom domain |
 | Enrichment cost | Done in Claude Code batches (no API key), validated by scripts; Azure TTS free tier |
 | Visual style | "Pizarra viva": slate blue + apricot on near-white, Manrope, soft tinted shadows. Spec: `docs/superpowers/specs/2026-11-11-visual-design-design.md` |
 | MVP | Core loop (see Phase 2) |
@@ -151,7 +151,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 /data
   raw/             downloaded sources (gitignored)
   enriched/        reviewed batch JSON (committed)
-  build/           final chunks copied to public/ at build time
+  curated/         hand-curated inputs (key irregular forms, retired IDs)
   SOURCES.md       licences and attribution
 /docs              design mockups, decisions
 PLAN.md
@@ -173,14 +173,14 @@ interface Word {
   gender?: 'm' | 'f' | 'mf';   // nouns
   article?: 'el' | 'la' | 'los' | 'las';  // incl. "el agua" cases
   forms?: { fem?: string; plural?: string };  // "perra", "perros"
-  formOf?: { lemmaId: string; description: string }; // irregular-form cards: "fue" → ser/ir, 3sg pret.
+  formOf?: { lemmaIds: string[]; description: string }; // irregular-form cards: "fue" → ["ser-v", "ir-v"], 3sg preterite
   en: string[];            // ["dog"]; first = primary
   enNote?: string;         // disambiguation, e.g. "(financial institution)"
   cefr: CEFR;
   topics: string[];        // from a fixed taxonomy (~40 topics)
   freqRank: number;        // 1 = most frequent
   example: { es: string; en: string };
-  audio: { word: string; example: string };  // hashed file names on R2
+  audio?: { word: string; example: string }; // hashed file names; added by the audio pipeline (Phase 1b)
   variant: 'es-ES';
   dataVersion: number;
 }
@@ -258,9 +258,9 @@ Each phase ends with a deploy to Cloudflare (Workers static assets) and a push t
 - ✅ Done when an empty shell is installable on the iPhone from the live URL and works offline.
 
 ### Phase 1 — Data pipeline v1
-- R2 bucket on a custom domain (the `r2.dev` URL is rate-limited and not for production) with CORS allowing the app origin; verified with the first real MP3, including offline playback on the iPhone.
-- Steps 1–7 of §6 for the **top 1,000 lemmas plus key irregular forms**, with audio.
-- ✅ Done when `words-0001-1000.json` passes validation and the audio is on R2.
+Split in two plans (2026-11-11):
+- **1a — Word data:** steps 1–5 and 7 of §6 for the **top 1,000 lemmas plus key irregular forms**. ✅ Done when `public/data/words-0001-1000.json` and `index.json` pass validation and I've spot-checked the review sheet.
+- **1b — Audio:** step 6 of §6 (Azure TTS, voice chosen from samples), served as static assets with the app; verified with offline playback on the iPhone. ✅ Done when every word and example in the chunk has audio.
 
 ### Phase 2 — MVP: core loop (first real daily use)
 - Dexie schema, FSRS scheduler wrapper, session builder (due + new, sibling burying, EN→ES unlock).
@@ -278,6 +278,7 @@ Each phase ends with a deploy to Cloudflare (Workers static assets) and a push t
 
 ### Phase 5 — Content scale-up
 - 2k → 5k → 10k lemmas through the pipeline; lazy-loaded chunks; audio generation spread over the free-tier months.
+- Before audio passes ~18,000 files: move it to an R2 bucket on a custom domain (the `r2.dev` URL is rate-limited and not for production) with CORS allowing the app origin.
 
 ### Phase 6 — Grammar
 - Conjugation data from Wiktionary inflections (validated against a rule-based conjugator to catch errors).
