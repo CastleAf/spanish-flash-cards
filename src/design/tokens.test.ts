@@ -53,3 +53,17 @@ test('light theme uses the spec values', () => {
     accent: '#f0a07a',
   });
 });
+
+test('every shadow utility named in the spec exists in tokens.css', () => {
+  const spec = readFileSync(
+    'docs/superpowers/specs/2026-11-11-visual-design-design.md',
+    'utf8',
+  );
+  const rows = [
+    ...spec.matchAll(/^\| `shadow-[a-z]+` \| `(shadow-[a-z-]+)` \|/gm),
+  ].map((m) => m[1]);
+  expect(rows).toHaveLength(7);
+  for (const utility of rows) {
+    expect(css, utility).toContain(`--${utility}:`);
+  }
+});

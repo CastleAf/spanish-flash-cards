@@ -92,15 +92,17 @@ Tokens are CSS custom properties, exposed to Tailwind v4 via `@theme`. Names are
 
 ### 2.4 Shadows
 
-| Token | Light | Dark | Used on |
-|---|---|---|---|
-| `shadow-header` | `0 12px 28px -24px rgba(37,60,110,.35)` | none | header bubble |
-| `shadow-card` | `0 1px 0 rgba(28,34,51,.04), 0 22px 44px -28px rgba(37,60,110,.30)` | `0 22px 44px -28px rgba(0,0,0,.5)` | flashcard, stats panel |
-| `shadow-button` | `0 1px 0 rgba(28,34,51,.05), 0 8px 18px -12px rgba(37,60,110,.20)` | `0 8px 18px -12px rgba(0,0,0,.4)` | secondary buttons, streak panel |
-| `shadow-raised` | `0 1px 0 rgba(28,34,51,.04), 0 10px 24px -18px rgba(37,60,110,.24)` | `0 10px 24px -18px rgba(0,0,0,.45)` | search field, list panel |
-| `shadow-chip` | `0 1px 0 rgba(28,34,51,.05), 0 4px 10px -8px rgba(37,60,110,.18)` | `0 4px 10px -8px rgba(0,0,0,.4)` | unselected filter chips |
-| `shadow-primary` | `0 10px 20px -12px rgba(52,80,127,.45)` | `0 10px 20px -12px rgba(120,150,220,.28)` | primary button, selected chip |
-| `shadow-nav` | `0 12px 30px -14px rgba(37,60,110,.27)` | `0 12px 30px -14px rgba(0,0,0,.55)` | floating tab bar |
+| Token | Tailwind utility | Light | Dark | Used on |
+|---|---|---|---|---|
+| `shadow-header` | `shadow-bubble` | `0 12px 28px -24px rgba(37,60,110,.35)` | none | header bubble |
+| `shadow-card` | `shadow-card` | `0 1px 0 rgba(28,34,51,.04), 0 22px 44px -28px rgba(37,60,110,.30)` | `0 22px 44px -28px rgba(0,0,0,.5)` | flashcard, stats panel |
+| `shadow-button` | `shadow-button` | `0 1px 0 rgba(28,34,51,.05), 0 8px 18px -12px rgba(37,60,110,.20)` | `0 8px 18px -12px rgba(0,0,0,.4)` | secondary buttons, streak panel |
+| `shadow-raised` | `shadow-raised` | `0 1px 0 rgba(28,34,51,.04), 0 10px 24px -18px rgba(37,60,110,.24)` | `0 10px 24px -18px rgba(0,0,0,.45)` | search field, list panel |
+| `shadow-chip` | `shadow-chip` | `0 1px 0 rgba(28,34,51,.05), 0 4px 10px -8px rgba(37,60,110,.18)` | `0 4px 10px -8px rgba(0,0,0,.4)` | unselected filter chips |
+| `shadow-primary` | `shadow-cta` | `0 10px 20px -12px rgba(52,80,127,.45)` | `0 10px 20px -12px rgba(120,150,220,.28)` | primary button, selected chip |
+| `shadow-nav` | `shadow-nav` | `0 12px 30px -14px rgba(37,60,110,.27)` | `0 12px 30px -14px rgba(0,0,0,.55)` | floating tab bar |
+
+**In code, always use the "Tailwind utility" column.** The token names in this spec (§3 included) are design names. As class names, `shadow-header` and `shadow-primary` would only set a shadow *colour* (Tailwind generates `shadow-<colour>` for every colour token), so the element silently gets no shadow.
 
 Secondary buttons and chips use a shadow **instead of** a border.
 

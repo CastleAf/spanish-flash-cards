@@ -44,3 +44,27 @@ test('blocked storage still renders, following the system', async ({
   ).toBeVisible();
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
 });
+
+test.describe('pre-paint script alone (app bundle blocked)', () => {
+  test.beforeEach(async ({ page }) => {
+    await page.route('**/assets/*.js', (route) => route.abort());
+    await page.emulateMedia({ colorScheme: 'dark' });
+  });
+
+  test('dark system appearance gives the dark theme', async ({ page }) => {
+    await page.goto('/');
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+  });
+
+  test('a stored preference beats the system', async ({ page }) => {
+    await page.addInitScript(() => localStorage.setItem('sfc.theme', 'light'));
+    await page.goto('/');
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
+  });
+
+  test('a corrupt stored value follows the system', async ({ page }) => {
+    await page.addInitScript(() => localStorage.setItem('sfc.theme', 'blue'));
+    await page.goto('/');
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+  });
+});
