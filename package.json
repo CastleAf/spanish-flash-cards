@@ -13,7 +13,8 @@
     "format:check": "prettier --check .",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "icons": "pwa-assets-generator"
+    "icons": "pwa-assets-generator",
+    "pipeline:fetch": "tsx pipeline/fetch.ts"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^5.3.0",
@@ -34,10 +35,12 @@
     "oxlint": "^1.93.0",
     "prettier": "^3.10.0",
     "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
     "typescript": "~7.0.2",
     "vite": "^8.3.6",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.0",
-    "wrangler": "^4.160.1"
+    "wrangler": "^4.160.1",
+    "zod": "^4.6.7"
   }
 }

@@ -19,7 +19,8 @@
 - `npm run typecheck`: `tsc -b` (TypeScript 7)
 - `npm run lint`: oxlint
 - `npm run format` / `npm run format:check`: Prettier (Markdown is ignored)
-- `npm test`: Vitest unit tests (`src/**/*.test.{ts,tsx}`)
+- `npm test`: Vitest unit tests (`src/**/*.test.{ts,tsx}`, `pipeline/**/*.test.ts`)
+- `npm run pipeline:fetch`: download word-data sources into `data/raw/` (git-ignored; skips existing files) and write `manifest.json`
 
 ## Environment
 Windows 11 dev machine; Git Bash and PowerShell both available.

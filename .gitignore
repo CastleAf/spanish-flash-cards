@@ -34,3 +34,6 @@ test-results
 !.dev.vars.example
 .env*
 !.env.example
+
+# Pipeline downloads
+data/raw/
