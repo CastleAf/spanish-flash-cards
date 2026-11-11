@@ -30,25 +30,30 @@ export type BatchItem = {
   formOf?: { lemmaIds: string[]; description: string };
 };
 
-/** Top `lemmaCount` ranked lemmas in rank order, then the irregular-form cards by descending count. */
+/** Top `lemmaCount` non-excluded ranked lemmas in rank order, then the irregular-form cards by descending count. */
 export function makeBatchItems(
   ranked: RankedLemma[],
   irregulars: (IrregularForm & { count: number })[],
   lemmaCount: number,
+  excluded: string[] = [],
 ): BatchItem[] {
-  const lemmaItems = ranked.slice(0, lemmaCount).map((r): BatchItem => {
-    const item: BatchItem = {
-      id: wordId(r.lemma, r.pos[0]!),
-      lemma: r.lemma,
-      posCandidates: r.pos,
-      glosses: r.glosses,
-      count: r.count,
-      inflections: r.inflections,
-    };
-    if (r.gender) item.gender = r.gender;
-    if (Object.keys(r.forms).length > 0) item.forms = r.forms;
-    return item;
-  });
+  const skip = new Set(excluded);
+  const lemmaItems = ranked
+    .filter((r) => !skip.has(r.lemma))
+    .slice(0, lemmaCount)
+    .map((r): BatchItem => {
+      const item: BatchItem = {
+        id: wordId(r.lemma, r.pos[0]!),
+        lemma: r.lemma,
+        posCandidates: r.pos,
+        glosses: r.glosses,
+        count: r.count,
+        inflections: r.inflections,
+      };
+      if (r.gender) item.gender = r.gender;
+      if (Object.keys(r.forms).length > 0) item.forms = r.forms;
+      return item;
+    });
   const formItems = [...irregulars]
     .sort((a, b) => b.count - a.count || (a.form < b.form ? -1 : 1))
     .map((f): BatchItem => ({

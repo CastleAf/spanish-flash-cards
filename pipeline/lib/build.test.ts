@@ -87,6 +87,30 @@ describe('buildWords', () => {
     });
   });
 
+  test('a noun without a Wiktionary gender takes the enrichment gender; the item gender wins', () => {
+    const items = [
+      item('arte-n', 1, { lemma: 'arte', posCandidates: ['noun'] }),
+      item('casa-n', 2, {
+        lemma: 'casa',
+        posCandidates: ['noun'],
+        gender: 'f',
+      }),
+    ];
+    const { words } = buildWords(items, [
+      enrich('arte-n', { gender: 'm', article: 'el' }),
+      enrich('casa-n', { gender: 'm', article: 'la' }),
+    ]);
+    expect(words.map((w) => w.gender)).toEqual(['f', 'm']);
+  });
+
+  test('gender from the enrichment is dropped for non-nouns', () => {
+    const { words } = buildWords(
+      [item('a-v', 1)],
+      [enrich('a-v', { gender: 'm' })],
+    );
+    expect(words[0]!.gender).toBeUndefined();
+  });
+
   test('irregular-form ids stay <form>-form', () => {
     const items = [
       item('fue-form', 1, {

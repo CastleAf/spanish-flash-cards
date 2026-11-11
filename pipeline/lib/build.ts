@@ -39,7 +39,8 @@ export function buildWords(
       dataVersion: DATA_VERSION,
     };
     if (pos === 'noun') {
-      if (item.gender) word.gender = item.gender;
+      const gender = item.gender ?? e.gender;
+      if (gender) word.gender = gender;
       if (e.article) word.article = e.article;
     }
     if (item.forms) word.forms = item.forms;

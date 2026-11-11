@@ -1,30 +1,5 @@
 [
   {
-    "id": "muchacho-n",
-    "lemma": "muchacho",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "boy or young adult",
-        "boy or young adult",
-        "term of address"
-      ]
-    },
-    "count": 101966,
-    "inflections": [
-      "muchachos",
-      "muchacha",
-      "muchachas"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "muchachos",
-      "fem": "muchacha"
-    }
-  },
-  {
     "id": "subir-v",
     "lemma": "subir",
     "posCandidates": [
@@ -201,26 +176,6 @@
     "gender": "m",
     "forms": {
       "plural": "mayores"
-    }
-  },
-  {
-    "id": "hemo-n",
-    "lemma": "hemo",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "heme"
-      ]
-    },
-    "count": 100014,
-    "inflections": [
-      "hemos"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "hemos"
     }
   },
   {
@@ -5696,55 +5651,6 @@
     ]
   },
   {
-    "id": "chicx-n",
-    "lemma": "chicx",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "child"
-      ]
-    },
-    "count": 79036.08333333334,
-    "inflections": [
-      "chicxs",
-      "chica",
-      "chicas",
-      "chico",
-      "chicos"
-    ],
-    "forms": {
-      "plural": "chicxs",
-      "fem": "chica"
-    }
-  },
-  {
-    "id": "chique-n",
-    "lemma": "chique",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "a young person",
-        "a kid"
-      ]
-    },
-    "count": 79036.08333333334,
-    "inflections": [
-      "chiques",
-      "chica",
-      "chicas",
-      "chico",
-      "chicos"
-    ],
-    "forms": {
-      "plural": "chiques",
-      "fem": "chica"
-    }
-  },
-  {
     "id": "estúpido-adj",
     "lemma": "estúpido",
     "posCandidates": [
@@ -8764,54 +8670,6 @@
     "inflections": []
   },
   {
-    "id": "amigue-n",
-    "lemma": "amigue",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "friend"
-      ]
-    },
-    "count": 68905.83333333334,
-    "inflections": [
-      "amigues",
-      "amiga",
-      "amigas",
-      "amigo",
-      "amigos"
-    ],
-    "forms": {
-      "plural": "amigues",
-      "fem": "amiga"
-    }
-  },
-  {
-    "id": "amigx-n",
-    "lemma": "amigx",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "gender-neutral neologism for amigo and amiga (“friend”)"
-      ]
-    },
-    "count": 68905.83333333334,
-    "inflections": [
-      "amigxs",
-      "amiga",
-      "amigas",
-      "amigo",
-      "amigos"
-    ],
-    "forms": {
-      "plural": "amigxs",
-      "fem": "amiga"
-    }
-  },
-  {
     "id": "anoche-adv",
     "lemma": "anoche",
     "posCandidates": [
@@ -11379,5 +11237,145 @@
       "plural": "tuyos",
       "fem": "tuya"
     }
+  },
+  {
+    "id": "blanco-adj",
+    "lemma": "blanco",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "white",
+        "white (of light skin)",
+        "argent"
+      ],
+      "noun": [
+        "white (color)",
+        "target, bullseye",
+        "a white person; a person of European descent",
+        "a person of any light-skinned group of people"
+      ]
+    },
+    "count": 59345,
+    "inflections": [
+      "blanca",
+      "blancos",
+      "blancas"
+    ],
+    "gender": "m",
+    "forms": {
+      "fem": "blanca",
+      "plural": "blancos"
+    }
+  },
+  {
+    "id": "maravilloso-adj",
+    "lemma": "maravilloso",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "wonderful, marvelous"
+      ]
+    },
+    "count": 59257,
+    "inflections": [
+      "maravillosa",
+      "maravillosos",
+      "maravillosas"
+    ],
+    "forms": {
+      "fem": "maravillosa"
+    }
+  },
+  {
+    "id": "respuesta-n",
+    "lemma": "respuesta",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "reply, response, answer"
+      ]
+    },
+    "count": 59202,
+    "inflections": [
+      "respuestas"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "respuestas"
+    }
+  },
+  {
+    "id": "control-n",
+    "lemma": "control",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "control, or running of a business",
+        "control of a machine",
+        "control or emotional restraint, self-control",
+        "remote control"
+      ]
+    },
+    "count": 59016,
+    "inflections": [
+      "controles"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "controles"
+    }
+  },
+  {
+    "id": "ayer-adv",
+    "lemma": "ayer",
+    "posCandidates": [
+      "adv",
+      "noun"
+    ],
+    "glosses": {
+      "adv": [
+        "yesterday"
+      ],
+      "noun": [
+        "yesterday",
+        "days gone by; yesteryear; the past"
+      ]
+    },
+    "count": 59013,
+    "inflections": [
+      "ahier",
+      "ayeres"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "ayeres"
+    }
+  },
+  {
+    "id": "demás-adj",
+    "lemma": "demás",
+    "posCandidates": [
+      "adj",
+      "pron"
+    ],
+    "glosses": {
+      "adj": [
+        "other, remaining"
+      ],
+      "pron": [
+        "others, other ones"
+      ]
+    },
+    "count": 58811,
+    "inflections": []
   }
 ]

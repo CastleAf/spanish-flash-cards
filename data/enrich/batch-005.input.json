@@ -1,640 +1,5 @@
 [
   {
-    "id": "cualquiera-pron",
-    "lemma": "cualquiera",
-    "posCandidates": [
-      "pron",
-      "det",
-      "noun"
-    ],
-    "glosses": {
-      "pron": [
-        "anyone, whoever, whomever"
-      ],
-      "det": [
-        "any, whatever, whichever"
-      ],
-      "noun": [
-        "a person of no importance; a nobody, zero",
-        "a female prostitute"
-      ]
-    },
-    "count": 42660,
-    "inflections": [
-      "cualesquiera",
-      "qualquiera",
-      "cualquieras"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "cualesquiera"
-    }
-  },
-  {
-    "id": "prisa-n",
-    "lemma": "prisa",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "hurry, rush, urgency"
-      ]
-    },
-    "count": 42623,
-    "inflections": [
-      "prisas",
-      "priesa"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "prisas"
-    }
-  },
-  {
-    "id": "guardar-v",
-    "lemma": "guardar",
-    "posCandidates": [
-      "verb"
-    ],
-    "glosses": {
-      "verb": [
-        "to save (to store for future use)",
-        "to save (to write a file to disk or other storage medium)",
-        "to keep",
-        "to order"
-      ]
-    },
-    "count": 42596.5,
-    "inflections": [
-      "guardo",
-      "guardé",
-      "guardado",
-      "guardar",
-      "guardando",
-      "guardada",
-      "guardados",
-      "guardadas",
-      "guardas",
-      "guardás",
-      "guarda",
-      "guardamos",
-      "guardáis",
-      "guardan",
-      "guardaba",
-      "guardabas",
-      "guardábamos",
-      "guardabais",
-      "guardaban",
-      "guardaste",
-      "guardó",
-      "guardasteis",
-      "guardaron",
-      "guardaré",
-      "guardarás",
-      "guardará",
-      "guardaremos",
-      "guardaréis",
-      "guardarán",
-      "guardaría",
-      "guardarías",
-      "guardaríamos",
-      "guardaríais",
-      "guardarían",
-      "guarde",
-      "guardes",
-      "guardés",
-      "guardemos",
-      "guardéis",
-      "guarden",
-      "guardara",
-      "guardaras",
-      "guardáramos",
-      "guardarais",
-      "guardaran",
-      "guardase",
-      "guardases",
-      "guardásemos",
-      "guardaseis",
-      "guardasen",
-      "guardare",
-      "guardares",
-      "guardáremos",
-      "guardareis",
-      "guardaren",
-      "guardá",
-      "guardad",
-      "guardarme",
-      "guardarte",
-      "guardarle",
-      "guardarse",
-      "guardarnos",
-      "guardaros",
-      "guardarles",
-      "guardarlo",
-      "guardarla",
-      "guardarlos",
-      "guardarlas",
-      "guardándome",
-      "guardándote",
-      "guardándole",
-      "guardándose",
-      "guardándonos",
-      "guardándoos",
-      "guardándoles",
-      "guardándolo",
-      "guardándola",
-      "guardándolos",
-      "guardándolas",
-      "guárdame",
-      "guárdate",
-      "guárdale",
-      "guárdanos",
-      "guárdales",
-      "guárdalo",
-      "guárdala",
-      "guárdalos",
-      "guárdalas",
-      "guardame",
-      "guardate",
-      "guardale",
-      "guardanos",
-      "guardales",
-      "guardalo",
-      "guardala",
-      "guardalos",
-      "guardalas",
-      "guárdeme",
-      "guárdele",
-      "guárdese",
-      "guárdenos",
-      "guárdeles",
-      "guárdelo",
-      "guárdela",
-      "guárdelos",
-      "guárdelas",
-      "guardémoste",
-      "guardémosle",
-      "guardémonos",
-      "guardémoos",
-      "guardémosles",
-      "guardémoslo",
-      "guardémosla",
-      "guardémoslos",
-      "guardémoslas",
-      "guardadme",
-      "guardadle",
-      "guardadnos",
-      "guardaos",
-      "guardadles",
-      "guardadlo",
-      "guardadla",
-      "guardadlos",
-      "guardadlas",
-      "guárdenme",
-      "guárdenle",
-      "guárdennos",
-      "guárdenles",
-      "guárdense",
-      "guárdenlo",
-      "guárdenla",
-      "guárdenlos",
-      "guárdenlas"
-    ]
-  },
-  {
-    "id": "cumpleaños-n",
-    "lemma": "cumpleaños",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "birthday"
-      ]
-    },
-    "count": 42596,
-    "inflections": [
-      "cumpleaños"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "cumpleaños"
-    }
-  },
-  {
-    "id": "doler-v",
-    "lemma": "doler",
-    "posCandidates": [
-      "verb"
-    ],
-    "glosses": {
-      "verb": [
-        "to hurt (to cause physical or emotional pain)",
-        "to grieve, regret something; to feel sorry about",
-        "to complain (about)"
-      ]
-    },
-    "count": 42500.5,
-    "inflections": [
-      "duelo",
-      "dolí",
-      "dolido",
-      "doler",
-      "doliendo",
-      "dolida",
-      "dolidos",
-      "dolidas",
-      "dueles",
-      "dolés",
-      "duele",
-      "dolemos",
-      "doléis",
-      "duelen",
-      "dolía",
-      "dolías",
-      "dolíamos",
-      "dolíais",
-      "dolían",
-      "doliste",
-      "dolió",
-      "dolimos",
-      "dolisteis",
-      "dolieron",
-      "doleré",
-      "dolerás",
-      "dolerá",
-      "doleremos",
-      "doleréis",
-      "dolerán",
-      "dolería",
-      "dolerías",
-      "doleríamos",
-      "doleríais",
-      "dolerían",
-      "duela",
-      "duelas",
-      "dolás",
-      "dolamos",
-      "doláis",
-      "duelan",
-      "doliera",
-      "dolieras",
-      "doliéramos",
-      "dolierais",
-      "dolieran",
-      "doliese",
-      "dolieses",
-      "doliésemos",
-      "dolieseis",
-      "doliesen",
-      "doliere",
-      "dolieres",
-      "doliéremos",
-      "doliereis",
-      "dolieren",
-      "dolé",
-      "doled",
-      "dolerme",
-      "dolerte",
-      "dolerle",
-      "dolerse",
-      "dolernos",
-      "doleros",
-      "dolerles",
-      "dolerlo",
-      "dolerla",
-      "dolerlos",
-      "dolerlas",
-      "doliéndome",
-      "doliéndote",
-      "doliéndole",
-      "doliéndose",
-      "doliéndonos",
-      "doliéndoos",
-      "doliéndoles",
-      "doliéndolo",
-      "doliéndola",
-      "doliéndolos",
-      "doliéndolas",
-      "duéleme",
-      "duélete",
-      "duélele",
-      "duélenos",
-      "duéleles",
-      "duélelo",
-      "duélela",
-      "duélelos",
-      "duélelas",
-      "doleme",
-      "dolete",
-      "dolele",
-      "dolenos",
-      "doleles",
-      "dolelo",
-      "dolela",
-      "dolelos",
-      "dolelas",
-      "duélame",
-      "duélale",
-      "duélase",
-      "duélanos",
-      "duélales",
-      "duélalo",
-      "duélala",
-      "duélalos",
-      "duélalas",
-      "dolámoste",
-      "dolámosle",
-      "dolámonos",
-      "dolámoos",
-      "dolámosles",
-      "dolámoslo",
-      "dolámosla",
-      "dolámoslos",
-      "dolámoslas",
-      "doledme",
-      "doledle",
-      "dolednos",
-      "doleos",
-      "doledles",
-      "doledlo",
-      "doledla",
-      "doledlos",
-      "doledlas",
-      "duélanme",
-      "duélanle",
-      "duélannos",
-      "duélanles",
-      "duélanse",
-      "duélanlo",
-      "duélanla",
-      "duélanlos",
-      "duélanlas",
-      "me duelo",
-      "te dueles",
-      "te dolés",
-      "se duele",
-      "nos dolemos",
-      "os doléis",
-      "se duelen",
-      "me dolía",
-      "te dolías",
-      "se dolía",
-      "nos dolíamos",
-      "os dolíais",
-      "se dolían",
-      "me dolí",
-      "te doliste",
-      "se dolió",
-      "nos dolimos",
-      "os dolisteis",
-      "se dolieron",
-      "me doleré",
-      "te dolerás",
-      "se dolerá",
-      "nos doleremos",
-      "os doleréis",
-      "se dolerán",
-      "me dolería",
-      "te dolerías",
-      "se dolería",
-      "nos doleríamos",
-      "os doleríais",
-      "se dolerían",
-      "me duela",
-      "te duelas",
-      "te dolás",
-      "se duela",
-      "nos dolamos",
-      "os doláis",
-      "se duelan",
-      "me doliera",
-      "te dolieras",
-      "se doliera",
-      "nos doliéramos",
-      "os dolierais",
-      "se dolieran",
-      "me doliese",
-      "te dolieses",
-      "se doliese",
-      "nos doliésemos",
-      "os dolieseis",
-      "se doliesen",
-      "me doliere",
-      "te dolieres",
-      "se doliere",
-      "nos doliéremos",
-      "os doliereis",
-      "se dolieren"
-    ]
-  },
-  {
-    "id": "conocido-adj",
-    "lemma": "conocido",
-    "posCandidates": [
-      "adj",
-      "noun"
-    ],
-    "glosses": {
-      "adj": [
-        "known",
-        "well-known, famous, renowned",
-        "familiar"
-      ],
-      "noun": [
-        "acquaintance, known person",
-        "friend"
-      ]
-    },
-    "count": 42467,
-    "inflections": [
-      "conocida",
-      "conocidos",
-      "conocidas"
-    ],
-    "gender": "m",
-    "forms": {
-      "fem": "conocida",
-      "plural": "conocidos"
-    }
-  },
-  {
-    "id": "don-n",
-    "lemma": "don",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "sir, master, lord",
-        "a title of respect to a man, prefixed to first names",
-        "gentleman",
-        "gift, present"
-      ]
-    },
-    "count": 42346,
-    "inflections": [
-      "dones",
-      "doña",
-      "doñas"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "dones",
-      "fem": "doña"
-    }
-  },
-  {
-    "id": "reunir-v",
-    "lemma": "reunir",
-    "posCandidates": [
-      "verb"
-    ],
-    "glosses": {
-      "verb": [
-        "to gather, to collect, to bring together, to assemble, to get together, to round up, to marshal, to compile, to put toge",
-        "to satisfy, to meet, to possess (e.g. conditions, requirements, criteria, qualifications, characteristics)",
-        "to join, unite",
-        "to reunite, reconvene"
-      ]
-    },
-    "count": 42291,
-    "inflections": [
-      "reúno",
-      "reuní",
-      "reunido",
-      "reunir",
-      "reuniendo",
-      "reunida",
-      "reunidos",
-      "reunidas",
-      "reúnes",
-      "reunís",
-      "reúne",
-      "reunimos",
-      "reúnen",
-      "reunía",
-      "reunías",
-      "reuníamos",
-      "reuníais",
-      "reunían",
-      "reuniste",
-      "reunió",
-      "reunisteis",
-      "reunieron",
-      "reuniré",
-      "reunirás",
-      "reunirá",
-      "reuniremos",
-      "reuniréis",
-      "reunirán",
-      "reuniría",
-      "reunirías",
-      "reuniríamos",
-      "reuniríais",
-      "reunirían",
-      "reúna",
-      "reúnas",
-      "reunás",
-      "reunamos",
-      "reunáis",
-      "reúnan",
-      "reuniera",
-      "reunieras",
-      "reuniéramos",
-      "reunierais",
-      "reunieran",
-      "reuniese",
-      "reunieses",
-      "reuniésemos",
-      "reunieseis",
-      "reuniesen",
-      "reuniere",
-      "reunieres",
-      "reuniéremos",
-      "reuniereis",
-      "reunieren",
-      "reunid",
-      "reunirme",
-      "reunirte",
-      "reunirle",
-      "reunirse",
-      "reunirnos",
-      "reuniros",
-      "reunirles",
-      "reunirlo",
-      "reunirla",
-      "reunirlos",
-      "reunirlas",
-      "reuniéndome",
-      "reuniéndote",
-      "reuniéndole",
-      "reuniéndose",
-      "reuniéndonos",
-      "reuniéndoos",
-      "reuniéndoles",
-      "reuniéndolo",
-      "reuniéndola",
-      "reuniéndolos",
-      "reuniéndolas",
-      "reúneme",
-      "reúnete",
-      "reúnele",
-      "reúnenos",
-      "reúneles",
-      "reúnelo",
-      "reúnela",
-      "reúnelos",
-      "reúnelas",
-      "reunime",
-      "reunite",
-      "reunile",
-      "reuninos",
-      "reuniles",
-      "reunilo",
-      "reunila",
-      "reunilos",
-      "reunilas",
-      "reúname",
-      "reúnale",
-      "reúnase",
-      "reúnanos",
-      "reúnales",
-      "reúnalo",
-      "reúnala",
-      "reúnalos",
-      "reúnalas",
-      "reunámoste",
-      "reunámosle",
-      "reunámonos",
-      "reunámoos",
-      "reunámosles",
-      "reunámoslo",
-      "reunámosla",
-      "reunámoslos",
-      "reunámoslas",
-      "reunidme",
-      "reunidle",
-      "reunidnos",
-      "reuníos",
-      "reunidles",
-      "reunidlo",
-      "reunidla",
-      "reunidlos",
-      "reunidlas",
-      "reúnanme",
-      "reúnanle",
-      "reúnannos",
-      "reúnanles",
-      "reúnanse",
-      "reúnanlo",
-      "reúnanla",
-      "reúnanlos",
-      "reúnanlas"
-    ]
-  },
-  {
     "id": "suelo-n",
     "lemma": "suelo",
     "posCandidates": [
@@ -3523,20 +2888,6 @@
     "forms": {
       "plural": "juros"
     }
-  },
-  {
-    "id": "partes-n",
-    "lemma": "partes",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "genitalia"
-      ]
-    },
-    "count": 39255,
-    "inflections": []
   },
   {
     "id": "abuelo-n",
@@ -7677,21 +7028,6 @@
     }
   },
   {
-    "id": "veras-n",
-    "lemma": "veras",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "truth; reality",
-        "serious things"
-      ]
-    },
-    "count": 35817,
-    "inflections": []
-  },
-  {
     "id": "tardar-v",
     "lemma": "tardar",
     "posCandidates": [
@@ -10988,5 +10324,491 @@
       "admítanlos",
       "admítanlas"
     ]
+  },
+  {
+    "id": "miembro-n",
+    "lemma": "miembro",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "member (one who belongs to a group)",
+        "limb (a major appendage of a person or animal)",
+        "penis"
+      ]
+    },
+    "count": 33684,
+    "inflections": [
+      "miembros",
+      "miembro",
+      "miembra",
+      "miembras"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "miembros",
+      "fem": "miembro"
+    }
+  },
+  {
+    "id": "estudiar-v",
+    "lemma": "estudiar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to study",
+        "to examine, look into"
+      ]
+    },
+    "count": 33674,
+    "inflections": [
+      "estudio",
+      "estudié",
+      "estudiado",
+      "estudiar",
+      "estudiando",
+      "estudiada",
+      "estudiados",
+      "estudiadas",
+      "estudias",
+      "estudiás",
+      "estudia",
+      "estudiamos",
+      "estudiáis",
+      "estudian",
+      "estudiaba",
+      "estudiabas",
+      "estudiábamos",
+      "estudiabais",
+      "estudiaban",
+      "estudiaste",
+      "estudió",
+      "estudiasteis",
+      "estudiaron",
+      "estudiaré",
+      "estudiarás",
+      "estudiará",
+      "estudiaremos",
+      "estudiaréis",
+      "estudiarán",
+      "estudiaría",
+      "estudiarías",
+      "estudiaríamos",
+      "estudiaríais",
+      "estudiarían",
+      "estudie",
+      "estudies",
+      "estudiés",
+      "estudiemos",
+      "estudiéis",
+      "estudien",
+      "estudiara",
+      "estudiaras",
+      "estudiáramos",
+      "estudiarais",
+      "estudiaran",
+      "estudiase",
+      "estudiases",
+      "estudiásemos",
+      "estudiaseis",
+      "estudiasen",
+      "estudiare",
+      "estudiares",
+      "estudiáremos",
+      "estudiareis",
+      "estudiaren",
+      "estudiá",
+      "estudiad",
+      "estudiarme",
+      "estudiarte",
+      "estudiarle",
+      "estudiarse",
+      "estudiarnos",
+      "estudiaros",
+      "estudiarles",
+      "estudiarlo",
+      "estudiarla",
+      "estudiarlos",
+      "estudiarlas",
+      "estudiándome",
+      "estudiándote",
+      "estudiándole",
+      "estudiándose",
+      "estudiándonos",
+      "estudiándoos",
+      "estudiándoles",
+      "estudiándolo",
+      "estudiándola",
+      "estudiándolos",
+      "estudiándolas",
+      "estúdiame",
+      "estúdiate",
+      "estúdiale",
+      "estúdianos",
+      "estúdiales",
+      "estúdialo",
+      "estúdiala",
+      "estúdialos",
+      "estúdialas",
+      "estudiame",
+      "estudiate",
+      "estudiale",
+      "estudianos",
+      "estudiales",
+      "estudialo",
+      "estudiala",
+      "estudialos",
+      "estudialas",
+      "estúdieme",
+      "estúdiele",
+      "estúdiese",
+      "estúdienos",
+      "estúdieles",
+      "estúdielo",
+      "estúdiela",
+      "estúdielos",
+      "estúdielas",
+      "estudiémoste",
+      "estudiémosle",
+      "estudiémonos",
+      "estudiémoos",
+      "estudiémosles",
+      "estudiémoslo",
+      "estudiémosla",
+      "estudiémoslos",
+      "estudiémoslas",
+      "estudiadme",
+      "estudiadle",
+      "estudiadnos",
+      "estudiaos",
+      "estudiadles",
+      "estudiadlo",
+      "estudiadla",
+      "estudiadlos",
+      "estudiadlas",
+      "estúdienme",
+      "estúdienle",
+      "estúdiennos",
+      "estúdienles",
+      "estúdiense",
+      "estúdienlo",
+      "estúdienla",
+      "estúdienlos",
+      "estúdienlas"
+    ]
+  },
+  {
+    "id": "hablado-adj",
+    "lemma": "hablado",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "spoken; oral"
+      ],
+      "noun": [
+        "way of speaking; speech"
+      ]
+    },
+    "count": 33561,
+    "inflections": [
+      "hablada",
+      "hablados",
+      "habladas"
+    ],
+    "gender": "m",
+    "forms": {
+      "fem": "hablada",
+      "plural": "hablados"
+    }
+  },
+  {
+    "id": "despedir-v",
+    "lemma": "despedir",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to dismiss",
+        "to fire from a job",
+        "to say goodbye (to someone)"
+      ]
+    },
+    "count": 33560.33333333333,
+    "inflections": [
+      "despido",
+      "despedí",
+      "despedido",
+      "despedir",
+      "despidiendo",
+      "despedida",
+      "despedidos",
+      "despedidas",
+      "despides",
+      "despedís",
+      "despide",
+      "despedimos",
+      "despiden",
+      "despedía",
+      "despedías",
+      "despedíamos",
+      "despedíais",
+      "despedían",
+      "despediste",
+      "despidió",
+      "despedisteis",
+      "despidieron",
+      "despediré",
+      "despedirás",
+      "despedirá",
+      "despediremos",
+      "despediréis",
+      "despedirán",
+      "despediría",
+      "despedirías",
+      "despediríamos",
+      "despediríais",
+      "despedirían",
+      "despida",
+      "despidas",
+      "despidás",
+      "despidamos",
+      "despidáis",
+      "despidan",
+      "despidiera",
+      "despidieras",
+      "despidiéramos",
+      "despidierais",
+      "despidieran",
+      "despidiese",
+      "despidieses",
+      "despidiésemos",
+      "despidieseis",
+      "despidiesen",
+      "despidiere",
+      "despidieres",
+      "despidiéremos",
+      "despidiereis",
+      "despidieren",
+      "despedid",
+      "despedirme",
+      "despedirte",
+      "despedirle",
+      "despedirse",
+      "despedirnos",
+      "despediros",
+      "despedirles",
+      "despedirlo",
+      "despedirla",
+      "despedirlos",
+      "despedirlas",
+      "despidiéndome",
+      "despidiéndote",
+      "despidiéndole",
+      "despidiéndose",
+      "despidiéndonos",
+      "despidiéndoos",
+      "despidiéndoles",
+      "despidiéndolo",
+      "despidiéndola",
+      "despidiéndolos",
+      "despidiéndolas",
+      "despídeme",
+      "despídete",
+      "despídele",
+      "despídenos",
+      "despídeles",
+      "despídelo",
+      "despídela",
+      "despídelos",
+      "despídelas",
+      "despedime",
+      "despedite",
+      "despedile",
+      "despedinos",
+      "despediles",
+      "despedilo",
+      "despedila",
+      "despedilos",
+      "despedilas",
+      "despídame",
+      "despídale",
+      "despídase",
+      "despídanos",
+      "despídales",
+      "despídalo",
+      "despídala",
+      "despídalos",
+      "despídalas",
+      "despidámoste",
+      "despidámosle",
+      "despidámonos",
+      "despidámoos",
+      "despidámosles",
+      "despidámoslo",
+      "despidámosla",
+      "despidámoslos",
+      "despidámoslas",
+      "despedidme",
+      "despedidle",
+      "despedidnos",
+      "despedíos",
+      "despedidles",
+      "despedidlo",
+      "despedidla",
+      "despedidlos",
+      "despedidlas",
+      "despídanme",
+      "despídanle",
+      "despídannos",
+      "despídanles",
+      "despídanse",
+      "despídanlo",
+      "despídanla",
+      "despídanlos",
+      "despídanlas"
+    ]
+  },
+  {
+    "id": "metro-n",
+    "lemma": "metro",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "meter",
+        "tape measure, measuring tape",
+        "folding rule",
+        "metre (the rhythm or measure in verse and musical composition)"
+      ]
+    },
+    "count": 33526,
+    "inflections": [
+      "metros"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "metros"
+    }
+  },
+  {
+    "id": "sargento-n",
+    "lemma": "sargento",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "sergeant",
+        "clamp"
+      ]
+    },
+    "count": 33525,
+    "inflections": [
+      "sargentos",
+      "sargento",
+      "sargenta",
+      "sargentas"
+    ],
+    "gender": "mf",
+    "forms": {
+      "plural": "sargentos",
+      "fem": "sargento"
+    }
+  },
+  {
+    "id": "diferencia-n",
+    "lemma": "diferencia",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "difference",
+        "difference (the result of a subtraction)"
+      ]
+    },
+    "count": 33480,
+    "inflections": [
+      "diferencias"
+    ],
+    "gender": "f",
+    "forms": {
+      "plural": "diferencias"
+    }
+  },
+  {
+    "id": "animal-adj",
+    "lemma": "animal",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "animal"
+      ],
+      "noun": [
+        "animal"
+      ]
+    },
+    "count": 33407,
+    "inflections": [
+      "animales"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "animales"
+    }
+  },
+  {
+    "id": "porqué-n",
+    "lemma": "porqué",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "a reason (e.g. the reason why something happens)"
+      ]
+    },
+    "count": 33393,
+    "inflections": [
+      "porqués"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "porqués"
+    }
+  },
+  {
+    "id": "movimiento-n",
+    "lemma": "movimiento",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "movement (physical motion between points in space)",
+        "movement (a trend in various fields or social categories)",
+        "transaction",
+        "movement (a large division of a larger composition)"
+      ]
+    },
+    "count": 33356,
+    "inflections": [
+      "movimientos"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "movimientos"
+    }
   }
 ]

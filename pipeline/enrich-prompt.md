@@ -15,12 +15,27 @@ Each input item looks like:
   "forms": { "plural": "casas" },
   "glosses": { "noun": ["house", "home"] },
   "count": 123456,
-  "inflections": ["casas"],
+  "inflections": ["casas"]
+}
+```
+
+An irregular-form card looks like this instead (`formOf` appears only on these):
+
+```json
+{
+  "id": "fue-form",
+  "lemma": "fue",
+  "posCandidates": ["verb"],
+  "glosses": {},
+  "count": 90000,
+  "inflections": ["fue"],
   "formOf": { "lemmaIds": ["ir-v", "ser-v"], "description": "3rd person singular preterite" }
 }
 ```
 
-`glosses` are raw Wiktionary glosses: hints, not answers. Write natural, concise learner translations. `formOf` appears only on irregular-form cards.
+`glosses` are raw Wiktionary glosses: hints, not answers. Write natural, concise learner translations.
+
+Key rules at a glance: `article` is required for nouns EXCEPT those with gender `mf`; `gender` is only for nouns whose input has none.
 
 ## Output shape (one object per item)
 
@@ -42,9 +57,10 @@ Each input item looks like:
 - `enNote`: omit unless needed. Use it ONLY to tell homonyms apart (for example `"(of a person)"` vs `"(of time)"`). Never use it for usage notes or grammar.
 - `cefr`: one of `A1 A2 B1 B2 C1 C2`. A1 is the core survival vocabulary (greetings, family, numbers, basic verbs such as ser/estar/tener/ir, everyday objects). A2 is common everyday vocabulary. B1/B2 is general-purpose vocabulary for independent users. C1/C2 is rare, abstract or literary. Judge by how early a learner needs the word, not by raw frequency alone.
 - `topics`: 1 to 3 values from the list below, nothing else.
-- `example`: `es` is one natural Spain-Spanish sentence of 5 to 12 words that contains the word (or one of its inflections), and `en` is its translation. Use only vocabulary at or below the word's CEFR level. Count words after dropping punctuation. Use the target word in the sense of the first entry of `en`.
-- `article`: required for nouns, omit for everything else. `el`/`la` for singular nouns, `los`/`las` for plural-only nouns. Feminine nouns beginning with a stressed `a` or `ha` take `el` (`el agua`, `el hacha`, `el alma`). For nouns with gender `mf` (`el/la estudiante`) the article is optional, so omit it.
-- `pos`: omit unless the first entry of `posCandidates` is wrong for the word's main use. Then set the correct one of `noun verb adj adv pron prep conj det interj num phrase`; the build recomputes the word id from it. `gender` comes from the input, so only set `pos: "noun"` when it really is a noun with a gender in the input. Do not paper over a mismatch: if a lemma referenced by a `formOf` entry would no longer be a verb, flag it in your final message.
+- `example`: `es` is one natural Spain-Spanish sentence of 5 to 12 words that contains the word (or one of its inflections), and `en` is its translation. Use only vocabulary at or below the word's CEFR level. The validator removes only ¿ ¡ ! ? . , ; : " « » and counts whitespace-separated tokens, so the sentence must not contain dashes, ellipses, parentheses, slashes, apostrophes or other symbols (they would count as extra words or break matching). Use only those listed punctuation marks. Use the target word in the sense of the first entry of `en`.
+- `article`: required for nouns, except gender `mf` (`el/la estudiante`), where you omit it. Omit it for every non-noun. `el`/`la` for singular nouns, `los`/`las` for plural-only nouns. Feminine nouns beginning with a stressed `a` or `ha` take `el` (`el agua`, `el hacha`, `el alma`).
+- `gender`: optional, `m`, `f` or `mf`. Give it ONLY for a noun whose input item has no `gender` (for example `arte-n`, `mar-n`, `presidente-n`). If the input has a `gender`, it wins and yours is ignored, so omit yours.
+- `pos`: omit it unless the first entry of `posCandidates` is wrong for the word's main use. An override changes the final word id to `<lemma>-<posCode>` (codes: noun `n`, verb `v`, adj `adj`, adv `adv`, pron `pron`, prep `prep`, conj `conj`, det `det`, interj `interj`, num `num`, phrase `phr`) and drops gender and article unless the final pos is `noun`. Only override to `noun` when the input has a `gender` or you supply one. Never override a verb lemma that irregular-form cards point to (any `<lemma>-v` in a `formOf.lemmaIds`, such as `ser-v`, `ir-v`, `estar-v`): those items must stay `verb`. Keep `id` as the input id even when you override `pos`. If something is wrong that you cannot fix this way, say so in your final message.
 
 ## Spain Spanish and sentence rules
 

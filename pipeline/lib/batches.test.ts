@@ -43,6 +43,11 @@ describe('makeBatchItems', () => {
     });
   });
 
+  test('excluded lemmas are skipped before taking lemmaCount, back-filling from lower ranks', () => {
+    const items = makeBatchItems(lemmas, [], 2, ['ser']);
+    expect(items.map((i) => i.id)).toEqual(['perro-n', 'gato-n']);
+  });
+
   test('irregular items are <form>-form, formOf <lemma>-v, inflections [form]', () => {
     const items = makeBatchItems(lemmas, irregulars, 1);
     expect(items[1]).toMatchObject({

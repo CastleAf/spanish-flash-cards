@@ -60,6 +60,7 @@ export const EnrichmentSchema = z.object({
   topics: TopicsSchema,
   example: ExampleSchema,
   article: ArticleSchema.optional(),
+  gender: z.enum(['m', 'f', 'mf']).optional(),
   pos: PosSchema.optional(),
 });
 export type Enrichment = z.infer<typeof EnrichmentSchema>;

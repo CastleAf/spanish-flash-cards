@@ -8585,22 +8585,6 @@
     ]
   },
   {
-    "id": "ox-interj",
-    "lemma": "ox",
-    "posCandidates": [
-      "interj"
-    ],
-    "glosses": {
-      "interj": [
-        "shoo"
-      ]
-    },
-    "count": 122960,
-    "inflections": [
-      "os"
-    ]
-  },
-  {
     "id": "hey-interj",
     "lemma": "hey",
     "posCandidates": [
@@ -12235,5 +12219,30 @@
     },
     "count": 102254,
     "inflections": []
+  },
+  {
+    "id": "muchacho-n",
+    "lemma": "muchacho",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "boy or young adult",
+        "boy or young adult",
+        "term of address"
+      ]
+    },
+    "count": 101966,
+    "inflections": [
+      "muchachos",
+      "muchacha",
+      "muchachas"
+    ],
+    "gender": "m",
+    "forms": {
+      "plural": "muchachos",
+      "fem": "muchacha"
+    }
   }
 ]

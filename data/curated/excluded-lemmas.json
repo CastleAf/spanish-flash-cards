@@ -1,0 +1,34 @@
+[
+  {
+    "lemma": "chicx",
+    "reason": "gender-neutral neologism (-x), not standard Spanish"
+  },
+  { "lemma": "chique", "reason": "gender-neutral neologism (-e) of chico" },
+  { "lemma": "amigue", "reason": "gender-neutral neologism (-e) of amigo" },
+  { "lemma": "amigx", "reason": "gender-neutral neologism (-x) of amigo" },
+  { "lemma": "niñe", "reason": "gender-neutral neologism (-e) of niño" },
+  { "lemma": "hije", "reason": "gender-neutral neologism (-e) of hijo" },
+  {
+    "lemma": "xadre",
+    "reason": "gender-neutral neologism (-x/-e) of padre/madre"
+  },
+  { "lemma": "partes", "reason": "plural-only duplicate of parte" },
+  {
+    "lemma": "veras",
+    "reason": "only used inside the fixed phrase 'de veras'"
+  },
+  {
+    "lemma": "miles",
+    "reason": "plural duplicate of mil, no gender in Wiktionary"
+  },
+  { "lemma": "ox", "reason": "subtitle noise, not a usable Spanish word" },
+  { "lemma": "tony", "reason": "proper name from subtitles" },
+  {
+    "lemma": "hemo",
+    "reason": "technical combining-form noise, not a learner word"
+  },
+  {
+    "lemma": "dan",
+    "reason": "martial-arts rank headword; the frequent use is a form of dar"
+  }
+]
