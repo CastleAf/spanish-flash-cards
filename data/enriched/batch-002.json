@@ -382,36 +382,6 @@
     }
   },
   {
-    "id": "veces-prep",
-    "en": [
-      "times"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "numbers",
-      "quantities-measures"
-    ],
-    "example": {
-      "es": "Su casa es tres veces más grande que la mía.",
-      "en": "Their house is three times bigger than mine."
-    }
-  },
-  {
-    "id": "chica-n",
-    "en": [
-      "girl"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "people-family"
-    ],
-    "example": {
-      "es": "La chica de la foto es mi prima.",
-      "en": "The girl in the photo is my cousin."
-    },
-    "article": "la"
-  },
-  {
     "id": "semana-n",
     "en": [
       "week"
@@ -890,21 +860,6 @@
     "article": "el"
   },
   {
-    "id": "hija-n",
-    "en": [
-      "daughter"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "people-family"
-    ],
-    "example": {
-      "es": "Mi hija tiene cinco años.",
-      "en": "My daughter is five years old."
-    },
-    "article": "la"
-  },
-  {
     "id": "ah-interj",
     "en": [
       "ah",
@@ -1107,22 +1062,6 @@
     "pos": "pron"
   },
   {
-    "id": "primera-n",
-    "en": [
-      "first class",
-      "first gear"
-    ],
-    "cefr": "B1",
-    "topics": [
-      "transport-travel"
-    ],
-    "example": {
-      "es": "Siempre viajamos en primera cuando vamos en tren.",
-      "en": "We always travel first class when we go by train."
-    },
-    "article": "la"
-  },
-  {
     "id": "feliz-adj",
     "en": [
       "happy"
@@ -1212,22 +1151,6 @@
       "es": "El supuesto ladrón resultó ser un vecino del barrio.",
       "en": "The alleged thief turned out to be a neighbour from the area."
     }
-  },
-  {
-    "id": "nueva-n",
-    "en": [
-      "news",
-      "tidings"
-    ],
-    "cefr": "C1",
-    "topics": [
-      "communication"
-    ],
-    "example": {
-      "es": "Nos trajo la buena nueva de su boda.",
-      "en": "He brought us the good news of his wedding."
-    },
-    "article": "la"
   },
   {
     "id": "adiós-interj",
@@ -2029,37 +1952,6 @@
     }
   },
   {
-    "id": "esposa-n",
-    "en": [
-      "wife"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "people-family"
-    ],
-    "example": {
-      "es": "Mi esposa trabaja en un hospital.",
-      "en": "My wife works in a hospital."
-    },
-    "article": "la"
-  },
-  {
-    "id": "niña-n",
-    "en": [
-      "girl",
-      "little girl"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "people-family"
-    ],
-    "example": {
-      "es": "La niña juega con su perro en el jardín.",
-      "en": "The girl plays with her dog in the garden."
-    },
-    "article": "la"
-  },
-  {
     "id": "recibir-v",
     "en": [
       "to receive",
@@ -2376,21 +2268,6 @@
     "article": "el"
   },
   {
-    "id": "hermana-n",
-    "en": [
-      "sister"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "people-family"
-    ],
-    "example": {
-      "es": "Mi hermana mayor estudia en la universidad.",
-      "en": "My older sister studies at university."
-    },
-    "article": "la"
-  },
-  {
     "id": "doctor-n",
     "en": [
       "doctor"
@@ -2484,22 +2361,6 @@
       "es": "¿Cuándo vais a venir a vernos?",
       "en": "When are you coming to see us?"
     }
-  },
-  {
-    "id": "auto-n",
-    "en": [
-      "court order",
-      "ruling"
-    ],
-    "cefr": "C1",
-    "topics": [
-      "society-politics"
-    ],
-    "example": {
-      "es": "El juez firmó el auto esta misma mañana.",
-      "en": "The judge signed the court order this very morning."
-    },
-    "article": "el"
   },
   {
     "id": "perdonar-v",
@@ -3076,6 +2937,144 @@
     "example": {
       "es": "Al final aceptó el trabajo en la empresa.",
       "en": "In the end he accepted the job at the company."
+    }
+  },
+  {
+    "id": "culpa-n",
+    "en": [
+      "fault",
+      "blame",
+      "guilt"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "No es culpa tuya, no te preocupes.",
+      "en": "It's not your fault, don't worry."
+    },
+    "article": "la"
+  },
+  {
+    "id": "recuerdo-n",
+    "en": [
+      "memory",
+      "souvenir"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "Tengo muy buenos recuerdos de aquel verano.",
+      "en": "I have very good memories of that summer."
+    },
+    "article": "el"
+  },
+  {
+    "id": "fácil-adj",
+    "en": [
+      "easy"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "El examen de hoy ha sido muy fácil.",
+      "en": "Today's exam was very easy."
+    }
+  },
+  {
+    "id": "mes-n",
+    "en": [
+      "month"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "El mes que viene empiezo un trabajo nuevo.",
+      "en": "Next month I start a new job."
+    },
+    "article": "el"
+  },
+  {
+    "id": "exactamente-adv",
+    "en": [
+      "exactly"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "No sé exactamente a qué hora llega el tren.",
+      "en": "I don't know exactly what time the train arrives."
+    }
+  },
+  {
+    "id": "correcto-adj",
+    "en": [
+      "correct",
+      "right"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "La respuesta correcta es la segunda.",
+      "en": "The correct answer is the second one."
+    }
+  },
+  {
+    "id": "abajo-adv",
+    "en": [
+      "downstairs",
+      "down",
+      "below"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "La cocina está abajo, al lado del salón.",
+      "en": "The kitchen is downstairs, next to the living room."
+    }
+  },
+  {
+    "id": "bonito-adj",
+    "en": [
+      "pretty",
+      "nice",
+      "lovely"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Tu casa nueva es muy bonita.",
+      "en": "Your new house is very pretty."
+    }
+  },
+  {
+    "id": "ido-adj",
+    "en": [
+      "out of it",
+      "absent-minded"
+    ],
+    "cefr": "B2",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Hoy estás un poco ido, ¿has dormido mal?",
+      "en": "You're a bit out of it today, did you sleep badly?"
     }
   }
 ]
