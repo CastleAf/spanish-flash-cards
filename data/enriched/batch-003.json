@@ -2087,16 +2087,20 @@
   {
     "id": "cuarto-adj",
     "en": [
-      "fourth"
+      "room",
+      "quarter"
     ],
     "cefr": "A1",
     "topics": [
-      "numbers"
+      "home",
+      "time-dates"
     ],
     "example": {
-      "es": "Vivimos en el cuarto piso.",
-      "en": "We live on the fourth floor."
-    }
+      "es": "Mi cuarto es pequeño pero tiene mucha luz.",
+      "en": "My room is small but it gets a lot of light."
+    },
+    "article": "el",
+    "pos": "noun"
   },
   {
     "id": "escapar-v",
@@ -2265,21 +2269,6 @@
     "example": {
       "es": "Mis llaves aparecieron debajo del sofá.",
       "en": "My keys turned up under the sofa."
-    }
-  },
-  {
-    "id": "encontrado-adj",
-    "en": [
-      "conflicting",
-      "mixed"
-    ],
-    "cefr": "C1",
-    "topics": [
-      "emotions-character"
-    ],
-    "example": {
-      "es": "Tengo sentimientos encontrados sobre este trabajo.",
-      "en": "I have mixed feelings about this job."
     }
   },
   {
@@ -3100,6 +3089,22 @@
     "example": {
       "es": "Mis hermanos se pelean por cualquier cosa.",
       "en": "My brothers fight over anything."
+    }
+  },
+  {
+    "id": "jamás-adv",
+    "en": [
+      "never",
+      "ever"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "time-dates",
+      "function-words"
+    ],
+    "example": {
+      "es": "Jamás olvidaré aquel viaje con mis amigos.",
+      "en": "I will never forget that trip with my friends."
     }
   }
 ]
