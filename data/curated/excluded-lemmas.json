@@ -218,5 +218,9 @@
   {
     "lemma": "auto",
     "reason": "Latin American usage ('car'); Spain uses coche"
+  },
+  {
+    "lemma": "vetar",
+    "reason": "rare verb whose regular forms are homographs of a common word's forms (frequency artifact)"
   }
 ]
