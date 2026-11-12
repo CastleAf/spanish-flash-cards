@@ -1,9 +1,26 @@
-export default function App() {
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router';
+import TodayScreen from '../features/today/TodayScreen';
+import type { AppData } from './appData';
+import { AppDataProvider } from './AppDataProvider';
+
+export function AppRoutes() {
   return (
-    <main className="flex min-h-dvh items-center justify-center bg-bg pt-[env(safe-area-inset-top)] pr-[env(safe-area-inset-right)] pb-[env(safe-area-inset-bottom)] pl-[env(safe-area-inset-left)] text-ink">
-      <h1 className="px-4 text-center text-3xl font-semibold">
-        Spanish Flash Cards
-      </h1>
-    </main>
+    <Routes>
+      <Route path="/" element={<TodayScreen />} />
+      {/* Replaced by the review and placement screens in Tasks 5 and 6. */}
+      <Route path="/review" element={<Navigate to="/" />} />
+      <Route path="/placement" element={<Navigate to="/" />} />
+      <Route path="*" element={<Navigate to="/" />} />
+    </Routes>
+  );
+}
+
+export default function App({ open }: { open?: () => Promise<AppData> } = {}) {
+  return (
+    <AppDataProvider open={open}>
+      <BrowserRouter>
+        <AppRoutes />
+      </BrowserRouter>
+    </AppDataProvider>
   );
 }

@@ -8,7 +8,7 @@ test('document is set up for iOS standalone', async ({ page }) => {
     /viewport-fit=cover/,
   );
   await expect(
-    page.getByRole('heading', { level: 1, name: 'Spanish Flash Cards' }),
+    page.getByRole('heading', { level: 1, name: 'Today' }),
   ).toBeVisible();
 });
 

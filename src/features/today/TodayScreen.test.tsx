@@ -1,0 +1,69 @@
+import 'fake-indexeddb/auto';
+import { fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { MemoryRouter } from 'react-router';
+import { AppRoutes } from '../../app/App';
+import { AppDataProvider } from '../../app/AppDataProvider';
+import type { AppData } from '../../app/appData';
+import { testAppData } from '../../test/appData';
+
+function renderApp(open: () => Promise<AppData>) {
+  return render(
+    <AppDataProvider open={open}>
+      <MemoryRouter>
+        <AppRoutes />
+      </MemoryRouter>
+    </AppDataProvider>,
+  );
+}
+
+it('shows the three counts and Start review with fresh progress', async () => {
+  const data = await testAppData();
+  renderApp(() => Promise.resolve(data));
+  expect(
+    await screen.findByRole('heading', { level: 1, name: 'Today' }),
+  ).toBeInTheDocument();
+  expect(screen.getByText('10')).toBeInTheDocument();
+  expect(screen.getByText('new words')).toBeInTheDocument();
+  expect(screen.getByRole('button', { name: /Start review/ })).toBeEnabled();
+});
+
+it('shows Done with stats and the tomorrow line when nothing is left', async () => {
+  const data = await testAppData({ settings: { newPerDay: 0 } });
+  renderApp(() => Promise.resolve(data));
+  expect(
+    await screen.findByRole('heading', { level: 1, name: 'Done for today' }),
+  ).toBeInTheDocument();
+  expect(screen.getByText('–')).toBeInTheDocument();
+  expect(screen.getByText('Tomorrow: 0 reviews and 0 new')).toBeInTheDocument();
+  expect(
+    screen.queryByRole('button', { name: /Start review/ }),
+  ).not.toBeInTheDocument();
+});
+
+it('Start review plays the first ES→EN word synchronously when autoplay is on', async () => {
+  const data = await testAppData();
+  renderApp(() => Promise.resolve(data));
+  fireEvent.click(await screen.findByRole('button', { name: /Start review/ }));
+  expect(data.player.play).toHaveBeenCalledTimes(1);
+  expect(data.player.play).toHaveBeenCalledWith('/audio/w1.mp3');
+});
+
+it('Retry recovers after a failed first load', async () => {
+  const data = await testAppData();
+  const open = vi
+    .fn<() => Promise<AppData>>()
+    .mockRejectedValueOnce(new Error('offline'))
+    .mockResolvedValue(data);
+  renderApp(open);
+  expect(
+    await screen.findByText(
+      "Couldn't load the word list. Check your connection and try again.",
+    ),
+  ).toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: 'Retry' }));
+  await waitFor(() =>
+    expect(
+      screen.getByRole('heading', { level: 1, name: 'Today' }),
+    ).toBeInTheDocument(),
+  );
+});

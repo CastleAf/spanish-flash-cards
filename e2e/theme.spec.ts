@@ -40,7 +40,7 @@ test('blocked storage still renders, following the system', async ({
   );
   await page.goto('/');
   await expect(
-    page.getByRole('heading', { level: 1, name: 'Spanish Flash Cards' }),
+    page.getByRole('heading', { level: 1, name: 'Today' }),
   ).toBeVisible();
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
 });
