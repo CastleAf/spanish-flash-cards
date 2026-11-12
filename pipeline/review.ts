@@ -1,4 +1,5 @@
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { reviewTable } from './lib/review.ts';
 import type { Word } from './schema.ts';
 
 /** Deterministic PRNG so the review sample never changes between runs. */
@@ -23,19 +24,12 @@ const words = readdirSync('public/data')
 const picked = words.filter(
   (w) => w.cefr === 'A1' || w.cefr === 'A2' || rand() < 0.1,
 );
-const cell = (s: string) => s.replaceAll('|', '\\|');
-const rows = picked.map(
-  (w) =>
-    `| ${w.freqRank} | ${cell(w.id)} | ${cell(w.en.join('; '))} | ${w.cefr} | ${w.topics.join(', ')} | ${cell(w.example.es)} | ${cell(w.example.en)} |`,
-);
 const md = [
   '# Review sheet (words-0001-1000)',
   '',
   'Every A1/A2 word plus a seeded 10% sample of the rest.',
   '',
-  '| Rank | Id | EN | CEFR | Topics | Example (ES) | Example (EN) |',
-  '| --- | --- | --- | --- | --- | --- | --- |',
-  ...rows,
+  ...reviewTable(picked),
   '',
 ].join('\n');
 mkdirSync('data/review', { recursive: true });

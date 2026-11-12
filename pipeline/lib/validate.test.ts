@@ -105,7 +105,7 @@ test('non-nouns cannot have gender or article', () => {
     pos: 'adv',
     example: ex('Hoy me siento muy bien conmigo misma.'),
   };
-  const { gender: _g, article: _a, ...clean } = adv;
+  const { gender: _g, article: _a, forms: _f, ...clean } = adv;
   expect(validateWords([clean], {})).toEqual([]);
   expect(first([adv])).toMatch(/^bien-adv: .*(gender|article)/);
   expect(first([{ ...clean, gender: 'm' }])).toMatch(
@@ -113,6 +113,31 @@ test('non-nouns cannot have gender or article', () => {
   );
   expect(first([{ ...clean, article: 'el' }])).toMatch(
     /^bien-adv: non-noun with article/,
+  );
+});
+
+test('forms appear only on nouns and adjectives', () => {
+  const adj: Word = {
+    ...perro,
+    id: 'rojo-adj',
+    lemma: 'rojo',
+    pos: 'adj',
+    forms: { fem: 'roja', plural: 'rojos' },
+    example: ex('Mi coche nuevo es rojo y grande.'),
+  };
+  const { gender: _g, article: _a, ...cleanAdj } = adj;
+  expect(validateWords([cleanAdj], {})).toEqual([]);
+  const { forms: _f, ...verb } = cleanAdj;
+  const ser = {
+    ...verb,
+    id: 'ser-v',
+    lemma: 'ser',
+    pos: 'verb',
+    example: ex('Quiero ser médico como mi padre.'),
+  };
+  expect(validateWords([ser], {})).toEqual([]);
+  expect(first([{ ...ser, forms: { plural: 'seres' } }])).toMatch(
+    /^ser-v: forms are only for nouns and adjectives/,
   );
 });
 
@@ -160,7 +185,7 @@ test('qué does not satisfy que', () => {
     pos: 'conj',
     example: ex('¿Qué quieres comer hoy con nosotros?'),
   };
-  const { gender: _g, article: _a, ...clean } = que;
+  const { gender: _g, article: _a, forms: _f, ...clean } = que;
   expect(first([clean])).toMatch(/^que-conj: .*does not contain/);
   expect(
     validateWords(

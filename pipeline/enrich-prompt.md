@@ -12,7 +12,7 @@ Each input item looks like:
   "lemma": "casa",
   "posCandidates": ["noun"],
   "gender": "f",
-  "forms": { "plural": "casas" },
+  "formsByPos": { "noun": { "plural": "casas" } },
   "glosses": { "noun": ["house", "home"] },
   "count": 123456,
   "inflections": ["casas"]

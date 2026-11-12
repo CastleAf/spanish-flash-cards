@@ -11,7 +11,7 @@ const ranked = (
   count: 1000 - rank,
   rank,
   pos: ['noun'],
-  forms: {},
+  formsByPos: {},
   inflections: [],
   glosses: {},
   ...over,
@@ -54,6 +54,22 @@ describe('makeBatchItems', () => {
       count: 999,
       inflections: ['perra'],
     });
+  });
+
+  test('forms are carried per POS, and only when there are any', () => {
+    const items = makeBatchItems(
+      [
+        ranked('ser', 1, {
+          pos: ['verb', 'noun'],
+          formsByPos: { noun: { plural: 'seres' } },
+        }),
+        ranked('de', 2, { pos: ['prep'] }),
+      ],
+      [],
+      2,
+    );
+    expect(items[0]!.formsByPos).toEqual({ noun: { plural: 'seres' } });
+    expect(items[1]).not.toHaveProperty('formsByPos');
   });
 
   test('excluded lemmas are skipped before taking lemmaCount, back-filling from lower ranks', () => {

@@ -43,7 +43,8 @@ export function buildWords(
       if (gender) word.gender = gender;
       if (e.article) word.article = e.article;
     }
-    if (item.forms) word.forms = item.forms;
+    const forms = item.formsByPos?.[pos];
+    if (forms && (pos === 'noun' || pos === 'adj')) word.forms = forms;
     if (item.formOf) word.formOf = item.formOf;
     if (e.enNote) word.enNote = e.enNote;
     built.push({ item, word });

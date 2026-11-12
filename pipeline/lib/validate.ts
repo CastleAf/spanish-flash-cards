@@ -75,6 +75,9 @@ export function validateWords(
         errors.push(`${w.id}: non-noun with article '${w.article}'`);
     }
 
+    if (w.forms && w.pos !== 'noun' && w.pos !== 'adj')
+      errors.push(`${w.id}: forms are only for nouns and adjectives`);
+
     const haystack = pad(w.example.es);
     const targets = [w.lemma, ...(inflectionsById[w.id] ?? [])];
     if (!targets.some((t) => haystack.includes(pad(t)))) {

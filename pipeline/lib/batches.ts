@@ -23,7 +23,7 @@ export type BatchItem = {
   lemma: string;
   posCandidates: POS[];
   gender?: 'm' | 'f' | 'mf';
-  forms?: { fem?: string; plural?: string };
+  formsByPos?: RankedLemma['formsByPos'];
   glosses: RankedLemma['glosses'];
   count: number;
   inflections: string[];
@@ -60,7 +60,7 @@ export function makeBatchItems(
       };
       const gender = genderOf.get(r.lemma) ?? r.gender;
       if (gender) item.gender = gender;
-      if (Object.keys(r.forms).length > 0) item.forms = r.forms;
+      if (Object.keys(r.formsByPos).length > 0) item.formsByPos = r.formsByPos;
       return item;
     });
   const formItems = [...irregulars]

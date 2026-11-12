@@ -28,11 +28,14 @@ export interface KaikkiEntry {
   }[];
 }
 
+export type Forms = { plural?: string; fem?: string };
+
 export interface Headword {
   lemma: string;
   pos: POS[];
   gender?: 'm' | 'f' | 'mf';
-  forms: { plural?: string; fem?: string };
+  /** Plural/feminine per POS, so a noun never takes an adjective's or verb entry's forms. */
+  formsByPos: Partial<Record<POS, Forms>>;
   inflections: string[];
   glosses: Partial<Record<POS, string[]>>;
 }
@@ -150,7 +153,7 @@ export async function buildLexicon(
       headword = {
         lemma: entry.word,
         pos: [],
-        forms: {},
+        formsByPos: {},
         inflections: [],
         glosses: {},
       };
@@ -170,8 +173,11 @@ export async function buildLexicon(
     }
     const plural = exactlyTagged(forms, 'plural');
     const fem = exactlyTagged(forms, 'feminine');
-    if (plural && !headword.forms.plural) headword.forms.plural = plural;
-    if (fem && !headword.forms.fem) headword.forms.fem = fem;
+    if (plural || fem) {
+      const slot = (headword.formsByPos[pos] ??= {});
+      if (plural && !slot.plural) slot.plural = plural;
+      if (fem && !slot.fem) slot.fem = fem;
+    }
 
     if (pos === 'noun' && !headword.gender) {
       const gender = GENDER[entry.head_templates?.[0]?.args?.['1'] ?? ''];

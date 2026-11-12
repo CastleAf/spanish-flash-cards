@@ -111,6 +111,48 @@ describe('buildWords', () => {
     expect(words[0]!.gender).toBeUndefined();
   });
 
+  test('forms follow the final POS and appear only on nouns and adjectives', () => {
+    const items = [
+      item('ser-v', 3, {
+        lemma: 'ser',
+        posCandidates: ['verb', 'noun'],
+        formsByPos: { noun: { plural: 'seres' } },
+      }),
+      item('mano-n', 2, {
+        lemma: 'mano',
+        posCandidates: ['noun', 'adj'],
+        gender: 'f',
+        formsByPos: {
+          noun: { plural: 'manos' },
+          adj: { fem: 'mana', plural: 'manos' },
+        },
+      }),
+      item('perro-n', 1, {
+        lemma: 'perro',
+        posCandidates: ['noun', 'adj'],
+        formsByPos: { adj: { fem: 'perra' } },
+      }),
+      item('ante-prep', 0, {
+        lemma: 'ante',
+        posCandidates: ['prep', 'noun'],
+        formsByPos: { prep: { fem: 'anta' } },
+      }),
+    ];
+    const { words } = buildWords(items, [
+      enrich('ser-v'),
+      enrich('mano-n', { article: 'la' }),
+      enrich('perro-n', { pos: 'adj' }),
+      enrich('ante-prep'),
+    ]);
+    const formsOf = Object.fromEntries(words.map((w) => [w.id, w.forms]));
+    expect(formsOf).toEqual({
+      'ser-v': undefined,
+      'mano-n': { plural: 'manos' },
+      'perro-adj': { fem: 'perra' },
+      'ante-prep': undefined,
+    });
+  });
+
   test('irregular-form ids stay <form>-form', () => {
     const items = [
       item('fue-form', 1, {

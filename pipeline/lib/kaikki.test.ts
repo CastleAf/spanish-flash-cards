@@ -8,7 +8,7 @@ describe('buildLexicon', () => {
     expect(lex.headwords.get('perro')).toMatchObject({
       pos: ['noun', 'adj'],
       gender: 'm',
-      forms: { plural: 'perros', fem: 'perra' },
+      formsByPos: { noun: { plural: 'perros', fem: 'perra' } },
       inflections: ['perros', 'perra', 'perras'],
     });
     expect(lex.headwords.get('agua')).toMatchObject({
@@ -22,6 +22,57 @@ describe('buildLexicon', () => {
     expect(lex.lemmasOfForm.get('fue')).toEqual(['ir', 'ser']);
     expect(lex.lemmasOfForm.get('agua')).toEqual(['aguar']);
     expect(lex.lemmasOfForm.get('perros')).toEqual(['perro']);
+  });
+
+  test('plural and feminine forms are kept per POS', async () => {
+    const lex = await buildLexicon([
+      {
+        word: 'mano',
+        pos: 'noun',
+        lang_code: 'es',
+        head_templates: [{ args: { '1': 'f' } }],
+        forms: [{ form: 'manos', tags: ['plural'] }],
+        senses: [{ glosses: ['hand'] }],
+      },
+      {
+        word: 'mano',
+        pos: 'adj',
+        lang_code: 'es',
+        forms: [
+          { form: 'mana', tags: ['feminine'] },
+          { form: 'manos', tags: ['plural'] },
+        ],
+        senses: [{ glosses: ['x'] }],
+      },
+      {
+        word: 'mano',
+        pos: 'noun',
+        lang_code: 'es',
+        forms: [{ form: 'manes', tags: ['plural'] }],
+        senses: [{ glosses: ['second etymology'] }],
+      },
+      {
+        word: 'ser',
+        pos: 'verb',
+        lang_code: 'es',
+        senses: [{ glosses: ['to be'] }],
+      },
+      {
+        word: 'ser',
+        pos: 'noun',
+        lang_code: 'es',
+        head_templates: [{ args: { '1': 'm' } }],
+        forms: [{ form: 'seres', tags: ['plural'] }],
+        senses: [{ glosses: ['being'] }],
+      },
+    ]);
+    expect(lex.headwords.get('mano')?.formsByPos).toEqual({
+      noun: { plural: 'manos' },
+      adj: { fem: 'mana', plural: 'manos' },
+    });
+    expect(lex.headwords.get('ser')?.formsByPos).toEqual({
+      noun: { plural: 'seres' },
+    });
   });
 
   test('caps glosses at 120 characters and 4 per POS', async () => {
@@ -310,7 +361,7 @@ describe('buildLexicon', () => {
     ]);
     expect(lex.headwords.get('de')).toMatchObject({
       pos: ['prep'],
-      forms: {},
+      formsByPos: {},
       inflections: [],
       glosses: { prep: ['of'] },
     });
