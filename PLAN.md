@@ -17,7 +17,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 | Data storage | Local-first (IndexedDB) with export/import; login + cloud sync in a later phase |
 | Card direction | Both directions, scheduled separately: ES→EN (recognise) and EN→ES (produce) |
 | Grading | Swipe: left = forgot, right = knew it, up = too easy |
-| Scheduling | FSRS-7 via `ts-fsrs` 6.0.0 `DefaultScheduler` (pinned exactly; fuzz on, seeded per card). Learning steps 1m, 10m; relearning step 10m. A new card rated Again is due in 1 minute, and rated Good in 5 days. A Review card rated Again goes to relearning and comes back in about 80 minutes |
+| Scheduling | FSRS-7 via `ts-fsrs` 6.0.0 `DefaultScheduler` (pinned exactly; fuzz on, seeded per card). Learning steps 1m, 10m; relearning step 10m. A new card rated Again is due in 1 minute, and rated Good in 5 days. A Review card rated Again goes to relearning and comes back after a delay FSRS-7 chooses, from 10 minutes up to a day or more (a lapsed mature card may not come back the same day) |
 | Session modes | Daily review · Endless random practice · Practice by topic/level · Typed answer / quiz |
 | Dataset | Scripted pipeline: open sources + LLM enrichment, versioned JSON in repo |
 | Word unit | Lemmas + key irregular forms as their own cards (`hay`, `fue`, `voy`…) |
@@ -46,7 +46,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
   2. New cards in frequency order (ES→EN before EN→ES at equal rank), capped at new-per-day minus the cards introduced today.
   3. (Re)learning cards due later today, soonest first, so "it comes back later today" holds and the session can finish in one sitting.
 
-  Then siblings are buried: a card is dropped if its sibling has a live review today or appears earlier in the queue. Suspended cards and cards whose word was retired are skipped. Max reviews (when set) caps part 1, minus the reviews already done today. A card reviewed today counts toward the cap unless it was introduced today.
+  Then siblings are buried: a card is dropped if its sibling has a live review today or appears earlier in the queue. Suspended cards and cards whose word was retired are skipped. Max reviews (when set) caps the Review-state cards of part 1 (never the (re)learning cards due now), minus the reviews already done today. A card reviewed today counts toward the cap unless it was introduced today.
 - **Swipe → FSRS rating:** left = `Again`, right = `Good`, up = `Easy` (`Hard` is not used).
 - **Practice modes and the schedule:** Endless / topic practice only update FSRS when the card is actually due; otherwise they're "free practice" and are logged but don't reschedule. Typed/quiz answers in the daily session map to: wrong → `Again`, correct (or accent-flagged) → `Good`.
 - **Target retention:** 90% (FSRS `request_retention = 0.9`, setting 80–95%).
@@ -63,7 +63,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 - **F2** Card back shows: the Spanish word with article (`el perro`; noun cards also show the feminine counterpart when one exists, e.g. `el hermano / la hermana`, because predictable feminine person nouns get no card of their own), part of speech, EN translation(s), example sentence ES + EN (with its own audio), the CEFR level, and the topic.
 - **F3** Grade by swipe (left / right / up), with button fallbacks for accessibility. **Undo** the last grade. Grading works from **either side**: a card can be swiped as soon as its front appears, without flipping, so known cards can be dismissed quickly. Revealing the back is optional (for the translation and example sentence). The grade buttons are therefore visible on the front too. Swiping right or up on the front moves straight to the next card; swiping **left (forgot)** on the front records the grade and then flips the card to show the answer, and the next swipe or tap moves on.
 - **F4** FSRS scheduling per (word, direction) card. Every review is logged.
-- **F5** Daily session = due reviews first (most overdue first), mixed with N new cards in frequency order, ending on a "Done for today" screen with a summary.
+- **F5** Daily session = due reviews first (most overdue first), mixed with N new cards in frequency order (see the new-card cadence question in §11), ending on a "Done for today" screen with a summary.
 - **F6** Option to **"I already know this"** on a new card: it is marked as known and pushed far out, which lets non-beginners skip basics quickly.
 - **F7** Leech detection: a card forgotten 8+ times is flagged and offered for suspension or review in the word list.
 
@@ -232,7 +232,7 @@ interface ReviewLog {           // append-only event log; the source of truth fo
   cardId: string;
   kind: 'review' | 'mark-known' | 'reset' | 'suspend' | 'unsuspend' | 'undo';
   rating?: 'again' | 'good' | 'easy';   // kind = 'review'
-  undoes?: string;              // kind = 'undo': id of the event it cancels (F3 undo never deletes a row); an undo carries its target's cardId
+  undoes?: string;              // kind = 'undo': id of the event it cancels (F3 undo never deletes an event); an undo carries its target's cardId
   mode: 'daily' | 'endless' | 'topic' | 'typed' | 'mc' | 'listening' | 'placement' | 'manual';  // placement = placement sort; manual = word-list actions
   scheduled: boolean;           // did it update FSRS? True for every Phase 2 event; replay ignores 'review' events with false (Phase 3 free practice)
   retention: number;            // request_retention in effect, so replay reproduces the same due dates
@@ -322,6 +322,8 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 - ✅ Done in Phase 2a: a missing `/audio/*.mp3` returns `200 text/html` (Cloudflare's SPA fallback), and the Workbox audio route accepted any 200. `cacheableResponse` in `vite.config.ts` now requires `headers: { 'content-type': 'audio/mpeg' }`.
 - **For 2b:** `cache.add()` stores any 2xx response, including the SPA's HTML fallback for a missing clip. The player must check `content-type: audio/mpeg` before caching, so it uses `fetch` + `cache.put`, not `cache.add()`.
 - **For 2b:** run undo calls one at a time. Overlapping `undoLast` calls target the same action.
+- **For 2b:** serialise grade calls too (a double tap otherwise grades twice): ignore a second grade until the first `gradeCard` resolves.
+- **For 2b:** rebuild the `ActionContext` after `saveSettings`.
 - Cloudflare static assets ignore `Range` and always return 200. Playback works only because the service worker answers ranges from its cache. The player must therefore store the whole file first with `fetch`, a `content-type: audio/mpeg` check and `(await caches.open('audio')).put(url, response)` (awaited, so playback doesn't race the cache write), and call `play()` synchronously inside the tap when the clip is cached, catching and showing any rejection. See `public/audio-check.html` and spec `docs/superpowers/specs/2026-11-12-phase-1b-audio-design.md` §5.1.
 - Delete `public/audio-check.html` once the card UI plays audio. The audio route and the word-JSON precache stay.
 - Retest offline playback in the **installed** Home Screen app. Phase 1b only tested Safari, and an installed app's storage is separate from Safari's.
@@ -409,5 +411,6 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 ## 11. Open questions (non-blocking)
 - ~~What's your current Spanish level?~~ Resolved 2026-11-12: the placement sort is in the MVP.
 - ~~Your preferred TTS voice?~~ Resolved 2026-11-12: Elvira (`es-ES-ElviraNeural`), one voice for words and examples.
+- **New-card cadence (decide before planning 2b).** Unlocked EN→ES cards of earlier words sort ahead of new ES→EN cards and share the `newPerDay` budget, so a learner who grades everything Good gets 10 new ES→EN words on odd days and 0 on even days. Options: a separate budget per direction, a budget counted in words, or interleaving the two directions.
 - The app name/branding for the public version ("Spanish Flash Cards" for now).
 - ~~Do you want CEFR levels and topics visible on the front of the card, or only on the back?~~ Resolved by the visual spec: a level chip on the front.
