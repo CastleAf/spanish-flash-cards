@@ -99,6 +99,19 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 
 ### 2.9 Backlog (ideas, not planned)
 - **Icons on cards.** Dropped from the plan on 2026-11-11: they add little and risk cluttering the card. If revisited: commercial-safe sets only (OpenMoji, CC BY-SA 4.0, attribution required; Twemoji, CC BY 4.0; Noto Emoji, Apache 2.0 / OFL), never ARASAAC (non-commercial licence); only concrete nouns and actions would get one, matched by the LLM from OpenMoji's tags with a manual review pass, plus a setting to hide them.
+- **Words with several meanings (one card per sense).** Today each lemma gets one card: the most useful learner sense, with secondary meanings either listed in `en` (homonyms get an `enNote`) or left out. Examples:
+  - *banco*: bank / bench.
+  - *cuarto*: room / quarter / fourth.
+  - *mañana*: tomorrow / morning.
+  - *tarde*: late / afternoon.
+  - *metro*: underground / metre.
+  - *frente*: la frente "forehead" / el frente "front" / frente a "facing".
+  - *don*: Don / gift.
+
+  Idea: allow several sense cards per lemma, each with its own gloss, part of speech, gender/article and example sentence, using the ID suffix scheme from §5.1 (`banco-n`, `banco-n-2`). Each sense card is scheduled separately. Secondary senses unlock only after the main one is known, so beginners aren't flooded. Needs:
+  - a curated list of which lemmas get extra senses;
+  - an enrichment pass for them;
+  - a word-list/detail view that groups the senses under one word.
 
 ---
 
