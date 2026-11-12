@@ -1,16 +1,7 @@
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { mulberry32 } from './lib/random.ts';
 import { reviewTable } from './lib/review.ts';
 import type { Word } from './schema.ts';
-
-/** Deterministic PRNG so the review sample never changes between runs. */
-function mulberry32(seed: number) {
-  return () => {
-    seed = (seed + 0x6d2b79f5) | 0;
-    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
 
 const rand = mulberry32(20261111);
 const words = readdirSync('public/data')
