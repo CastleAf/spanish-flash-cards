@@ -445,11 +445,11 @@ Skip this commit only if there were no flags. Even then, commit the review page 
 
 `'audio clips play from the cache offline, including range requests'`:
 1. `page.goto('/audio-check.html')`, then wait for `navigator.serviceWorker.controller !== null`.
-2. Reload, so the page is controlled. Expect 8 `Play` buttons.
+2. Expect 8 `Play` buttons. The service worker claims clients on activation, as `offline.spec.ts` relies on.
 3. Click `Cache all`, then expect `#summary` to have text `8/8 cached`.
 4. `context.setOffline(true)` and reload. Expect the 8 `Play` buttons to be visible again (HTML and word JSON precached).
 5. In `page.evaluate`, for the first clip URL: `fetch(url)` is ok with status 200, and `fetch(url, { headers: { Range: 'bytes=0-1' } })` has status 206 and a body of 2 bytes.
-6. In Node, `readFileSync('dist/sw.js', 'utf8')` contains `"audio"` and `RangeRequestsPlugin` (or the minified range-requests code path; assert on the cache name `audio` and the regex source `audio\/[0-9a-f]{16}\.mp3`).
+6. In Node, `readFileSync('dist/sw.js', 'utf8')` matches `/cacheName:\s*"audio"/` and `/RangeRequestsPlugin/`. Workbox property names survive minification. Skip this assertion when `process.env.E2E_BASE_URL` is set, since there is no local `dist` then.
 
 - [ ] **Step 2: Run it and confirm it fails**
 
