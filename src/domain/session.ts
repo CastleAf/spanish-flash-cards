@@ -11,10 +11,17 @@ export interface QueueItem {
   isNew: boolean;
 }
 
+export interface SessionCounts {
+  reviews: number;
+  newWords: number;
+  production: number;
+}
+
 export interface DailySession {
   queue: QueueItem[];
   doneToday: number;
   newToday: number;
+  counts: SessionCounts;
 }
 
 const NEW = 0;
@@ -41,9 +48,14 @@ export function buildDailySession(input: {
       .filter((e) => e.kind === 'review' && e.at >= startIso)
       .map((e) => e.cardId),
   );
-  const newToday = cards.filter(
-    (c) => c.introducedAt !== undefined && c.introducedAt >= startIso,
-  ).length;
+  const introducedToday = (direction: Direction) =>
+    cards.filter(
+      (c) =>
+        c.direction === direction &&
+        c.introducedAt !== undefined &&
+        c.introducedAt >= startIso,
+    ).length;
+  const newToday = introducedToday('es-en') + introducedToday('en-es');
 
   const wordById = new Map(words.map((w) => [w.id, w]));
   const cardById = new Map(cards.map((c) => [c.id, c]));
@@ -98,20 +110,28 @@ export function buildDailySession(input: {
 
   const queue: QueueItem[] = [];
   const kept = new Set<string>();
-  let newBudget = Math.max(0, settings.newPerDay - newToday);
+  const newBudget: Record<Direction, number> = {
+    'es-en': Math.max(0, settings.newPerDay - introducedToday('es-en')),
+    'en-es': Math.max(0, settings.newPerDay - introducedToday('en-es')),
+  };
   for (const { cardId, isNew } of candidates) {
     const sibling = siblingOf(cardId);
     if (reviewedToday.has(sibling) || kept.has(sibling) || kept.has(cardId)) {
       continue;
     }
-    if (isNew && newBudget === 0) continue;
     const { wordId, direction } = parseCardId(cardId);
+    if (isNew && newBudget[direction] === 0) continue;
     const word = wordById.get(wordId);
     if (word === undefined) continue;
-    if (isNew) newBudget--;
+    if (isNew) newBudget[direction]--;
     kept.add(cardId);
     queue.push({ cardId, word, direction, isNew });
   }
 
-  return { queue, doneToday: reviewedToday.size, newToday };
+  const counts: SessionCounts = {
+    reviews: queue.filter((q) => !q.isNew).length,
+    newWords: queue.filter((q) => q.isNew && q.direction === 'es-en').length,
+    production: queue.filter((q) => q.isNew && q.direction === 'en-es').length,
+  };
+  return { queue, doneToday: reviewedToday.size, newToday, counts };
 }

@@ -280,6 +280,106 @@ describe('buildDailySession', () => {
     expect(ids(s)).toContain(sibling.id);
   });
 
+  it('EN→ES unlocks no longer take ES→EN slots', () => {
+    const cards = words.slice(0, 10).map((w) =>
+      makeCard({
+        wordId: w.id,
+        state: 2,
+        dueAt: local(17, 10),
+        introducedAt: YESTERDAY,
+        passedAt: YESTERDAY,
+      }),
+    );
+    const s = build(cards);
+    const newIn = (d: 'es-en' | 'en-es') =>
+      s.queue.filter((q) => q.isNew && q.direction === d);
+    expect(newIn('es-en')).toHaveLength(10);
+    expect(newIn('en-es')).toHaveLength(10);
+    expect(s.counts).toEqual({ reviews: 0, newWords: 10, production: 10 });
+  });
+
+  it('each direction stops at newPerDay minus its own introductions today', () => {
+    const today = local(12, 6).toISOString();
+    const far = local(20, 10);
+    const forwardToday = [1, 2, 3].map((r) =>
+      makeCard({
+        wordId: wid(r),
+        state: 2,
+        dueAt: far,
+        introducedAt: today,
+        passedAt: today,
+      }),
+    );
+    // words 4-5: ES→EN passed yesterday, EN→ES introduced today
+    const oldForward = [4, 5].map((r) =>
+      makeCard({
+        wordId: wid(r),
+        state: 2,
+        dueAt: far,
+        introducedAt: YESTERDAY,
+        passedAt: YESTERDAY,
+      }),
+    );
+    const reverseToday = [4, 5].map((r) =>
+      makeCard({
+        wordId: wid(r),
+        direction: 'en-es',
+        state: 2,
+        dueAt: far,
+        introducedAt: today,
+        passedAt: today,
+      }),
+    );
+    // words 6-15: ES→EN passed yesterday → 10 unlocked EN→ES candidates
+    const unlocked = [6, 7, 8, 9, 10, 11, 12, 13, 14, 15].map((r) =>
+      makeCard({
+        wordId: wid(r),
+        state: 2,
+        dueAt: far,
+        introducedAt: YESTERDAY,
+        passedAt: YESTERDAY,
+      }),
+    );
+    const events = [...forwardToday, ...reverseToday].map((c) =>
+      review(c.id, local(12, 7)),
+    );
+    const s = build(
+      [...forwardToday, ...oldForward, ...reverseToday, ...unlocked],
+      events,
+    );
+    expect(s.newToday).toBe(5);
+    expect(s.counts.newWords).toBe(7);
+    expect(s.counts.production).toBe(8);
+  });
+
+  it('counts match the queue', () => {
+    const dueCards = [20, 21].map((r) =>
+      makeCard({ wordId: wid(r), state: 2, dueAt: local(11, r) }),
+    );
+    const later = makeCard({
+      wordId: wid(22),
+      state: 1,
+      dueAt: local(12, 10, 30),
+    });
+    const unlocked = makeCard({
+      wordId: wid(1),
+      state: 2,
+      dueAt: local(17, 10),
+      introducedAt: YESTERDAY,
+      passedAt: YESTERDAY,
+    });
+    const s = build([...dueCards, later, unlocked]);
+    const count = (f: (q: (typeof s.queue)[number]) => boolean) =>
+      s.queue.filter(f).length;
+    expect(s.counts).toEqual({
+      reviews: 3,
+      newWords: count((q) => q.isNew && q.direction === 'es-en'),
+      production: 1,
+    });
+    expect(s.counts.reviews).toBe(count((q) => !q.isNew));
+    expect(s.counts.newWords).toBeGreaterThan(0);
+  });
+
   it('does not mutate its inputs', () => {
     const cards = [
       makeCard({ wordId: wid(20), state: 2, dueAt: local(11, 9) }),

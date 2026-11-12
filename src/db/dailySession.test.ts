@@ -5,7 +5,7 @@ import { createSchedulerPool } from '../domain/scheduler';
 import { makeWord } from '../test/fixtures';
 import { gradeCard, type ActionContext } from './actions';
 import { createDb, type AppDb } from './db';
-import { loadDailySession } from './dailySession';
+import { loadDailySession, loadTodaySummary } from './dailySession';
 
 const words = Array.from({ length: 30 }, (_, i) =>
   makeWord(`palabra${i}`, i + 1),
@@ -45,5 +45,15 @@ describe('loadDailySession', () => {
     await grade(words[0]!.id, new Date(2026, 10, 11, 10, 0));
     const s = await loadDailySession(db, words, NOW);
     expect(s.doneToday).toBe(0);
+  });
+});
+
+describe('loadTodaySummary', () => {
+  it('returns session, stats and tomorrow in one read', async () => {
+    await grade(words[0]!.id, NOW);
+    const summary = await loadTodaySummary(db, words, NOW);
+    expect(summary.stats.reviewed).toBe(1);
+    expect(summary.session.counts.newWords).toBe(9);
+    expect(summary.tomorrow.newCards).toBeGreaterThanOrEqual(9);
   });
 });
