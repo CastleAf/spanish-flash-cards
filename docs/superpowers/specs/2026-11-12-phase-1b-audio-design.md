@@ -92,12 +92,13 @@ If an HD (Dragon) voice is picked, first check the current Azure docs on two poi
 Writes `data/review/audio-review-0001-1000.html`: a self-contained page whose rows play `../../public/audio/<file>` when opened locally.
 
 Rows, in this order, with no duplicates:
-1. every word clip whose text has 3 or fewer characters;
-2. every irregular-form (`formOf`) word clip;
-3. every word clip ending in `ón`;
-4. every word clip containing `k` or `w`, or starting with `y` followed by a consonant;
-5. a seeded 10% sample of the remaining word clips;
-6. a seeded 5% sample of the example clips.
+1. every word clip whose text has 3 or fewer characters (this covers short irregular forms such as `fue`, `voy` and `hay`);
+2. every word clip ending in `ón`;
+3. every word clip containing `k` or `w`, or starting with `y` followed by a consonant;
+4. a seeded 10% sample of the remaining word clips;
+5. a seeded 5% sample of the example clips.
+
+That comes to about 310 clips. Longer irregular forms were dropped from the risk rules on 2026-11-12 to shorten the review.
 
 The seed is fixed, as in `pipeline/review.ts`. Each row has a "flag" button that appends the text to a copyable box. Flagged texts become `tts-overrides.json` entries; then re-run `pipeline:audio` and re-listen to the changed rows.
 

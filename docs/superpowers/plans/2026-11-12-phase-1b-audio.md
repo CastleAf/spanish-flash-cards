@@ -269,7 +269,7 @@ git commit -m "feat(pipeline): build stamps audio file names and fails on missin
   // pipeline/lib/listen.ts
   export interface ListenRow { label: string; text: string; srcs: string[] }
   export function listenPageHtml(opts: { title: string; columns: string[]; rows: ListenRow[]; flaggable: boolean }): string;
-  export interface ReviewClip { text: string; file: string; reason: 'short' | 'irregular form' | 'ends in -ón' | 'k/w/y+consonant' | 'sample' | 'example sample' }
+  export interface ReviewClip { text: string; file: string; reason: 'short' | 'ends in -ón' | 'k/w/y+consonant' | 'sample' | 'example sample' }
   export function selectAudioReview(words: Word[], rand: () => number): ReviewClip[];
   ```
 
@@ -279,12 +279,13 @@ git commit -m "feat(pipeline): build stamps audio file names and fails on missin
   - `listenPageHtml adds flag buttons and a copy box only when flaggable`: with `flaggable: true` there is one `<button` per row and one `<textarea`; with `false` there are none.
   - `selectAudioReview applies the risk rules in order without duplicates`, on fixture words:
     - `a` (A1, short);
-    - `fue` (`formOf`, short): appears once, with reason `short`, since the first rule wins;
+    - `fue` (`formOf`, short): reason `short`;
+    - `estuvo` (`formOf`, 6 letters): no rule, because longer irregular forms are not a risk group;
     - `corazón` (`ends in -ón`);
     - `kilo` (`k/w/y+consonant`);
     - `perro` (no rule).
-    With `rand = () => 0` (everything sampled), the result order is `a`, `fue`, `corazón`, `kilo`, then `perro` as `sample`, then the example clips as `example sample`, de-duplicated by text.
-  - `selectAudioReview samples with the given rand`: with `rand = () => 0.99`, only the rule clips are returned. With `mulberry32(20261112)`, two calls give equal results.
+    With `rand = () => 0` (everything sampled), the result order is `a`, `fue`, `corazón`, `kilo`, then `estuvo` and `perro` as `sample` (in `freqRank` order), then the example clips as `example sample`, de-duplicated by text. No text appears twice.
+  - `selectAudioReview samples with the given rand`: with `rand = () => 0.99`, only the rule clips are returned, and `estuvo` is not among them. With `mulberry32(20261112)`, two calls give equal results.
 
 - [ ] **Step 2: Run the tests and confirm they fail**
 
