@@ -233,6 +233,18 @@ describe('buildDailySession', () => {
     expect(s.queue.filter((q) => !q.isNew)).toHaveLength(1);
   });
 
+  it('maxReviews caps Review-state cards only: a due learning card is never cut', () => {
+    const learning = makeCard({
+      wordId: wid(20),
+      state: 1,
+      dueAt: local(12, 9),
+    });
+    const review = makeCard({ wordId: wid(21), state: 2, dueAt: local(12, 8) });
+    const s = build([learning, review], [], { ...S, maxReviews: 0 });
+    expect(ids(s)).toContain(learning.id);
+    expect(ids(s)).not.toContain(review.id);
+  });
+
   it('at 00:30 the evening before still counts as today', () => {
     const a = makeCard({ wordId: wid(20), state: 2, dueAt: local(20, 10) });
     const sibling = makeCard({

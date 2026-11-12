@@ -59,11 +59,16 @@ export function buildDailySession(input: {
     )
     .sort(byDueThenId);
   if (settings.maxReviews !== null) {
+    // The cap counts Review-state cards only; (re)learning cards due now stay.
     const doneOld = [...reviewedToday].filter((id) => {
       const introducedAt = cardById.get(id)?.introducedAt;
       return introducedAt === undefined || introducedAt < startIso;
     }).length;
-    due = due.slice(0, Math.max(0, settings.maxReviews - doneOld));
+    const room = Math.max(0, settings.maxReviews - doneOld);
+    due = [
+      ...due.filter((c) => c.fsrs.state === REVIEW).slice(0, room),
+      ...due.filter((c) => c.fsrs.state !== REVIEW),
+    ].sort(byDueThenId);
   }
 
   const isNewCandidate = (wordId: string, direction: Direction): boolean => {
