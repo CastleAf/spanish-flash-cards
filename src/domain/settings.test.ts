@@ -34,4 +34,9 @@ describe('normalizeSettings', () => {
       maxReviews: null,
     });
   });
+  it('falls back to null (unlimited) for wrong-typed maxReviews and rounds numbers', () => {
+    expect(normalizeSettings({ maxReviews: 'x' }).maxReviews).toBeNull();
+    expect(normalizeSettings({ maxReviews: NaN }).maxReviews).toBeNull();
+    expect(normalizeSettings({ maxReviews: 10.6 }).maxReviews).toBe(11);
+  });
 });
