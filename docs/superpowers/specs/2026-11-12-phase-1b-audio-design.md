@@ -70,7 +70,7 @@ It starts as `[]` and gets entries only from the listening review. The pipeline 
 8. Print a summary: generated, skipped (already present), deleted.
 
 ### 3.6 `pipeline:build` changes
-A new pure function `withAudio(words, overrides)` in `pipeline/lib/audio.ts`, called in `pipeline/build.ts` right after `buildWords()`, sets `audio: { word: audioFileName(lemma, …), example: audioFileName(example.es, …) }` on every word. `buildWords()` itself is unchanged. `pipeline/build.ts` adds an error for each referenced file that is missing from `public/audio/`, which fails the build as other validation errors do. The schema's `audio` field becomes required.
+A new pure function `withAudio(words, overrides)` in `pipeline/lib/audio.ts`, called in `pipeline/build.ts` right after `buildWords()`, sets `audio: { word: audioFileName(lemma, …), example: audioFileName(example.es, …) }` on every word. `buildWords()` itself is unchanged. `pipeline/build.ts` adds an error for each referenced file that is missing from `public/audio/`, which fails the build as other validation errors do. The schema's `audio` field stays optional in `WordSchema`, because `buildWords()` output and many test fixtures have no audio. `pipeline:build` guarantees it is present on every shipped word.
 
 New pipeline order: `fetch → rank → irregulars → batches → validate-batch → audio → build → review`.
 
@@ -119,7 +119,7 @@ Safari requests media with a `Range` header, and runtime caching cannot store th
 
 ### 5.3 `public/audio-check.html`
 A standalone static page, unlinked, with `<meta name="robots" content="noindex">`. It is outside the React bundle and precached through the existing `html` glob.
-- It loads `/data/words-0001-1000.json` and shows the word clips for `a`, `y`, `jamón`, `perro`, `fue`, `hay`, plus 2 example clips.
+- It loads `/data/words-0001-1000.json` and shows the word clips for `a`, `y`, `corazón`, `perro`, `fue`, `hay` (all in the chunk; `jamón` is not), plus the example clips of `perro` and `fue`.
 - Each clip has a play button that uses the §5.1 pattern. A "cache all" button fetches every clip.
 - Each row shows whether its URL is in the `audio` cache (`caches.open('audio')`).
 
@@ -137,7 +137,7 @@ Phase 2 deletes `public/audio-check.html` once the real card UI plays audio. The
 ## 6. Documentation changes (same branch)
 - **PLAN.md:**
   - §1: the voice decision and the S0 tier;
-  - §5.1: the `audio` comment describes the hash, and the field becomes required;
+  - §5.1: the `audio` comment describes the hash, and that `pipeline:build` always sets it;
   - §6 step 6: bare-word text, overrides, listening review, S0;
   - §7 Phase 1b and §9: reconciled, so the iPhone offline check happens in 1b via `/audio-check.html`;
   - N1: fetch the whole file before first play;
