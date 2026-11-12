@@ -38,3 +38,61 @@ test('audio clips play from the cache offline, including range requests', async 
     expect(sw).toMatch(/RangeRequestsPlugin/);
   }
 });
+
+test('a cached clip starts playing within the tap, and play errors are shown', async ({
+  page,
+}) => {
+  await page.addInitScript(() => {
+    const w = window as unknown as {
+      slowCaches: boolean;
+      playCalls: number[];
+      playError: string | null;
+      lastClick: number;
+    };
+    document.addEventListener(
+      'click',
+      () => (w.lastClick = performance.now()),
+      true,
+    );
+    w.slowCaches = false;
+    w.playCalls = [];
+    w.playError = null;
+    const open = CacheStorage.prototype.open;
+    CacheStorage.prototype.open = async function (name: string) {
+      if (w.slowCaches) await new Promise((r) => setTimeout(r, 1000));
+      return open.call(this, name);
+    };
+    HTMLMediaElement.prototype.play = function () {
+      w.playCalls.push(performance.now());
+      return w.playError
+        ? Promise.reject(new DOMException('blocked', w.playError))
+        : Promise.resolve();
+    };
+  });
+  await page.goto('/audio-check.html');
+  await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
+  await page.getByRole('button', { name: 'Cache all' }).click();
+  await expect(page.locator('#summary')).toHaveText('8/8 cached');
+
+  const first = page.getByRole('button', { name: /^Play / }).first();
+  await page.evaluate(() => {
+    (window as unknown as { slowCaches: boolean }).slowCaches = true;
+  });
+  await first.click();
+  const { calls, lastClick } = await page.evaluate(() => {
+    const w = window as unknown as { playCalls: number[]; lastClick: number };
+    return { calls: w.playCalls, lastClick: w.lastClick };
+  });
+  expect(calls).toHaveLength(1);
+  // Synchronous play() is ~0 ms after the click; awaiting the slowed cache
+  // would take at least 1,000 ms.
+  expect(calls[0]! - lastClick).toBeLessThan(200);
+
+  await page.evaluate(() => {
+    (window as unknown as { playError: string }).playError = 'NotAllowedError';
+  });
+  await first.click();
+  await expect(page.locator('li').first().locator('[data-status]')).toHaveText(
+    /NotAllowedError/,
+  );
+});

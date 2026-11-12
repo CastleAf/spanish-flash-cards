@@ -106,8 +106,8 @@ The seed is fixed, as in `pipeline/review.ts`. Each row has a "flag" button that
 
 ### 5.1 Why the full-file fetch
 Safari requests media with a `Range` header, and runtime caching cannot store the resulting 206 response. Workbox's guide says: *"Caching the media asset as it's streamed at runtime won't work… you should explicitly add it to the cache ahead of time."* Playback pattern, reused in Phase 2:
-1. `await fetch(url)`, a plain request with no `Range`, so the service worker stores the full 200 response;
-2. then play it through an `<audio crossorigin="anonymous">` element. Workbox requires `crossorigin` even for same-origin URLs.
+1. Store the whole file ahead of time with `(await caches.open('audio')).add(url)`. A bare `fetch(url)` is not enough: Workbox stores the runtime-cached response only after returning it, so checking the cache right after the fetch races (seen in e2e, 7 of 8 cached).
+2. Play through an `<audio crossorigin="anonymous">` element; Workbox requires `crossorigin` even for same-origin URLs. Call `play()` synchronously inside the tap, before any `await`, when the clip is already cached, because iOS only allows playback inside a user gesture. Catch and show any `play()` rejection.
 
 ### 5.2 `vite.config.ts` (stays on `generateSW`)
 - `workbox.runtimeCaching` gains one entry for audio:
@@ -125,7 +125,7 @@ A standalone static page, unlinked, with `<meta name="robots" content="noindex">
 - Each row shows whether its URL is in the `audio` cache (`caches.open('audio')`).
 
 ### 5.4 iPhone procedure
-1. Open `<live URL>/audio-check.html` in the installed PWA's origin.
+1. Open `<live URL>/audio-check.html` in **Safari** on the iPhone. The page is unlinked, and a Home Screen app has no address bar and storage separate from Safari. So Safari is the accepted proxy for WebKit's service-worker, Cache and Range behaviour. Phase 2 retests in the installed app with the real card UI.
 2. Tap "cache all", then play every clip.
 3. Turn on airplane mode.
 4. Force-quit the app, reopen the page, and play every clip.

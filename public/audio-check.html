@@ -69,11 +69,19 @@
         status.dataset.status = '';
         li.append(button, status);
         list.append(li);
+        // iOS only allows play() inside the tap, so a cached clip plays
+        // before any await; any playback error is shown in the row.
+        const play = () => {
+          player.src = c.src;
+          player.play().catch((e) => {
+            status.textContent = `error: ${e.name}`;
+          });
+        };
         button.addEventListener('click', async () => {
+          if (cachedSrcs.has(c.src)) return play();
           await ensureCached(c.src);
           await refresh();
-          player.src = c.src;
-          await player.play();
+          play();
         });
       }
 
@@ -84,12 +92,15 @@
         if (!(await cache.match(src))) await cache.add(src);
       }
 
+      const cachedSrcs = new Set();
       async function refresh() {
         const cache = await caches.open('audio');
         let cached = 0;
         for (const li of list.children) {
-          const hit = await cache.match(li.querySelector('button').dataset.src);
+          const src = li.querySelector('button').dataset.src;
+          const hit = await cache.match(src);
           if (hit) cached++;
+          if (hit) cachedSrcs.add(src);
           li.querySelector('[data-status]').textContent = hit
             ? 'cached'
             : 'not cached';
