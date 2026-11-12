@@ -1,5 +1,10 @@
 import type { ReactNode } from 'react';
 
+/**
+ * The bubble is a background of `height` plus the top safe area. The content
+ * stays in normal flow and may overflow it, so the next block (e.g. the stats
+ * panel, which must be `relative`) overlaps the bubble's lower edge.
+ */
 export function HeaderBubble({
   height,
   children,
@@ -8,12 +13,16 @@ export function HeaderBubble({
   children: ReactNode;
 }) {
   return (
-    <header
-      className={`flex flex-col gap-1.5 rounded-b-bubble bg-header pt-[calc(env(safe-area-inset-top)+16px)] pr-[calc(env(safe-area-inset-right)+28px)] pl-[calc(env(safe-area-inset-left)+28px)] shadow-bubble ${
-        height === 176 ? 'min-h-[176px]' : 'min-h-[210px]'
-      }`}
-    >
-      {children}
+    <header className="relative flex flex-col gap-1.5 pt-[calc(env(safe-area-inset-top)+48px)] pr-[calc(env(safe-area-inset-right)+28px)] pl-[calc(env(safe-area-inset-left)+28px)]">
+      <div
+        aria-hidden="true"
+        className={`absolute inset-x-0 top-0 rounded-b-bubble bg-header shadow-bubble ${
+          height === 176
+            ? 'h-[calc(176px+env(safe-area-inset-top))]'
+            : 'h-[calc(210px+env(safe-area-inset-top))]'
+        }`}
+      />
+      <div className="relative flex flex-col gap-1.5">{children}</div>
     </header>
   );
 }

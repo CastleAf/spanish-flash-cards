@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router';
 import { useAppData } from '../../app/AppDataProvider';
 import { clipUrl } from '../../audio/player';
@@ -18,27 +18,59 @@ export default function TodayScreen() {
     date: string;
   } | null>(null);
 
+  const [failed, setFailed] = useState(false);
+  const latest = useRef(0);
+
   const load = useCallback(async () => {
+    const token = ++latest.current;
     const now = new Date();
-    const summary = await loadTodaySummary(db, words, now);
-    const date = now.toLocaleDateString('en-GB', {
-      weekday: 'long',
-      day: 'numeric',
-      month: 'long',
-    });
-    setLoaded({ summary, date });
+    try {
+      const summary = await loadTodaySummary(db, words, now);
+      if (token !== latest.current) return;
+      const date = now.toLocaleDateString('en-GB', {
+        weekday: 'long',
+        day: 'numeric',
+        month: 'long',
+      });
+      setFailed(false);
+      setLoaded({ summary, date });
+    } catch {
+      if (token === latest.current) setFailed(true);
+    }
   }, [db, words]);
 
   useEffect(() => {
+    const counter = latest;
     void load();
     const onVisible = () => {
       if (document.visibilityState === 'visible') void load();
     };
     document.addEventListener('visibilitychange', onVisible);
-    return () => document.removeEventListener('visibilitychange', onVisible);
+    return () => {
+      document.removeEventListener('visibilitychange', onVisible);
+      counter.current++; // drop results that arrive after unmount
+    };
   }, [load]);
 
-  if (!loaded) return <main className={SHELL} />;
+  if (!loaded)
+    return (
+      <main className={SHELL}>
+        {failed && (
+          <div className="flex flex-1 flex-col items-center justify-center gap-4 px-6 text-center">
+            <p className="text-[14px] text-muted">
+              Couldn't load today's cards.
+            </p>
+            <Button
+              variant="primary"
+              onClick={() => void load()}
+              className="px-8"
+            >
+              Retry
+            </Button>
+          </div>
+        )}
+      </main>
+    );
 
   const { summary, date } = loaded;
   const { session, stats, tomorrow } = summary;
@@ -50,15 +82,17 @@ export default function TodayScreen() {
     if (settings.autoplay && first?.direction === 'es-en' && first.word.audio) {
       // Inside the tap, so iOS allows it.
       player.play(clipUrl(first.word.audio.word)).catch(() => {});
+      navigate('/review', { state: { autoplayed: true } });
+    } else {
+      navigate('/review');
     }
-    navigate('/review', { state: { autoplayed: true } });
   };
 
   const reviewsWord = tomorrow.reviews === 1 ? 'review' : 'reviews';
 
   return (
     <main className={SHELL}>
-      <HeaderBubble height={isToday ? 210 : 176}>
+      <HeaderBubble height={210}>
         <span className="text-[13px] font-bold text-header-muted">{date}</span>
         <h1 className="text-[32px] leading-[1.1] font-extrabold tracking-[-0.03em] text-header-text">
           {isToday ? 'Today' : 'Done for today'}
@@ -68,7 +102,7 @@ export default function TodayScreen() {
         </span>
       </HeaderBubble>
       <div className="flex flex-1 flex-col px-6">
-        <div className="mt-[30px]">
+        <div className="relative mt-[30px]">
           <StatPanel
             items={
               isToday

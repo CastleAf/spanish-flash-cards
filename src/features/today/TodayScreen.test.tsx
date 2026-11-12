@@ -1,6 +1,7 @@
 import 'fake-indexeddb/auto';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
-import { MemoryRouter } from 'react-router';
+import { MemoryRouter, Route, Routes, useLocation } from 'react-router';
+import TodayScreen from './TodayScreen';
 import { AppRoutes } from '../../app/App';
 import { AppDataProvider } from '../../app/AppDataProvider';
 import type { AppData } from '../../app/appData';
@@ -66,4 +67,24 @@ it('Retry recovers after a failed first load', async () => {
       screen.getByRole('heading', { level: 1, name: 'Today' }),
     ).toBeInTheDocument(),
   );
+});
+
+it('with autoplay off, Start review does not play and navigates without state', async () => {
+  const data = await testAppData({ settings: { autoplay: false } });
+  function ReviewProbe() {
+    return <p data-testid="state">{JSON.stringify(useLocation().state)}</p>;
+  }
+  render(
+    <AppDataProvider open={() => Promise.resolve(data)}>
+      <MemoryRouter>
+        <Routes>
+          <Route path="/" element={<TodayScreen />} />
+          <Route path="/review" element={<ReviewProbe />} />
+        </Routes>
+      </MemoryRouter>
+    </AppDataProvider>,
+  );
+  fireEvent.click(await screen.findByRole('button', { name: /Start review/ }));
+  expect((await screen.findByTestId('state')).textContent).toBe('null');
+  expect(data.player.play).not.toHaveBeenCalled();
 });
