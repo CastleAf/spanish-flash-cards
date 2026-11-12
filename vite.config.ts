@@ -37,8 +37,20 @@ export default defineConfig({
         globPatterns: [
           '**/*.{js,css,html,svg,png,ico,webmanifest}',
           '**/*-latin-*.woff2',
+          'data/*.json',
         ],
         navigateFallback: 'index.html',
+        runtimeCaching: [
+          {
+            urlPattern: /\/audio\/[0-9a-f]{16}\.mp3$/,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'audio',
+              cacheableResponse: { statuses: [200] },
+              rangeRequests: true,
+            },
+          },
+        ],
       },
     }),
   ],
