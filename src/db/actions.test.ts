@@ -1,0 +1,147 @@
+// @vitest-environment node
+import 'fake-indexeddb/auto';
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { replayCard } from '../domain/replay';
+import { createSchedulerPool, type SchedulerPool } from '../domain/scheduler';
+import {
+  gradeCard,
+  markWordKnown,
+  resetWord,
+  setWordSuspended,
+  undoLast,
+  type ActionContext,
+} from './actions';
+import { createDb, type AppDb } from './db';
+
+const T = [0, 1, 2, 3, 4].map((m) => new Date(Date.UTC(2026, 10, 12, 9, m)));
+const [T0, T1, T2, T3, T4] = T as [Date, Date, Date, Date, Date];
+const good = {
+  wordId: 'perro-n',
+  direction: 'es-en',
+  rating: 'good',
+  mode: 'daily',
+  answerMs: 0,
+} as const;
+
+let db: AppDb;
+let pool: SchedulerPool;
+let ctx: ActionContext;
+beforeEach(async () => {
+  db = createDb(`t-${crypto.randomUUID()}`);
+  pool = createSchedulerPool();
+  await pool.ensure([0.9]);
+  ctx = { db, pool, deviceId: 'dev', retention: 0.9 };
+});
+afterEach(async () => {
+  await db.delete();
+});
+
+describe('actions', () => {
+  it('grading writes one event and the replayed card', async () => {
+    const s = await gradeCard(ctx, { ...good, answerMs: 900 }, T0);
+    expect(await db.events.count()).toBe(1);
+    expect(await db.cards.get('perro-n:es-en')).toEqual(s);
+    expect(s).toEqual(replayCard(s.id, await db.events.toArray(), pool));
+  });
+
+  it('a card read back from IndexedDB can be graded again (Dates survive)', async () => {
+    await gradeCard(ctx, { ...good }, T0);
+    const stored = (await db.cards.get('perro-n:es-en'))!;
+    expect(stored.fsrs.dueAt).toBeInstanceOf(Date);
+    await expect(
+      gradeCard(ctx, { ...good }, stored.fsrs.dueAt),
+    ).resolves.toMatchObject({ fsrs: { reps: 2 } });
+  });
+
+  it('event and card commit together: a replay failure leaves no event', async () => {
+    const broken = {
+      ...ctx,
+      pool: {
+        ensure: async () => {},
+        get: () => {
+          throw new Error('boom');
+        },
+      },
+    };
+    await expect(gradeCard(broken, { ...good }, T0)).rejects.toThrow('boom');
+    expect(await db.events.count()).toBe(0);
+    expect(await db.cards.count()).toBe(0);
+  });
+
+  it('markWordKnown writes both directions with one timestamp', async () => {
+    await markWordKnown(ctx, 'perro-n', 'daily', T0);
+    const ev = await db.events.toArray();
+    expect(ev.map((e) => e.cardId).sort()).toEqual([
+      'perro-n:en-es',
+      'perro-n:es-en',
+    ]);
+    expect(new Set(ev.map((e) => e.at)).size).toBe(1);
+    expect((await db.cards.toArray()).every((c) => c.markedKnown)).toBe(true);
+  });
+
+  it('undo after mark-known restores both directions to no row', async () => {
+    await markWordKnown(ctx, 'perro-n', 'daily', T0);
+    expect((await undoLast(ctx, T1)).sort()).toEqual([
+      'perro-n:en-es',
+      'perro-n:es-en',
+    ]);
+    expect(await db.cards.count()).toBe(0);
+  });
+
+  it('two undos walk back two actions; a third finds nothing', async () => {
+    await gradeCard(ctx, { ...good }, T0);
+    await gradeCard(ctx, { ...good, wordId: 'gato-n' }, T1);
+    expect(await undoLast(ctx, T2)).toEqual(['gato-n:es-en']);
+    expect(await undoLast(ctx, T3)).toEqual(['perro-n:es-en']);
+    const before = await db.events.count();
+    expect(await undoLast(ctx, T4)).toEqual([]);
+    expect(await db.events.count()).toBe(before);
+    expect(await db.cards.count()).toBe(0);
+  });
+
+  it('undo events carry the target card and event id, and are never undone', async () => {
+    await gradeCard(ctx, { ...good }, T0);
+    const target = (await db.events.toArray())[0]!;
+    await undoLast(ctx, T1);
+    const undo = (await db.events.toArray()).find((e) => e.kind === 'undo')!;
+    expect(undo).toMatchObject({
+      cardId: target.cardId,
+      undoes: target.id,
+      mode: 'manual',
+    });
+    expect(await undoLast(ctx, T2)).toEqual([]);
+  });
+
+  it('reset and suspend are word-level', async () => {
+    await markWordKnown(ctx, 'perro-n', 'daily', T0);
+    await setWordSuspended(ctx, 'perro-n', true, T1);
+    let cards = await db.cards.toArray();
+    expect(cards).toHaveLength(2);
+    expect(cards.every((c) => c.suspended)).toBe(true);
+    await setWordSuspended(ctx, 'perro-n', false, T2);
+    cards = await db.cards.toArray();
+    expect(cards.every((c) => !c.suspended)).toBe(true);
+    await resetWord(ctx, 'perro-n', T3);
+    cards = await db.cards.toArray();
+    expect(cards).toHaveLength(2);
+    expect(cards.every((c) => c.fsrs.state === 0 && !c.markedKnown)).toBe(true);
+  });
+
+  it('a retention change applies to new events only', async () => {
+    await gradeCard(ctx, { ...good }, T0);
+    const ctx2 = { ...ctx, retention: 0.8 };
+    await gradeCard(ctx2, { ...good, wordId: 'gato-n' }, T1);
+    const ev = await db.events.orderBy('at').toArray();
+    expect(ev.map((e) => e.retention)).toEqual([0.9, 0.8]);
+    // Grading the first card again under 0.8 keeps its first event at 0.9.
+    await gradeCard(ctx2, { ...good }, T2);
+    const perro = await db.events
+      .where('cardId')
+      .equals('perro-n:es-en')
+      .sortBy('at');
+    expect(perro.map((e) => e.retention)).toEqual([0.9, 0.8]);
+    expect(await db.cards.get('perro-n:es-en')).toEqual(
+      replayCard('perro-n:es-en', perro, pool),
+    );
+  });
+});
