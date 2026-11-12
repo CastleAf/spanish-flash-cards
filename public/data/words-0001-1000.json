@@ -5519,8 +5519,7 @@
     "pos": "adv",
     "en": [
       "still",
-      "yet",
-      "even"
+      "yet"
     ],
     "cefr": "A2",
     "topics": [
@@ -11862,7 +11861,8 @@
     },
     "variant": "es-ES",
     "dataVersion": 1,
-    "gender": "mf",
+    "gender": "m",
+    "article": "el",
     "forms": {
       "plural": "médicos",
       "fem": "médica"

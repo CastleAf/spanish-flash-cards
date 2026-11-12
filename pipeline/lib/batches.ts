@@ -37,7 +37,9 @@ export function makeBatchItems(
   lemmaCount: number,
   excluded: string[] = [],
   keptHomographs: string[] = [],
+  genderOverrides: { lemma: string; gender: 'm' | 'f' | 'mf' }[] = [],
 ): BatchItem[] {
+  const genderOf = new Map(genderOverrides.map((o) => [o.lemma, o.gender]));
   // A lemma spelled like an irregular form is a homograph the form card already covers.
   const kept = new Set(keptHomographs);
   const skip = new Set([
@@ -56,7 +58,8 @@ export function makeBatchItems(
         count: r.count,
         inflections: r.inflections,
       };
-      if (r.gender) item.gender = r.gender;
+      const gender = genderOf.get(r.lemma) ?? r.gender;
+      if (gender) item.gender = gender;
       if (Object.keys(r.forms).length > 0) item.forms = r.forms;
       return item;
     });

@@ -31,6 +31,19 @@ describe('makeBatchItems', () => {
     { form: 'fue', lemmas: ['ir', 'ser'], description: 'preterite', count: 50 },
   ];
 
+  test('a gender override replaces the Wiktionary gender for that lemma', () => {
+    const items = makeBatchItems(
+      [ranked('médico', 1, { gender: 'mf' }), ranked('gato', 2)],
+      [],
+      2,
+      [],
+      [],
+      [{ lemma: 'médico', gender: 'm' }],
+    );
+    expect(items[0]!.gender).toBe('m');
+    expect(items[1]!.gender).toBeUndefined();
+  });
+
   test('covers the top lemmaCount lemmas; id uses posCandidates[0]', () => {
     const items = makeBatchItems(lemmas, [], 2);
     expect(items.map((i) => i.id)).toEqual(['perro-n', 'ser-v']);
