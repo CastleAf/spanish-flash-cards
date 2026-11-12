@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+    "file": "es_50k.txt",
+    "bytes": 658626,
+    "sha256": "dcff3ad4316192f4dc4ff7d26e637c6ff314ef1ca0f3f720c5649018a71056c0",
+    "downloadedAt": "2026-11-11T21:48:28.302Z"
+  },
+  {
+    "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl",
+    "file": "kaikki-es.jsonl",
+    "bytes": 1119672965,
+    "sha256": "336903d1290968d77bd361c620d7d799ad7a7a9bc6ad353ec35954f2e15fbe6f",
+    "downloadedAt": "2026-11-11T21:48:45.722Z"
+  }
+]

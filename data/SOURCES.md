@@ -10,6 +10,6 @@ Every source used by the pipeline or shipped with the app is listed here.
 
 ## Dataset licence
 
-The dataset published in `public/data/` is derived from the sources above and is released under CC BY-SA 4.0 with the attributions listed here.
+The dataset published in `public/data/` is derived from the sources above and is released under CC BY-SA 4.0 with the attributions listed here. The English translations, CEFR levels, topics and example sentences were generated with an AI model and are released under the same licence. `public/data/ATTRIBUTION.txt` ships this notice with the data.
 
-Raw downloads go to `data/raw/` (git-ignored); `npm run pipeline:fetch` records their URL, size and sha256 in `data/raw/manifest.json`.
+Raw downloads go to `data/raw/` (git-ignored); `npm run pipeline:fetch` records their URL, size and sha256 in `data/raw/manifest.json`, which is committed so `data/interim/ranked.json` can be traced to the exact dumps.
