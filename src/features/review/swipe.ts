@@ -35,6 +35,7 @@ interface Gesture {
   y: number;
   width: number;
   height: number;
+  moved: boolean;
   samples: { t: number; x: number }[];
 }
 
@@ -66,6 +67,7 @@ export function useSwipe(opts: {
         y: e.clientY,
         width: rect.width,
         height: rect.height,
+        moved: false,
         samples: [{ t: performance.now(), x: e.clientX }],
       };
     },
@@ -81,7 +83,8 @@ export function useSwipe(opts: {
       }
       const dx = e.clientX - g.x;
       const dy = e.clientY - g.y;
-      if (Math.hypot(dx, dy) >= TAP_SLOP) setDrag({ dx, dy, w: g.width });
+      if (Math.hypot(dx, dy) >= TAP_SLOP) g.moved = true;
+      if (g.moved) setDrag({ dx, dy, w: g.width });
     },
     onPointerUp(e: PointerEvent<HTMLElement>) {
       const g = gesture.current;
@@ -92,7 +95,7 @@ export function useSwipe(opts: {
       const dt = performance.now() - first.t;
       const vx = dt > 0 ? (e.clientX - first.x) / dt : 0;
       finish();
-      if (Math.hypot(dx, dy) < TAP_SLOP) {
+      if (!g.moved && Math.hypot(dx, dy) < TAP_SLOP) {
         opts.onTap();
         return;
       }

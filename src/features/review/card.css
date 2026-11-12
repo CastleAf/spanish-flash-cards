@@ -1,13 +1,10 @@
 /* Only what Tailwind cannot express: 3D flip and the card's motion rules.
    Motion values: visual spec §4. */
 
-.card-scene {
-  perspective: 1600px;
-}
-
 .card-mover {
+  perspective: 1600px;
   touch-action: none;
-  animation: card-enter 460ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  animation: card-enter 460ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
 }
 
 .card-flip {
@@ -42,8 +39,15 @@
 
 @media (prefers-reduced-motion: reduce) {
   .card-mover,
-  .card-flip {
+  .card-flip,
+  .card-speaker {
     transition: none !important;
     animation: none !important;
   }
+}
+
+.card-speaker {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
 }

@@ -263,6 +263,27 @@ describe('gestures', () => {
     expect(p.onFlip).not.toHaveBeenCalled();
   });
 
+  it('dragging away and back to the start neither flips nor swipes', () => {
+    const p = setup();
+    const target = within(front()).getByRole('button', {
+      name: 'Reveal the answer',
+    });
+    let now = 1000;
+    vi.spyOn(performance, 'now').mockImplementation(() => now);
+    screen.getByTestId('card-mover').getBoundingClientRect = () =>
+      ({ width: 342, height: 430 }) as DOMRect;
+    const at = (x: number) => ({ clientX: x, clientY: 300, pointerId: 1 });
+    fireEvent.pointerDown(target, at(200));
+    now += 100;
+    fireEvent.pointerMove(target, at(250));
+    now += 100;
+    fireEvent.pointerMove(target, at(202));
+    now += 100;
+    fireEvent.pointerUp(target, at(200));
+    expect(p.onFlip).not.toHaveBeenCalled();
+    expect(p.onSwipe).not.toHaveBeenCalled();
+  });
+
   it('a fast short flick commits by velocity', () => {
     const p = drag(setup(), { x: 40, y: 0 }, 20); // 40 px in 40 ms = 1 px/ms
     expect(p.onSwipe).toHaveBeenCalledWith('right');
@@ -280,4 +301,24 @@ it('exit animates the mover off-screen', () => {
   expect(screen.getByTestId('card-mover').style.transform).toContain(
     'translateX(125%)',
   );
+});
+
+it('speaker buttons suppress the iOS callout and respect reduced motion', () => {
+  setup();
+  const speaker = within(front()).getByRole('button', {
+    name: 'Play pronunciation',
+  });
+  expect(speaker).toHaveClass('card-speaker', 'motion-reduce:transition-none');
+  expect(fireEvent.contextMenu(speaker)).toBe(false); // default prevented
+});
+
+it('card.css: enter fill is backwards, perspective sits on the mover, reduced motion covers the speaker', async () => {
+  const css = (await import('node:fs')).readFileSync(
+    'src/features/review/card.css',
+    'utf8',
+  );
+  expect(css).toMatch(/card-enter[^;]*backwards;/);
+  expect(css).not.toMatch(/card-enter[^;]*both/);
+  expect(css).toMatch(/\.card-mover \{[^}]*perspective: 1600px/);
+  expect(css).toMatch(/reduce\) \{[^}]*\.card-speaker/);
 });

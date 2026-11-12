@@ -91,11 +91,12 @@ function Speaker(props: {
         onPointerDown={down}
         onPointerUp={up}
         onPointerCancel={cancel}
+        onContextMenu={(e) => e.preventDefault()}
         // Keyboard activation has no pointer events (detail 0): play at 1×.
         onClick={(e: MouseEvent) => {
           if (e.detail === 0) play(false);
         }}
-        className="flex size-11 items-center justify-center rounded-full bg-primary-soft text-primary transition-transform duration-[160ms] active:scale-[.96]"
+        className="card-speaker flex size-11 items-center justify-center rounded-full bg-primary-soft text-primary transition-transform duration-[160ms] select-none motion-reduce:transition-none active:scale-[.96]"
       >
         <svg
           width="20"
