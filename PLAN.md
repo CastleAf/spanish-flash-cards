@@ -123,7 +123,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 ---
 
 ## 3. Non-functional requirements
-- **N1 Offline-first:** after the first load the app fully works offline. The data for unlocked words is precached; audio is cached when first played (the whole file is stored with `cache.add()` before it plays, because Safari's Range requests return 206 responses the service worker can't cache at runtime), and the next ~50 new cards plus all due cards are prefetched.
+- **N1 Offline-first:** after the first load the app fully works offline. The data for unlocked words is precached; audio is cached when first played (the whole file is stored with `fetch` + `cache.put` (after checking `content-type: audio/mpeg`) before it plays, because Safari's Range requests return 206 responses the service worker can't cache at runtime), and the next ~50 new cards plus all due cards are prefetched.
 - **N2 Mobile UX:** one-thumb use; a card renders in under 100 ms; swipes run at 60 fps; respects iOS safe areas; no zoom on input focus.
 - **N3 Installable:** a manifest, icons, splash screens, and an iOS "Add to Home Screen" instruction sheet (iOS has no install prompt).
 - **N4 Durability:** call `navigator.storage.persist()`; IndexedDB schema migrations are versioned; export is always available.
@@ -320,9 +320,9 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 #### Carried over into Phase 2 (raise these when planning it)
 **Audio, verified in production on 2026-11-12:**
 - ✅ Done in Phase 2a: a missing `/audio/*.mp3` returns `200 text/html` (Cloudflare's SPA fallback), and the Workbox audio route accepted any 200. `cacheableResponse` in `vite.config.ts` now requires `headers: { 'content-type': 'audio/mpeg' }`.
-- **For 2b:** `cache.add()` stores any 2xx response, including the SPA's HTML fallback for a missing clip. The player must check `content-type: audio/mpeg` before caching (`fetch` + `cache.put`).
+- **For 2b:** `cache.add()` stores any 2xx response, including the SPA's HTML fallback for a missing clip. The player must check `content-type: audio/mpeg` before caching, so it uses `fetch` + `cache.put`, not `cache.add()`.
 - **For 2b:** run undo calls one at a time. Overlapping `undoLast` calls target the same action.
-- Cloudflare static assets ignore `Range` and always return 200. Playback works only because the service worker answers ranges from its cache. The player must therefore store the whole file with `(await caches.open('audio')).add(url)` first (not a bare `fetch`, which races the cache write), and call `play()` synchronously inside the tap when the clip is cached, catching and showing any rejection. See `public/audio-check.html` and spec `docs/superpowers/specs/2026-11-12-phase-1b-audio-design.md` §5.1.
+- Cloudflare static assets ignore `Range` and always return 200. Playback works only because the service worker answers ranges from its cache. The player must therefore store the whole file first with `fetch`, a `content-type: audio/mpeg` check and `(await caches.open('audio')).put(url, response)` (awaited, so playback doesn't race the cache write), and call `play()` synchronously inside the tap when the clip is cached, catching and showing any rejection. See `public/audio-check.html` and spec `docs/superpowers/specs/2026-11-12-phase-1b-audio-design.md` §5.1.
 - Delete `public/audio-check.html` once the card UI plays audio. The audio route and the word-JSON precache stay.
 - Retest offline playback in the **installed** Home Screen app. Phase 1b only tested Safari, and an installed app's storage is separate from Safari's.
 
@@ -350,9 +350,11 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 
 ### Phase 4 — Progress and motivation
 - Daily goal, streak, stats dashboard (per-level progress, heatmap, retention, forecast).
+- Backup reminder (F30): shown when no export has been made in 14 days. Moved here from Phase 2.
 
 ### Phase 5 — Content scale-up
 - 2k → 5k → 10k lemmas through the pipeline; lazy-loaded chunks; audio generation for each new chunk.
+- "Report a problem" button on each card (§6.2). Moved here from Phase 2.
 - Cross-check the frequency ranking with a written-corpus list (deferred from §6 step 1).
 - Before audio passes ~18,000 files: move it to an R2 bucket on a custom domain (the `r2.dev` URL is rate-limited and not for production) with CORS allowing the app origin.
 
@@ -386,7 +388,7 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 - **No install prompt.** Show a custom "Share → Add to Home Screen" guide.
 - **Storage:** Safari may clear site data for non-installed sites. Installed home-screen apps are more durable but not guaranteed, so request `persist()` and offer export.
 - **Audio autoplay** needs a user gesture. The first tap in a session unlocks audio; keep one shared `AudioContext`/`<audio>` element.
-- **Cached audio and Range requests:** Safari requests audio with `Range` headers, and a plain cached response fails to play offline. The audio runtime cache needs Workbox's `RangeRequestsPlugin`, and R2 must send CORS headers so cached responses aren't opaque. The audio route (CacheFirst + range requests) and the `/audio-check.html` page land in Phase 1b, where offline playback is tested on a real iPhone. Phase 2 retests it with the real card UI. Store the whole file with `cache.add()` before the first play.
+- **Cached audio and Range requests:** Safari requests audio with `Range` headers, and a plain cached response fails to play offline. The audio runtime cache needs Workbox's `RangeRequestsPlugin`, and R2 must send CORS headers so cached responses aren't opaque. The audio route (CacheFirst + range requests) and the `/audio-check.html` page land in Phase 1b, where offline playback is tested on a real iPhone. Phase 2 retests it with the real card UI. Store the whole file with `fetch` + `cache.put` (after checking `content-type: audio/mpeg`) before the first play.
 - **Web Push** only works when the app is installed to the Home Screen (iOS 16.4+), and it needs a push server.
 - **No vibration API** in iOS Safari, so swipe feedback is visual (and audio) only.
 - Keep `viewport-fit=cover` + safe-area insets, and 16px+ inputs to avoid zoom on focus.
