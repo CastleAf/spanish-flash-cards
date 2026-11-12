@@ -139,3 +139,11 @@ test('missingAudio lists each missing file with the word id', () => {
     'gato-n: no audio field',
   ]);
 });
+
+test('missingAudio with an empty set reports every word', () => {
+  const words = [
+    { id: 'a-prep', audio: { word: 'a.mp3', example: 'b.mp3' } },
+    { id: 'y-conj', audio: { word: 'c.mp3', example: 'd.mp3' } },
+  ];
+  expect(missingAudio(words, new Set())).toHaveLength(4);
+});
