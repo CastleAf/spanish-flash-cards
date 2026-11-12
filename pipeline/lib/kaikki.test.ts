@@ -24,7 +24,7 @@ describe('buildLexicon', () => {
     expect(lex.lemmasOfForm.get('perros')).toEqual(['perro']);
   });
 
-  test('plural and feminine forms are kept per POS', async () => {
+  test('plural and feminine forms are kept per POS, from the first entry of that POS', async () => {
     const lex = await buildLexicon([
       {
         word: 'mano',
@@ -48,8 +48,12 @@ describe('buildLexicon', () => {
         word: 'mano',
         pos: 'noun',
         lang_code: 'es',
-        forms: [{ form: 'manes', tags: ['plural'] }],
-        senses: [{ glosses: ['second etymology'] }],
+        head_templates: [{ args: { '1': 'm' } }],
+        forms: [
+          { form: 'manos', tags: ['plural'] },
+          { form: 'mana', tags: ['feminine'] },
+        ],
+        senses: [{ glosses: ['buddy (second etymology)'] }],
       },
       {
         word: 'ser',

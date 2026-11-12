@@ -34,7 +34,7 @@ export interface Headword {
   lemma: string;
   pos: POS[];
   gender?: 'm' | 'f' | 'mf';
-  /** Plural/feminine per POS, so a noun never takes an adjective's or verb entry's forms. */
+  /** Plural/feminine per POS, from that POS's first entry, so a noun never takes another entry's forms. */
   formsByPos: Partial<Record<POS, Forms>>;
   inflections: string[];
   glosses: Partial<Record<POS, string[]>>;
@@ -159,7 +159,8 @@ export async function buildLexicon(
       };
       headwords.set(entry.word, headword);
     }
-    if (!headword.pos.includes(pos)) headword.pos.push(pos);
+    const firstOfPos = !headword.pos.includes(pos);
+    if (firstOfPos) headword.pos.push(pos);
 
     const forms = (entry.forms ?? [])
       .map((f) => ({ ...f, form: f.form.toLocaleLowerCase('es') }))
@@ -173,11 +174,13 @@ export async function buildLexicon(
     }
     const plural = exactlyTagged(forms, 'plural');
     const fem = exactlyTagged(forms, 'feminine');
-    if (plural || fem) {
-      const slot = (headword.formsByPos[pos] ??= {});
-      if (plural && !slot.plural) slot.plural = plural;
-      if (fem && !slot.fem) slot.fem = fem;
-    }
+    // Only the first entry of a POS (the one that also sets a noun's gender) gives its forms:
+    // a second etymology (mano 'bro', m) must not add fem 'mana' to mano 'hand' (f).
+    if (firstOfPos && (plural || fem))
+      headword.formsByPos[pos] = {
+        ...(plural && { plural }),
+        ...(fem && { fem }),
+      };
 
     if (pos === 'noun' && !headword.gender) {
       const gender = GENDER[entry.head_templates?.[0]?.args?.['1'] ?? ''];
