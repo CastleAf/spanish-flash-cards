@@ -1,41 +1,15 @@
-import {
-  existsSync,
-  mkdirSync,
-  readdirSync,
-  readFileSync,
-  writeFileSync,
-} from 'node:fs';
-import type { BatchItem } from './lib/batches.ts';
-import { buildWords, checkIdStability, chunkWords } from './lib/build.ts';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { checkIdStability, chunkWords } from './lib/build.ts';
 import { validateWords } from './lib/validate.ts';
-import { EnrichmentSchema } from './schema.ts';
+import { loadWords } from './load-words.ts';
 
 const read = (path: string) =>
   JSON.parse(readFileSync(path, 'utf8')) as unknown;
-const files = (dir: string, suffix: string) =>
-  readdirSync(dir)
-    .filter((f) => f.endsWith(suffix))
-    .sort();
 const write = (path: string, data: unknown) =>
   writeFileSync(path, JSON.stringify(data, null, 2) + '\n');
 
-const items = files('data/enrich', '.input.json').flatMap(
-  (f) => read(`data/enrich/${f}`) as BatchItem[],
-);
-const errors: string[] = [];
-const enrichments = files('data/enriched', '.json').flatMap((f) => {
-  const parsed = EnrichmentSchema.array().safeParse(read(`data/enriched/${f}`));
-  if (parsed.success) return parsed.data;
-  errors.push(
-    ...parsed.error.issues.map(
-      (i) => `${f}: ${i.path.join('.')}: ${i.message}`,
-    ),
-  );
-  return [];
-});
-
-const built = buildWords(items, enrichments);
-errors.push(...built.errors);
+const built = loadWords();
+const errors: string[] = [...built.errors];
 errors.push(...validateWords(built.words, built.inflectionsById));
 
 const indexPath = 'public/data/index.json';

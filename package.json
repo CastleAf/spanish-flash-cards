@@ -19,6 +19,7 @@
     "pipeline:irregulars": "tsx pipeline/irregulars.ts",
     "pipeline:batches": "tsx pipeline/batches.ts",
     "pipeline:validate-batch": "tsx pipeline/validate-batch.ts",
+    "pipeline:audio": "tsx pipeline/audio.ts",
     "pipeline:build": "tsx pipeline/build.ts",
     "pipeline:review": "tsx pipeline/review.ts"
   },
