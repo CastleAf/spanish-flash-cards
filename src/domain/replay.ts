@@ -59,8 +59,9 @@ export function replayCard(
     switch (e.kind) {
       case 'review': {
         if (!e.scheduled || !e.rating) break;
+        const wasNew = state.fsrs.state === 0;
         review(toGrade(e.rating));
-        state.introducedAt ??= e.at;
+        if (wasNew) state.introducedAt ??= e.at;
         if (e.rating === 'again') state.markedKnown = false;
         else state.passedAt ??= e.at;
         break;

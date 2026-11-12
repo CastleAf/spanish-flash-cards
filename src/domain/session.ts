@@ -61,7 +61,7 @@ export function buildDailySession(input: {
   if (settings.maxReviews !== null) {
     const doneOld = [...reviewedToday].filter((id) => {
       const introducedAt = cardById.get(id)?.introducedAt;
-      return introducedAt !== undefined && introducedAt < startIso;
+      return introducedAt === undefined || introducedAt < startIso;
     }).length;
     due = due.slice(0, Math.max(0, settings.maxReviews - doneOld));
   }

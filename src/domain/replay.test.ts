@@ -97,6 +97,31 @@ describe('replayCard', () => {
     ]);
   });
 
+  it('a marked-known card is not introduced by its first review; after a reset it is', () => {
+    const known = replayCard(C, [makeEvent(C, 'mark-known', T0)], pool)!;
+    const due = known.fsrs.dueAt.toISOString();
+    const reviewed = replayCard(
+      C,
+      [
+        makeEvent(C, 'mark-known', T0),
+        makeEvent(C, 'review', due, { rating: 'good' }),
+      ],
+      pool,
+    )!;
+    expect(reviewed.introducedAt).toBeUndefined();
+
+    const afterReset = replayCard(
+      C,
+      [
+        makeEvent(C, 'mark-known', T0),
+        makeEvent(C, 'reset', T1),
+        makeEvent(C, 'review', T2, { rating: 'good' }),
+      ],
+      pool,
+    )!;
+    expect(afterReset.introducedAt).toBe(T2);
+  });
+
   it('suspend / unsuspend toggle the flag', () => {
     const sus = makeEvent(C, 'suspend', T0);
     expect(replayCard(C, [sus], pool)!.suspended).toBe(true);

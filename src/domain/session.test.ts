@@ -133,10 +133,52 @@ describe('buildDailySession', () => {
   });
 
   it('buried cards do not use up the new budget', () => {
-    const done = makeCard({ wordId: wid(1), state: 2, dueAt: local(20, 10) });
+    const done = makeCard({
+      wordId: wid(1),
+      state: 2,
+      dueAt: local(20, 10),
+      introducedAt: YESTERDAY,
+      passedAt: YESTERDAY,
+    });
     const s = build([done], [review(done.id, local(12, 8))]);
+    // w01 EN→ES is a new candidate whose sibling was reviewed today: buried
+    expect(ids(s)).not.toContain(`${wid(1)}:en-es`);
     expect(s.queue.filter((q) => q.isNew)).toHaveLength(10);
-    expect(ids(s)).not.toContain(`${wid(1)}:es-en`);
+  });
+
+  it('a marked-known card reviewed today does not reduce the new count, but counts toward maxReviews', () => {
+    const known = makeCard({
+      wordId: wid(30),
+      state: 2,
+      dueAt: local(20, 10),
+      markedKnown: true,
+    });
+    const due = [20, 21].map((r) =>
+      makeCard({ wordId: wid(r), state: 2, dueAt: local(11, r) }),
+    );
+    const events = [review(known.id, local(12, 8))];
+    const s = build([known, ...due], events);
+    expect(s.newToday).toBe(0);
+    expect(s.queue.filter((q) => q.isNew)).toHaveLength(10);
+    const capped = build([known, ...due], events, { ...S, maxReviews: 2 });
+    expect(capped.queue.filter((q) => !q.isNew)).toHaveLength(1);
+  });
+
+  it('a card introduced and reviewed today is left out of the maxReviews offset', () => {
+    const fresh = makeCard({
+      wordId: wid(30),
+      state: 2,
+      dueAt: local(20, 10),
+      introducedAt: local(12, 8).toISOString(),
+    });
+    const due = [20, 21].map((r) =>
+      makeCard({ wordId: wid(r), state: 2, dueAt: local(11, r) }),
+    );
+    const s = build([fresh, ...due], [review(fresh.id, local(12, 8))], {
+      ...S,
+      maxReviews: 2,
+    });
+    expect(s.queue.filter((q) => !q.isNew)).toHaveLength(2);
   });
 
   it('skips suspended cards and cards whose word is not in the data', () => {
