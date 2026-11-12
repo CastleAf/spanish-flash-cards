@@ -16,6 +16,57 @@ function tokens(text: string): string[] {
 
 const pad = (text: string) => ` ${tokens(text).join(' ')} `;
 
+const VOWELS = 'aeiouáéíóúü';
+const STRONG = 'aeoáéó';
+const ACCENTED = 'áéíóú';
+
+/** Syllable nuclei (vowel groups): two strong vowels, or a vowel next to an accented i/u, are a hiatus. */
+function nuclei(word: string): { start: number; text: string }[] {
+  const out: { start: number; text: string }[] = [];
+  let current: { start: number; text: string } | undefined;
+  let prev = '';
+  [...word].forEach((c, i) => {
+    if (!VOWELS.includes(c)) {
+      current = undefined;
+      return;
+    }
+    const hiatus =
+      (STRONG.includes(prev) && STRONG.includes(c)) ||
+      'íú'.includes(prev) ||
+      'íú'.includes(c);
+    if (current && !hiatus) current.text += c;
+    else {
+      current = { start: i, text: c };
+      out.push(current);
+    }
+    prev = c;
+  });
+  return out;
+}
+
+/** True when the word's first syllable is a stressed (h)a/(h)á, reading stress from the spelling. */
+export function startsWithStressedA(lemma: string): boolean {
+  const word = lemma.toLocaleLowerCase('es');
+  const groups = nuclei(word);
+  const first = groups[0];
+  if (!first || !'aá'.includes(first.text[0]!)) return false;
+  if (first.start !== 0 && !(first.start === 1 && word[0] === 'h'))
+    return false;
+  const accented = groups.findIndex((g) =>
+    [...g.text].some((c) => ACCENTED.includes(c)),
+  );
+  const last = word[word.length - 1]!;
+  const stressed =
+    accented >= 0
+      ? accented
+      : groups.length === 1
+        ? 0
+        : VOWELS.includes(last) || last === 'n' || last === 's'
+          ? groups.length - 2
+          : groups.length - 1;
+  return stressed === 0;
+}
+
 /** Returns human-readable errors, each prefixed with the word id; empty means valid. */
 export function validateWords(
   words: unknown[],
@@ -57,16 +108,20 @@ export function validateWords(
         errors.push(`${w.id}: noun without article`);
       if (w.gender && w.article) {
         const masculine = w.article === 'el' || w.article === 'los';
+        // Feminine singular: el exactly when the first syllable is a stressed (h)a (el agua, la ayuda).
+        const stressedA = w.gender === 'f' && startsWithStressedA(w.lemma);
         const ok =
           w.gender === 'mf' ||
           (w.gender === 'm' && masculine) ||
           (w.gender === 'f' &&
-            (w.article === 'la' ||
-              w.article === 'las' ||
-              (w.article === 'el' && /^h?[aá]/.test(w.lemma))));
+            (w.article === 'las' ||
+              (w.article === 'el' && stressedA) ||
+              (w.article === 'la' && !stressedA)));
         if (!ok)
           errors.push(
-            `${w.id}: article '${w.article}' does not match gender '${w.gender}'`,
+            w.article === 'la' && stressedA
+              ? `${w.id}: article 'la' must be 'el': '${w.lemma}' starts with a stressed (h)a`
+              : `${w.id}: article '${w.article}' does not match gender '${w.gender}'`,
           );
       }
     } else {

@@ -3,7 +3,7 @@ import type { z } from 'zod';
 import { PosSchema, WordSchema, type Word } from '../schema.ts';
 import { TOPICS } from '../taxonomy.ts';
 import type { POS } from './kaikki.ts';
-import { validateWords } from './validate.ts';
+import { startsWithStressedA, validateWords } from './validate.ts';
 
 const perro: Word = {
   id: 'perro-n',
@@ -83,9 +83,76 @@ test('noun gender and article rules', () => {
   expect(validateWords([{ ...noArticle, gender: 'mf' }], {})).toEqual([]);
 });
 
-test('el with a feminine noun starting with stressed a is allowed', () => {
-  expect(validateWords([{ ...agua, article: 'el' }], {})).toEqual([]);
-  expect(validateWords([{ ...agua, article: 'la' }], {})).toEqual([]);
+describe('feminine nouns take el exactly when the first syllable is a stressed (h)a', () => {
+  const fem = (lemma: string, article: 'el' | 'la') => ({
+    ...agua,
+    id: `${lemma}-n`,
+    lemma,
+    article,
+    example: ex(`Hoy veo ${lemma} en la casa nueva.`),
+  });
+  const stressed = [
+    'agua',
+    'arma',
+    'alma',
+    'hambre',
+    'habla',
+    'ama',
+    'alta',
+    'área',
+    'águila',
+    'hacha',
+    'aula',
+  ];
+  const unstressed = [
+    'ayuda',
+    'habitación',
+    'atención',
+    'acción',
+    'harina',
+    'amiga',
+    'casa',
+    'aceituna',
+    'abeja',
+  ];
+  test.each(stressed)('el %s is required', (lemma) => {
+    expect(validateWords([fem(lemma, 'el')], {})).toEqual([]);
+    expect(first([fem(lemma, 'la')])).toMatch(
+      new RegExp(`^${lemma}-n: article 'la' .*stressed`),
+    );
+  });
+  test.each(unstressed)('la %s is required', (lemma) => {
+    expect(validateWords([fem(lemma, 'la')], {})).toEqual([]);
+    expect(first([fem(lemma, 'el')])).toMatch(
+      new RegExp(`^${lemma}-n: article 'el' does not match gender 'f'`),
+    );
+  });
+  test('las stays valid for plural-only feminine nouns', () => {
+    for (const lemma of ['afueras', 'armas'])
+      expect(
+        validateWords([{ ...fem(lemma, 'la'), article: 'las' }], {}),
+      ).toEqual([]);
+  });
+});
+
+test('startsWithStressedA reads stress from spelling', () => {
+  // monosyllables count as stressed
+  expect(startsWithStressedA('haz')).toBe(true);
+  expect(startsWithStressedA('mar')).toBe(false);
+  // written accent wins
+  expect(startsWithStressedA('árbol')).toBe(true);
+  expect(startsWithStressedA('alcázar')).toBe(false);
+  // consonant ending other than n/s: last syllable stressed
+  expect(startsWithStressedA('azar')).toBe(false);
+  // hiatus of two strong vowels is two syllables; strong+weak is one
+  expect(startsWithStressedA('aeda')).toBe(false);
+  expect(startsWithStressedA('aura')).toBe(true);
+  // an accented weak vowel breaks the diphthong
+  expect(startsWithStressedA('aúlla')).toBe(false);
+  // vowel endings, n and s: penultimate syllable stressed
+  expect(startsWithStressedA('alas')).toBe(true);
+  expect(startsWithStressedA('hablan')).toBe(true);
+  expect(startsWithStressedA('ola')).toBe(false);
 });
 
 test('el with other feminine nouns is rejected', () => {
