@@ -24,6 +24,7 @@ export interface KaikkiEntry {
     glosses?: string[];
     tags?: string[];
     form_of?: { word: string }[];
+    alt_of?: { word: string }[];
   }[];
 }
 
@@ -71,7 +72,10 @@ const BAD_FORM_TAGS = [
   'class',
   'romanization',
 ];
-const DEAD_SENSE_TAGS = ['alt-of', 'obsolete', 'archaic'];
+const DEAD_SENSE_TAGS = ['obsolete', 'archaic'];
+const POINTER_SENSE_TAGS = ['form-of', 'alt-of'];
+// Internet-slang spellings (hay for ahí, t for te) would split a real form's count.
+const NO_CREDIT_SENSE_TAGS = [...DEAD_SENSE_TAGS, 'Internet'];
 const LETTER_NAME = /name of the (Latin[- ]script )?letter/i;
 
 const MAX_GLOSSES = 4;
@@ -100,26 +104,38 @@ function exactlyTagged(
   return forms.find((f) => f.tags?.length === 1 && f.tags[0] === tag)?.form;
 }
 
+/**
+ * An entry whose senses are all form-of, alt-of, obsolete or archaic is not a headword:
+ * its form-of/alt-of senses credit their targets, except obsolete, archaic and Internet-slang ones.
+ * A forced headword ({ lemma, pos }) skips that rule for its POS, which goes first in `pos`.
+ */
 export async function buildLexicon(
   entries: Iterable<KaikkiEntry> | AsyncIterable<KaikkiEntry>,
+  forced: { lemma: string; pos: POS }[] = [],
 ): Promise<Lexicon> {
   const headwords = new Map<string, Headword>();
   const lemmasOfForm = new Map<string, string[]>();
+  const forcedPos = new Map(forced.map((f) => [f.lemma, f.pos]));
 
   for await (const entry of entries) {
     if (entry.lang_code && entry.lang_code !== 'es') continue;
     const pos = POS_MAP[entry.pos];
     if (!pos) continue;
     const senses = entry.senses ?? [];
+    const isDead = (s: (typeof senses)[number]) =>
+      s.tags?.some((t) => DEAD_SENSE_TAGS.includes(t)) ?? false;
     if (
+      forcedPos.get(entry.word) !== pos &&
       senses.length > 0 &&
-      senses.every((s) => s.tags?.some((t) => DEAD_SENSE_TAGS.includes(t)))
-    )
-      continue;
-
-    if (senses.length > 0 && senses.every((s) => s.tags?.includes('form-of'))) {
-      for (const sense of senses)
-        for (const f of sense.form_of ?? [])
+      senses.every(
+        (s) => isDead(s) || s.tags?.some((t) => POINTER_SENSE_TAGS.includes(t)),
+      )
+    ) {
+      const credited = senses.filter(
+        (s) => !s.tags?.some((t) => NO_CREDIT_SENSE_TAGS.includes(t)),
+      );
+      for (const sense of credited)
+        for (const f of [...(sense.form_of ?? []), ...(sense.alt_of ?? [])])
           addLemma(lemmasOfForm, entry.word, f.word);
       continue;
     }
@@ -169,6 +185,11 @@ export async function buildLexicon(
         glosses.push(gloss.slice(0, MAX_GLOSS_LENGTH));
       }
     }
+  }
+  for (const [lemma, pos] of forcedPos) {
+    const headword = headwords.get(lemma);
+    if (headword?.pos.includes(pos))
+      headword.pos = [pos, ...headword.pos.filter((p) => p !== pos)];
   }
   return { headwords, lemmasOfForm };
 }

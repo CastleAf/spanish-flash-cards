@@ -1,6 +1,6 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 import { parseFrequencyList } from './lib/frequency.ts';
-import { buildLexicon, readKaikki } from './lib/kaikki.ts';
+import { buildLexicon, readKaikki, type POS } from './lib/kaikki.ts';
 import { irregularCandidates } from './lib/irregulars.ts';
 import type { RankedLemma } from './lib/rank.ts';
 
@@ -8,7 +8,13 @@ const TOP_LEMMAS = 1000;
 const MAX_SURFACE_RANK = 3500;
 
 const freq = parseFrequencyList(readFileSync('data/raw/es_50k.txt', 'utf8'));
-const lexicon = await buildLexicon(readKaikki('data/raw/kaikki-es.jsonl'));
+const forced = JSON.parse(
+  readFileSync('data/curated/force-headwords.json', 'utf8'),
+) as { lemma: string; pos: POS }[];
+const lexicon = await buildLexicon(
+  readKaikki('data/raw/kaikki-es.jsonl'),
+  forced,
+);
 const ranked = JSON.parse(
   readFileSync('data/interim/ranked.json', 'utf8'),
 ) as RankedLemma[];

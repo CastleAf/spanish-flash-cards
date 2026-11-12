@@ -79,7 +79,7 @@ describe('buildLexicon', () => {
     expect(lex.lemmasOfForm.has('ie')).toBe(false);
   });
 
-  test('skips non-word headwords and alt-of/obsolete/archaic entries', async () => {
+  test('skips non-word headwords and obsolete/archaic entries', async () => {
     const lex = await buildLexicon([
       {
         word: 'i/languages M to Z',
@@ -122,6 +122,166 @@ describe('buildLexicon', () => {
     expect([...lex.headwords.keys()]).toEqual(['viejo']);
     expect(lex.lemmasOfForm.has('hers')).toBe(false);
     expect(lex.lemmasOfForm.has('íes')).toBe(false);
+  });
+
+  test('alt-of entries credit their targets like form-of entries', async () => {
+    const lex = await buildLexicon([
+      {
+        word: 'buen',
+        pos: 'adj',
+        lang_code: 'es',
+        forms: [{ form: 'bueno', tags: ['standard'] }],
+        senses: [
+          {
+            glosses: ['apocopic form of bueno'],
+            tags: ['abbreviation', 'alt-of', 'apocopic', 'masculine'],
+            alt_of: [{ word: 'bueno' }],
+          },
+        ],
+      },
+      {
+        word: 'quizás',
+        pos: 'adv',
+        lang_code: 'es',
+        senses: [
+          {
+            glosses: ['alternative form of quizá'],
+            tags: ['alt-of', 'alternative'],
+            alt_of: [{ word: 'quizá' }],
+          },
+        ],
+      },
+      {
+        word: 'her',
+        pos: 'verb',
+        lang_code: 'es',
+        senses: [
+          {
+            glosses: ['alternative form of hacer'],
+            tags: ['alt-of', 'alternative', 'obsolete'],
+            alt_of: [{ word: 'hacer' }],
+          },
+        ],
+      },
+    ]);
+    expect(lex.headwords.size).toBe(0);
+    expect(lex.lemmasOfForm.get('buen')).toEqual(['bueno']);
+    expect(lex.lemmasOfForm.get('quizás')).toEqual(['quizá']);
+    expect(lex.lemmasOfForm.has('bueno')).toBe(false);
+    expect(lex.lemmasOfForm.has('her')).toBe(false);
+  });
+
+  test('Internet-slang alt-of senses credit nothing', async () => {
+    const lex = await buildLexicon([
+      {
+        word: 'hay',
+        pos: 'verb',
+        lang_code: 'es',
+        senses: [
+          {
+            glosses: ['form of haber'],
+            tags: ['form-of'],
+            form_of: [{ word: 'haber' }],
+          },
+        ],
+      },
+      {
+        word: 'hay',
+        pos: 'adv',
+        lang_code: 'es',
+        senses: [
+          {
+            glosses: ['alternative form of ahí'],
+            tags: ['Internet', 'alt-of', 'alternative', 'colloquial'],
+            alt_of: [{ word: 'ahí' }],
+          },
+        ],
+      },
+    ]);
+    expect(lex.lemmasOfForm.get('hay')).toEqual(['haber']);
+  });
+
+  test('a forced headword is kept with its POS first, even when alt-of, form-of or archaic', async () => {
+    const lex = await buildLexicon(
+      [
+        {
+          word: 'muy',
+          pos: 'adv',
+          lang_code: 'es',
+          senses: [
+            {
+              glosses: ['apocopic form of mucho; very'],
+              tags: ['alt-of', 'apocopic'],
+              alt_of: [{ word: 'mucho' }],
+            },
+          ],
+        },
+        {
+          word: 'os',
+          pos: 'intj',
+          lang_code: 'es',
+          senses: [
+            {
+              glosses: ['alternative form of ox'],
+              tags: ['alt-of', 'alternative'],
+              alt_of: [{ word: 'ox' }],
+            },
+          ],
+        },
+        {
+          word: 'os',
+          pos: 'pron',
+          lang_code: 'es',
+          senses: [
+            {
+              glosses: ['dative and accusative of vosotros'],
+              tags: ['form-of'],
+              form_of: [{ word: 'vosotros' }],
+            },
+          ],
+        },
+        {
+          word: 'vosotros',
+          pos: 'pron',
+          lang_code: 'es',
+          forms: [{ form: 'vosotras', tags: ['feminine'] }],
+          senses: [{ glosses: ['you'], tags: ['archaic', 'informal'] }],
+        },
+        {
+          word: 'fin',
+          pos: 'adj',
+          lang_code: 'es',
+          senses: [{ glosses: ['fine'] }],
+        },
+        {
+          word: 'fin',
+          pos: 'noun',
+          lang_code: 'es',
+          forms: [{ form: 'fines', tags: ['plural'] }],
+          senses: [{ glosses: ['end'], tags: ['archaic'] }],
+        },
+      ],
+      [
+        { lemma: 'muy', pos: 'adv' },
+        { lemma: 'os', pos: 'pron' },
+        { lemma: 'vosotros', pos: 'pron' },
+        { lemma: 'fin', pos: 'noun' },
+      ],
+    );
+    expect(lex.headwords.get('muy')).toMatchObject({
+      pos: ['adv'],
+      glosses: { adv: ['apocopic form of mucho; very'] },
+    });
+    expect(lex.headwords.get('os')?.pos).toEqual(['pron']);
+    expect(lex.lemmasOfForm.get('os')).toEqual(['ox']);
+    expect(lex.headwords.get('vosotros')).toMatchObject({
+      pos: ['pron'],
+      inflections: ['vosotras'],
+    });
+    expect(lex.headwords.get('fin')).toMatchObject({
+      pos: ['noun', 'adj'],
+      inflections: ['fines'],
+    });
   });
 
   test('ignores POS entries that only name a letter', async () => {
