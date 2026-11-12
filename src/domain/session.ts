@@ -1,0 +1,112 @@
+import { cardIdOf, parseCardId, siblingOf } from './ids.ts';
+import { liveEvents } from './replay.ts';
+import type { Settings } from './settings.ts';
+import { studyDayEnd, studyDayStart } from './studyDay.ts';
+import type { CardState, Direction, ReviewLog, Word } from './types.ts';
+
+export interface QueueItem {
+  cardId: string;
+  word: Word;
+  direction: Direction;
+  isNew: boolean;
+}
+
+export interface DailySession {
+  queue: QueueItem[];
+  doneToday: number;
+  newToday: number;
+}
+
+const NEW = 0;
+const REVIEW = 2;
+
+const byDueThenId = (a: CardState, b: CardState): number =>
+  a.fsrs.dueAt.getTime() - b.fsrs.dueAt.getTime() ||
+  (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+
+export function buildDailySession(input: {
+  words: readonly Word[];
+  cards: readonly CardState[];
+  todayEvents: readonly ReviewLog[];
+  settings: Settings;
+  now: Date;
+}): DailySession {
+  const { words, cards, todayEvents, settings, now } = input;
+  const start = studyDayStart(now);
+  const end = studyDayEnd(now);
+  const startIso = start.toISOString();
+
+  const reviewedToday = new Set(
+    liveEvents(todayEvents)
+      .filter((e) => e.kind === 'review' && e.at >= startIso)
+      .map((e) => e.cardId),
+  );
+  const newToday = cards.filter(
+    (c) => c.introducedAt !== undefined && c.introducedAt >= startIso,
+  ).length;
+
+  const wordById = new Map(words.map((w) => [w.id, w]));
+  const cardById = new Map(cards.map((c) => [c.id, c]));
+  const usable = cards.filter((c) => !c.suspended && wordById.has(c.wordId));
+  const isLearning = (c: CardState) =>
+    c.fsrs.state !== NEW && c.fsrs.state !== REVIEW;
+
+  let due = usable
+    .filter(
+      (c) =>
+        (c.fsrs.state === REVIEW && c.fsrs.dueAt < end) ||
+        (isLearning(c) && c.fsrs.dueAt <= now),
+    )
+    .sort(byDueThenId);
+  if (settings.maxReviews !== null) {
+    const doneOld = [...reviewedToday].filter((id) => {
+      const introducedAt = cardById.get(id)?.introducedAt;
+      return introducedAt !== undefined && introducedAt < startIso;
+    }).length;
+    due = due.slice(0, Math.max(0, settings.maxReviews - doneOld));
+  }
+
+  const isNewCandidate = (wordId: string, direction: Direction): boolean => {
+    const row = cardById.get(cardIdOf(wordId, direction));
+    return row === undefined || (row.fsrs.state === NEW && !row.suspended);
+  };
+  const newCandidates: string[] = [];
+  for (const word of [...words].sort((a, b) => a.freqRank - b.freqRank)) {
+    if (isNewCandidate(word.id, 'es-en')) {
+      newCandidates.push(cardIdOf(word.id, 'es-en'));
+    }
+    const forward = cardById.get(cardIdOf(word.id, 'es-en'));
+    if (forward?.passedAt !== undefined && isNewCandidate(word.id, 'en-es')) {
+      newCandidates.push(cardIdOf(word.id, 'en-es'));
+    }
+  }
+
+  const later = usable
+    .filter((c) => isLearning(c) && c.fsrs.dueAt > now && c.fsrs.dueAt < end)
+    .sort(byDueThenId);
+
+  const candidates = [
+    ...due.map((c) => ({ cardId: c.id, isNew: false })),
+    ...newCandidates.map((cardId) => ({ cardId, isNew: true })),
+    ...later.map((c) => ({ cardId: c.id, isNew: false })),
+  ];
+
+  const queue: QueueItem[] = [];
+  const kept = new Set<string>();
+  let newBudget = Math.max(0, settings.newPerDay - newToday);
+  for (const { cardId, isNew } of candidates) {
+    const sibling = siblingOf(cardId);
+    if (reviewedToday.has(sibling) || kept.has(sibling) || kept.has(cardId)) {
+      continue;
+    }
+    if (isNew && newBudget === 0) continue;
+    const { wordId, direction } = parseCardId(cardId);
+    const word = wordById.get(wordId);
+    if (word === undefined) continue;
+    if (isNew) newBudget--;
+    kept.add(cardId);
+    queue.push({ cardId, word, direction, isNew });
+  }
+
+  return { queue, doneToday: reviewedToday.size, newToday };
+}
