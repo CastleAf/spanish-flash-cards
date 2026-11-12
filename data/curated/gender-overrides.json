@@ -3,5 +3,10 @@
     "lemma": "médico",
     "gender": "m",
     "reason": "Spain uses the separate feminine médica"
+  },
+  {
+    "lemma": "fin",
+    "gender": "m",
+    "reason": "Wiktionary's gender is 'm,f<l:archaic>' (no usable gender); modern Spanish uses el fin"
   }
 ]

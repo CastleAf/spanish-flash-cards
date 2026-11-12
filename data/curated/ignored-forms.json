@@ -1,0 +1,490 @@
+[
+  {
+    "form": "del",
+    "reason": "contraction of de + el (Wiktionary POS contraction); de and el are top-10 headwords and teach it"
+  },
+  {
+    "form": "al",
+    "reason": "contraction of a + el (Wiktionary POS contraction); a and el are top-10 headwords and teach it"
+  },
+  {
+    "form": "ok",
+    "reason": "English loan interjection from subtitles; Spain-Spanish learners get vale"
+  },
+  {
+    "form": "john",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "jack",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "the",
+    "reason": "English subtitle token"
+  },
+  {
+    "form": "sam",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "york",
+    "reason": "place name (New York)"
+  },
+  {
+    "form": "s",
+    "reason": "single letter"
+  },
+  {
+    "form": "michael",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "david",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "frank",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "charlie",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "tom",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "george",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "io",
+    "reason": "Italian pronoun from subtitles, not Spanish"
+  },
+  {
+    "form": "mike",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "peter",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "paul",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "ben",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "james",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "max",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "henry",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "tí",
+    "reason": "misspelling of ti (ti is a form of tú)"
+  },
+  {
+    "form": "jesús",
+    "reason": "personal name (also the sneeze interjection, a fixed expression)"
+  },
+  {
+    "form": "harry",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "mary",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "you",
+    "reason": "English subtitle token"
+  },
+  {
+    "form": "ia",
+    "reason": "subtitle noise (IA abbreviation or interjection), not a learner word"
+  },
+  {
+    "form": "bill",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "jimmy",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "londres",
+    "reason": "place name (London)"
+  },
+  {
+    "form": "jim",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "danny",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "nick",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "alex",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "steve",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "sarah",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "um",
+    "reason": "filler sound from subtitles"
+  },
+  {
+    "form": "fbi",
+    "reason": "abbreviation (FBI)"
+  },
+  {
+    "form": "jane",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "tommy",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "ray",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "billy",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "johnny",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "richard",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "eddie",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "mark",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "robert",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "chris",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "will",
+    "reason": "English subtitle token and personal name"
+  },
+  {
+    "form": "estan",
+    "reason": "misspelling of están (form of estar)"
+  },
+  {
+    "form": "ryan",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "américa",
+    "reason": "place name (America)"
+  },
+  {
+    "form": "jake",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "ei",
+    "reason": "interjection spelling of hey from subtitles, not standard Spanish"
+  },
+  {
+    "form": "francia",
+    "reason": "place name (France)"
+  },
+  {
+    "form": "bobby",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "martin",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "amy",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "inglaterra",
+    "reason": "place name (England)"
+  },
+  {
+    "form": "daniel",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "adam",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "and",
+    "reason": "English subtitle token"
+  },
+  {
+    "form": "kevin",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "m",
+    "reason": "single letter"
+  },
+  {
+    "form": "brian",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "eric",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "adn",
+    "reason": "abbreviation (ADN, DNA)"
+  },
+  {
+    "form": "mr",
+    "reason": "English abbreviation (Mr) from subtitles"
+  },
+  {
+    "form": "anna",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "kate",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "jerry",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "sr",
+    "reason": "abbreviation of señor; señor is a headword"
+  },
+  {
+    "form": "thomas",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "washington",
+    "reason": "place name"
+  },
+  {
+    "form": "andy",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "rachel",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "scott",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "in",
+    "reason": "English subtitle token"
+  },
+  {
+    "form": "fué",
+    "reason": "outdated spelling of fue (fue-form card exists)"
+  },
+  {
+    "form": "kim",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "larry",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "walter",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "emily",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "jason",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "jeff",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "matt",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "kelly",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "europa",
+    "reason": "place name (Europe)"
+  },
+  {
+    "form": "it",
+    "reason": "English subtitle token"
+  },
+  {
+    "form": "william",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "dave",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "sir",
+    "reason": "English form of address from dubbed subtitles"
+  },
+  {
+    "form": "laura",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "n",
+    "reason": "single letter"
+  },
+  {
+    "form": "grace",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "of",
+    "reason": "English subtitle token"
+  },
+  {
+    "form": "annie",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "alan",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "clark",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "carl",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "emma",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "carter",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "claire",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "ed",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "new",
+    "reason": "English subtitle token (New York)"
+  },
+  {
+    "form": "chicago",
+    "reason": "place name"
+  },
+  {
+    "form": "kyle",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "ted",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "simon",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "decírselo",
+    "reason": "decir plus clitics le/lo written as one word; decir is a headword"
+  },
+  {
+    "form": "roger",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "luke",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "gary",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "alice",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "lucy",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "okay",
+    "reason": "English spelling of ok from subtitles; Spain-Spanish learners get vale"
+  },
+  {
+    "form": "b",
+    "reason": "single letter"
+  },
+  {
+    "form": "josh",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "rose",
+    "reason": "personal name from subtitles"
+  },
+  {
+    "form": "susan",
+    "reason": "personal name from subtitles"
+  }
+]

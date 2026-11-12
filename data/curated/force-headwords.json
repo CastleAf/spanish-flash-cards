@@ -1,0 +1,27 @@
+[
+  {
+    "lemma": "muy",
+    "pos": "adv",
+    "reason": "core adverb 'very'; Wiktionary lists it only as an apocopic form of mucho"
+  },
+  {
+    "lemma": "tu",
+    "pos": "det",
+    "reason": "core possessive 'your'; Wiktionary lists it only as an apocopic form of tuyo"
+  },
+  {
+    "lemma": "os",
+    "pos": "pron",
+    "reason": "core Spain object pronoun 'you (all)'; Wiktionary lists it only as a form of vosotros"
+  },
+  {
+    "lemma": "vosotros",
+    "pos": "pron",
+    "reason": "core Spain subject pronoun 'you (all)'; Wiktionary tags its only sense archaic (Philippines)"
+  },
+  {
+    "lemma": "fin",
+    "pos": "noun",
+    "reason": "core noun 'end'; Wiktionary tags every sense archaic because the feminine gender is archaic"
+  }
+]

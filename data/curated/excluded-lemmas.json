@@ -290,5 +290,9 @@
   {
     "lemma": "video",
     "reason": "Latin American spelling; Spain writes vídeo"
+  },
+  {
+    "lemma": "mas",
+    "reason": "frequency artifact: subtitles writing 'más' without the accent"
   }
 ]
