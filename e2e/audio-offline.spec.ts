@@ -36,6 +36,7 @@ test('audio clips play from the cache offline, including range requests', async 
     const sw = readFileSync('dist/sw.js', 'utf8');
     expect(sw).toMatch(/cacheName:\s*"audio"/);
     expect(sw).toMatch(/RangeRequestsPlugin/);
+    expect(sw).toMatch(/"content-type":\s*"audio\/mpeg"/);
   }
 });
 

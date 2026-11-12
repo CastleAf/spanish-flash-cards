@@ -46,7 +46,10 @@ export default defineConfig({
             handler: 'CacheFirst',
             options: {
               cacheName: 'audio',
-              cacheableResponse: { statuses: [200] },
+              cacheableResponse: {
+                statuses: [200],
+                headers: { 'content-type': 'audio/mpeg' },
+              },
               rangeRequests: true,
             },
           },

@@ -38,6 +38,7 @@ test-results
 # Pipeline downloads
 data/raw/*
 !data/raw/manifest.json
+public/audio/*.tmp
 
 # Superpowers scratch space (plans' workspaces, voice samples)
 .superpowers/
