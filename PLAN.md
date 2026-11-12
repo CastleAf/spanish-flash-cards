@@ -149,9 +149,14 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
     data/          loaders for word chunks
 /pipeline          data scripts: fetch → lemmatise → enrich → audio → build
 /data
-  raw/             downloaded sources (gitignored)
+  raw/             downloaded sources (gitignored, except manifest.json)
+  interim/         ranked lemmas and irregular-form candidates (generated)
+  enrich/          enrichment batch inputs (generated)
   enriched/        reviewed batch JSON (committed)
-  curated/         hand-curated inputs (key irregular forms, retired IDs)
+  review/          spot-check review sheet (generated)
+  curated/         hand-curated inputs: irregular-forms, excluded-lemmas,
+                   kept-homographs, gender-overrides, force-headwords,
+                   ignored-forms, retired (JSON)
   SOURCES.md       licences and attribution
 /docs              design mockups, decisions
 PLAN.md
@@ -177,7 +182,7 @@ interface Word {
   en: string[];            // ["dog"]; first = primary
   enNote?: string;         // disambiguation, e.g. "(financial institution)"
   cefr: CEFR;
-  topics: string[];        // from a fixed taxonomy (~40 topics)
+  topics: string[];        // from a fixed taxonomy (28 topics)
   freqRank: number;        // 1 = most frequent
   example: { es: string; en: string };
   audio?: { word: string; example: string }; // hashed file names; added by the audio pipeline (Phase 1b)
@@ -221,16 +226,16 @@ interface Settings { newPerDay; maxReviews; retention; autoplay; accentMode; the
 
 The pipeline runs locally, and its output is committed so the build is deterministic.
 
-1. **Frequency source:** a Spanish frequency list (candidate: `hermitdave/FrequencyWords` from OpenSubtitles 2018, which is conversational and fits a speaking focus; licence to verify), cross-checked with a written-corpus list.
+1. **Frequency source:** `hermitdave/FrequencyWords` from OpenSubtitles 2018, which is conversational and fits a speaking focus (licence verified: CC BY-SA 4.0). The cross-check with a written-corpus list is deferred to Phase 5.
 2. **Lemmatisation and filtering:** map forms to lemmas using Wiktionary "form-of" data (kaikki.org extract) and/or spaCy `es_core_news`. Drop proper nouns and junk. Keep a curated list of **key irregular forms** (~100–200: `hay`, `fue`, `voy`, `tengo`, `dijo`, …) as `formOf` cards. Rank by summed frequency.
 3. **Base lexical data from Wiktionary (kaikki.org):** POS, gender, plural/feminine forms, and verb conjugations (used later for grammar).
 4. **LLM enrichment (Claude Code, batches of ~200):** EN translations, disambiguation, CEFR level, topics (from the fixed taxonomy), and one natural es-ES example sentence with its translation. Rules: Spain usage (`vosotros`, `ordenador`, `móvil`, `coche`), sentences of 5–12 words, and a vocabulary level of the sentence ≤ the word's level.
-5. **Validation (`pipeline/validate.ts`):** a zod schema, unique IDs, valid topic/CEFR values, an article/gender consistency check, the example must contain the word or a form of it, sentence length limits. Batches that fail are fixed before commit.
-6. **Audio (Azure Speech, es-ES neural voice, e.g. `es-ES-ElviraNeural`):** generate word and example MP3s (mono, 48 kbps); file name = hash(text + voice + settings), so regeneration is idempotent; upload to R2. Budget: ~10k words (~70k chars) plus ~10k sentences (~400k chars) is about 470k chars, close to the free tier's 500k/month, so it's spread over 2 months together with the extra irregular forms. The first 1,000 words fit easily.
+5. **Validation (`pipeline/lib/validate.ts`):** a zod schema, unique IDs, valid topic/CEFR values, an article/gender consistency check, the example must contain the word or a form of it, sentence length limits. Batches that fail are fixed before commit.
+6. **Audio (Azure Speech, es-ES neural voice, e.g. `es-ES-ElviraNeural`):** generate word and example MP3s (mono, 48 kbps); file name = hash(text + voice + settings), so regeneration is idempotent; served as static assets with the app (R2 later, see Phase 5). Budget: ~10k words (~70k chars) plus ~10k sentences (~400k chars) is about 470k chars, close to the free tier's 500k/month, so it's spread over 2 months together with the extra irregular forms. The first 1,000 words fit easily.
 7. **Build:** emit `words-0001-1000.json`, `words-1001-2000.json`, … plus `index.json` (search index) into `public/data/`.
 
 ### 6.1 Scale plan
-1,000 (MVP) → 2,000 → 5,000 → 10,000 lemmas. Each step is a pipeline run, a review pass, and a data-version bump. Adding words never resets progress, because word IDs are stable. Word IDs are never deleted or renamed: a word that has to go is marked retired and hidden, so existing progress for it isn't orphaned.
+1,000 (MVP) → 2,000 → 5,000 → 10,000 lemmas. Each step is a pipeline run, a review pass, and a data-version bump. Adding words never resets progress, because word IDs are stable. Word IDs are never deleted or renamed: a word that has to go is removed from the build and listed in `data/curated/retired.json` (a retired ID can never come back), and the app must handle card states whose word no longer exists.
 
 ### 6.2 Quality control
 - I spot-check about 10% of each batch, plus every A1/A2 word.
@@ -241,7 +246,7 @@ The fixed taxonomy (28 topics) lives in `pipeline/taxonomy.ts`; each word has 1�
 
 ### 6.4 Licensing (important for going public or paid)
 - **Wiktionary/kaikki** data is CC BY-SA. Anything derived from it is **share-alike**: the *word dataset* must stay CC BY-SA (with attribution), while the **app code can remain proprietary**. This is fine for a paid app, but the dataset itself can't be locked down.
-- **Frequency list:** licence to be checked before use.
+- **Frequency list:** FrequencyWords is CC BY-SA 4.0 (verified).
 - **Azure TTS output:** commercial use is allowed under the Azure terms (to verify at that point).
 - LLM-generated translations and sentences: no third-party licence issues.
 - All of this goes in `data/SOURCES.md` and the in-app "About & credits" screen.
@@ -278,6 +283,7 @@ Split in two plans (2026-11-11):
 
 ### Phase 5 — Content scale-up
 - 2k → 5k → 10k lemmas through the pipeline; lazy-loaded chunks; audio generation spread over the free-tier months.
+- Cross-check the frequency ranking with a written-corpus list (deferred from §6 step 1).
 - Before audio passes ~18,000 files: move it to an R2 bucket on a custom domain (the `r2.dev` URL is rate-limited and not for production) with CORS allowing the app origin.
 
 ### Phase 6 — Grammar
