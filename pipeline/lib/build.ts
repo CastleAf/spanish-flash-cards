@@ -98,10 +98,18 @@ export function checkIdStability(
 ): string[] {
   const current = new Set(currentIds);
   const gone = new Set(retired);
-  return previousIds
-    .filter((id) => !current.has(id) && !gone.has(id))
-    .map(
-      (id) =>
-        `${id}: missing from the new build and not in data/curated/retired.json`,
-    );
+  return [
+    ...previousIds
+      .filter((id) => !current.has(id) && !gone.has(id))
+      .map(
+        (id) =>
+          `${id}: missing from the new build and not in data/curated/retired.json`,
+      ),
+    ...currentIds
+      .filter((id) => gone.has(id))
+      .map(
+        (id) =>
+          `${id}: listed in data/curated/retired.json but present in the new build`,
+      ),
+  ];
 }

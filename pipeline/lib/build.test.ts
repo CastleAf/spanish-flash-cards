@@ -210,3 +210,9 @@ test('a dropped id fails unless retired', () => {
   ]);
   expect(checkIdStability(['a-n', 'b-v'], ['a-n'], ['b-v'])).toEqual([]);
 });
+
+test('a retired id cannot come back', () => {
+  expect(checkIdStability(['a-n'], ['a-n', 'b-v'], ['b-v'])).toEqual([
+    'b-v: listed in data/curated/retired.json but present in the new build',
+  ]);
+});

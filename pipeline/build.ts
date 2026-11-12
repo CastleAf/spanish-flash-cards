@@ -39,17 +39,21 @@ errors.push(...built.errors);
 errors.push(...validateWords(built.words, built.inflectionsById));
 
 const indexPath = 'public/data/index.json';
-if (existsSync(indexPath)) {
-  const previous = (read(indexPath) as { id: string }[]).map((e) => e.id);
-  const retired = read('data/curated/retired.json') as string[];
-  errors.push(
-    ...checkIdStability(
-      previous,
-      built.words.map((w) => w.id),
-      retired,
-    ),
+const hasBaseline = existsSync(indexPath);
+const previous = hasBaseline
+  ? (read(indexPath) as { id: string }[]).map((e) => e.id)
+  : [];
+if (!hasBaseline)
+  console.log(
+    `no previous ${indexPath}: ID stability is checked against retired.json only`,
   );
-}
+errors.push(
+  ...checkIdStability(
+    previous,
+    built.words.map((w) => w.id),
+    read('data/curated/retired.json') as string[],
+  ),
+);
 
 if (errors.length > 0) {
   console.error(errors.join('\n'));
