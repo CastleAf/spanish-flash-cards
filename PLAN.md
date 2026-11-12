@@ -1,6 +1,6 @@
 # Spanish Flash Cards — Plan
 
-> Status: **Phase 1b done** · Last updated: 2026-11-12
+> Status: **Phase 2a done** · Last updated: 2026-11-12
 > Owner: CastleAf · Repo: `CastleAf/spanish-flash-cards`
 
 A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
@@ -17,7 +17,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 | Data storage | Local-first (IndexedDB) with export/import; login + cloud sync in a later phase |
 | Card direction | Both directions, scheduled separately: ES→EN (recognise) and EN→ES (produce) |
 | Grading | Swipe: left = forgot, right = knew it, up = too easy |
-| Scheduling | FSRS (`ts-fsrs`) |
+| Scheduling | FSRS-7 via `ts-fsrs` 6.0.0 `DefaultScheduler` (pinned exactly; fuzz on, seeded per card). Learning steps 1m, 10m; relearning step 10m. A new card rated Again is due in 1 minute, and rated Good in 5 days. A Review card rated Again goes to relearning and comes back in about 80 minutes |
 | Session modes | Daily review · Endless random practice · Practice by topic/level · Typed answer / quiz |
 | Dataset | Scripted pipeline: open sources + LLM enrichment, versioned JSON in repo |
 | Word unit | Lemmas + key irregular forms as their own cards (`hay`, `fue`, `voy`…) |
@@ -40,6 +40,13 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 - **"Known" status (word list):** a card is `known` when it is in FSRS `Review` state with a scheduled interval ≥ 21 days, or was marked known manually. `learning` = FSRS `Learning`/`Relearning`, or `Review` under 21 days.
 - **EN→ES card unlock:** the production card for a word is introduced only after its ES→EN card's first successful review, so beginners aren't overloaded.
 - **Sibling burying:** the two directions of the same word are never shown on the same day.
+- **"I already know this" and manual mark-known** are word-level: one event per direction, both with the same time. Each card is pushed 180 days out. Marking known doesn't use up the new-card budget. A later `Again` clears the mark.
+- **Daily queue order:**
+  1. Due reviews, most overdue first: Review-state cards due before the next 04:00, plus (re)learning cards due now.
+  2. New cards in frequency order (ES→EN before EN→ES at equal rank), capped at new-per-day minus the cards introduced today.
+  3. (Re)learning cards due later today, soonest first, so "it comes back later today" holds and the session can finish in one sitting.
+
+  Then siblings are buried: a card is dropped if its sibling has a live review today or appears earlier in the queue. Suspended cards and cards whose word was retired are skipped. Max reviews (when set) caps part 1, minus the reviews already done today. A card reviewed today counts toward the cap unless it was introduced today.
 - **Swipe → FSRS rating:** left = `Again`, right = `Good`, up = `Easy` (`Hard` is not used).
 - **Practice modes and the schedule:** Endless / topic practice only update FSRS when the card is actually due; otherwise they're "free practice" and are logged but don't reschedule. Typed/quiz answers in the daily session map to: wrong → `Again`, correct (or accent-flagged) → `Good`.
 - **Target retention:** 90% (FSRS `request_retention = 0.9`, setting 80–95%).
@@ -95,7 +102,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 
 ### 2.8 Settings and data
 - **F29** Settings: new/day, max reviews, retention, audio autoplay, accent strictness, and theme (light/dark/system).
-- **F30** Export/import all progress as a JSON file (the backup before sync exists). A reminder appears if no backup has been made in 14 days.
+- **F30** Export/import all progress as a JSON file (the backup before sync exists). A reminder appears if no backup has been made in 14 days (the reminder is built in Phase 4; Phase 2 ships export/import only).
 
 ### 2.9 Backlog (ideas, not planned)
 - **Icons on cards.** Dropped from the plan on 2026-11-11: they add little and risk cluttering the card. If revisited: commercial-safe sets only (OpenMoji, CC BY-SA 4.0, attribution required; Twemoji, CC BY 4.0; Noto Emoji, Apache 2.0 / OFL), never ARASAAC (non-commercial licence); only concrete nouns and actions would get one, matched by the LLM from OpenMoji's tags with a manual review pass, plus a setting to hide them.
@@ -146,7 +153,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 ```
 
 ### 4.1 Tech stack
-- **App:** Vite, React 19, TypeScript (strict), Tailwind CSS, React Router, Zustand (UI state), Dexie + `dexie-react-hooks` (persistence), `ts-fsrs` (scheduling), `vite-plugin-pwa` / Workbox (offline), Motion (formerly Framer Motion) or `@use-gesture/react` (swipe).
+- **App:** Vite, React 19, TypeScript (strict), Tailwind CSS, React Router, Zustand (UI state), Dexie + `dexie-react-hooks` (persistence), `ts-fsrs` v6 (scheduling, pinned exactly), `vite-plugin-pwa` / Workbox (offline), Motion (formerly Framer Motion) or `@use-gesture/react` (swipe).
 - **Pipeline:** Node + TypeScript scripts (`tsx`), `zod` for schema validation, the Azure Speech SDK/REST for TTS, and the R2 upload via the S3-compatible API.
 - **Quality:** Vitest, Testing Library, Playwright (WebKit iPhone profile), oxlint (typescript-eslint doesn't support TypeScript 7 yet), Prettier, GitHub Actions.
 - **Later:** Supabase (auth + Postgres + RLS), a Cloudflare Worker for Web Push (VAPID).
@@ -210,27 +217,42 @@ interface CardState {           // one per (word, direction); a cache, rebuildab
   id: string;                   // `${wordId}:${'es-en' | 'en-es'}`
   wordId: string;
   direction: 'es-en' | 'en-es';
-  fsrs: FSRSCard;               // due, stability, difficulty, reps, lapses, state (New/Learning/Review/Relearning), last_review
+  fsrs: FSRSCard;               // the ts-fsrs v6 card (camelCase, real Date fields): due, stability, difficulty, reps, lapses, state (New/Learning/Review/Relearning), lastReview
   suspended: boolean;
-  markedKnown: boolean;         // "I already know this" / "mark as known"
+  markedKnown: boolean;         // "I already know this" / "mark as known"; cleared by a later 'again'
   leech: boolean;               // fsrs.lapses >= 8
+  introducedAt?: string;        // `at` of the first live scheduled review made while the card was in FSRS New state; counts new cards per day
+  passedAt?: string;            // `at` of the first live good/easy review or mark-known; passedAt on the ES→EN card unlocks the EN→ES card
 }
+// Rows are lazy: a CardState row exists only once the card has at least one live event. A word with no row is new.
+// Replay derives introducedAt and passedAt. A marked-known card's first real review therefore doesn't count as a new card, and a reset card counts again when next reviewed.
 // Word-list status (new / learning / known / suspended) is derived from the fields above (see §1 defaults), not stored.
 interface ReviewLog {           // append-only event log; the source of truth for sync and stats
   id: string;                   // uuid
   cardId: string;
   kind: 'review' | 'mark-known' | 'reset' | 'suspend' | 'unsuspend' | 'undo';
   rating?: 'again' | 'good' | 'easy';   // kind = 'review'
-  undoes?: string;              // kind = 'undo': id of the event it cancels (F3 undo never deletes a row)
-  mode: 'daily' | 'endless' | 'topic' | 'typed' | 'mc' | 'listening';
-  scheduled: boolean;           // did it update FSRS?
+  undoes?: string;              // kind = 'undo': id of the event it cancels (F3 undo never deletes a row); an undo carries its target's cardId
+  mode: 'daily' | 'endless' | 'topic' | 'typed' | 'mc' | 'listening' | 'placement' | 'manual';  // placement = placement sort; manual = word-list actions
+  scheduled: boolean;           // did it update FSRS? True for every Phase 2 event; replay ignores 'review' events with false (Phase 3 free practice)
   retention: number;            // request_retention in effect, so replay reproduces the same due dates
   answerMs: number;
   at: string;                   // ISO timestamp
   deviceId: string;
 }
-interface Settings { newPerDay; maxReviews; retention; autoplay; accentMode; theme; … }
+interface Settings {            // Dexie `meta` row `settings`
+  newPerDay: number;            // default 10, range 0–50
+  maxReviews: number | null;    // default null (unlimited), or 0–9999
+  retention: number;            // default 0.90, range 0.80–0.95, two decimals
+  autoplay: boolean;            // default true
+}
+// The theme stays in localStorage (`sfc.theme`, read before paint). accentMode waits for Phase 3.
 ```
+**Mark known, reset, suspend, unsuspend** are word-level: one event per direction, all with the same `at`. Replay applies mark-known as an Easy review, then pushes `due` to `at` + 180 days (`scheduledDays = 180`), leaving FSRS's memory state untouched.
+
+**Undo** removes the latest live *action*: every live non-undo event that shares the newest `at`. All events of one action carry the same `at`. Undoing an undo is a no-op (there is no redo).
+
+**Replay and the FSRS version:** fuzz is seeded by `cardId + reps`, so replay is deterministic. A different `ts-fsrs` version can change replayed due dates, so the version is pinned exactly and upgrading it needs a migration note.
 **Sync strategy (Phase 7):** events are append-only and globally unique. Sync means uploading/downloading events and **replaying FSRS** from them (in `at` order, skipping undone events) to rebuild card state. That gives conflict-free merging across devices with no "last write wins" bugs. Every action that changes a card (not just reviews) must therefore be an event, from Phase 2 onward.
 
 ---
@@ -256,7 +278,7 @@ The pipeline runs locally, and its output is committed so the build is determini
 
 ### 6.2 Quality control
 - I spot-check about 10% of each batch, plus every A1/A2 word.
-- An in-app **"Report a problem"** button on each card writes to a local list, which can be exported into the next pipeline pass.
+- An in-app **"Report a problem"** button on each card writes to a local list, which can be exported into the next pipeline pass. (Moved to Phase 5, when the dataset grows; until then I fix problems directly in the data.)
 
 ### 6.3 Topic taxonomy
 The fixed taxonomy (28 topics) lives in `pipeline/taxonomy.ts`; each word has 1–3 of them.
@@ -285,22 +307,27 @@ Split in two plans (2026-11-11):
 - **1b — Audio:** step 6 of §6 (Azure TTS, voice chosen from samples), served as static assets with the app; verified with offline playback on the iPhone via the temporary `/audio-check.html` page (airplane mode, after a force-quit). Voice: Elvira, chosen from samples on 2026-11-12. ✅ Done when every word and example in the chunk has audio.
 
 ### Phase 2 — MVP: core loop (first real daily use)
-- Dexie schema, FSRS scheduler wrapper, session builder (due + new, sibling burying, EN→ES unlock).
-- Card UI: flip, swipe left/right/up, undo, audio (autoplay + replay + slow), example, gender/POS.
-- "I already know this" on new cards; Done screen with a summary.
-- Word list with search, filters, statuses, and a detail page.
-- Settings and export/import; the iOS install sheet; `storage.persist()`.
+Split in three plans (2026-11-12):
+- **2a — Core (✅ done):** a UI-free study core on branch `phase-2a-core`: `src/domain/` (types, ids, study day, settings, scheduler, replay, status, session), `src/db/` (Dexie, atomic `appendEvents`, undo, the daily-session query) and the word loader. Dependencies added: `ts-fsrs` 6.0.0 (exact), `dexie`, `fake-indexeddb` (dev). It changes nothing visible except the audio cache header check.
+- **2b — Review:** card UI (flip, swipe left/right/up, undo, audio with autoplay + replay + slow, example, gender/POS), "I already know this", the placement sort UI, the Today screen with a Done summary, and deleting `public/audio-check.html`.
+- **2c — Word list and settings:** word list with search, filters, statuses, leech flag and a detail page; settings; export/import; the iOS install sheet; `storage.persist()`.
+
+In the MVP: the F7 leech flag and the placement sort (§8 item 1). Moved out: the F30 backup reminder (Phase 4) and "Report a problem" (Phase 5).
+
+Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, session builder (due + new, sibling burying, EN→ES unlock); card UI; "I already know this"; Done screen; word list; settings and export/import; the iOS install sheet; `storage.persist()`.
 - ✅ Done when I can do daily reviews offline on my iPhone for a week without issues.
 
 #### Carried over into Phase 2 (raise these when planning it)
 **Audio, verified in production on 2026-11-12:**
-- **Fix first:** a missing `/audio/*.mp3` returns `200 text/html` (Cloudflare's SPA fallback). The Workbox audio route accepts any 200, so it could cache HTML as a clip. Add `headers: { 'content-type': 'audio/mpeg' }` to `cacheableResponse` in `vite.config.ts`.
+- ✅ Done in Phase 2a: a missing `/audio/*.mp3` returns `200 text/html` (Cloudflare's SPA fallback), and the Workbox audio route accepted any 200. `cacheableResponse` in `vite.config.ts` now requires `headers: { 'content-type': 'audio/mpeg' }`.
+- **For 2b:** `cache.add()` stores any 2xx response, including the SPA's HTML fallback for a missing clip. The player must check `content-type: audio/mpeg` before caching (`fetch` + `cache.put`).
+- **For 2b:** run undo calls one at a time. Overlapping `undoLast` calls target the same action.
 - Cloudflare static assets ignore `Range` and always return 200. Playback works only because the service worker answers ranges from its cache. The player must therefore store the whole file with `(await caches.open('audio')).add(url)` first (not a bare `fetch`, which races the cache write), and call `play()` synchronously inside the tap when the clip is cached, catching and showing any rejection. See `public/audio-check.html` and spec `docs/superpowers/specs/2026-11-12-phase-1b-audio-design.md` §5.1.
 - Delete `public/audio-check.html` once the card UI plays audio. The audio route and the word-JSON precache stay.
 - Retest offline playback in the **installed** Home Screen app. Phase 1b only tested Safari, and an installed app's storage is separate from Safari's.
 
 **Deferred audio-pipeline minors** (from the Phase 1b review; fix only if wanted):
-- `public/audio/*.tmp` is not git-ignored.
+- ✅ Done in Phase 2a: `public/audio/*.tmp` is now git-ignored.
 - The missing-credential message names both env vars, not just the missing one.
 - A DNS or network error (e.g. a mistyped region) gives a bare "fetch failed", and the run summary isn't printed on failure.
 - Orphans are deleted before generation, and any non-mp3 entry counts as an orphan (a subdirectory would throw).
@@ -343,14 +370,14 @@ Split in two plans (2026-11-11):
 ---
 
 ## 8. Suggestions (included above, highlighted here)
-1. **"I already know this"** on new cards, so the top 1,000 doesn't bore you if you aren't a total beginner. A quick **placement sort** (swipe through 100 words: know/don't know) could seed the schedule.
+1. **"I already know this"** on new cards, so the top 1,000 doesn't bore you if you aren't a total beginner. A quick **placement sort** (swipe through 100 words: know/don't know) seeds the schedule. It is in the MVP (UI in Phase 2b).
 2. **EN→ES unlocked after ES→EN**, plus **sibling burying**, so the two directions don't make each other trivial.
-3. **Leech detection** for words that won't stick, which can get a custom mnemonic note.
+3. **Leech detection** for words that won't stick, which can get a custom mnemonic note. The flag is in the MVP.
 4. **Slow audio** on long-press; **listening mode**.
 5. **Accent helper row** in typed mode (iOS keyboards make `ñ` and accents slow to type).
-6. **Report a problem** per card, feeding the next pipeline pass.
+6. **Report a problem** per card, feeding the next pipeline pass (Phase 5).
 7. **Review logs as the source of truth**, which makes later sync and stats much easier.
-8. **Backup reminder** until cloud sync exists, because iOS storage isn't guaranteed.
+8. **Backup reminder** until cloud sync exists, because iOS storage isn't guaranteed (Phase 4; Phase 2 has export/import only).
 9. A Spain-specific touch: example sentences use *vosotros* and Peninsular vocabulary, and the voice uses *distinción* (`z`/`c` = θ).
 
 ---
@@ -378,7 +405,7 @@ Split in two plans (2026-11-11):
 ---
 
 ## 11. Open questions (non-blocking)
-- What's your current Spanish level? It decides whether the placement sort is worth building in the MVP.
+- ~~What's your current Spanish level?~~ Resolved 2026-11-12: the placement sort is in the MVP.
 - ~~Your preferred TTS voice?~~ Resolved 2026-11-12: Elvira (`es-ES-ElviraNeural`), one voice for words and examples.
 - The app name/branding for the public version ("Spanish Flash Cards" for now).
-- Do you want CEFR levels and topics visible on the front of the card, or only on the back?
+- ~~Do you want CEFR levels and topics visible on the front of the card, or only on the back?~~ Resolved by the visual spec: a level chip on the front.
