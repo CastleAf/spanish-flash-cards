@@ -583,6 +583,20 @@
     }
   },
   {
+    "id": "tu-det",
+    "en": [
+      "your"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "¿Me dejas tu bolígrafo un momento, por favor?",
+      "en": "Can I borrow your pen for a moment, please?"
+    }
+  },
+  {
     "id": "esto-pron",
     "en": [
       "this",
@@ -639,6 +653,21 @@
     "example": {
       "es": "Esta noche vemos una película en casa.",
       "en": "Tonight we're watching a film at home."
+    }
+  },
+  {
+    "id": "bueno-adj",
+    "en": [
+      "good",
+      "kind"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Este restaurante es muy bueno y barato.",
+      "en": "This restaurant is very good and cheap."
     }
   },
   {
@@ -700,21 +729,6 @@
     "example": {
       "es": "¿Tú vienes a la fiesta esta noche?",
       "en": "Are you coming to the party tonight?"
-    }
-  },
-  {
-    "id": "bueno-adj",
-    "en": [
-      "good",
-      "kind"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "describing-things"
-    ],
-    "example": {
-      "es": "Este restaurante es muy bueno y barato.",
-      "en": "This restaurant is very good and cheap."
     }
   },
   {
@@ -795,6 +809,20 @@
     }
   },
   {
+    "id": "muy-adv",
+    "en": [
+      "very"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "quantities-measures"
+    ],
+    "example": {
+      "es": "El café de este bar está muy bueno.",
+      "en": "The coffee in this bar is very good."
+    }
+  },
+  {
     "id": "aquel-det",
     "en": [
       "that (over there)"
@@ -854,6 +882,20 @@
     }
   },
   {
+    "id": "dar-v",
+    "en": [
+      "to give"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Mi abuela siempre me da caramelos.",
+      "en": "My grandmother always gives me sweets."
+    }
+  },
+  {
     "id": "cuando-adv",
     "en": [
       "when"
@@ -879,20 +921,6 @@
     "example": {
       "es": "Ese coche es de mi hermano.",
       "en": "That car is my brother's."
-    }
-  },
-  {
-    "id": "dar-v",
-    "en": [
-      "to give"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "daily-routine"
-    ],
-    "example": {
-      "es": "Mi abuela siempre me da caramelos.",
-      "en": "My grandmother always gives me sweets."
     }
   },
   {
@@ -1283,6 +1311,21 @@
       "en": "I don't have time to eat today."
     },
     "article": "el"
+  },
+  {
+    "id": "alguno-det",
+    "en": [
+      "some",
+      "any"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "¿Tienes alguna pregunta sobre el examen?",
+      "en": "Do you have any questions about the exam?"
+    }
   },
   {
     "id": "crear-v",
@@ -1801,6 +1844,20 @@
     }
   },
   {
+    "id": "ahí-adv",
+    "en": [
+      "there"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "Deja la bolsa ahí, en el suelo.",
+      "en": "Leave the bag there, on the floor."
+    }
+  },
+  {
     "id": "poco-det",
     "en": [
       "little",
@@ -1877,35 +1934,6 @@
     "example": {
       "es": "Trabajo hasta las ocho de la tarde.",
       "en": "I work until eight in the evening."
-    }
-  },
-  {
-    "id": "ahí-adv",
-    "en": [
-      "there"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "movement-position"
-    ],
-    "example": {
-      "es": "Deja la bolsa ahí, en el suelo.",
-      "en": "Leave the bag there, on the floor."
-    }
-  },
-  {
-    "id": "alguno-det",
-    "en": [
-      "some",
-      "any"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "function-words"
-    ],
-    "example": {
-      "es": "¿Tienes alguna pregunta sobre el examen?",
-      "en": "Do you have any questions about the exam?"
     }
   },
   {
@@ -2269,6 +2297,22 @@
     "article": "el"
   },
   {
+    "id": "después-adv",
+    "en": [
+      "after",
+      "later",
+      "afterwards"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Después de comer, doy un paseo.",
+      "en": "After lunch, I go for a walk."
+    }
+  },
+  {
     "id": "tal-adj",
     "en": [
       "such"
@@ -2325,22 +2369,6 @@
     "example": {
       "es": "Hoy vamos a comer fuera.",
       "en": "Today we're going to eat out."
-    }
-  },
-  {
-    "id": "después-adv",
-    "en": [
-      "after",
-      "later",
-      "afterwards"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "time-dates"
-    ],
-    "example": {
-      "es": "Después de comer, doy un paseo.",
-      "en": "After lunch, I go for a walk."
     }
   },
   {
@@ -2484,6 +2512,21 @@
     }
   },
   {
+    "id": "dinero-n",
+    "en": [
+      "money"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "shopping-money"
+    ],
+    "example": {
+      "es": "No tengo dinero para el cine.",
+      "en": "I don't have money for the cinema."
+    },
+    "article": "el"
+  },
+  {
     "id": "hijo-n",
     "en": [
       "son",
@@ -2496,21 +2539,6 @@
     "example": {
       "es": "Mi hijo tiene cinco años.",
       "en": "My son is five years old."
-    },
-    "article": "el"
-  },
-  {
-    "id": "dinero-n",
-    "en": [
-      "money"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "shopping-money"
-    ],
-    "example": {
-      "es": "No tengo dinero para el cine.",
-      "en": "I don't have money for the cinema."
     },
     "article": "el"
   },
@@ -2594,22 +2622,6 @@
     }
   },
   {
-    "id": "buscar-v",
-    "en": [
-      "to look for",
-      "to search for",
-      "to pick up"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "daily-routine"
-    ],
-    "example": {
-      "es": "Busco mis gafas por toda la casa.",
-      "en": "I'm looking for my glasses all over the house."
-    }
-  },
-  {
     "id": "vale-n",
     "en": [
       "OK",
@@ -2625,6 +2637,22 @@
       "en": "OK, see you at eight."
     },
     "pos": "interj"
+  },
+  {
+    "id": "buscar-v",
+    "en": [
+      "to look for",
+      "to search for",
+      "to pick up"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "daily-routine"
+    ],
+    "example": {
+      "es": "Busco mis gafas por toda la casa.",
+      "en": "I'm looking for my glasses all over the house."
+    }
   },
   {
     "id": "espera-n",
@@ -2669,6 +2697,21 @@
     "example": {
       "es": "Hay un banco allí, al lado del bar.",
       "en": "There's a bank there, next to the bar."
+    }
+  },
+  {
+    "id": "quizá-adv",
+    "en": [
+      "perhaps",
+      "maybe"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "Quizá llueva mañana por la tarde.",
+      "en": "Perhaps it will rain tomorrow afternoon."
     }
   },
   {
@@ -2812,21 +2855,6 @@
     }
   },
   {
-    "id": "luego-adv",
-    "en": [
-      "later",
-      "then"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "time-dates"
-    ],
-    "example": {
-      "es": "Hasta luego, nos vemos mañana.",
-      "en": "See you later, see you tomorrow."
-    }
-  },
-  {
     "id": "papá-n",
     "en": [
       "dad"
@@ -2840,6 +2868,21 @@
       "en": "Dad, will you take me to school?"
     },
     "article": "el"
+  },
+  {
+    "id": "luego-adv",
+    "en": [
+      "later",
+      "then"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Hasta luego, nos vemos mañana.",
+      "en": "See you later, see you tomorrow."
+    }
   },
   {
     "id": "hoy-adv",
@@ -2994,51 +3037,5 @@
       "en": "Wash your hands before eating."
     },
     "article": "la"
-  },
-  {
-    "id": "mío-pron",
-    "en": [
-      "mine"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "function-words"
-    ],
-    "example": {
-      "es": "Ese libro no es tuyo, es mío.",
-      "en": "That book isn't yours, it's mine."
-    }
-  },
-  {
-    "id": "mierda-n",
-    "en": [
-      "shit",
-      "crap"
-    ],
-    "cefr": "B1",
-    "topics": [
-      "describing-things",
-      "communication"
-    ],
-    "example": {
-      "es": "Este móvil es una mierda, no funciona bien.",
-      "en": "This mobile is shit, it doesn't work properly."
-    },
-    "article": "la"
-  },
-  {
-    "id": "conmigo-adv",
-    "en": [
-      "with me"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "function-words"
-    ],
-    "example": {
-      "es": "¿Quieres venir al cine conmigo?",
-      "en": "Do you want to come to the cinema with me?"
-    },
-    "pos": "pron"
   }
 ]

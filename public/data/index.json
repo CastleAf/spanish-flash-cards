@@ -1,0 +1,7148 @@
+[
+  {
+    "id": "de-prep",
+    "lemma": "de",
+    "en": "of",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "que-conj",
+    "lemma": "que",
+    "en": "that",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "no-adv",
+    "lemma": "no",
+    "en": "no",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "a-prep",
+    "lemma": "a",
+    "en": "to",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "la-det",
+    "lemma": "la",
+    "en": "the",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ser-v",
+    "lemma": "ser",
+    "en": "to be",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "el-det",
+    "lemma": "el",
+    "en": "the",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "estar-v",
+    "lemma": "estar",
+    "en": "to be",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "y-conj",
+    "lemma": "y",
+    "en": "and",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "es-form",
+    "lemma": "es",
+    "en": "he/she/it is",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "en-prep",
+    "lemma": "en",
+    "en": "in",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "lo-pron",
+    "lemma": "lo",
+    "en": "it",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "un-det",
+    "lemma": "un",
+    "en": "a",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tener-v",
+    "lemma": "tener",
+    "en": "to have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "por-prep",
+    "lemma": "por",
+    "en": "for",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "qué-det",
+    "lemma": "qué",
+    "en": "what",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "me-pron",
+    "lemma": "me",
+    "en": "me",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "una-pron",
+    "lemma": "una",
+    "en": "one",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "haber-v",
+    "lemma": "haber",
+    "en": "to have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "e-conj",
+    "lemma": "e",
+    "en": "and",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "los-pron",
+    "lemma": "los",
+    "en": "them",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "se-pron",
+    "lemma": "se",
+    "en": "himself",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "te-pron",
+    "lemma": "te",
+    "en": "you",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "con-prep",
+    "lemma": "con",
+    "en": "with",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hacer-v",
+    "lemma": "hacer",
+    "en": "to do",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "para-prep",
+    "lemma": "para",
+    "en": "for",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "poder-v",
+    "lemma": "poder",
+    "en": "can",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ir-v",
+    "lemma": "ir",
+    "en": "to go",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mi-det",
+    "lemma": "mi",
+    "en": "my",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "está-form",
+    "lemma": "está",
+    "en": "he/she/it is",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "querer-v",
+    "lemma": "querer",
+    "en": "to want",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "todo-det",
+    "lemma": "todo",
+    "en": "all",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pero-conj",
+    "lemma": "pero",
+    "en": "but",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sí-interj",
+    "lemma": "sí",
+    "en": "yes",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "si-conj",
+    "lemma": "si",
+    "en": "if",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "decir-v",
+    "lemma": "decir",
+    "en": "to say",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "bien-adv",
+    "lemma": "bien",
+    "en": "well",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "su-det",
+    "lemma": "su",
+    "en": "his",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "las-det",
+    "lemma": "las",
+    "en": "the",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "yo-pron",
+    "lemma": "yo",
+    "en": "I",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "este-det",
+    "lemma": "este",
+    "en": "this",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tu-det",
+    "lemma": "tu",
+    "en": "your",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "esto-pron",
+    "lemma": "esto",
+    "en": "this",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "aquí-adv",
+    "lemma": "aquí",
+    "en": "here",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "como-adv",
+    "lemma": "como",
+    "en": "like",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ver-v",
+    "lemma": "ver",
+    "en": "to see",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "bueno-adj",
+    "lemma": "bueno",
+    "en": "good",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "más-adv",
+    "lemma": "más",
+    "en": "more",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "solo-adj",
+    "lemma": "solo",
+    "en": "alone",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "le-pron",
+    "lemma": "le",
+    "en": "to him",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tú-pron",
+    "lemma": "tú",
+    "en": "you",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "deber-v",
+    "lemma": "deber",
+    "en": "must",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ya-adv",
+    "lemma": "ya",
+    "en": "already",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "así-adv",
+    "lemma": "así",
+    "en": "like this",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "él-pron",
+    "lemma": "él",
+    "en": "he",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "estoy-form",
+    "lemma": "estoy",
+    "en": "I am",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ahora-adv",
+    "lemma": "ahora",
+    "en": "now",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "muy-adv",
+    "lemma": "muy",
+    "en": "very",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ha-form",
+    "lemma": "ha",
+    "en": "he/she has",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "aquel-det",
+    "lemma": "aquel",
+    "en": "that (over there)",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "saber-v",
+    "lemma": "saber",
+    "en": "to know",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vamos-form",
+    "lemma": "vamos",
+    "en": "we go",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "algo-pron",
+    "lemma": "algo",
+    "en": "something",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hay-form",
+    "lemma": "hay",
+    "en": "there is",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ella-pron",
+    "lemma": "ella",
+    "en": "she",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tengo-form",
+    "lemma": "tengo",
+    "en": "I have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dar-v",
+    "lemma": "dar",
+    "en": "to give",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cuando-adv",
+    "lemma": "cuando",
+    "en": "when",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "estás-form",
+    "lemma": "estás",
+    "en": "you are",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ese-det",
+    "lemma": "ese",
+    "en": "that",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sé-form",
+    "lemma": "sé",
+    "en": "I know",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "nada-pron",
+    "lemma": "nada",
+    "en": "nothing",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "nos-pron",
+    "lemma": "nos",
+    "en": "us",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cómo-adv",
+    "lemma": "cómo",
+    "en": "how",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "o-conj",
+    "lemma": "o",
+    "en": "or",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "otro-det",
+    "lemma": "otro",
+    "en": "other",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mucho-det",
+    "lemma": "mucho",
+    "en": "a lot of",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "he-form",
+    "lemma": "he",
+    "en": "I have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vez-n",
+    "lemma": "vez",
+    "en": "time",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tiene-form",
+    "lemma": "tiene",
+    "en": "he/she has",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "puedo-form",
+    "lemma": "puedo",
+    "en": "I can",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "quiero-form",
+    "lemma": "quiero",
+    "en": "I want",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hablar-v",
+    "lemma": "hablar",
+    "en": "to speak",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "fue-form",
+    "lemma": "fue",
+    "en": "he/she/it was",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "creer-v",
+    "lemma": "creer",
+    "en": "to believe",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "gracias-interj",
+    "lemma": "gracias",
+    "en": "thank you",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "era-form",
+    "lemma": "era",
+    "en": "I was",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dejar-v",
+    "lemma": "dejar",
+    "en": "to leave",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "soy-form",
+    "lemma": "soy",
+    "en": "I am",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "venir-v",
+    "lemma": "venir",
+    "en": "to come",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "porque-conj",
+    "lemma": "porque",
+    "en": "because",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "necesitar-v",
+    "lemma": "necesitar",
+    "en": "to need",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "son-form",
+    "lemma": "son",
+    "en": "they are",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tienes-form",
+    "lemma": "tienes",
+    "en": "you have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "nuestro-det",
+    "lemma": "nuestro",
+    "en": "our",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "día-n",
+    "lemma": "día",
+    "en": "day",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "voy-form",
+    "lemma": "voy",
+    "en": "I go",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sabes-interj",
+    "lemma": "sabes",
+    "en": "you know?",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "puede-interj",
+    "lemma": "puede",
+    "en": "maybe",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pensar-v",
+    "lemma": "pensar",
+    "en": "to think",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "eres-form",
+    "lemma": "eres",
+    "en": "you are",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "usted-pron",
+    "lemma": "usted",
+    "en": "you (formal)",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hombre-n",
+    "lemma": "hombre",
+    "en": "man",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "entonces-adv",
+    "lemma": "entonces",
+    "en": "then",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hola-interj",
+    "lemma": "hola",
+    "en": "hello",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "casa-n",
+    "lemma": "casa",
+    "en": "house",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "verdad-n",
+    "lemma": "verdad",
+    "en": "truth",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tiempo-n",
+    "lemma": "tiempo",
+    "en": "time",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "alguno-det",
+    "lemma": "alguno",
+    "en": "some",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "crear-v",
+    "lemma": "crear",
+    "en": "to create",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tan-adv",
+    "lemma": "tan",
+    "en": "so",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "quién-pron",
+    "lemma": "quién",
+    "en": "who",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "llevar-v",
+    "lemma": "llevar",
+    "en": "to take",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sus-det",
+    "lemma": "sus",
+    "en": "their",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dos-num",
+    "lemma": "dos",
+    "en": "two",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "nunca-adv",
+    "lemma": "nunca",
+    "en": "never",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dónde-adv",
+    "lemma": "dónde",
+    "en": "where",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pasar-v",
+    "lemma": "pasar",
+    "en": "to happen",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "año-n",
+    "lemma": "año",
+    "en": "year",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "va-form",
+    "lemma": "va",
+    "en": "he/she goes",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "parecer-v",
+    "lemma": "parecer",
+    "en": "to seem",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "oh-interj",
+    "lemma": "oh",
+    "en": "oh",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "favor-n",
+    "lemma": "favor",
+    "en": "favour",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "señor-n",
+    "lemma": "señor",
+    "en": "sir",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "volver-v",
+    "lemma": "volver",
+    "en": "to return",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mejor-adj",
+    "lemma": "mejor",
+    "en": "better",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mí-pron",
+    "lemma": "mí",
+    "en": "me",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "quieres-form",
+    "lemma": "quieres",
+    "en": "you want",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "gustar-v",
+    "lemma": "gustar",
+    "en": "to like",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "esperar-v",
+    "lemma": "esperar",
+    "en": "to wait",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "también-adv",
+    "lemma": "también",
+    "en": "also",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "noche-n",
+    "lemma": "noche",
+    "en": "night",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sentir-v",
+    "lemma": "sentir",
+    "en": "to feel",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "encontrar-v",
+    "lemma": "encontrar",
+    "en": "to find",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hace-prep",
+    "lemma": "hace",
+    "en": "ago",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mismo-adj",
+    "lemma": "mismo",
+    "en": "same",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "has-form",
+    "lemma": "has",
+    "en": "you have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vida-n",
+    "lemma": "vida",
+    "en": "life",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dios-n",
+    "lemma": "dios",
+    "en": "god",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cosa-n",
+    "lemma": "cosa",
+    "en": "thing",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sobre-prep",
+    "lemma": "sobre",
+    "en": "about",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sin-prep",
+    "lemma": "sin",
+    "en": "without",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "llamar-v",
+    "lemma": "llamar",
+    "en": "to call",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "están-form",
+    "lemma": "están",
+    "en": "they are",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "puedes-form",
+    "lemma": "puedes",
+    "en": "you can",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "poner-v",
+    "lemma": "poner",
+    "en": "to put",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "alguien-pron",
+    "lemma": "alguien",
+    "en": "someone",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sentar-v",
+    "lemma": "sentar",
+    "en": "to sit",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ahí-adv",
+    "lemma": "ahí",
+    "en": "there",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "poco-det",
+    "lemma": "poco",
+    "en": "little",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "conocer-v",
+    "lemma": "conocer",
+    "en": "to know",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "grande-adj",
+    "lemma": "grande",
+    "en": "big",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "siempre-adv",
+    "lemma": "siempre",
+    "en": "always",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hasta-prep",
+    "lemma": "hasta",
+    "en": "until",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "uno-num",
+    "lemma": "uno",
+    "en": "one",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "seguir-v",
+    "lemma": "seguir",
+    "en": "to follow",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hecho-n",
+    "lemma": "hecho",
+    "en": "fact",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "antes-adv",
+    "lemma": "antes",
+    "en": "before",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ni-conj",
+    "lemma": "ni",
+    "en": "nor",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hecho-form",
+    "lemma": "hecho",
+    "en": "done",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "quedar-v",
+    "lemma": "quedar",
+    "en": "to meet up",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "padre-n",
+    "lemma": "padre",
+    "en": "father",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "seguro-adj",
+    "lemma": "seguro",
+    "en": "sure",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "trabajo-n",
+    "lemma": "trabajo",
+    "en": "work",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "salir-v",
+    "lemma": "salir",
+    "en": "to go out",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "llegar-v",
+    "lemma": "llegar",
+    "en": "to arrive",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tomar-v",
+    "lemma": "tomar",
+    "en": "to take",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "acuerdo-n",
+    "lemma": "acuerdo",
+    "en": "agreement",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ayudar-v",
+    "lemma": "ayudar",
+    "en": "to help",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "nosotros-pron",
+    "lemma": "nosotros",
+    "en": "we",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "gente-n",
+    "lemma": "gente",
+    "en": "people",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mira-interj",
+    "lemma": "mira",
+    "en": "look",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sea-form",
+    "lemma": "sea",
+    "en": "(that) he/she/it is",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mujer-n",
+    "lemma": "mujer",
+    "en": "woman",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dijo-form",
+    "lemma": "dijo",
+    "en": "he/she said",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "matar-v",
+    "lemma": "matar",
+    "en": "to kill",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "nadie-pron",
+    "lemma": "nadie",
+    "en": "nobody",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "quiere-form",
+    "lemma": "quiere",
+    "en": "he/she wants",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "entender-v",
+    "lemma": "entender",
+    "en": "to understand",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "podría-form",
+    "lemma": "podría",
+    "en": "could",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "morir-v",
+    "lemma": "morir",
+    "en": "to die",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "amigo-n",
+    "lemma": "amigo",
+    "en": "friend",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vas-form",
+    "lemma": "vas",
+    "en": "you go",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "después-adv",
+    "lemma": "después",
+    "en": "after",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tal-adj",
+    "lemma": "tal",
+    "en": "such",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "momento-n",
+    "lemma": "momento",
+    "en": "moment",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "madre-n",
+    "lemma": "madre",
+    "en": "mother",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "fuera-adv",
+    "lemma": "fuera",
+    "en": "outside",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "fuera-form",
+    "lemma": "fuera",
+    "en": "(if) I were",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "problema-n",
+    "lemma": "problema",
+    "en": "problem",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mirar-v",
+    "lemma": "mirar",
+    "en": "to look at",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "han-form",
+    "lemma": "han",
+    "en": "they have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hora-n",
+    "lemma": "hora",
+    "en": "hour",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "nuevo-adj",
+    "lemma": "nuevo",
+    "en": "new",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "estado-n",
+    "lemma": "estado",
+    "en": "state",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "desde-prep",
+    "lemma": "desde",
+    "en": "from",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mundo-n",
+    "lemma": "mundo",
+    "en": "world",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "lugar-n",
+    "lemma": "lugar",
+    "en": "place",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "claro-adj",
+    "lemma": "claro",
+    "en": "clear",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dinero-n",
+    "lemma": "dinero",
+    "en": "money",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hijo-n",
+    "lemma": "hijo",
+    "en": "son",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tipo-n",
+    "lemma": "tipo",
+    "en": "type",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "había-v",
+    "lemma": "había",
+    "en": "there was",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "les-pron",
+    "lemma": "les",
+    "en": "to them",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "trabajar-v",
+    "lemma": "trabajar",
+    "en": "to work",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mañana-adv",
+    "lemma": "mañana",
+    "en": "tomorrow",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vale-interj",
+    "lemma": "vale",
+    "en": "OK",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "buscar-v",
+    "lemma": "buscar",
+    "en": "to look for",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "espera-n",
+    "lemma": "espera",
+    "en": "wait",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "donde-adv",
+    "lemma": "donde",
+    "en": "where",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "allí-adv",
+    "lemma": "allí",
+    "en": "there",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "quizá-adv",
+    "lemma": "quizá",
+    "en": "perhaps",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "escuchar-v",
+    "lemma": "escuchar",
+    "en": "to listen to",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "menos-adv",
+    "lemma": "menos",
+    "en": "less",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ninguno-det",
+    "lemma": "ninguno",
+    "en": "no",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mal-adv",
+    "lemma": "mal",
+    "en": "badly",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "importar-v",
+    "lemma": "importar",
+    "en": "to matter",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "perder-v",
+    "lemma": "perder",
+    "en": "to lose",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "preguntar-v",
+    "lemma": "preguntar",
+    "en": "to ask",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mamá-n",
+    "lemma": "mamá",
+    "en": "mum",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "intentar-v",
+    "lemma": "intentar",
+    "en": "to try",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "papá-n",
+    "lemma": "papá",
+    "en": "dad",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "luego-adv",
+    "lemma": "luego",
+    "en": "later",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dice-form",
+    "lemma": "dice",
+    "en": "he/she says",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hoy-adv",
+    "lemma": "hoy",
+    "en": "today",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tres-num",
+    "lemma": "tres",
+    "en": "three",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tanto-det",
+    "lemma": "tanto",
+    "en": "so much",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "entrar-v",
+    "lemma": "entrar",
+    "en": "to enter",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dije-form",
+    "lemma": "dije",
+    "en": "I said",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "nombre-n",
+    "lemma": "nombre",
+    "en": "name",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "oye-form",
+    "lemma": "oye",
+    "en": "he/she hears",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "oye-interj",
+    "lemma": "oye",
+    "en": "hey",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pedir-v",
+    "lemma": "pedir",
+    "en": "to ask for",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "acabar-v",
+    "lemma": "acabar",
+    "en": "to finish",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "parte-n",
+    "lemma": "parte",
+    "en": "part",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mano-n",
+    "lemma": "mano",
+    "en": "hand",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mío-pron",
+    "lemma": "mío",
+    "en": "mine",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mierda-n",
+    "lemma": "mierda",
+    "en": "shit",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "conmigo-pron",
+    "lemma": "conmigo",
+    "en": "with me",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "último-adj",
+    "lemma": "último",
+    "en": "last",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "chico-n",
+    "lemma": "chico",
+    "en": "boy",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pequeño-adj",
+    "lemma": "pequeño",
+    "en": "small",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "suponer-v",
+    "lemma": "suponer",
+    "en": "to suppose",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "traer-v",
+    "lemma": "traer",
+    "en": "to bring",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vivir-v",
+    "lemma": "vivir",
+    "en": "to live",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "realmente-adv",
+    "lemma": "realmente",
+    "en": "really",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cierto-adj",
+    "lemma": "cierto",
+    "en": "true",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "empezar-v",
+    "lemma": "empezar",
+    "en": "to start",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "aún-adv",
+    "lemma": "aún",
+    "en": "still",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "usar-v",
+    "lemma": "usar",
+    "en": "to use",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "conseguir-v",
+    "lemma": "conseguir",
+    "en": "to get",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "razón-n",
+    "lemma": "razón",
+    "en": "reason",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cada-det",
+    "lemma": "cada",
+    "en": "each",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "quien-pron",
+    "lemma": "quien",
+    "en": "who",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "persona-n",
+    "lemma": "persona",
+    "en": "person",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "serio-adj",
+    "lemma": "serio",
+    "en": "serious",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "visto-form",
+    "lemma": "visto",
+    "en": "seen",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "demasiado-adj",
+    "lemma": "demasiado",
+    "en": "too much",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "primero-adj",
+    "lemma": "primero",
+    "en": "first",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "idea-n",
+    "lemma": "idea",
+    "en": "idea",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "contigo-pron",
+    "lemma": "contigo",
+    "en": "with you",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tarde-adv",
+    "lemma": "tarde",
+    "en": "late",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "preocupar-v",
+    "lemma": "preocupar",
+    "en": "to worry",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "único-adj",
+    "lemma": "único",
+    "en": "only",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tienen-form",
+    "lemma": "tienen",
+    "en": "they have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hemos-form",
+    "lemma": "hemos",
+    "en": "we have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "policía-n",
+    "lemma": "policía",
+    "en": "police",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hizo-form",
+    "lemma": "hizo",
+    "en": "he/she did",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "recordar-v",
+    "lemma": "recordar",
+    "en": "to remember",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "semana-n",
+    "lemma": "semana",
+    "en": "week",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cualquiera-pron",
+    "lemma": "cualquiera",
+    "en": "anyone",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ven-form",
+    "lemma": "ven",
+    "en": "come!",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "eh-interj",
+    "lemma": "eh",
+    "en": "hey",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "minuto-n",
+    "lemma": "minuto",
+    "en": "minute",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "comer-v",
+    "lemma": "comer",
+    "en": "to eat",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "familia-n",
+    "lemma": "familia",
+    "en": "family",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dicho-form",
+    "lemma": "dicho",
+    "en": "said",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "amor-n",
+    "lemma": "amor",
+    "en": "love",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vaya-interj",
+    "lemma": "vaya",
+    "en": "wow",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tratar-v",
+    "lemma": "tratar",
+    "en": "to treat",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cuenta-n",
+    "lemma": "cuenta",
+    "en": "bill",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "entre-prep",
+    "lemma": "entre",
+    "en": "between",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pasado-adj",
+    "lemma": "pasado",
+    "en": "last",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "muerto-adj",
+    "lemma": "muerto",
+    "en": "dead",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ve-form",
+    "lemma": "ve",
+    "en": "go! (imperative of ir)",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hermano-n",
+    "lemma": "hermano",
+    "en": "brother",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ustedes-pron",
+    "lemma": "ustedes",
+    "en": "you (formal plural)",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "terminar-v",
+    "lemma": "terminar",
+    "en": "to finish",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "junto-adj",
+    "lemma": "junto",
+    "en": "together",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "caso-n",
+    "lemma": "caso",
+    "en": "case",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "todavía-adv",
+    "lemma": "todavía",
+    "en": "still",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cabeza-n",
+    "lemma": "cabeza",
+    "en": "head",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "forma-n",
+    "lemma": "forma",
+    "en": "shape",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cambiar-v",
+    "lemma": "cambiar",
+    "en": "to change",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sacar-v",
+    "lemma": "sacar",
+    "en": "to take out",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "olvidar-v",
+    "lemma": "olvidar",
+    "en": "to forget",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "lado-n",
+    "lemma": "lado",
+    "en": "side",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "oír-v",
+    "lemma": "oír",
+    "en": "to hear",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vaya-form",
+    "lemma": "vaya",
+    "en": "(that) he/she goes",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "contar-v",
+    "lemma": "contar",
+    "en": "to count",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "unos-det",
+    "lemma": "unos",
+    "en": "some",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cuánto-adv",
+    "lemma": "cuánto",
+    "en": "how much",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "veo-form",
+    "lemma": "veo",
+    "en": "I see",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mantener-v",
+    "lemma": "mantener",
+    "en": "to keep",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "señora-n",
+    "lemma": "señora",
+    "en": "lady",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "niño-n",
+    "lemma": "niño",
+    "en": "child",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ah-interj",
+    "lemma": "ah",
+    "en": "ah",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "puerta-n",
+    "lemma": "puerta",
+    "en": "door",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cariño-n",
+    "lemma": "cariño",
+    "en": "affection",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "rápido-adj",
+    "lemma": "rápido",
+    "en": "fast",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dormir-v",
+    "lemma": "dormir",
+    "en": "to sleep",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "digo-form",
+    "lemma": "digo",
+    "en": "I say",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "van-form",
+    "lemma": "van",
+    "en": "they go",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "malo-adj",
+    "lemma": "malo",
+    "en": "bad",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "significar-v",
+    "lemma": "significar",
+    "en": "to mean",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "buenas-interj",
+    "lemma": "buenas",
+    "en": "hi",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "somos-form",
+    "lemma": "somos",
+    "en": "we are",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "genial-adj",
+    "lemma": "genial",
+    "en": "great",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "manera-n",
+    "lemma": "manera",
+    "en": "way",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mientras-conj",
+    "lemma": "mientras",
+    "en": "while",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cuál-pron",
+    "lemma": "cuál",
+    "en": "which",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pueden-form",
+    "lemma": "pueden",
+    "en": "they can",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "feliz-adj",
+    "lemma": "feliz",
+    "en": "happy",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "camino-n",
+    "lemma": "camino",
+    "en": "way",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "suceder-v",
+    "lemma": "suceder",
+    "en": "to happen",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "historia-n",
+    "lemma": "historia",
+    "en": "history",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "jugar-v",
+    "lemma": "jugar",
+    "en": "to play",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "supuesto-adj",
+    "lemma": "supuesto",
+    "en": "supposed",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hice-form",
+    "lemma": "hice",
+    "en": "I did",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "adiós-interj",
+    "lemma": "adiós",
+    "en": "goodbye",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pues-conj",
+    "lemma": "pues",
+    "en": "well",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ojo-n",
+    "lemma": "ojo",
+    "en": "eye",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "contra-prep",
+    "lemma": "contra",
+    "en": "against",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "durante-prep",
+    "lemma": "durante",
+    "en": "during",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ayuda-n",
+    "lemma": "ayuda",
+    "en": "help",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "comprar-v",
+    "lemma": "comprar",
+    "en": "to buy",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "muerto-form",
+    "lemma": "muerto",
+    "en": "died",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "abrir-v",
+    "lemma": "abrir",
+    "en": "to open",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "regresar-v",
+    "lemma": "regresar",
+    "en": "to return",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "palabra-n",
+    "lemma": "palabra",
+    "en": "word",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mover-v",
+    "lemma": "mover",
+    "en": "to move",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "importante-adj",
+    "lemma": "importante",
+    "en": "important",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "iba-form",
+    "lemma": "iba",
+    "en": "I used to go",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "supongo-form",
+    "lemma": "supongo",
+    "en": "I suppose",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ciudad-n",
+    "lemma": "ciudad",
+    "en": "city",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dentro-adv",
+    "lemma": "dentro",
+    "en": "inside",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ganar-v",
+    "lemma": "ganar",
+    "en": "to win",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "casi-adv",
+    "lemma": "casi",
+    "en": "almost",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tío-n",
+    "lemma": "tío",
+    "en": "uncle",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "listo-adj",
+    "lemma": "listo",
+    "en": "ready",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hacia-prep",
+    "lemma": "hacia",
+    "en": "towards",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pagar-v",
+    "lemma": "pagar",
+    "en": "to pay",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "propio-adj",
+    "lemma": "propio",
+    "en": "own",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "jefe-n",
+    "lemma": "jefe",
+    "en": "boss",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "funcionar-v",
+    "lemma": "funcionar",
+    "en": "to work",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pronto-adv",
+    "lemma": "pronto",
+    "en": "soon",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "muerte-n",
+    "lemma": "muerte",
+    "en": "death",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "suerte-n",
+    "lemma": "suerte",
+    "en": "luck",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "echar-v",
+    "lemma": "echar",
+    "en": "to throw",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "casar-v",
+    "lemma": "casar",
+    "en": "to marry",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "punto-n",
+    "lemma": "punto",
+    "en": "point",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "segundo-adj",
+    "lemma": "segundo",
+    "en": "second",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "siquiera-adv",
+    "lemma": "siquiera",
+    "en": "even",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "viejo-adj",
+    "lemma": "viejo",
+    "en": "old",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "loco-adj",
+    "lemma": "loco",
+    "en": "crazy",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "leer-v",
+    "lemma": "leer",
+    "en": "to read",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "os-pron",
+    "lemma": "os",
+    "en": "you (plural)",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "difícil-adj",
+    "lemma": "difícil",
+    "en": "difficult",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hey-interj",
+    "lemma": "hey",
+    "en": "hey",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ocurrir-v",
+    "lemma": "ocurrir",
+    "en": "to happen",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "enviar-v",
+    "lemma": "enviar",
+    "en": "to send",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "realidad-n",
+    "lemma": "realidad",
+    "en": "reality",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "miedo-n",
+    "lemma": "miedo",
+    "en": "fear",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pregunta-n",
+    "lemma": "pregunta",
+    "en": "question",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "llama-n",
+    "lemma": "llama",
+    "en": "flame",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vi-form",
+    "lemma": "vi",
+    "en": "I saw",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "justo-adv",
+    "lemma": "justo",
+    "en": "just",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "corazón-n",
+    "lemma": "corazón",
+    "en": "heart",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dijiste-form",
+    "lemma": "dijiste",
+    "en": "you said",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "equipo-n",
+    "lemma": "equipo",
+    "en": "team",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "bajo-adj",
+    "lemma": "bajo",
+    "en": "short",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "suficiente-adj",
+    "lemma": "suficiente",
+    "en": "enough",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "juego-n",
+    "lemma": "juego",
+    "en": "game",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "agua-n",
+    "lemma": "agua",
+    "en": "water",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "haré-form",
+    "lemma": "haré",
+    "en": "I'll do",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cara-n",
+    "lemma": "cara",
+    "en": "face",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "coche-n",
+    "lemma": "coche",
+    "en": "car",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "recibir-v",
+    "lemma": "recibir",
+    "en": "to receive",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "maldito-adj",
+    "lemma": "maldito",
+    "en": "damn",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cuerpo-n",
+    "lemma": "cuerpo",
+    "en": "body",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "viene-form",
+    "lemma": "viene",
+    "en": "he/she comes",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "habla-n",
+    "lemma": "habla",
+    "en": "speech",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "venga-form",
+    "lemma": "venga",
+    "en": "(that) he/she comes",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "venga-interj",
+    "lemma": "venga",
+    "en": "come on",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "joven-adj",
+    "lemma": "joven",
+    "en": "young",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cuidado-interj",
+    "lemma": "cuidado",
+    "en": "careful",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "disparar-v",
+    "lemma": "disparar",
+    "en": "to shoot",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "escucha-n",
+    "lemma": "escucha",
+    "en": "listening",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "bastante-adj",
+    "lemma": "bastante",
+    "en": "enough",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "adelante-adv",
+    "lemma": "adelante",
+    "en": "forward",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "correr-v",
+    "lemma": "correr",
+    "en": "to run",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cinco-num",
+    "lemma": "cinco",
+    "en": "five",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tierra-n",
+    "lemma": "tierra",
+    "en": "land",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "fin-n",
+    "lemma": "fin",
+    "en": "end",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "toma-interj",
+    "lemma": "toma",
+    "en": "here you are",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cerca-adv",
+    "lemma": "cerca",
+    "en": "near",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "meter-v",
+    "lemma": "meter",
+    "en": "to put in",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "encantar-v",
+    "lemma": "encantar",
+    "en": "to love",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "caer-v",
+    "lemma": "caer",
+    "en": "to fall",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "escribir-v",
+    "lemma": "escribir",
+    "en": "to write",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "número-n",
+    "lemma": "número",
+    "en": "number",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "doctor-n",
+    "lemma": "doctor",
+    "en": "doctor",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "igual-adj",
+    "lemma": "igual",
+    "en": "same",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "arma-n",
+    "lemma": "arma",
+    "en": "weapon",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "joder-interj",
+    "lemma": "joder",
+    "en": "damn",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "fiesta-n",
+    "lemma": "fiesta",
+    "en": "party",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cuándo-adv",
+    "lemma": "cuándo",
+    "en": "when",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "perdonar-v",
+    "lemma": "perdonar",
+    "en": "to forgive",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "haya-form",
+    "lemma": "haya",
+    "en": "(that) there is",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "guerra-n",
+    "lemma": "guerra",
+    "en": "war",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "comenzar-v",
+    "lemma": "comenzar",
+    "en": "to begin",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "permitir-v",
+    "lemma": "permitir",
+    "en": "to allow",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "fuerte-adj",
+    "lemma": "fuerte",
+    "en": "strong",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "incluso-adv",
+    "lemma": "incluso",
+    "en": "even",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "aunque-conj",
+    "lemma": "aunque",
+    "en": "although",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hubiera-form",
+    "lemma": "hubiera",
+    "en": "(if) I had",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "detener-v",
+    "lemma": "detener",
+    "en": "to arrest",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cuatro-num",
+    "lemma": "cuatro",
+    "en": "four",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hago-form",
+    "lemma": "hago",
+    "en": "I do",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "clase-n",
+    "lemma": "clase",
+    "en": "class",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dices-form",
+    "lemma": "dices",
+    "en": "you say",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hiciste-form",
+    "lemma": "hiciste",
+    "en": "you did",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "allá-adv",
+    "lemma": "allá",
+    "en": "over there",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "oportunidad-n",
+    "lemma": "oportunidad",
+    "en": "opportunity",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "teléfono-n",
+    "lemma": "teléfono",
+    "en": "telephone",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "arriba-adv",
+    "lemma": "arriba",
+    "en": "upstairs",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "muchacho-n",
+    "lemma": "muchacho",
+    "en": "boy",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pueda-form",
+    "lemma": "pueda",
+    "en": "(that) I can",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "subir-v",
+    "lemma": "subir",
+    "en": "to go up",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mayor-adj",
+    "lemma": "mayor",
+    "en": "older",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sangre-n",
+    "lemma": "sangre",
+    "en": "blood",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vuelta-n",
+    "lemma": "vuelta",
+    "en": "return",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "fui-form",
+    "lemma": "fui",
+    "en": "I went",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "final-n",
+    "lemma": "final",
+    "en": "end",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "posible-adj",
+    "lemma": "posible",
+    "en": "possible",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cuanto-pron",
+    "lemma": "cuanto",
+    "en": "as much as",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "plan-n",
+    "lemma": "plan",
+    "en": "plan",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "coger-v",
+    "lemma": "coger",
+    "en": "to take",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vivo-adj",
+    "lemma": "vivo",
+    "en": "alive",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mostrar-v",
+    "lemma": "mostrar",
+    "en": "to show",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "bebé-n",
+    "lemma": "bebé",
+    "en": "baby",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sonar-v",
+    "lemma": "sonar",
+    "en": "to ring",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "habitación-n",
+    "lemma": "habitación",
+    "en": "room",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "orden-n",
+    "lemma": "orden",
+    "en": "order",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "quieren-form",
+    "lemma": "quieren",
+    "en": "they want",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vete-form",
+    "lemma": "vete",
+    "en": "go!",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "salvar-v",
+    "lemma": "salvar",
+    "en": "to save",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "escuela-n",
+    "lemma": "escuela",
+    "en": "school",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "libro-n",
+    "lemma": "libro",
+    "en": "book",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tocar-v",
+    "lemma": "tocar",
+    "en": "to touch",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "atrás-adv",
+    "lemma": "atrás",
+    "en": "back",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "aceptar-v",
+    "lemma": "aceptar",
+    "en": "to accept",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "culpa-n",
+    "lemma": "culpa",
+    "en": "fault",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "recuerdo-n",
+    "lemma": "recuerdo",
+    "en": "memory",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "fácil-adj",
+    "lemma": "fácil",
+    "en": "easy",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mes-n",
+    "lemma": "mes",
+    "en": "month",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "exactamente-adv",
+    "lemma": "exactamente",
+    "en": "exactly",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "correcto-adj",
+    "lemma": "correcto",
+    "en": "correct",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "abajo-adv",
+    "lemma": "abajo",
+    "en": "downstairs",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "bonito-adj",
+    "lemma": "bonito",
+    "en": "pretty",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ido-adj",
+    "lemma": "ido",
+    "en": "out of it",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "modo-n",
+    "lemma": "modo",
+    "en": "way",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "foto-n",
+    "lemma": "foto",
+    "en": "photo",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "diciendo-form",
+    "lemma": "diciendo",
+    "en": "saying",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "capitán-n",
+    "lemma": "capitán",
+    "en": "captain",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "esté-form",
+    "lemma": "esté",
+    "en": "(that) he/she/it is",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "prometer-v",
+    "lemma": "prometer",
+    "en": "to promise",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "preparar-v",
+    "lemma": "preparar",
+    "en": "to prepare",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ello-pron",
+    "lemma": "ello",
+    "en": "it",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "negocio-n",
+    "lemma": "negocio",
+    "en": "business",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "eran-form",
+    "lemma": "eran",
+    "en": "they were",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cuidar-v",
+    "lemma": "cuidar",
+    "en": "to look after",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "confiar-v",
+    "lemma": "confiar",
+    "en": "to trust",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "comida-n",
+    "lemma": "comida",
+    "en": "food",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vino-n",
+    "lemma": "vino",
+    "en": "wine",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "lista-n",
+    "lemma": "lista",
+    "en": "list",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "próximo-adj",
+    "lemma": "próximo",
+    "en": "next",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "alto-adj",
+    "lemma": "alto",
+    "en": "tall",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hermoso-adj",
+    "lemma": "hermoso",
+    "en": "beautiful",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "idiota-n",
+    "lemma": "idiota",
+    "en": "idiot",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "robar-v",
+    "lemma": "robar",
+    "en": "to steal",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "convertir-v",
+    "lemma": "convertir",
+    "en": "to turn into",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "conozco-form",
+    "lemma": "conozco",
+    "en": "I know",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cerrar-v",
+    "lemma": "cerrar",
+    "en": "to close",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "perro-n",
+    "lemma": "perro",
+    "en": "dog",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "prueba-n",
+    "lemma": "prueba",
+    "en": "test",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "película-n",
+    "lemma": "película",
+    "en": "film",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "luz-n",
+    "lemma": "luz",
+    "en": "light",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vino-form",
+    "lemma": "vino",
+    "en": "he/she came",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "aprender-v",
+    "lemma": "aprender",
+    "en": "to learn",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "levantar-v",
+    "lemma": "levantar",
+    "en": "to raise",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "imaginar-v",
+    "lemma": "imaginar",
+    "en": "to imagine",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "servir-v",
+    "lemma": "servir",
+    "en": "to serve",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "haga-form",
+    "lemma": "haga",
+    "en": "(that) he/she does",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "probar-v",
+    "lemma": "probar",
+    "en": "to try",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "perfecto-adj",
+    "lemma": "perfecto",
+    "en": "perfect",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "paso-n",
+    "lemma": "paso",
+    "en": "step",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "probablemente-adv",
+    "lemma": "probablemente",
+    "en": "probably",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "diferente-adj",
+    "lemma": "diferente",
+    "en": "different",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "romper-v",
+    "lemma": "romper",
+    "en": "to break",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "fueron-form",
+    "lemma": "fueron",
+    "en": "they went",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "millón-n",
+    "lemma": "millón",
+    "en": "million",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dólar-n",
+    "lemma": "dólar",
+    "en": "dollar",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dime-form",
+    "lemma": "dime",
+    "en": "tell me",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tuve-form",
+    "lemma": "tuve",
+    "en": "I had",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tampoco-adv",
+    "lemma": "tampoco",
+    "en": "neither",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "par-n",
+    "lemma": "par",
+    "en": "pair",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sueño-n",
+    "lemma": "sueño",
+    "en": "dream",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "quitar-v",
+    "lemma": "quitar",
+    "en": "to remove",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "podrías-form",
+    "lemma": "podrías",
+    "en": "could you",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sitio-n",
+    "lemma": "sitio",
+    "en": "place",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sentido-n",
+    "lemma": "sentido",
+    "en": "sense",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "puta-n",
+    "lemma": "puta",
+    "en": "whore",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "médico-n",
+    "lemma": "médico",
+    "en": "doctor",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "unir-v",
+    "lemma": "unir",
+    "en": "to join",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "duro-adj",
+    "lemma": "duro",
+    "en": "hard",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "asegurar-v",
+    "lemma": "asegurar",
+    "en": "to make sure",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "simplemente-adv",
+    "lemma": "simplemente",
+    "en": "simply",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dicen-form",
+    "lemma": "dicen",
+    "en": "they say",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "medio-adj",
+    "lemma": "medio",
+    "en": "half",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "asunto-n",
+    "lemma": "asunto",
+    "en": "matter",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "oficina-n",
+    "lemma": "oficina",
+    "en": "office",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "beber-v",
+    "lemma": "beber",
+    "en": "to drink",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "oído-n",
+    "lemma": "oído",
+    "en": "ear",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hagas-form",
+    "lemma": "hagas",
+    "en": "(that) you do",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "desear-v",
+    "lemma": "desear",
+    "en": "to wish",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "decidir-v",
+    "lemma": "decidir",
+    "en": "to decide",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cama-n",
+    "lemma": "cama",
+    "en": "bed",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "lejos-adv",
+    "lemma": "lejos",
+    "en": "far",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "estúpido-adj",
+    "lemma": "estúpido",
+    "en": "stupid",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "secreto-n",
+    "lemma": "secreto",
+    "en": "secret",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "perdido-adj",
+    "lemma": "perdido",
+    "en": "lost",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "seis-num",
+    "lemma": "seis",
+    "en": "six",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "enseñar-v",
+    "lemma": "enseñar",
+    "en": "to teach",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "agente-n",
+    "lemma": "agente",
+    "en": "agent",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "alegrar-v",
+    "lemma": "alegrar",
+    "en": "to be glad",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "seguridad-n",
+    "lemma": "seguridad",
+    "en": "security",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "bajar-v",
+    "lemma": "bajar",
+    "en": "to go down",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "estuvo-form",
+    "lemma": "estuvo",
+    "en": "he/she/it was",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "real-adj",
+    "lemma": "real",
+    "en": "real",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "país-n",
+    "lemma": "país",
+    "en": "country",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "derecho-n",
+    "lemma": "derecho",
+    "en": "right",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tonto-adj",
+    "lemma": "tonto",
+    "en": "silly",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "rey-n",
+    "lemma": "rey",
+    "en": "king",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "presentar-v",
+    "lemma": "presentar",
+    "en": "to introduce",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pueblo-n",
+    "lemma": "pueblo",
+    "en": "village",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "además-adv",
+    "lemma": "además",
+    "en": "also",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "marido-n",
+    "lemma": "marido",
+    "en": "husband",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "habría-form",
+    "lemma": "habría",
+    "en": "I would have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "disculpar-v",
+    "lemma": "disculpar",
+    "en": "to excuse",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dio-form",
+    "lemma": "dio",
+    "en": "he/she gave",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "largo-adj",
+    "lemma": "largo",
+    "en": "long",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "explicar-v",
+    "lemma": "explicar",
+    "en": "to explain",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "asesino-n",
+    "lemma": "asesino",
+    "en": "murderer",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "acerca-adv",
+    "lemma": "acerca",
+    "en": "about",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tenga-form",
+    "lemma": "tenga",
+    "en": "(that) he/she has",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "llamado-adj",
+    "lemma": "llamado",
+    "en": "called",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "calle-n",
+    "lemma": "calle",
+    "en": "street",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "extraño-adj",
+    "lemma": "extraño",
+    "en": "strange",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "demonios-adv",
+    "lemma": "demonios",
+    "en": "the hell",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "paz-n",
+    "lemma": "paz",
+    "en": "peace",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mentir-v",
+    "lemma": "mentir",
+    "en": "to lie",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cambio-n",
+    "lemma": "cambio",
+    "en": "change",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "molestar-v",
+    "lemma": "molestar",
+    "en": "to bother",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "carta-n",
+    "lemma": "carta",
+    "en": "letter",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "di-form",
+    "lemma": "di",
+    "en": "I gave",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "referir-v",
+    "lemma": "referir",
+    "en": "to refer",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "amar-v",
+    "lemma": "amar",
+    "en": "to love",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vender-v",
+    "lemma": "vender",
+    "en": "to sell",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "arreglar-v",
+    "lemma": "arreglar",
+    "en": "to fix",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cual-pron",
+    "lemma": "cual",
+    "en": "which",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pie-n",
+    "lemma": "pie",
+    "en": "foot",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mensaje-n",
+    "lemma": "mensaje",
+    "en": "message",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "especial-adj",
+    "lemma": "especial",
+    "en": "special",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "señorita-n",
+    "lemma": "señorita",
+    "en": "young lady",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "murió-form",
+    "lemma": "murió",
+    "en": "he/she died",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "parar-v",
+    "lemma": "parar",
+    "en": "to stop",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hospital-n",
+    "lemma": "hospital",
+    "en": "hospital",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "basta-interj",
+    "lemma": "basta",
+    "en": "enough",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "increíble-adj",
+    "lemma": "increíble",
+    "en": "incredible",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "fuego-n",
+    "lemma": "fuego",
+    "en": "fire",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "música-n",
+    "lemma": "música",
+    "en": "music",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "negro-adj",
+    "lemma": "negro",
+    "en": "black",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "diga-form",
+    "lemma": "diga",
+    "en": "(that) he/she says",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "anoche-adv",
+    "lemma": "anoche",
+    "en": "last night",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "error-n",
+    "lemma": "error",
+    "en": "mistake",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vuestro-det",
+    "lemma": "vuestro",
+    "en": "your",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "libre-adj",
+    "lemma": "libre",
+    "en": "free",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "raro-adj",
+    "lemma": "raro",
+    "en": "strange",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "llamada-n",
+    "lemma": "llamada",
+    "en": "call",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "puesto-n",
+    "lemma": "puesto",
+    "en": "job",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "digas-form",
+    "lemma": "digas",
+    "en": "(that) you say",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "perdón-interj",
+    "lemma": "perdón",
+    "en": "sorry",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "falta-n",
+    "lemma": "falta",
+    "en": "lack",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "diablos-interj",
+    "lemma": "diablos",
+    "en": "damn",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "viaje-n",
+    "lemma": "viaje",
+    "en": "trip",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tranquilo-adj",
+    "lemma": "tranquilo",
+    "en": "calm",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "diez-num",
+    "lemma": "diez",
+    "en": "ten",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ambos-adj",
+    "lemma": "ambos",
+    "en": "both",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pobre-adj",
+    "lemma": "pobre",
+    "en": "poor",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ropa-n",
+    "lemma": "ropa",
+    "en": "clothes",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "verdadero-adj",
+    "lemma": "verdadero",
+    "en": "true",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "café-n",
+    "lemma": "café",
+    "en": "coffee",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "querido-adj",
+    "lemma": "querido",
+    "en": "dear",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "proteger-v",
+    "lemma": "proteger",
+    "en": "to protect",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tuvo-form",
+    "lemma": "tuvo",
+    "en": "he/she had",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "llorar-v",
+    "lemma": "llorar",
+    "en": "to cry",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "grupo-n",
+    "lemma": "grupo",
+    "en": "group",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "descubrir-v",
+    "lemma": "descubrir",
+    "en": "to discover",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "existir-v",
+    "lemma": "existir",
+    "en": "to exist",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "despertar-v",
+    "lemma": "despertar",
+    "en": "to wake up",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "divertido-adj",
+    "lemma": "divertido",
+    "en": "fun",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "daño-n",
+    "lemma": "daño",
+    "en": "harm",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tirar-v",
+    "lemma": "tirar",
+    "en": "to throw",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "fuerza-n",
+    "lemma": "fuerza",
+    "en": "strength",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cielo-n",
+    "lemma": "cielo",
+    "en": "sky",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "puesto-form",
+    "lemma": "puesto",
+    "en": "put",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cuarto-n",
+    "lemma": "cuarto",
+    "en": "room",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "escapar-v",
+    "lemma": "escapar",
+    "en": "to escape",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "detrás-adv",
+    "lemma": "detrás",
+    "en": "behind",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "haría-form",
+    "lemma": "haría",
+    "en": "I would do",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "presidente-n",
+    "lemma": "presidente",
+    "en": "president",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "diré-form",
+    "lemma": "diré",
+    "en": "I'll say",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "asesinato-n",
+    "lemma": "asesinato",
+    "en": "murder",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "trato-n",
+    "lemma": "trato",
+    "en": "deal",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "habrá-form",
+    "lemma": "habrá",
+    "en": "there will be",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "resto-n",
+    "lemma": "resto",
+    "en": "rest",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "general-adj",
+    "lemma": "general",
+    "en": "general",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "voz-n",
+    "lemma": "voz",
+    "en": "voice",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "información-n",
+    "lemma": "información",
+    "en": "information",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "responder-v",
+    "lemma": "responder",
+    "en": "to answer",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "aparecer-v",
+    "lemma": "aparecer",
+    "en": "to appear",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "caminar-v",
+    "lemma": "caminar",
+    "en": "to walk",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "siguiente-adj",
+    "lemma": "siguiente",
+    "en": "next",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hará-form",
+    "lemma": "hará",
+    "en": "he/she will make",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "bailar-v",
+    "lemma": "bailar",
+    "en": "to dance",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tuyo-pron",
+    "lemma": "tuyo",
+    "en": "yours",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "blanco-adj",
+    "lemma": "blanco",
+    "en": "white",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "maravilloso-adj",
+    "lemma": "maravilloso",
+    "en": "wonderful",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "línea-n",
+    "lemma": "línea",
+    "en": "line",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "respuesta-n",
+    "lemma": "respuesta",
+    "en": "answer",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "control-n",
+    "lemma": "control",
+    "en": "control",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ayer-adv",
+    "lemma": "ayer",
+    "en": "yesterday",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "demás-adj",
+    "lemma": "demás",
+    "en": "other",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "quieras-form",
+    "lemma": "quieras",
+    "en": "(that) you want",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "continuar-v",
+    "lemma": "continuar",
+    "en": "to continue",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cliente-n",
+    "lemma": "cliente",
+    "en": "customer",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "podríamos-form",
+    "lemma": "podríamos",
+    "en": "we could",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "desaparecer-v",
+    "lemma": "desaparecer",
+    "en": "to disappear",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "golpear-v",
+    "lemma": "golpear",
+    "en": "to hit",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sistema-n",
+    "lemma": "sistema",
+    "en": "system",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "campo-n",
+    "lemma": "campo",
+    "en": "countryside",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "frente-n",
+    "lemma": "frente",
+    "en": "forehead",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "preferir-v",
+    "lemma": "preferir",
+    "en": "to prefer",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "conducir-v",
+    "lemma": "conducir",
+    "en": "to drive",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "baño-n",
+    "lemma": "baño",
+    "en": "bathroom",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sexo-n",
+    "lemma": "sexo",
+    "en": "sex",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "odio-n",
+    "lemma": "odio",
+    "en": "hatred",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "personal-adj",
+    "lemma": "personal",
+    "en": "personal",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "caja-n",
+    "lemma": "caja",
+    "en": "box",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "relación-n",
+    "lemma": "relación",
+    "en": "relationship",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dolor-n",
+    "lemma": "dolor",
+    "en": "pain",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "profesor-n",
+    "lemma": "profesor",
+    "en": "teacher",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "atención-n",
+    "lemma": "atención",
+    "en": "attention",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "futuro-n",
+    "lemma": "futuro",
+    "en": "future",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "canción-n",
+    "lemma": "canción",
+    "en": "song",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "encima-adv",
+    "lemma": "encima",
+    "en": "on top",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "servicio-n",
+    "lemma": "servicio",
+    "en": "service",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cállate-interj",
+    "lemma": "cállate",
+    "en": "shut up",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "papel-n",
+    "lemma": "papel",
+    "en": "paper",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "acercar-v",
+    "lemma": "acercar",
+    "en": "to bring closer",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ley-n",
+    "lemma": "ley",
+    "en": "law",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mente-n",
+    "lemma": "mente",
+    "en": "mind",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "humano-adj",
+    "lemma": "humano",
+    "en": "human",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cámara-n",
+    "lemma": "cámara",
+    "en": "camera",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pena-n",
+    "lemma": "pena",
+    "en": "pity",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "invitar-v",
+    "lemma": "invitar",
+    "en": "to invite",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sino-conj",
+    "lemma": "sino",
+    "en": "but",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "oficial-adj",
+    "lemma": "oficial",
+    "en": "official",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "boca-n",
+    "lemma": "boca",
+    "en": "mouth",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "abogado-n",
+    "lemma": "abogado",
+    "en": "lawyer",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "compañía-n",
+    "lemma": "compañía",
+    "en": "company",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cita-n",
+    "lemma": "cita",
+    "en": "appointment",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "elegir-v",
+    "lemma": "elegir",
+    "en": "to choose",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "seas-form",
+    "lemma": "seas",
+    "en": "(that) you are",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "lograr-v",
+    "lemma": "lograr",
+    "en": "to achieve",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "aire-n",
+    "lemma": "aire",
+    "en": "air",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "decisión-n",
+    "lemma": "decisión",
+    "en": "decision",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "luchar-v",
+    "lemma": "luchar",
+    "en": "to fight",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pelear-v",
+    "lemma": "pelear",
+    "en": "to fight",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "jamás-adv",
+    "lemma": "jamás",
+    "en": "never",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "actuar-v",
+    "lemma": "actuar",
+    "en": "to act",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "víctima-n",
+    "lemma": "víctima",
+    "en": "victim",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "situación-n",
+    "lemma": "situación",
+    "en": "situation",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "resultar-v",
+    "lemma": "resultar",
+    "en": "to turn out",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mil-num",
+    "lemma": "mil",
+    "en": "thousand",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "noticia-n",
+    "lemma": "noticia",
+    "en": "news",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "obtener-v",
+    "lemma": "obtener",
+    "en": "to obtain",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "atrapar-v",
+    "lemma": "atrapar",
+    "en": "to catch",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "averiguar-v",
+    "lemma": "averiguar",
+    "en": "to find out",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "asustar-v",
+    "lemma": "asustar",
+    "en": "to scare",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hotel-n",
+    "lemma": "hotel",
+    "en": "hotel",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pelo-n",
+    "lemma": "pelo",
+    "en": "hair",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "haz-form",
+    "lemma": "haz",
+    "en": "do!",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "gusto-n",
+    "lemma": "gusto",
+    "en": "taste",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ofrecer-v",
+    "lemma": "ofrecer",
+    "en": "to offer",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "edad-n",
+    "lemma": "edad",
+    "en": "age",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "devolver-v",
+    "lemma": "devolver",
+    "en": "to give back",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "maldecir-v",
+    "lemma": "maldecir",
+    "en": "to curse",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ay-interj",
+    "lemma": "ay",
+    "en": "ow",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "barco-n",
+    "lemma": "barco",
+    "en": "boat",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "alrededor-adv",
+    "lemma": "alrededor",
+    "en": "around",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "estuve-form",
+    "lemma": "estuve",
+    "en": "I was",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "soler-v",
+    "lemma": "soler",
+    "en": "to usually do",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vuelto-form",
+    "lemma": "vuelto",
+    "en": "returned",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "merecer-v",
+    "lemma": "merecer",
+    "en": "to deserve",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dile-form",
+    "lemma": "dile",
+    "en": "tell him",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dulce-adj",
+    "lemma": "dulce",
+    "en": "sweet",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vieja-n",
+    "lemma": "vieja",
+    "en": "old woman",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "suyo-pron",
+    "lemma": "suyo",
+    "en": "his",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "comprender-v",
+    "lemma": "comprender",
+    "en": "to understand",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "capaz-adj",
+    "lemma": "capaz",
+    "en": "able",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cortar-v",
+    "lemma": "cortar",
+    "en": "to cut",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vio-form",
+    "lemma": "vio",
+    "en": "he/she saw",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cargo-n",
+    "lemma": "cargo",
+    "en": "position",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "adónde-adv",
+    "lemma": "adónde",
+    "en": "where to",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "lleno-adj",
+    "lemma": "lleno",
+    "en": "full",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "reír-v",
+    "lemma": "reír",
+    "en": "to laugh",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "disculpe-interj",
+    "lemma": "disculpe",
+    "en": "excuse me",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "reunión-n",
+    "lemma": "reunión",
+    "en": "meeting",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pase-n",
+    "lemma": "pase",
+    "en": "pass",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "evitar-v",
+    "lemma": "evitar",
+    "en": "to avoid",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "traje-n",
+    "lemma": "traje",
+    "en": "suit",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "fuiste-form",
+    "lemma": "fuiste",
+    "en": "you went",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "atacar-v",
+    "lemma": "atacar",
+    "en": "to attack",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "recuperar-v",
+    "lemma": "recuperar",
+    "en": "to recover",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "recoger-v",
+    "lemma": "recoger",
+    "en": "to pick up",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "boda-n",
+    "lemma": "boda",
+    "en": "wedding",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "necesario-adj",
+    "lemma": "necesario",
+    "en": "necessary",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "esconder-v",
+    "lemma": "esconder",
+    "en": "to hide",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "deseo-n",
+    "lemma": "deseo",
+    "en": "wish",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "agradecer-v",
+    "lemma": "agradecer",
+    "en": "to thank",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "volar-v",
+    "lemma": "volar",
+    "en": "to fly",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "marchar-v",
+    "lemma": "marchar",
+    "en": "to leave",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "odiar-v",
+    "lemma": "odiar",
+    "en": "to hate",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tras-prep",
+    "lemma": "tras",
+    "en": "after",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "placer-n",
+    "lemma": "placer",
+    "en": "pleasure",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tienda-n",
+    "lemma": "tienda",
+    "en": "shop",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ocupar-v",
+    "lemma": "ocupar",
+    "en": "to occupy",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "brazo-n",
+    "lemma": "brazo",
+    "en": "arm",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vosotros-pron",
+    "lemma": "vosotros",
+    "en": "you (plural)",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "accidente-n",
+    "lemma": "accidente",
+    "en": "accident",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "público-adj",
+    "lemma": "público",
+    "en": "public",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "divertir-v",
+    "lemma": "divertir",
+    "en": "to have fun",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cantar-v",
+    "lemma": "cantar",
+    "en": "to sing",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "soltar-v",
+    "lemma": "soltar",
+    "en": "to let go of",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mitad-n",
+    "lemma": "mitad",
+    "en": "half",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "bienvenido-adj",
+    "lemma": "bienvenido",
+    "en": "welcome",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "avión-n",
+    "lemma": "avión",
+    "en": "plane",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "novio-n",
+    "lemma": "novio",
+    "en": "boyfriend",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cena-n",
+    "lemma": "cena",
+    "en": "dinner",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "quiera-form",
+    "lemma": "quiera",
+    "en": "(that) he/she wants",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "normal-adj",
+    "lemma": "normal",
+    "en": "normal",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "broma-n",
+    "lemma": "broma",
+    "en": "joke",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "compañero-n",
+    "lemma": "compañero",
+    "en": "mate",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "centro-n",
+    "lemma": "centro",
+    "en": "centre",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "detective-n",
+    "lemma": "detective",
+    "en": "detective",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "destruir-v",
+    "lemma": "destruir",
+    "en": "to destroy",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "interesar-v",
+    "lemma": "interesar",
+    "en": "to interest",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mesa-n",
+    "lemma": "mesa",
+    "en": "table",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "viste-form",
+    "lemma": "viste",
+    "en": "you saw",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "horrible-adj",
+    "lemma": "horrible",
+    "en": "horrible",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "montón-n",
+    "lemma": "montón",
+    "en": "pile",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dirigir-v",
+    "lemma": "dirigir",
+    "en": "to run",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "gracioso-adj",
+    "lemma": "gracioso",
+    "en": "funny",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "peligroso-adj",
+    "lemma": "peligroso",
+    "en": "dangerous",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "través-prep",
+    "lemma": "través",
+    "en": "through",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vista-n",
+    "lemma": "vista",
+    "en": "view",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "principio-n",
+    "lemma": "principio",
+    "en": "beginning",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "callar-v",
+    "lemma": "callar",
+    "en": "to be quiet",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ellas-pron",
+    "lemma": "ellas",
+    "en": "they",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "andar-v",
+    "lemma": "andar",
+    "en": "to walk",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "salvo-adv",
+    "lemma": "salvo",
+    "en": "except",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "calmar-v",
+    "lemma": "calmar",
+    "en": "to calm",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "carrera-n",
+    "lemma": "carrera",
+    "en": "degree",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "bromear-v",
+    "lemma": "bromear",
+    "en": "to joke",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dirección-n",
+    "lemma": "dirección",
+    "en": "address",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "eras-form",
+    "lemma": "eras",
+    "en": "you were",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pudo-form",
+    "lemma": "pudo",
+    "en": "he/she could",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "equivocar-v",
+    "lemma": "equivocar",
+    "en": "to make a mistake",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "interesante-adj",
+    "lemma": "interesante",
+    "en": "interesting",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "imposible-adj",
+    "lemma": "imposible",
+    "en": "impossible",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "enfermo-adj",
+    "lemma": "enfermo",
+    "en": "ill",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sol-n",
+    "lemma": "sol",
+    "en": "sun",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "disculpa-n",
+    "lemma": "disculpa",
+    "en": "apology",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "haremos-form",
+    "lemma": "haremos",
+    "en": "we'll do",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "nave-n",
+    "lemma": "nave",
+    "en": "ship",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "entendido-interj",
+    "lemma": "entendido",
+    "en": "understood",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "regalo-n",
+    "lemma": "regalo",
+    "en": "present",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "terrible-adj",
+    "lemma": "terrible",
+    "en": "terrible",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "crimen-n",
+    "lemma": "crimen",
+    "en": "crime",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dama-n",
+    "lemma": "dama",
+    "en": "lady",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "controlar-v",
+    "lemma": "controlar",
+    "en": "to control",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "caballo-n",
+    "lemma": "caballo",
+    "en": "horse",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mandar-v",
+    "lemma": "mandar",
+    "en": "to send",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "caballero-n",
+    "lemma": "caballero",
+    "en": "gentleman",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hambre-n",
+    "lemma": "hambre",
+    "en": "hunger",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "paciente-adj",
+    "lemma": "paciente",
+    "en": "patient",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "programa-n",
+    "lemma": "programa",
+    "en": "programme",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "completamente-adv",
+    "lemma": "completamente",
+    "en": "completely",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "revisar-v",
+    "lemma": "revisar",
+    "en": "to check",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "culo-n",
+    "lemma": "culo",
+    "en": "bum",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sal-n",
+    "lemma": "sal",
+    "en": "salt",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "universidad-n",
+    "lemma": "universidad",
+    "en": "university",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "totalmente-adv",
+    "lemma": "totalmente",
+    "en": "totally",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "disfrutar-v",
+    "lemma": "disfrutar",
+    "en": "to enjoy",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "amable-adj",
+    "lemma": "amable",
+    "en": "kind",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "carajo-interj",
+    "lemma": "carajo",
+    "en": "damn",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cumpleaños-n",
+    "lemma": "cumpleaños",
+    "en": "birthday",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pude-form",
+    "lemma": "pude",
+    "en": "I could",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "crecer-v",
+    "lemma": "crecer",
+    "en": "to grow",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "siete-num",
+    "lemma": "siete",
+    "en": "seven",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "investigación-n",
+    "lemma": "investigación",
+    "en": "research",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "traje-form",
+    "lemma": "traje",
+    "en": "I brought",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "gritar-v",
+    "lemma": "gritar",
+    "en": "to shout",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dijeron-form",
+    "lemma": "dijeron",
+    "en": "they said",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "club-n",
+    "lemma": "club",
+    "en": "club",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "largar-v",
+    "lemma": "largar",
+    "en": "to clear off",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sean-form",
+    "lemma": "sean",
+    "en": "(that) they are",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "llave-n",
+    "lemma": "llave",
+    "en": "key",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mejorar-v",
+    "lemma": "mejorar",
+    "en": "to improve",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ataque-n",
+    "lemma": "ataque",
+    "en": "attack",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "contacto-n",
+    "lemma": "contacto",
+    "en": "contact",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "trasero-adj",
+    "lemma": "trasero",
+    "en": "back",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "alejar-v",
+    "lemma": "alejar",
+    "en": "to move away",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "engañar-v",
+    "lemma": "engañar",
+    "en": "to deceive",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tendrá-form",
+    "lemma": "tendrá",
+    "en": "he/she/it will have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "enterar-v",
+    "lemma": "enterar",
+    "en": "to find out",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sala-n",
+    "lemma": "sala",
+    "en": "room",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "consejo-n",
+    "lemma": "consejo",
+    "en": "piece of advice",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "abandonar-v",
+    "lemma": "abandonar",
+    "en": "to abandon",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "quisiera-form",
+    "lemma": "quisiera",
+    "en": "I would like",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hubo-form",
+    "lemma": "hubo",
+    "en": "there was",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "prisa-n",
+    "lemma": "prisa",
+    "en": "hurry",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "guardar-v",
+    "lemma": "guardar",
+    "en": "to keep",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "doler-v",
+    "lemma": "doler",
+    "en": "to hurt",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "conocido-adj",
+    "lemma": "conocido",
+    "en": "well-known",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "don-n",
+    "lemma": "don",
+    "en": "Mr",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "reunir-v",
+    "lemma": "reunir",
+    "en": "to gather",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tengas-form",
+    "lemma": "tengas",
+    "en": "(that) you have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "estés-form",
+    "lemma": "estés",
+    "en": "(that) you are",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "suelo-n",
+    "lemma": "suelo",
+    "en": "floor",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "equivocado-adj",
+    "lemma": "equivocado",
+    "en": "wrong",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cárcel-n",
+    "lemma": "cárcel",
+    "en": "prison",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vestido-n",
+    "lemma": "vestido",
+    "en": "dress",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "acordar-v",
+    "lemma": "acordar",
+    "en": "to remember",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "alma-n",
+    "lemma": "alma",
+    "en": "soul",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "gobierno-n",
+    "lemma": "gobierno",
+    "en": "government",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "limpiar-v",
+    "lemma": "limpiar",
+    "en": "to clean",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "utilizar-v",
+    "lemma": "utilizar",
+    "en": "to use",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cenar-v",
+    "lemma": "cenar",
+    "en": "to have dinner",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "navidad-n",
+    "lemma": "navidad",
+    "en": "Christmas",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sal-form",
+    "lemma": "sal",
+    "en": "get out!",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "reconocer-v",
+    "lemma": "reconocer",
+    "en": "to recognise",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "oler-v",
+    "lemma": "oler",
+    "en": "to smell",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "embargo-adv",
+    "lemma": "embargo",
+    "en": "however",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tendrás-form",
+    "lemma": "tendrás",
+    "en": "you will have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "estrella-n",
+    "lemma": "estrella",
+    "en": "star",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "manejar-v",
+    "lemma": "manejar",
+    "en": "to handle",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "escena-n",
+    "lemma": "escena",
+    "en": "scene",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sorpresa-n",
+    "lemma": "sorpresa",
+    "en": "surprise",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ejército-n",
+    "lemma": "ejército",
+    "en": "army",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "maldición-n",
+    "lemma": "maldición",
+    "en": "curse",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hicieron-form",
+    "lemma": "hicieron",
+    "en": "they did",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mentira-n",
+    "lemma": "mentira",
+    "en": "lie",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "besar-v",
+    "lemma": "besar",
+    "en": "to kiss",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "inteligente-adj",
+    "lemma": "inteligente",
+    "en": "intelligent",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "temer-v",
+    "lemma": "temer",
+    "en": "to fear",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "silencio-n",
+    "lemma": "silencio",
+    "en": "silence",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "triste-adj",
+    "lemma": "triste",
+    "en": "sad",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "edificio-n",
+    "lemma": "edificio",
+    "en": "building",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "duda-n",
+    "lemma": "duda",
+    "en": "doubt",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vámonos-form",
+    "lemma": "vámonos",
+    "en": "let's go",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ventana-n",
+    "lemma": "ventana",
+    "en": "window",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "piso-n",
+    "lemma": "piso",
+    "en": "flat",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "entregar-v",
+    "lemma": "entregar",
+    "en": "to hand in",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "busca-n",
+    "lemma": "busca",
+    "en": "search",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "fondo-n",
+    "lemma": "fondo",
+    "en": "bottom",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tren-n",
+    "lemma": "tren",
+    "en": "train",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "testigo-n",
+    "lemma": "testigo",
+    "en": "witness",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "guardia-n",
+    "lemma": "guardia",
+    "en": "guard",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "espalda-n",
+    "lemma": "espalda",
+    "en": "back",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "señal-n",
+    "lemma": "señal",
+    "en": "signal",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "media-n",
+    "lemma": "media",
+    "en": "half",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "director-n",
+    "lemma": "director",
+    "en": "director",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ocho-num",
+    "lemma": "ocho",
+    "en": "eight",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "locura-n",
+    "lemma": "locura",
+    "en": "madness",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "anda-interj",
+    "lemma": "anda",
+    "en": "wow",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "armar-v",
+    "lemma": "armar",
+    "en": "to cause",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "matrimonio-n",
+    "lemma": "matrimonio",
+    "en": "marriage",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "nacer-v",
+    "lemma": "nacer",
+    "en": "to be born",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "peligro-n",
+    "lemma": "peligro",
+    "en": "danger",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "encargar-v",
+    "lemma": "encargar",
+    "en": "to take care of",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "maestro-n",
+    "lemma": "maestro",
+    "en": "teacher",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cerebro-n",
+    "lemma": "cerebro",
+    "en": "brain",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cerveza-n",
+    "lemma": "cerveza",
+    "en": "beer",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pudiera-form",
+    "lemma": "pudiera",
+    "en": "(if) I could",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "baja-n",
+    "lemma": "baja",
+    "en": "sick leave",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ten-form",
+    "lemma": "ten",
+    "en": "have!",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "abuelo-n",
+    "lemma": "abuelo",
+    "en": "grandfather",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "diría-form",
+    "lemma": "diría",
+    "en": "I would say",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "precioso-adj",
+    "lemma": "precioso",
+    "en": "beautiful",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "banco-n",
+    "lemma": "banco",
+    "en": "bank",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "espacio-n",
+    "lemma": "espacio",
+    "en": "space",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "formar-v",
+    "lemma": "formar",
+    "en": "to form",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "teniente-n",
+    "lemma": "teniente",
+    "en": "lieutenant",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "rato-n",
+    "lemma": "rato",
+    "en": "while",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "permiso-n",
+    "lemma": "permiso",
+    "en": "permission",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "delante-adv",
+    "lemma": "delante",
+    "en": "in front",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sufrir-v",
+    "lemma": "sufrir",
+    "en": "to suffer",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "simple-adj",
+    "lemma": "simple",
+    "en": "simple",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "basura-n",
+    "lemma": "basura",
+    "en": "rubbish",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "viajar-v",
+    "lemma": "viajar",
+    "en": "to travel",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "bar-n",
+    "lemma": "bar",
+    "en": "bar",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "considerar-v",
+    "lemma": "considerar",
+    "en": "to consider",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "esposo-n",
+    "lemma": "esposo",
+    "en": "husband",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "libertad-n",
+    "lemma": "libertad",
+    "en": "freedom",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vayas-form",
+    "lemma": "vayas",
+    "en": "(that) you go",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "huir-v",
+    "lemma": "huir",
+    "en": "to flee",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "completo-adj",
+    "lemma": "completo",
+    "en": "complete",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "construir-v",
+    "lemma": "construir",
+    "en": "to build",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "intento-n",
+    "lemma": "intento",
+    "en": "attempt",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "iglesia-n",
+    "lemma": "iglesia",
+    "en": "church",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "preparado-adj",
+    "lemma": "preparado",
+    "en": "ready",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vine-form",
+    "lemma": "vine",
+    "en": "I came",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "rico-adj",
+    "lemma": "rico",
+    "en": "rich",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "compartir-v",
+    "lemma": "compartir",
+    "en": "to share",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "saltar-v",
+    "lemma": "saltar",
+    "en": "to jump",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "guapo-adj",
+    "lemma": "guapo",
+    "en": "good-looking",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sobrevivir-v",
+    "lemma": "sobrevivir",
+    "en": "to survive",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "nervioso-adj",
+    "lemma": "nervioso",
+    "en": "nervous",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dale-interj",
+    "lemma": "dale",
+    "en": "go on",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "frío-adj",
+    "lemma": "frío",
+    "en": "cold",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "discutir-v",
+    "lemma": "discutir",
+    "en": "to argue",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "agradable-adj",
+    "lemma": "agradable",
+    "en": "pleasant",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hazlo-form",
+    "lemma": "hazlo",
+    "en": "do it!",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "opción-n",
+    "lemma": "opción",
+    "en": "option",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "golpe-n",
+    "lemma": "golpe",
+    "en": "blow",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "corte-n",
+    "lemma": "corte",
+    "en": "cut",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "según-prep",
+    "lemma": "según",
+    "en": "according to",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tendré-form",
+    "lemma": "tendré",
+    "en": "I will have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "descansar-v",
+    "lemma": "descansar",
+    "en": "to rest",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "agarrar-v",
+    "lemma": "agarrar",
+    "en": "to grab",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "opinión-n",
+    "lemma": "opinión",
+    "en": "opinion",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "oro-n",
+    "lemma": "oro",
+    "en": "gold",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "demostrar-v",
+    "lemma": "demostrar",
+    "en": "to prove",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "derecha-n",
+    "lemma": "derecha",
+    "en": "right",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dedo-n",
+    "lemma": "dedo",
+    "en": "finger",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mar-n",
+    "lemma": "mar",
+    "en": "sea",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tendremos-form",
+    "lemma": "tendremos",
+    "en": "we will have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "infierno-n",
+    "lemma": "infierno",
+    "en": "hell",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "departamento-n",
+    "lemma": "departamento",
+    "en": "department",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "honor-n",
+    "lemma": "honor",
+    "en": "honour",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "salud-n",
+    "lemma": "salud",
+    "en": "health",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "aun-adv",
+    "lemma": "aun",
+    "en": "even",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "orgulloso-adj",
+    "lemma": "orgulloso",
+    "en": "proud",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "podrían-form",
+    "lemma": "podrían",
+    "en": "they could",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ángel-n",
+    "lemma": "ángel",
+    "en": "angel",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "acostar-v",
+    "lemma": "acostar",
+    "en": "to go to bed",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vengar-v",
+    "lemma": "vengar",
+    "en": "to avenge",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cumplir-v",
+    "lemma": "cumplir",
+    "en": "to fulfil",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cocina-n",
+    "lemma": "cocina",
+    "en": "kitchen",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "acompañar-v",
+    "lemma": "acompañar",
+    "en": "to go with",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "zona-n",
+    "lemma": "zona",
+    "en": "area",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "arruinar-v",
+    "lemma": "arruinar",
+    "en": "to ruin",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ante-prep",
+    "lemma": "ante",
+    "en": "in front of",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "casado-adj",
+    "lemma": "casado",
+    "en": "married",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "luna-n",
+    "lemma": "luna",
+    "en": "moon",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "misión-n",
+    "lemma": "misión",
+    "en": "mission",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "visitar-v",
+    "lemma": "visitar",
+    "en": "to visit",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mayoría-n",
+    "lemma": "mayoría",
+    "en": "majority",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "energía-n",
+    "lemma": "energía",
+    "en": "energy",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "doy-form",
+    "lemma": "doy",
+    "en": "I give",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tema-n",
+    "lemma": "tema",
+    "en": "topic",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "árbol-n",
+    "lemma": "árbol",
+    "en": "tree",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pelea-n",
+    "lemma": "pelea",
+    "en": "fight",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "caliente-adj",
+    "lemma": "caliente",
+    "en": "hot",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hicimos-form",
+    "lemma": "hicimos",
+    "en": "we did",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "carne-n",
+    "lemma": "carne",
+    "en": "meat",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "baile-n",
+    "lemma": "baile",
+    "en": "dance",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "antiguo-adj",
+    "lemma": "antiguo",
+    "en": "old",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tardar-v",
+    "lemma": "tardar",
+    "en": "to take",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "partir-v",
+    "lemma": "partir",
+    "en": "to cut",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "acción-n",
+    "lemma": "acción",
+    "en": "action",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "enemigo-n",
+    "lemma": "enemigo",
+    "en": "enemy",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "soldado-n",
+    "lemma": "soldado",
+    "en": "soldier",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vienen-form",
+    "lemma": "vienen",
+    "en": "they come",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "respirar-v",
+    "lemma": "respirar",
+    "en": "to breathe",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "zapato-n",
+    "lemma": "zapato",
+    "en": "shoe",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "adentro-adv",
+    "lemma": "adentro",
+    "en": "inside",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "partido-n",
+    "lemma": "partido",
+    "en": "match",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sorprender-v",
+    "lemma": "sorprender",
+    "en": "to surprise",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "enseguida-adv",
+    "lemma": "enseguida",
+    "en": "right away",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "planeta-n",
+    "lemma": "planeta",
+    "en": "planet",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mencionar-v",
+    "lemma": "mencionar",
+    "en": "to mention",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tarjeta-n",
+    "lemma": "tarjeta",
+    "en": "card",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "parir-v",
+    "lemma": "parir",
+    "en": "to give birth",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "estudio-n",
+    "lemma": "estudio",
+    "en": "study",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "santo-adj",
+    "lemma": "santo",
+    "en": "holy",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "máquina-n",
+    "lemma": "máquina",
+    "en": "machine",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "temprano-adv",
+    "lemma": "temprano",
+    "en": "early",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "prisión-n",
+    "lemma": "prisión",
+    "en": "prison",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "causa-n",
+    "lemma": "causa",
+    "en": "cause",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "resolver-v",
+    "lemma": "resolver",
+    "en": "to solve",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "causar-v",
+    "lemma": "causar",
+    "en": "to cause",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "izquierda-n",
+    "lemma": "izquierda",
+    "en": "left",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "base-n",
+    "lemma": "base",
+    "en": "basis",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "excelente-adj",
+    "lemma": "excelente",
+    "en": "excellent",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cubrir-v",
+    "lemma": "cubrir",
+    "en": "to cover",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "finalmente-adv",
+    "lemma": "finalmente",
+    "en": "finally",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vigilar-v",
+    "lemma": "vigilar",
+    "en": "to watch",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "inglés-adj",
+    "lemma": "inglés",
+    "en": "English",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "puedas-form",
+    "lemma": "puedas",
+    "en": "(that) you can",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "puso-form",
+    "lemma": "puso",
+    "en": "he/she put",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "encuentro-n",
+    "lemma": "encuentro",
+    "en": "meeting",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "fantástico-adj",
+    "lemma": "fantástico",
+    "en": "fantastic",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "rojo-adj",
+    "lemma": "rojo",
+    "en": "red",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "imagen-n",
+    "lemma": "imagen",
+    "en": "image",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "preocupado-adj",
+    "lemma": "preocupado",
+    "en": "worried",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hogar-n",
+    "lemma": "hogar",
+    "en": "home",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "posibilidad-n",
+    "lemma": "posibilidad",
+    "en": "possibility",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "banda-n",
+    "lemma": "banda",
+    "en": "band",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "juez-n",
+    "lemma": "juez",
+    "en": "judge",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sentimiento-n",
+    "lemma": "sentimiento",
+    "en": "feeling",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pista-n",
+    "lemma": "pista",
+    "en": "clue",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "arte-n",
+    "lemma": "arte",
+    "en": "art",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "reina-n",
+    "lemma": "reina",
+    "en": "queen",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pertenecer-v",
+    "lemma": "pertenecer",
+    "en": "to belong",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "color-n",
+    "lemma": "color",
+    "en": "colour",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "apenas-adv",
+    "lemma": "apenas",
+    "en": "hardly",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "posición-n",
+    "lemma": "posición",
+    "en": "position",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ama-n",
+    "lemma": "ama",
+    "en": "housewife",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "oscuro-adj",
+    "lemma": "oscuro",
+    "en": "dark",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cansado-adj",
+    "lemma": "cansado",
+    "en": "tired",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "destino-n",
+    "lemma": "destino",
+    "en": "destination",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "enfrentar-v",
+    "lemma": "enfrentar",
+    "en": "to face",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pesar-v",
+    "lemma": "pesar",
+    "en": "to weigh",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "motivo-n",
+    "lemma": "motivo",
+    "en": "reason",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "harás-form",
+    "lemma": "harás",
+    "en": "you will do",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "operación-n",
+    "lemma": "operación",
+    "en": "operation",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "estuviera-form",
+    "lemma": "estuviera",
+    "en": "(if) I were",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "juicio-n",
+    "lemma": "juicio",
+    "en": "trial",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "admitir-v",
+    "lemma": "admitir",
+    "en": "to admit",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "miembro-n",
+    "lemma": "miembro",
+    "en": "member",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "estudiar-v",
+    "lemma": "estudiar",
+    "en": "to study",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tendría-form",
+    "lemma": "tendría",
+    "en": "I would have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "despedir-v",
+    "lemma": "despedir",
+    "en": "to say goodbye",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "metro-n",
+    "lemma": "metro",
+    "en": "underground",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sargento-n",
+    "lemma": "sargento",
+    "en": "sergeant",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "diferencia-n",
+    "lemma": "diferencia",
+    "en": "difference",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "animal-n",
+    "lemma": "animal",
+    "en": "animal",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "porqué-n",
+    "lemma": "porqué",
+    "en": "reason",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "francés-adj",
+    "lemma": "francés",
+    "en": "French",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "movimiento-n",
+    "lemma": "movimiento",
+    "en": "movement",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "especie-n",
+    "lemma": "especie",
+    "en": "species",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "éxito-n",
+    "lemma": "éxito",
+    "en": "success",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ocupado-adj",
+    "lemma": "ocupado",
+    "en": "busy",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "relajar-v",
+    "lemma": "relajar",
+    "en": "to relax",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "negar-v",
+    "lemma": "negar",
+    "en": "to deny",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "respeto-n",
+    "lemma": "respeto",
+    "en": "respect",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "precio-n",
+    "lemma": "precio",
+    "en": "price",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "asesinar-v",
+    "lemma": "asesinar",
+    "en": "to murder",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "llenar-v",
+    "lemma": "llenar",
+    "en": "to fill",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "alta-n",
+    "lemma": "alta",
+    "en": "discharge",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "favorito-adj",
+    "lemma": "favorito",
+    "en": "favourite",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "principal-adj",
+    "lemma": "principal",
+    "en": "main",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "exacto-adj",
+    "lemma": "exacto",
+    "en": "exact",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "nivel-n",
+    "lemma": "nivel",
+    "en": "level",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "inocente-adj",
+    "lemma": "inocente",
+    "en": "innocent",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "informe-n",
+    "lemma": "informe",
+    "en": "report",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sospechoso-adj",
+    "lemma": "sospechoso",
+    "en": "suspicious",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dudar-v",
+    "lemma": "dudar",
+    "en": "to doubt",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "radio-n",
+    "lemma": "radio",
+    "en": "radio",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ejemplo-n",
+    "lemma": "ejemplo",
+    "en": "example",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "río-n",
+    "lemma": "río",
+    "en": "river",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "objetivo-n",
+    "lemma": "objetivo",
+    "en": "goal",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "san-adj",
+    "lemma": "san",
+    "en": "Saint",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "culpable-adj",
+    "lemma": "culpable",
+    "en": "guilty",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "depender-v",
+    "lemma": "depender",
+    "en": "to depend",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "bomba-n",
+    "lemma": "bomba",
+    "en": "bomb",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "soportar-v",
+    "lemma": "soportar",
+    "en": "to stand",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "té-n",
+    "lemma": "té",
+    "en": "tea",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "norte-n",
+    "lemma": "norte",
+    "en": "north",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "quise-form",
+    "lemma": "quise",
+    "en": "I wanted",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "coronel-n",
+    "lemma": "coronel",
+    "en": "colonel",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "estupendo-adj",
+    "lemma": "estupendo",
+    "en": "great",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "indio-adj",
+    "lemma": "indio",
+    "en": "Indian",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vienes-form",
+    "lemma": "vienes",
+    "en": "you come",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "estación-n",
+    "lemma": "estación",
+    "en": "station",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "obra-n",
+    "lemma": "obra",
+    "en": "work",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cometer-v",
+    "lemma": "cometer",
+    "en": "to commit",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "elección-n",
+    "lemma": "elección",
+    "en": "election",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "excepto-prep",
+    "lemma": "excepto",
+    "en": "except",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "azul-adj",
+    "lemma": "azul",
+    "en": "blue",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "esperanza-n",
+    "lemma": "esperanza",
+    "en": "hope",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pared-n",
+    "lemma": "pared",
+    "en": "wall",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "apagar-v",
+    "lemma": "apagar",
+    "en": "to turn off",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tontería-n",
+    "lemma": "tontería",
+    "en": "nonsense",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "común-adj",
+    "lemma": "común",
+    "en": "common",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "investigar-v",
+    "lemma": "investigar",
+    "en": "to investigate",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hallar-v",
+    "lemma": "hallar",
+    "en": "to find",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "veamos-form",
+    "lemma": "veamos",
+    "en": "let's see",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "calma-n",
+    "lemma": "calma",
+    "en": "calm",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "gato-n",
+    "lemma": "gato",
+    "en": "cat",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "experiencia-n",
+    "lemma": "experiencia",
+    "en": "experience",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pistola-n",
+    "lemma": "pistola",
+    "en": "pistol",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pegar-v",
+    "lemma": "pegar",
+    "en": "to stick",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "firmar-v",
+    "lemma": "firmar",
+    "en": "to sign",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "retirar-v",
+    "lemma": "retirar",
+    "en": "to remove",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "molesto-adj",
+    "lemma": "molesto",
+    "en": "annoyed",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "durar-v",
+    "lemma": "durar",
+    "en": "to last",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "beso-n",
+    "lemma": "beso",
+    "en": "kiss",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "debido-adj",
+    "lemma": "debido",
+    "en": "due",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "mudar-v",
+    "lemma": "mudar",
+    "en": "to move",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "informar-v",
+    "lemma": "informar",
+    "en": "to inform",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "isla-n",
+    "lemma": "isla",
+    "en": "island",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sucio-adj",
+    "lemma": "sucio",
+    "en": "dirty",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "respecto-prep",
+    "lemma": "respecto",
+    "en": "regarding",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "salida-n",
+    "lemma": "salida",
+    "en": "exit",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "regreso-n",
+    "lemma": "regreso",
+    "en": "return",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hayas-form",
+    "lemma": "hayas",
+    "en": "(that) you have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sepa-form",
+    "lemma": "sepa",
+    "en": "(that) he/she knows",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tuvimos-form",
+    "lemma": "tuvimos",
+    "en": "we had",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vea-form",
+    "lemma": "vea",
+    "en": "(that) he/she sees",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vayan-form",
+    "lemma": "vayan",
+    "en": "(that) they go",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tuviera-form",
+    "lemma": "tuviera",
+    "en": "(if) I had",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hagan-form",
+    "lemma": "hagan",
+    "en": "(that) they do",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "fuimos-form",
+    "lemma": "fuimos",
+    "en": "we went",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "salga-form",
+    "lemma": "salga",
+    "en": "(that) I go out",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dieron-form",
+    "lemma": "dieron",
+    "en": "they gave",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "podrá-form",
+    "lemma": "podrá",
+    "en": "he/she will be able to",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "estuviste-form",
+    "lemma": "estuviste",
+    "en": "you were",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "escrito-form",
+    "lemma": "escrito",
+    "en": "written",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "estén-form",
+    "lemma": "estén",
+    "en": "(that) they are",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ibas-form",
+    "lemma": "ibas",
+    "en": "you were going",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vayamos-form",
+    "lemma": "vayamos",
+    "en": "(that) we go",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vendrá-form",
+    "lemma": "vendrá",
+    "en": "he/she will come",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "yendo-form",
+    "lemma": "yendo",
+    "en": "going",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hagamos-form",
+    "lemma": "hagamos",
+    "en": "(that) we do",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "cayó-form",
+    "lemma": "cayó",
+    "en": "he/she/it fell",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vengan-form",
+    "lemma": "vengan",
+    "en": "(that) they come",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hubiese-form",
+    "lemma": "hubiese",
+    "en": "(if) he/she had",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tuviste-form",
+    "lemma": "tuviste",
+    "en": "you had",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sois-form",
+    "lemma": "sois",
+    "en": "you are (vosotros)",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "vengo-form",
+    "lemma": "vengo",
+    "en": "I come",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "roto-form",
+    "lemma": "roto",
+    "en": "broken",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "puse-form",
+    "lemma": "puse",
+    "en": "I put",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "abierto-form",
+    "lemma": "abierto",
+    "en": "opened",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "trajo-form",
+    "lemma": "trajo",
+    "en": "he/she brought",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "tengan-form",
+    "lemma": "tengan",
+    "en": "(that) they have",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "diste-form",
+    "lemma": "diste",
+    "en": "you gave",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "hiciera-form",
+    "lemma": "hiciera",
+    "en": "(that) I did",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "agradezco-form",
+    "lemma": "agradezco",
+    "en": "I thank",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "sepas-form",
+    "lemma": "sepas",
+    "en": "(that) you know",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "supe-form",
+    "lemma": "supe",
+    "en": "I knew",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "éramos-form",
+    "lemma": "éramos",
+    "en": "we were",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "querría-form",
+    "lemma": "querría",
+    "en": "I would like",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "podré-form",
+    "lemma": "podré",
+    "en": "I will be able to",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pon-form",
+    "lemma": "pon",
+    "en": "put!",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ponte-form",
+    "lemma": "ponte",
+    "en": "put on!",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "ponga-form",
+    "lemma": "ponga",
+    "en": "(that) I put",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dé-form",
+    "lemma": "dé",
+    "en": "(that) he/she gives",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "huele-form",
+    "lemma": "huele",
+    "en": "he/she/it smells",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "dígame-form",
+    "lemma": "dígame",
+    "en": "tell me",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "fuese-form",
+    "lemma": "fuese",
+    "en": "(if) he/she/it were",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "quiso-form",
+    "lemma": "quiso",
+    "en": "he/she wanted",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "oyes-form",
+    "lemma": "oyes",
+    "en": "you hear",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "pongo-form",
+    "lemma": "pongo",
+    "en": "I put",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "oigo-form",
+    "lemma": "oigo",
+    "en": "I hear",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "traigo-form",
+    "lemma": "traigo",
+    "en": "I bring",
+    "chunk": "words-0001-1000.json"
+  },
+  {
+    "id": "salgo-form",
+    "lemma": "salgo",
+    "en": "I leave",
+    "chunk": "words-0001-1000.json"
+  }
+]

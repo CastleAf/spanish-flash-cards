@@ -1,5 +1,67 @@
 [
   {
+    "id": "correcto-adj",
+    "en": [
+      "correct",
+      "right"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "La respuesta correcta es la segunda.",
+      "en": "The correct answer is the second one."
+    }
+  },
+  {
+    "id": "abajo-adv",
+    "en": [
+      "downstairs",
+      "down",
+      "below"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "La cocina está abajo, al lado del salón.",
+      "en": "The kitchen is downstairs, next to the living room."
+    }
+  },
+  {
+    "id": "bonito-adj",
+    "en": [
+      "pretty",
+      "nice",
+      "lovely"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Tu casa nueva es muy bonita.",
+      "en": "Your new house is very pretty."
+    }
+  },
+  {
+    "id": "ido-adj",
+    "en": [
+      "out of it",
+      "absent-minded"
+    ],
+    "cefr": "B2",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Hoy estás un poco ido, ¿has dormido mal?",
+      "en": "You're a bit out of it today, did you sleep badly?"
+    }
+  },
+  {
     "id": "modo-n",
     "en": [
       "way",
@@ -31,6 +93,22 @@
       "en": "Could you take a photo of us, please?"
     },
     "article": "la"
+  },
+  {
+    "id": "capitán-n",
+    "en": [
+      "captain"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "work-jobs",
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "El capitán del equipo marcó el último gol.",
+      "en": "The team captain scored the last goal."
+    },
+    "article": "el"
   },
   {
     "id": "prometer-v",
@@ -75,22 +153,6 @@
       "es": "No quiero hablar de ello ahora mismo.",
       "en": "I don't want to talk about it right now."
     }
-  },
-  {
-    "id": "capitán-n",
-    "en": [
-      "captain"
-    ],
-    "cefr": "B1",
-    "topics": [
-      "work-jobs",
-      "sports-leisure"
-    ],
-    "example": {
-      "es": "El capitán del equipo marcó el último gol.",
-      "en": "The team captain scored the last goal."
-    },
-    "article": "el"
   },
   {
     "id": "negocio-n",
@@ -328,6 +390,23 @@
     "article": "la"
   },
   {
+    "id": "película-n",
+    "en": [
+      "film",
+      "movie"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "arts-culture",
+      "sports-leisure"
+    ],
+    "example": {
+      "es": "Esta noche vamos a ver una película en casa.",
+      "en": "Tonight we're going to watch a film at home."
+    },
+    "article": "la"
+  },
+  {
     "id": "luz-n",
     "en": [
       "light",
@@ -446,23 +525,6 @@
       "en": "The baby is already taking his first steps."
     },
     "article": "el"
-  },
-  {
-    "id": "película-n",
-    "en": [
-      "film",
-      "movie"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "arts-culture",
-      "sports-leisure"
-    ],
-    "example": {
-      "es": "Esta noche vamos a ver una película en casa.",
-      "en": "Tonight we're going to watch a film at home."
-    },
-    "article": "la"
   },
   {
     "id": "probablemente-adv",
@@ -2359,6 +2421,22 @@
     }
   },
   {
+    "id": "línea-n",
+    "en": [
+      "line"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "transport-travel",
+      "describing-things"
+    ],
+    "example": {
+      "es": "Toma la línea tres del metro hasta el centro.",
+      "en": "Take metro line three to the centre."
+    },
+    "article": "la"
+  },
+  {
     "id": "respuesta-n",
     "en": [
       "answer",
@@ -2619,22 +2697,6 @@
       "es": "Esa es una pregunta muy personal.",
       "en": "That's a very personal question."
     }
-  },
-  {
-    "id": "línea-n",
-    "en": [
-      "line"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "transport-travel",
-      "describing-things"
-    ],
-    "example": {
-      "es": "Toma la línea tres del metro hasta el centro.",
-      "en": "Take metro line three to the centre."
-    },
-    "article": "la"
   },
   {
     "id": "caja-n",
@@ -2984,6 +3046,21 @@
     "article": "el"
   },
   {
+    "id": "compañía-n",
+    "en": [
+      "company"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Mi padre trabaja en una compañía muy grande.",
+      "en": "My father works for a very big company."
+    },
+    "article": "la"
+  },
+  {
     "id": "cita-n",
     "en": [
       "appointment",
@@ -3029,83 +3106,6 @@
     "example": {
       "es": "Por fin he logrado aprobar el examen de conducir.",
       "en": "I've finally managed to pass my driving test."
-    }
-  },
-  {
-    "id": "aire-n",
-    "en": [
-      "air"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "nature-weather"
-    ],
-    "example": {
-      "es": "Abre la ventana, necesitamos aire fresco.",
-      "en": "Open the window, we need some fresh air."
-    },
-    "article": "el"
-  },
-  {
-    "id": "decisión-n",
-    "en": [
-      "decision"
-    ],
-    "cefr": "B1",
-    "topics": [
-      "thinking-knowing"
-    ],
-    "example": {
-      "es": "Fue una decisión difícil, pero estoy contento.",
-      "en": "It was a difficult decision, but I'm happy."
-    },
-    "article": "la"
-  },
-  {
-    "id": "luchar-v",
-    "en": [
-      "to fight",
-      "to struggle"
-    ],
-    "cefr": "B1",
-    "topics": [
-      "society-politics"
-    ],
-    "example": {
-      "es": "Tenemos que luchar por nuestros derechos.",
-      "en": "We have to fight for our rights."
-    }
-  },
-  {
-    "id": "pelear-v",
-    "en": [
-      "to fight",
-      "to argue"
-    ],
-    "cefr": "B1",
-    "topics": [
-      "emotions-character",
-      "people-family"
-    ],
-    "example": {
-      "es": "Mis hermanos se pelean por cualquier cosa.",
-      "en": "My brothers fight over anything."
-    }
-  },
-  {
-    "id": "jamás-adv",
-    "en": [
-      "never",
-      "ever"
-    ],
-    "cefr": "B1",
-    "topics": [
-      "time-dates",
-      "function-words"
-    ],
-    "example": {
-      "es": "Jamás olvidaré aquel viaje con mis amigos.",
-      "en": "I will never forget that trip with my friends."
     }
   }
 ]

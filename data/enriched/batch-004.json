@@ -1,5 +1,82 @@
 [
   {
+    "id": "aire-n",
+    "en": [
+      "air"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "nature-weather"
+    ],
+    "example": {
+      "es": "Abre la ventana, necesitamos aire fresco.",
+      "en": "Open the window, we need some fresh air."
+    },
+    "article": "el"
+  },
+  {
+    "id": "decisión-n",
+    "en": [
+      "decision"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "thinking-knowing"
+    ],
+    "example": {
+      "es": "Fue una decisión difícil, pero estoy contento.",
+      "en": "It was a difficult decision, but I'm happy."
+    },
+    "article": "la"
+  },
+  {
+    "id": "luchar-v",
+    "en": [
+      "to fight",
+      "to struggle"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "society-politics"
+    ],
+    "example": {
+      "es": "Tenemos que luchar por nuestros derechos.",
+      "en": "We have to fight for our rights."
+    }
+  },
+  {
+    "id": "pelear-v",
+    "en": [
+      "to fight",
+      "to argue"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "emotions-character",
+      "people-family"
+    ],
+    "example": {
+      "es": "Mis hermanos se pelean por cualquier cosa.",
+      "en": "My brothers fight over anything."
+    }
+  },
+  {
+    "id": "jamás-adv",
+    "en": [
+      "never",
+      "ever"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "time-dates",
+      "function-words"
+    ],
+    "example": {
+      "es": "Jamás olvidaré aquel viaje con mis amigos.",
+      "en": "I will never forget that trip with my friends."
+    }
+  },
+  {
     "id": "actuar-v",
     "en": [
       "to act",
@@ -199,21 +276,6 @@
     "article": "el"
   },
   {
-    "id": "compañía-n",
-    "en": [
-      "company"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "work-jobs"
-    ],
-    "example": {
-      "es": "Mi padre trabaja en una compañía muy grande.",
-      "en": "My father works for a very big company."
-    },
-    "article": "la"
-  },
-  {
     "id": "ofrecer-v",
     "en": [
       "to offer"
@@ -410,20 +472,6 @@
     }
   },
   {
-    "id": "reír-v",
-    "en": [
-      "to laugh"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "emotions-character"
-    ],
-    "example": {
-      "es": "Los niños se ríen mucho con ese programa.",
-      "en": "The children laugh a lot at that programme."
-    }
-  },
-  {
     "id": "capaz-adj",
     "en": [
       "able",
@@ -499,6 +547,20 @@
     "example": {
       "es": "El autobús iba lleno esta mañana.",
       "en": "The bus was full this morning."
+    }
+  },
+  {
+    "id": "reír-v",
+    "en": [
+      "to laugh"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "emotions-character"
+    ],
+    "example": {
+      "es": "Los niños se ríen mucho con ese programa.",
+      "en": "The children laugh a lot at that programme."
     }
   },
   {
@@ -824,6 +886,21 @@
       "en": "My arm hurts after the match."
     },
     "article": "el"
+  },
+  {
+    "id": "vosotros-pron",
+    "en": [
+      "you (plural)",
+      "you guys"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "¿Vosotros venís a la playa con nosotros mañana?",
+      "en": "Are you guys coming to the beach with us tomorrow?"
+    }
   },
   {
     "id": "accidente-n",
@@ -1721,6 +1798,21 @@
     "article": "la"
   },
   {
+    "id": "universidad-n",
+    "en": [
+      "university"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Mi hermano estudia derecho en la universidad.",
+      "en": "My brother studies law at university."
+    },
+    "article": "la"
+  },
+  {
     "id": "totalmente-adv",
     "en": [
       "totally",
@@ -1783,19 +1875,20 @@
     "pos": "interj"
   },
   {
-    "id": "universidad-n",
+    "id": "cumpleaños-n",
     "en": [
-      "university"
+      "birthday"
     ],
     "cefr": "A1",
     "topics": [
-      "school-education"
+      "time-dates",
+      "people-family"
     ],
     "example": {
-      "es": "Mi hermano estudia derecho en la universidad.",
-      "en": "My brother studies law at university."
+      "es": "Mañana es el cumpleaños de mi madre.",
+      "en": "Tomorrow is my mother's birthday."
     },
-    "article": "la"
+    "article": "el"
   },
   {
     "id": "crecer-v",
@@ -2067,21 +2160,6 @@
     }
   },
   {
-    "id": "cualquiera-pron",
-    "en": [
-      "anyone",
-      "anybody"
-    ],
-    "cefr": "B1",
-    "topics": [
-      "function-words"
-    ],
-    "example": {
-      "es": "Eso lo puede hacer cualquiera, es muy fácil.",
-      "en": "Anyone can do that, it's very easy."
-    }
-  },
-  {
     "id": "prisa-n",
     "en": [
       "hurry",
@@ -2114,22 +2192,6 @@
       "es": "Guardo las fotos antiguas en una caja.",
       "en": "I keep the old photos in a box."
     }
-  },
-  {
-    "id": "cumpleaños-n",
-    "en": [
-      "birthday"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "time-dates",
-      "people-family"
-    ],
-    "example": {
-      "es": "Mañana es el cumpleaños de mi madre.",
-      "en": "Tomorrow is my mother's birthday."
-    },
-    "article": "el"
   },
   {
     "id": "doler-v",
@@ -3053,71 +3115,6 @@
     "example": {
       "es": "Tengo que ir al banco a sacar dinero.",
       "en": "I have to go to the bank to take out money."
-    },
-    "article": "el"
-  },
-  {
-    "id": "espacio-n",
-    "en": [
-      "space",
-      "room"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "describing-things",
-      "quantities-measures"
-    ],
-    "example": {
-      "es": "No hay espacio para otra cama en la habitación.",
-      "en": "There's no space for another bed in the room."
-    },
-    "article": "el"
-  },
-  {
-    "id": "formar-v",
-    "en": [
-      "to form",
-      "to make up",
-      "to train"
-    ],
-    "cefr": "B1",
-    "topics": [
-      "school-education"
-    ],
-    "example": {
-      "es": "Los alumnos formaron grupos de cuatro personas.",
-      "en": "The students formed groups of four people."
-    }
-  },
-  {
-    "id": "teniente-n",
-    "en": [
-      "lieutenant"
-    ],
-    "cefr": "B2",
-    "topics": [
-      "work-jobs",
-      "society-politics"
-    ],
-    "example": {
-      "es": "El teniente dio órdenes a sus soldados.",
-      "en": "The lieutenant gave orders to his soldiers."
-    },
-    "article": "el"
-  },
-  {
-    "id": "rato-n",
-    "en": [
-      "while",
-      "short time"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "time-dates"
-    ],
-    "example": {
-      "es": "Espérame un rato, ahora mismo vuelvo.",
-      "en": "Wait for me a while, I'll be right back."
     },
     "article": "el"
   }

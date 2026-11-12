@@ -1,5 +1,70 @@
 [
   {
+    "id": "espacio-n",
+    "en": [
+      "space",
+      "room"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "describing-things",
+      "quantities-measures"
+    ],
+    "example": {
+      "es": "No hay espacio para otra cama en la habitación.",
+      "en": "There's no space for another bed in the room."
+    },
+    "article": "el"
+  },
+  {
+    "id": "formar-v",
+    "en": [
+      "to form",
+      "to make up",
+      "to train"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "school-education"
+    ],
+    "example": {
+      "es": "Los alumnos formaron grupos de cuatro personas.",
+      "en": "The students formed groups of four people."
+    }
+  },
+  {
+    "id": "teniente-n",
+    "en": [
+      "lieutenant"
+    ],
+    "cefr": "B2",
+    "topics": [
+      "work-jobs",
+      "society-politics"
+    ],
+    "example": {
+      "es": "El teniente dio órdenes a sus soldados.",
+      "en": "The lieutenant gave orders to his soldiers."
+    },
+    "article": "el"
+  },
+  {
+    "id": "rato-n",
+    "en": [
+      "while",
+      "short time"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "Espérame un rato, ahora mismo vuelvo.",
+      "en": "Wait for me a while, I'll be right back."
+    },
+    "article": "el"
+  },
+  {
     "id": "permiso-n",
     "en": [
       "permission",
@@ -140,23 +205,6 @@
       "en": "Her husband works at a hospital in Madrid."
     },
     "article": "el"
-  },
-  {
-    "id": "cumplir-v",
-    "en": [
-      "to fulfil",
-      "to keep",
-      "to turn"
-    ],
-    "cefr": "B1",
-    "topics": [
-      "emotions-character",
-      "time-dates"
-    ],
-    "example": {
-      "es": "Mi hermano siempre cumple sus promesas.",
-      "en": "My brother always keeps his promises."
-    }
   },
   {
     "id": "libertad-n",
@@ -505,6 +553,22 @@
     }
   },
   {
+    "id": "agarrar-v",
+    "en": [
+      "to grab",
+      "to hold",
+      "to grip"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "movement-position"
+    ],
+    "example": {
+      "es": "El niño agarró la pelota con las dos manos.",
+      "en": "The boy grabbed the ball with both hands."
+    }
+  },
+  {
     "id": "opinión-n",
     "en": [
       "opinion"
@@ -602,22 +666,6 @@
     "gender": "m"
   },
   {
-    "id": "agarrar-v",
-    "en": [
-      "to grab",
-      "to hold",
-      "to grip"
-    ],
-    "cefr": "B1",
-    "topics": [
-      "movement-position"
-    ],
-    "example": {
-      "es": "El niño agarró la pelota con las dos manos.",
-      "en": "The boy grabbed the ball with both hands."
-    }
-  },
-  {
     "id": "infierno-n",
     "en": [
       "hell"
@@ -630,6 +678,21 @@
     "example": {
       "es": "Este calor en agosto es un infierno.",
       "en": "This heat in August is hell."
+    },
+    "article": "el"
+  },
+  {
+    "id": "departamento-n",
+    "en": [
+      "department"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "work-jobs"
+    ],
+    "example": {
+      "es": "Trabajo en el departamento de ventas de una empresa.",
+      "en": "I work in a company's sales department."
     },
     "article": "el"
   },
@@ -679,21 +742,6 @@
       "es": "Estaba muy cansado, pero aun así fue a trabajar.",
       "en": "He was very tired, but even so he went to work."
     }
-  },
-  {
-    "id": "departamento-n",
-    "en": [
-      "department"
-    ],
-    "cefr": "B1",
-    "topics": [
-      "work-jobs"
-    ],
-    "example": {
-      "es": "Trabajo en el departamento de ventas de una empresa.",
-      "en": "I work in a company's sales department."
-    },
-    "article": "el"
   },
   {
     "id": "orgulloso-adj",
@@ -754,6 +802,23 @@
     "example": {
       "es": "Quería vengar la muerte de su hermano.",
       "en": "He wanted to avenge his brother's death."
+    }
+  },
+  {
+    "id": "cumplir-v",
+    "en": [
+      "to fulfil",
+      "to keep",
+      "to turn"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "emotions-character",
+      "time-dates"
+    ],
+    "example": {
+      "es": "Mi hermano siempre cumple sus promesas.",
+      "en": "My brother always keeps his promises."
     }
   },
   {
@@ -2064,6 +2129,21 @@
     "article": "el"
   },
   {
+    "id": "francés-adj",
+    "en": [
+      "French"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "food-drink",
+      "arts-culture"
+    ],
+    "example": {
+      "es": "Me encanta el queso francés con pan.",
+      "en": "I love French cheese with bread."
+    }
+  },
+  {
     "id": "movimiento-n",
     "en": [
       "movement",
@@ -2394,6 +2474,21 @@
     "example": {
       "es": "¿Puedes darme un ejemplo, por favor?",
       "en": "Can you give me an example, please?"
+    },
+    "article": "el"
+  },
+  {
+    "id": "río-n",
+    "en": [
+      "river"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "nature-weather"
+    ],
+    "example": {
+      "es": "El río pasa por el centro de la ciudad.",
+      "en": "The river runs through the city centre."
     },
     "article": "el"
   },
@@ -2734,6 +2829,21 @@
     "article": "la"
   },
   {
+    "id": "común-adj",
+    "en": [
+      "common",
+      "shared"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "Tenemos muchas cosas en común.",
+      "en": "We have a lot in common."
+    }
+  },
+  {
     "id": "investigar-v",
     "en": [
       "to investigate",
@@ -2890,36 +3000,6 @@
     }
   },
   {
-    "id": "francés-adj",
-    "en": [
-      "French"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "food-drink",
-      "arts-culture"
-    ],
-    "example": {
-      "es": "Me encanta el queso francés con pan.",
-      "en": "I love French cheese with bread."
-    }
-  },
-  {
-    "id": "común-adj",
-    "en": [
-      "common",
-      "shared"
-    ],
-    "cefr": "B1",
-    "topics": [
-      "describing-things"
-    ],
-    "example": {
-      "es": "Tenemos muchas cosas en común.",
-      "en": "We have a lot in common."
-    }
-  },
-  {
     "id": "durar-v",
     "en": [
       "to last"
@@ -2980,21 +3060,6 @@
       "es": "Nos mudamos a un piso nuevo en enero.",
       "en": "We're moving to a new flat in January."
     }
-  },
-  {
-    "id": "río-n",
-    "en": [
-      "river"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "nature-weather"
-    ],
-    "example": {
-      "es": "El río pasa por el centro de la ciudad.",
-      "en": "The river runs through the city centre."
-    },
-    "article": "el"
   },
   {
     "id": "informar-v",
@@ -3091,69 +3156,5 @@
       "en": "The return journey was very long."
     },
     "article": "el"
-  },
-  {
-    "id": "sugerir-v",
-    "en": [
-      "to suggest"
-    ],
-    "cefr": "B1",
-    "topics": [
-      "communication",
-      "thinking-knowing"
-    ],
-    "example": {
-      "es": "Te sugiero que pruebes la paella de este restaurante.",
-      "en": "I suggest you try the paella at this restaurant."
-    }
-  },
-  {
-    "id": "lucir-v",
-    "en": [
-      "to wear",
-      "to show off",
-      "to shine"
-    ],
-    "cefr": "B2",
-    "topics": [
-      "clothes",
-      "describing-things"
-    ],
-    "example": {
-      "es": "La novia lucía un vestido precioso.",
-      "en": "The bride was wearing a beautiful dress."
-    }
-  },
-  {
-    "id": "contento-adj",
-    "en": [
-      "happy",
-      "pleased",
-      "glad"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "emotions-character"
-    ],
-    "example": {
-      "es": "Estoy muy contento con mi nuevo trabajo.",
-      "en": "I'm very happy with my new job."
-    }
-  },
-  {
-    "id": "separar-v",
-    "en": [
-      "to separate",
-      "to split up"
-    ],
-    "cefr": "B1",
-    "topics": [
-      "people-family",
-      "movement-position"
-    ],
-    "example": {
-      "es": "Mis padres se separaron cuando yo tenía diez años.",
-      "en": "My parents separated when I was ten."
-    }
   }
 ]

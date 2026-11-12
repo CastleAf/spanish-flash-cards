@@ -1,5 +1,51 @@
 [
   {
+    "id": "mío-pron",
+    "en": [
+      "mine"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Ese libro no es tuyo, es mío.",
+      "en": "That book isn't yours, it's mine."
+    }
+  },
+  {
+    "id": "mierda-n",
+    "en": [
+      "shit",
+      "crap"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "describing-things",
+      "communication"
+    ],
+    "example": {
+      "es": "Este móvil es una mierda, no funciona bien.",
+      "en": "This mobile is shit, it doesn't work properly."
+    },
+    "article": "la"
+  },
+  {
+    "id": "conmigo-adv",
+    "en": [
+      "with me"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "¿Quieres venir al cine conmigo?",
+      "en": "Do you want to come to the cinema with me?"
+    },
+    "pos": "pron"
+  },
+  {
     "id": "último-adj",
     "en": [
       "last",
@@ -276,6 +322,22 @@
     }
   },
   {
+    "id": "primero-n",
+    "en": [
+      "first"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "numbers",
+      "time-dates"
+    ],
+    "example": {
+      "es": "Es la primera vez que visito esta ciudad.",
+      "en": "It's the first time I've visited this city."
+    },
+    "pos": "adj"
+  },
+  {
     "id": "idea-n",
     "en": [
       "idea"
@@ -394,6 +456,21 @@
       "en": "Next week I'm going to visit my grandparents."
     },
     "article": "la"
+  },
+  {
+    "id": "cualquiera-pron",
+    "en": [
+      "anyone",
+      "anybody"
+    ],
+    "cefr": "B1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Eso lo puede hacer cualquiera, es muy fácil.",
+      "en": "Anyone can do that, it's very easy."
+    }
   },
   {
     "id": "eh-interj",
@@ -950,22 +1027,6 @@
     }
   },
   {
-    "id": "primero-n",
-    "en": [
-      "first"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "numbers",
-      "time-dates"
-    ],
-    "example": {
-      "es": "Es la primera vez que visito esta ciudad.",
-      "en": "It's the first time I've visited this city."
-    },
-    "pos": "adj"
-  },
-  {
     "id": "significar-v",
     "en": [
       "to mean"
@@ -1212,21 +1273,6 @@
     "example": {
       "es": "Mañana jugamos contra el mejor equipo de la liga.",
       "en": "Tomorrow we're playing against the best team in the league."
-    }
-  },
-  {
-    "id": "quizá-adv",
-    "en": [
-      "perhaps",
-      "maybe"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "thinking-knowing"
-    ],
-    "example": {
-      "es": "Quizá llueva mañana por la tarde.",
-      "en": "Perhaps it will rain tomorrow afternoon."
     }
   },
   {
@@ -1566,21 +1612,6 @@
     "article": "la"
   },
   {
-    "id": "casar-v",
-    "en": [
-      "to marry",
-      "to get married"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "people-family"
-    ],
-    "example": {
-      "es": "Mi hermana se casa el próximo verano.",
-      "en": "My sister is getting married next summer."
-    }
-  },
-  {
     "id": "echar-v",
     "en": [
       "to throw",
@@ -1594,6 +1625,21 @@
     "example": {
       "es": "No eches basura al suelo, por favor.",
       "en": "Don't throw rubbish on the ground, please."
+    }
+  },
+  {
+    "id": "casar-v",
+    "en": [
+      "to marry",
+      "to get married"
+    ],
+    "cefr": "A2",
+    "topics": [
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi hermana se casa el próximo verano.",
+      "en": "My sister is getting married next summer."
     }
   },
   {
@@ -1684,6 +1730,36 @@
     "example": {
       "es": "Me gusta leer antes de dormir.",
       "en": "I like reading before going to sleep."
+    }
+  },
+  {
+    "id": "os-pron",
+    "en": [
+      "you (plural)",
+      "yourselves"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "function-words"
+    ],
+    "example": {
+      "es": "Os espero en la puerta del cine a las ocho.",
+      "en": "I'll wait for you at the cinema door at eight."
+    }
+  },
+  {
+    "id": "difícil-adj",
+    "en": [
+      "difficult",
+      "hard"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things"
+    ],
+    "example": {
+      "es": "El examen de matemáticas fue muy difícil.",
+      "en": "The maths exam was very difficult."
     }
   },
   {
@@ -1936,21 +2012,6 @@
     "article": "el"
   },
   {
-    "id": "difícil-adj",
-    "en": [
-      "difficult",
-      "hard"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "describing-things"
-    ],
-    "example": {
-      "es": "El examen de matemáticas fue muy difícil.",
-      "en": "The maths exam was very difficult."
-    }
-  },
-  {
     "id": "recibir-v",
     "en": [
       "to receive",
@@ -2023,6 +2084,21 @@
     "example": {
       "es": "Venga, vamos, que llegamos tarde.",
       "en": "Come on, let's go, we're late."
+    }
+  },
+  {
+    "id": "joven-adj",
+    "en": [
+      "young"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "describing-things",
+      "people-family"
+    ],
+    "example": {
+      "es": "Mi profesora de inglés es muy joven.",
+      "en": "My English teacher is very young."
     }
   },
   {
@@ -2115,21 +2191,6 @@
     }
   },
   {
-    "id": "joven-adj",
-    "en": [
-      "young"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "describing-things",
-      "people-family"
-    ],
-    "example": {
-      "es": "Mi profesora de inglés es muy joven.",
-      "en": "My English teacher is very young."
-    }
-  },
-  {
     "id": "cinco-num",
     "en": [
       "five"
@@ -2159,6 +2220,22 @@
       "en": "My grandparents worked the land in the village."
     },
     "article": "la"
+  },
+  {
+    "id": "fin-n",
+    "en": [
+      "end",
+      "purpose"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "time-dates"
+    ],
+    "example": {
+      "es": "¿Qué vais a hacer este fin de semana?",
+      "en": "What are you doing this weekend?"
+    },
+    "article": "el"
   },
   {
     "id": "toma-n",
@@ -2516,20 +2593,6 @@
     "article": "la"
   },
   {
-    "id": "mas-conj",
-    "en": [
-      "but"
-    ],
-    "cefr": "C1",
-    "topics": [
-      "function-words"
-    ],
-    "example": {
-      "es": "Lo intentó muchas veces, mas no lo consiguió.",
-      "en": "He tried many times, but he didn't succeed."
-    }
-  },
-  {
     "id": "allá-adv",
     "en": [
       "over there",
@@ -2814,6 +2877,22 @@
     }
   },
   {
+    "id": "habitación-n",
+    "en": [
+      "room",
+      "bedroom"
+    ],
+    "cefr": "A1",
+    "topics": [
+      "home"
+    ],
+    "example": {
+      "es": "Mi habitación tiene una ventana muy grande.",
+      "en": "My room has a very big window."
+    },
+    "article": "la"
+  },
+  {
     "id": "orden-n",
     "en": [
       "order",
@@ -2827,22 +2906,6 @@
     "example": {
       "es": "El capitán dio la orden de salir.",
       "en": "The captain gave the order to leave."
-    },
-    "article": "la"
-  },
-  {
-    "id": "habitación-n",
-    "en": [
-      "room",
-      "bedroom"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "home"
-    ],
-    "example": {
-      "es": "Mi habitación tiene una ventana muy grande.",
-      "en": "My room has a very big window."
     },
     "article": "la"
   },
@@ -3012,68 +3075,6 @@
     "example": {
       "es": "No sé exactamente a qué hora llega el tren.",
       "en": "I don't know exactly what time the train arrives."
-    }
-  },
-  {
-    "id": "correcto-adj",
-    "en": [
-      "correct",
-      "right"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "thinking-knowing"
-    ],
-    "example": {
-      "es": "La respuesta correcta es la segunda.",
-      "en": "The correct answer is the second one."
-    }
-  },
-  {
-    "id": "abajo-adv",
-    "en": [
-      "downstairs",
-      "down",
-      "below"
-    ],
-    "cefr": "A2",
-    "topics": [
-      "movement-position"
-    ],
-    "example": {
-      "es": "La cocina está abajo, al lado del salón.",
-      "en": "The kitchen is downstairs, next to the living room."
-    }
-  },
-  {
-    "id": "bonito-adj",
-    "en": [
-      "pretty",
-      "nice",
-      "lovely"
-    ],
-    "cefr": "A1",
-    "topics": [
-      "describing-things"
-    ],
-    "example": {
-      "es": "Tu casa nueva es muy bonita.",
-      "en": "Your new house is very pretty."
-    }
-  },
-  {
-    "id": "ido-adj",
-    "en": [
-      "out of it",
-      "absent-minded"
-    ],
-    "cefr": "B2",
-    "topics": [
-      "emotions-character"
-    ],
-    "example": {
-      "es": "Hoy estás un poco ido, ¿has dormido mal?",
-      "en": "You're a bit out of it today, did you sleep badly?"
     }
   }
 ]

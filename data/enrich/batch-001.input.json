@@ -70,8 +70,10 @@
       "noes"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "noes"
+    "formsByPos": {
+      "noun": {
+        "plural": "noes"
+      }
     }
   },
   {
@@ -127,8 +129,13 @@
       "los"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "las"
+    "formsByPos": {
+      "det": {
+        "plural": "las"
+      },
+      "noun": {
+        "plural": "las"
+      }
     }
   },
   {
@@ -280,8 +287,10 @@
       "seres"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "seres"
+    "formsByPos": {
+      "noun": {
+        "plural": "seres"
+      }
     }
   },
   {
@@ -296,16 +305,18 @@
         "feminine singular definite article used before nouns which start with a stressed /a/"
       ]
     },
-    "count": 7531226,
+    "count": 7535182,
     "inflections": [
       "los",
       "la",
       "las",
       "lo"
     ],
-    "forms": {
-      "plural": "los",
-      "fem": "la"
+    "formsByPos": {
+      "det": {
+        "plural": "los",
+        "fem": "la"
+      }
     }
   },
   {
@@ -573,9 +584,11 @@
       "unas",
       "ún"
     ],
-    "forms": {
-      "plural": "unos",
-      "fem": "una"
+    "formsByPos": {
+      "det": {
+        "plural": "unos",
+        "fem": "una"
+      }
     }
   },
   {
@@ -841,7 +854,7 @@
         "credit side"
       ]
     },
-    "count": 3840221,
+    "count": 3868436.5,
     "inflections": [
       "he",
       "hube",
@@ -1036,8 +1049,10 @@
       "haberes"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "haberes"
+    "formsByPos": {
+      "noun": {
+        "plural": "haberes"
+      }
     }
   },
   {
@@ -1107,7 +1122,7 @@
         "yourself"
       ]
     },
-    "count": 3055722,
+    "count": 3039876.75,
     "inflections": [
       "t"
     ]
@@ -1345,8 +1360,10 @@
       "haceres"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "haceres"
+    "formsByPos": {
+      "noun": {
+        "plural": "haceres"
+      }
     }
   },
   {
@@ -1367,7 +1384,7 @@
         "paramilitary"
       ]
     },
-    "count": 2838937.3333333335,
+    "count": 2836213.3333333335,
     "inflections": [
       "pora",
       "pa",
@@ -1375,8 +1392,10 @@
       "paras"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "paras"
+    "formsByPos": {
+      "noun": {
+        "plural": "paras"
+      }
     }
   },
   {
@@ -1537,8 +1556,10 @@
       "poderes"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "poderes"
+    "formsByPos": {
+      "noun": {
+        "plural": "poderes"
+      }
     }
   },
   {
@@ -1768,14 +1789,16 @@
         "mi"
       ]
     },
-    "count": 2789002,
+    "count": 2789170,
     "inflections": [
       "míes",
       "mis"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "míes"
+    "formsByPos": {
+      "noun": {
+        "plural": "míes"
+      }
     }
   },
   {
@@ -1935,8 +1958,10 @@
       "quereres"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "quereres"
+    "formsByPos": {
+      "noun": {
+        "plural": "quereres"
+      }
     }
   },
   {
@@ -1966,8 +1991,11 @@
       "tó",
       "too"
     ],
-    "forms": {
-      "fem": "toda"
+    "formsByPos": {
+      "det": {
+        "plural": "todos",
+        "fem": "toda"
+      }
     }
   },
   {
@@ -1993,8 +2021,10 @@
       "peros"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "peros"
+    "formsByPos": {
+      "noun": {
+        "plural": "peros"
+      }
     }
   },
   {
@@ -2025,8 +2055,10 @@
       "sís"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "síes"
+    "formsByPos": {
+      "noun": {
+        "plural": "síes"
+      }
     }
   },
   {
@@ -2063,7 +2095,7 @@
         "idle talk"
       ]
     },
-    "count": 2257793.8333333335,
+    "count": 2294071.3333333335,
     "inflections": [
       "digo",
       "dije",
@@ -2259,8 +2291,10 @@
       "decires"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "decires"
+    "formsByPos": {
+      "noun": {
+        "plural": "decires"
+      }
     }
   },
   {
@@ -2300,8 +2334,13 @@
       "bienes"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "bienes"
+    "formsByPos": {
+      "adj": {
+        "plural": "bienes"
+      },
+      "noun": {
+        "plural": "bienes"
+      }
     }
   },
   {
@@ -2322,8 +2361,10 @@
       "of singular",
       "sus"
     ],
-    "forms": {
-      "plural": "sus"
+    "formsByPos": {
+      "det": {
+        "plural": "sus"
+      }
     }
   },
   {
@@ -2367,8 +2408,10 @@
       "yoes"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "yos"
+    "formsByPos": {
+      "noun": {
+        "plural": "yos"
+      }
     }
   },
   {
@@ -2407,9 +2450,28 @@
       "aqueste"
     ],
     "gender": "m",
-    "forms": {
-      "fem": "esta"
+    "formsByPos": {
+      "det": {
+        "plural": "estos",
+        "fem": "esta"
+      }
     }
+  },
+  {
+    "id": "tu-det",
+    "lemma": "tu",
+    "posCandidates": [
+      "det"
+    ],
+    "glosses": {
+      "det": [
+        "apocopic form of tuyo, your"
+      ]
+    },
+    "count": 1890423,
+    "inflections": [
+      "of singular"
+    ]
   },
   {
     "id": "esto-pron",
@@ -2423,7 +2485,7 @@
         "substitutes a noun one can't remember or can't remember the name of"
       ]
     },
-    "count": 1830694.25,
+    "count": 1836054.25,
     "inflections": [
       "éste",
       "ése",
@@ -2684,6 +2746,49 @@
     ]
   },
   {
+    "id": "bueno-adj",
+    "lemma": "bueno",
+    "posCandidates": [
+      "adj",
+      "interj"
+    ],
+    "glosses": {
+      "adj": [
+        "good (of good quality)",
+        "good (at/with something)",
+        "good (in a good state)",
+        "good (morally)"
+      ],
+      "interj": [
+        "okay; fine",
+        "well; a short pause in a sentence",
+        "expression used when answering the phone, often with the pronunciation /bweˈno/, rather than /ˈbweno/",
+        "Said when one is about to say goodbye/end a conversation."
+      ]
+    },
+    "count": 1594969,
+    "inflections": [
+      "before a noun buen",
+      "buena",
+      "buenos",
+      "buenas",
+      "mejor",
+      "más bueno",
+      "buenísimo",
+      "bonísimo",
+      "bono",
+      "bon",
+      "güeno",
+      "weno"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "buenos",
+        "fem": "buena"
+      }
+    }
+  },
+  {
     "id": "más-adv",
     "lemma": "más",
     "posCandidates": [
@@ -2710,8 +2815,10 @@
     "inflections": [
       "más"
     ],
-    "forms": {
-      "plural": "más"
+    "formsByPos": {
+      "det": {
+        "plural": "más"
+      }
     }
   },
   {
@@ -2739,8 +2846,11 @@
       "solas",
       "sólo"
     ],
-    "forms": {
-      "fem": "sola"
+    "formsByPos": {
+      "adj": {
+        "plural": "solos",
+        "fem": "sola"
+      }
     }
   },
   {
@@ -2784,46 +2894,6 @@
       "postposed",
       "standalone possessive determiner tuyo"
     ]
-  },
-  {
-    "id": "bueno-adj",
-    "lemma": "bueno",
-    "posCandidates": [
-      "adj",
-      "interj"
-    ],
-    "glosses": {
-      "adj": [
-        "good (of good quality)",
-        "good (at/with something)",
-        "good (in a good state)",
-        "good (morally)"
-      ],
-      "interj": [
-        "okay; fine",
-        "well; a short pause in a sentence",
-        "expression used when answering the phone, often with the pronunciation /bweˈno/, rather than /ˈbweno/",
-        "Said when one is about to say goodbye/end a conversation."
-      ]
-    },
-    "count": 1370167,
-    "inflections": [
-      "before a noun buen",
-      "buena",
-      "buenos",
-      "buenas",
-      "mejor",
-      "más bueno",
-      "buenísimo",
-      "bonísimo",
-      "bono",
-      "bon",
-      "güeno",
-      "weno"
-    ],
-    "forms": {
-      "fem": "buena"
-    }
   },
   {
     "id": "deber-v",
@@ -3041,8 +3111,10 @@
       "deberes"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "deberes"
+    "formsByPos": {
+      "noun": {
+        "plural": "deberes"
+      }
     }
   },
   {
@@ -3117,8 +3189,11 @@
       "ellos",
       "ellas"
     ],
-    "forms": {
-      "fem": "ella"
+    "formsByPos": {
+      "pron": {
+        "plural": "ellos",
+        "fem": "ella"
+      }
     }
   },
   {
@@ -3142,6 +3217,22 @@
     "count": 1088174,
     "inflections": [
       "agora"
+    ]
+  },
+  {
+    "id": "muy-adv",
+    "lemma": "muy",
+    "posCandidates": [
+      "adv"
+    ],
+    "glosses": {
+      "adv": [
+        "apocopic form of mucho; very"
+      ]
+    },
+    "count": 1086248,
+    "inflections": [
+      "mu"
     ]
   },
   {
@@ -3170,8 +3261,11 @@
       "estas",
       "esas"
     ],
-    "forms": {
-      "fem": "aquella"
+    "formsByPos": {
+      "det": {
+        "plural": "aquellos",
+        "fem": "aquella"
+      }
     }
   },
   {
@@ -3331,8 +3425,10 @@
       "saberes"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "saberes"
+    "formsByPos": {
+      "noun": {
+        "plural": "saberes"
+      }
     }
   },
   {
@@ -3371,54 +3467,10 @@
       "él",
       "ellos"
     ],
-    "forms": {
-      "plural": "ellas"
-    }
-  },
-  {
-    "id": "cuando-adv",
-    "lemma": "cuando",
-    "posCandidates": [
-      "adv",
-      "conj"
-    ],
-    "glosses": {
-      "adv": [
-        "when"
-      ],
-      "conj": [
-        "when"
-      ]
-    },
-    "count": 931329,
-    "inflections": [
-      "quando"
-    ]
-  },
-  {
-    "id": "ese-det",
-    "lemma": "ese",
-    "posCandidates": [
-      "det",
-      "interj"
-    ],
-    "glosses": {
-      "det": [
-        "that"
-      ],
-      "interj": [
-        "hello"
-      ]
-    },
-    "count": 913015.3333333333,
-    "inflections": [
-      "esos",
-      "esa",
-      "esas"
-    ],
-    "forms": {
-      "plural": "esos",
-      "fem": "esa"
+    "formsByPos": {
+      "pron": {
+        "plural": "ellas"
+      }
     }
   },
   {
@@ -3435,7 +3487,7 @@
         "to hit oneself, bump into, crash into"
       ]
     },
-    "count": 898481.5,
+    "count": 934759,
     "inflections": [
       "doy",
       "di",
@@ -3616,6 +3668,54 @@
     ]
   },
   {
+    "id": "cuando-adv",
+    "lemma": "cuando",
+    "posCandidates": [
+      "adv",
+      "conj"
+    ],
+    "glosses": {
+      "adv": [
+        "when"
+      ],
+      "conj": [
+        "when"
+      ]
+    },
+    "count": 931329,
+    "inflections": [
+      "quando"
+    ]
+  },
+  {
+    "id": "ese-det",
+    "lemma": "ese",
+    "posCandidates": [
+      "det",
+      "interj"
+    ],
+    "glosses": {
+      "det": [
+        "that"
+      ],
+      "interj": [
+        "hello"
+      ]
+    },
+    "count": 913015.3333333333,
+    "inflections": [
+      "esos",
+      "esa",
+      "esas"
+    ],
+    "formsByPos": {
+      "det": {
+        "plural": "esos",
+        "fem": "esa"
+      }
+    }
+  },
+  {
     "id": "nada-pron",
     "lemma": "nada",
     "posCandidates": [
@@ -3685,8 +3785,10 @@
       "cómos"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "cómos"
+    "formsByPos": {
+      "noun": {
+        "plural": "cómos"
+      }
     }
   },
   {
@@ -3733,9 +3835,19 @@
       "otra",
       "otras"
     ],
-    "forms": {
-      "plural": "otros",
-      "fem": "otra"
+    "formsByPos": {
+      "det": {
+        "plural": "otros",
+        "fem": "otra"
+      },
+      "interj": {
+        "plural": "otros",
+        "fem": "otra"
+      },
+      "pron": {
+        "plural": "otros",
+        "fem": "otra"
+      }
     }
   },
   {
@@ -3771,8 +3883,15 @@
       "form muy",
       "mucho"
     ],
-    "forms": {
-      "fem": "mucha"
+    "formsByPos": {
+      "det": {
+        "plural": "muchos",
+        "fem": "mucha"
+      },
+      "pron": {
+        "plural": "muchos",
+        "fem": "mucha"
+      }
     }
   },
   {
@@ -3796,8 +3915,10 @@
       "bes"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "veces"
+    "formsByPos": {
+      "noun": {
+        "plural": "veces"
+      }
     }
   },
   {
@@ -4784,8 +4905,15 @@
       "nuestros",
       "nuestras"
     ],
-    "forms": {
-      "fem": "nuestra"
+    "formsByPos": {
+      "pron": {
+        "plural": "nuestros",
+        "fem": "nuestra"
+      },
+      "det": {
+        "plural": "nuestros",
+        "fem": "nuestra"
+      }
     }
   },
   {
@@ -4808,8 +4936,10 @@
       "dia"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "días"
+    "formsByPos": {
+      "noun": {
+        "plural": "días"
+      }
     }
   },
   {
@@ -5013,8 +5143,10 @@
       "vuesasted",
       "ud"
     ],
-    "forms": {
-      "plural": "ustedes"
+    "formsByPos": {
+      "pron": {
+        "plural": "ustedes"
+      }
     }
   },
   {
@@ -5045,8 +5177,10 @@
       "onbre"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "hombres"
+    "formsByPos": {
+      "noun": {
+        "plural": "hombres"
+      }
     }
   },
   {
@@ -5099,8 +5233,10 @@
       "casas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "casas"
+    "formsByPos": {
+      "noun": {
+        "plural": "casas"
+      }
     }
   },
   {
@@ -5127,8 +5263,10 @@
       "verdat"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "verdades"
+    "formsByPos": {
+      "noun": {
+        "plural": "verdades"
+      }
     }
   },
   {
@@ -5145,13 +5283,51 @@
         "weather (the short-term state of the atmosphere at a specific time and place, including the temperature, relative humidi"
       ]
     },
-    "count": 583571,
+    "count": 588852.75,
     "inflections": [
       "tiempos"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "tiempos"
+    "formsByPos": {
+      "noun": {
+        "plural": "tiempos"
+      }
+    }
+  },
+  {
+    "id": "alguno-det",
+    "lemma": "alguno",
+    "posCandidates": [
+      "det",
+      "pron"
+    ],
+    "glosses": {
+      "det": [
+        "some, any",
+        "any (used for emphasis)",
+        "various"
+      ],
+      "pron": [
+        "someone",
+        "some, some people",
+        "one (thing); a few"
+      ]
+    },
+    "count": 585497,
+    "inflections": [
+      "alguna",
+      "algunos",
+      "algunas"
+    ],
+    "formsByPos": {
+      "det": {
+        "plural": "algunos",
+        "fem": "alguna"
+      },
+      "pron": {
+        "plural": "algunos",
+        "fem": "alguna"
+      }
     }
   },
   {
@@ -5337,8 +5513,10 @@
     "inflections": [
       "quiénes"
     ],
-    "forms": {
-      "plural": "quiénes"
+    "formsByPos": {
+      "pron": {
+        "plural": "quiénes"
+      }
     }
   },
   {
@@ -5535,8 +5713,10 @@
       "doses"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "doses"
+    "formsByPos": {
+      "noun": {
+        "plural": "doses"
+      }
     }
   },
   {
@@ -5575,8 +5755,10 @@
       "dóndes"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "dóndes"
+    "formsByPos": {
+      "noun": {
+        "plural": "dóndes"
+      }
     }
   },
   {
@@ -5803,8 +5985,10 @@
       "años"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "años"
+    "formsByPos": {
+      "noun": {
+        "plural": "años"
+      }
     }
   },
   {
@@ -5965,8 +6149,10 @@
       "pareceres"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "pareceres"
+    "formsByPos": {
+      "noun": {
+        "plural": "pareceres"
+      }
     }
   },
   {
@@ -5999,8 +6185,10 @@
       "favores"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "favores"
+    "formsByPos": {
+      "noun": {
+        "plural": "favores"
+      }
     }
   },
   {
@@ -6032,9 +6220,15 @@
       "seó"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "señores",
-      "fem": "señora"
+    "formsByPos": {
+      "noun": {
+        "plural": "señores",
+        "fem": "señora"
+      },
+      "adj": {
+        "plural": "señores",
+        "fem": "señora"
+      }
     }
   },
   {
@@ -6266,7 +6460,12 @@
     "count": 524232.5,
     "inflections": [
       "mejores"
-    ]
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "mejores"
+      }
+    }
   },
   {
     "id": "mí-pron",
@@ -6628,8 +6827,10 @@
       "noches"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "noches"
+    "formsByPos": {
+      "noun": {
+        "plural": "noches"
+      }
     }
   },
   {
@@ -6842,8 +7043,10 @@
       "sentires"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "sentires"
+    "formsByPos": {
+      "noun": {
+        "plural": "sentires"
+      }
     }
   },
   {
@@ -7094,8 +7297,11 @@
       "mesmo",
       "meísmo"
     ],
-    "forms": {
-      "fem": "misma"
+    "formsByPos": {
+      "adj": {
+        "plural": "mismos",
+        "fem": "misma"
+      }
     }
   },
   {
@@ -7117,8 +7323,10 @@
       "vidas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "vidas"
+    "formsByPos": {
+      "noun": {
+        "plural": "vidas"
+      }
     }
   },
   {
@@ -7139,9 +7347,11 @@
       "diosas"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "dioses",
-      "fem": "diosa"
+    "formsByPos": {
+      "noun": {
+        "plural": "dioses",
+        "fem": "diosa"
+      }
     }
   },
   {
@@ -7162,8 +7372,10 @@
       "coso"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "cosas"
+    "formsByPos": {
+      "noun": {
+        "plural": "cosas"
+      }
     }
   },
   {
@@ -7189,8 +7401,10 @@
       "sobres"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "sobres"
+    "formsByPos": {
+      "noun": {
+        "plural": "sobres"
+      }
     }
   },
   {
@@ -7789,6 +8003,21 @@
     ]
   },
   {
+    "id": "ahí-adv",
+    "lemma": "ahí",
+    "posCandidates": [
+      "adv"
+    ],
+    "glosses": {
+      "adv": [
+        "there (away from the speaker)",
+        "that (in certain phrases)"
+      ]
+    },
+    "count": 441974,
+    "inflections": []
+  },
+  {
     "id": "poco-det",
     "lemma": "poco",
     "posCandidates": [
@@ -7818,9 +8047,14 @@
       "poquísimo"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "pocos",
-      "fem": "poca"
+    "formsByPos": {
+      "det": {
+        "plural": "pocos",
+        "fem": "poca"
+      },
+      "noun": {
+        "plural": "pocos"
+      }
     }
   },
   {
@@ -8003,8 +8237,13 @@
       "gran"
     ],
     "gender": "mf",
-    "forms": {
-      "plural": "grandes"
+    "formsByPos": {
+      "adj": {
+        "plural": "grandes"
+      },
+      "noun": {
+        "plural": "grandes"
+      }
     }
   },
   {
@@ -8044,50 +8283,6 @@
     "inflections": []
   },
   {
-    "id": "ahí-adv",
-    "lemma": "ahí",
-    "posCandidates": [
-      "adv"
-    ],
-    "glosses": {
-      "adv": [
-        "there (away from the speaker)",
-        "that (in certain phrases)"
-      ]
-    },
-    "count": 422871,
-    "inflections": []
-  },
-  {
-    "id": "alguno-det",
-    "lemma": "alguno",
-    "posCandidates": [
-      "det",
-      "pron"
-    ],
-    "glosses": {
-      "det": [
-        "some, any",
-        "any (used for emphasis)",
-        "various"
-      ],
-      "pron": [
-        "someone",
-        "some, some people",
-        "one (thing); a few"
-      ]
-    },
-    "count": 421707,
-    "inflections": [
-      "alguna",
-      "algunos",
-      "algunas"
-    ],
-    "forms": {
-      "fem": "alguna"
-    }
-  },
-  {
     "id": "uno-num",
     "lemma": "uno",
     "posCandidates": [
@@ -8113,9 +8308,18 @@
       "unos",
       "unas"
     ],
-    "forms": {
-      "fem": "una",
-      "plural": "unos"
+    "formsByPos": {
+      "num": {
+        "fem": "una"
+      },
+      "det": {
+        "plural": "unos",
+        "fem": "una"
+      },
+      "pron": {
+        "plural": "unos",
+        "fem": "una"
+      }
     }
   },
   {
@@ -8294,9 +8498,14 @@
       "facto"
     ],
     "gender": "m",
-    "forms": {
-      "fem": "hecha",
-      "plural": "hechos"
+    "formsByPos": {
+      "adj": {
+        "plural": "hechos",
+        "fem": "hecha"
+      },
+      "noun": {
+        "plural": "hechos"
+      }
     }
   },
   {
@@ -8353,8 +8562,10 @@
       "níes"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "níes"
+    "formsByPos": {
+      "noun": {
+        "plural": "níes"
+      }
     }
   },
   {
@@ -8590,9 +8801,14 @@
       "padrísimo"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "padres",
-      "fem": "madre"
+    "formsByPos": {
+      "noun": {
+        "plural": "padres",
+        "fem": "madre"
+      },
+      "adj": {
+        "plural": "padres"
+      }
     }
   },
   {
@@ -8627,9 +8843,14 @@
       "segurísimo"
     ],
     "gender": "m",
-    "forms": {
-      "fem": "segura",
-      "plural": "seguros"
+    "formsByPos": {
+      "adj": {
+        "plural": "seguros",
+        "fem": "segura"
+      },
+      "noun": {
+        "plural": "seguros"
+      }
     }
   },
   {
@@ -8653,8 +8874,10 @@
       "travaxo"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "trabajos"
+    "formsByPos": {
+      "noun": {
+        "plural": "trabajos"
+      }
     }
   },
   {
@@ -9175,8 +9398,10 @@
       "acuerdos"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "acuerdos"
+    "formsByPos": {
+      "noun": {
+        "plural": "acuerdos"
+      }
     }
   },
   {
@@ -9361,8 +9586,10 @@
       "gentes"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "gentes"
+    "formsByPos": {
+      "noun": {
+        "plural": "gentes"
+      }
     }
   },
   {
@@ -9387,8 +9614,10 @@
       "miras"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "miras"
+    "formsByPos": {
+      "noun": {
+        "plural": "miras"
+      }
     }
   },
   {
@@ -9409,8 +9638,10 @@
       "muger"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "mujeres"
+    "formsByPos": {
+      "noun": {
+        "plural": "mujeres"
+      }
     }
   },
   {
@@ -9593,8 +9824,10 @@
       "nadie"
     ],
     "gender": "mf",
-    "forms": {
-      "plural": "nadie"
+    "formsByPos": {
+      "noun": {
+        "plural": "nadie"
+      }
     }
   },
   {
@@ -9755,8 +9988,10 @@
       "entenderes"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "entenderes"
+    "formsByPos": {
+      "noun": {
+        "plural": "entenderes"
+      }
     }
   },
   {
@@ -9931,10 +10166,30 @@
       "amigas"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "amigos",
-      "fem": "amiga"
+    "formsByPos": {
+      "noun": {
+        "plural": "amigos",
+        "fem": "amiga"
+      }
     }
+  },
+  {
+    "id": "después-adv",
+    "lemma": "después",
+    "posCandidates": [
+      "adv"
+    ],
+    "glosses": {
+      "adv": [
+        "later, afterwards, afterward, post",
+        "next",
+        "after"
+      ]
+    },
+    "count": 324857,
+    "inflections": [
+      "dps"
+    ]
   },
   {
     "id": "tal-adj",
@@ -9954,7 +10209,15 @@
     "count": 320389,
     "inflections": [
       "tales"
-    ]
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "tales"
+      },
+      "pron": {
+        "plural": "tales"
+      }
+    }
   },
   {
     "id": "momento-n",
@@ -9974,8 +10237,10 @@
       "momentos"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "momentos"
+    "formsByPos": {
+      "noun": {
+        "plural": "momentos"
+      }
     }
   },
   {
@@ -10001,8 +10266,10 @@
       "maire"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "madres"
+    "formsByPos": {
+      "noun": {
+        "plural": "madres"
+      }
     }
   },
   {
@@ -10025,24 +10292,6 @@
     "inflections": []
   },
   {
-    "id": "después-adv",
-    "lemma": "después",
-    "posCandidates": [
-      "adv"
-    ],
-    "glosses": {
-      "adv": [
-        "later, afterwards, afterward, post",
-        "next",
-        "after"
-      ]
-    },
-    "count": 311500,
-    "inflections": [
-      "dps"
-    ]
-  },
-  {
     "id": "problema-n",
     "lemma": "problema",
     "posCandidates": [
@@ -10061,8 +10310,10 @@
       "problemas"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "problemas"
+    "formsByPos": {
+      "noun": {
+        "plural": "problemas"
+      }
     }
   },
   {
@@ -10235,8 +10486,10 @@
       "horas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "horas"
+    "formsByPos": {
+      "noun": {
+        "plural": "horas"
+      }
     }
   },
   {
@@ -10260,8 +10513,11 @@
       "novísimo",
       "nuevísimo"
     ],
-    "forms": {
-      "fem": "nueva"
+    "formsByPos": {
+      "adj": {
+        "plural": "nuevos",
+        "fem": "nueva"
+      }
     }
   },
   {
@@ -10283,8 +10539,10 @@
       "estados"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "estados"
+    "formsByPos": {
+      "noun": {
+        "plural": "estados"
+      }
     }
   },
   {
@@ -10322,8 +10580,10 @@
       "mundos"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "mundos"
+    "formsByPos": {
+      "noun": {
+        "plural": "mundos"
+      }
     }
   },
   {
@@ -10337,14 +10597,16 @@
         "place"
       ]
     },
-    "count": 301699,
+    "count": 301606,
     "inflections": [
       "lugares",
       "logar"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "lugares"
+    "formsByPos": {
+      "noun": {
+        "plural": "lugares"
+      }
     }
   },
   {
@@ -10383,9 +10645,37 @@
       "clarísimo"
     ],
     "gender": "m",
-    "forms": {
-      "fem": "clara",
-      "plural": "claros"
+    "formsByPos": {
+      "adj": {
+        "plural": "claros",
+        "fem": "clara"
+      },
+      "noun": {
+        "plural": "claros"
+      }
+    }
+  },
+  {
+    "id": "dinero-n",
+    "lemma": "dinero",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "money",
+        "wealth"
+      ]
+    },
+    "count": 301178,
+    "inflections": [
+      "dineros"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "dineros"
+      }
     }
   },
   {
@@ -10411,30 +10701,11 @@
       "hi"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "hijos",
-      "fem": "hija"
-    }
-  },
-  {
-    "id": "dinero-n",
-    "lemma": "dinero",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "money",
-        "wealth"
-      ]
-    },
-    "count": 300708,
-    "inflections": [
-      "dineros"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "dineros"
+    "formsByPos": {
+      "noun": {
+        "plural": "hijos",
+        "fem": "hija"
+      }
     }
   },
   {
@@ -10462,9 +10733,14 @@
       "tipas"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "tipos",
-      "fem": "tipa"
+    "formsByPos": {
+      "noun": {
+        "plural": "tipos"
+      },
+      "adj": {
+        "plural": "tipos",
+        "fem": "tipa"
+      }
     }
   },
   {
@@ -10670,8 +10946,37 @@
       "mañanas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "mañanas"
+    "formsByPos": {
+      "noun": {
+        "plural": "mañanas"
+      }
+    }
+  },
+  {
+    "id": "vale-n",
+    "lemma": "vale",
+    "posCandidates": [
+      "noun",
+      "interj"
+    ],
+    "glosses": {
+      "noun": [
+        "a voucher; an IOU"
+      ],
+      "interj": [
+        "okay",
+        "goodbye, be well"
+      ]
+    },
+    "count": 283068,
+    "inflections": [
+      "vales"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "vales"
+      }
     }
   },
   {
@@ -10826,31 +11131,6 @@
     ]
   },
   {
-    "id": "vale-n",
-    "lemma": "vale",
-    "posCandidates": [
-      "noun",
-      "interj"
-    ],
-    "glosses": {
-      "noun": [
-        "a voucher; an IOU"
-      ],
-      "interj": [
-        "okay",
-        "goodbye, be well"
-      ]
-    },
-    "count": 281402,
-    "inflections": [
-      "vales"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "vales"
-    }
-  },
-  {
     "id": "espera-n",
     "lemma": "espera",
     "posCandidates": [
@@ -10866,8 +11146,10 @@
       "esperas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "esperas"
+    "formsByPos": {
+      "noun": {
+        "plural": "esperas"
+      }
     }
   },
   {
@@ -10910,7 +11192,21 @@
         "there (away from the speaker and the listener)"
       ]
     },
-    "count": 267215,
+    "count": 274588,
+    "inflections": []
+  },
+  {
+    "id": "quizá-adv",
+    "lemma": "quizá",
+    "posCandidates": [
+      "adv"
+    ],
+    "glosses": {
+      "adv": [
+        "perhaps, maybe"
+      ]
+    },
+    "count": 270338,
     "inflections": []
   },
   {
@@ -11098,8 +11394,13 @@
       "menos"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "menos"
+    "formsByPos": {
+      "det": {
+        "plural": "menos"
+      },
+      "noun": {
+        "plural": "menos"
+      }
     }
   },
   {
@@ -11125,8 +11426,15 @@
       "ningunos",
       "ningunas"
     ],
-    "forms": {
-      "fem": "ninguna"
+    "formsByPos": {
+      "det": {
+        "plural": "ningunos",
+        "fem": "ninguna"
+      },
+      "pron": {
+        "plural": "ningunos",
+        "fem": "ninguna"
+      }
     }
   },
   {
@@ -11161,8 +11469,10 @@
       "malo"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "males"
+    "formsByPos": {
+      "noun": {
+        "plural": "males"
+      }
     }
   },
   {
@@ -11635,8 +11945,10 @@
       "papás"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "mamás"
+    "formsByPos": {
+      "noun": {
+        "plural": "mamás"
+      }
     }
   },
   {
@@ -11788,6 +12100,33 @@
     ]
   },
   {
+    "id": "papá-n",
+    "lemma": "papá",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "dad",
+        "parents",
+        "team that usually defeats other team"
+      ]
+    },
+    "count": 248496.66666666666,
+    "inflections": [
+      "papás",
+      "mamá",
+      "mamás"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "papás",
+        "fem": "mamá"
+      }
+    }
+  },
+  {
     "id": "luego-adv",
     "lemma": "luego",
     "posCandidates": [
@@ -11806,31 +12145,6 @@
     },
     "count": 245811,
     "inflections": []
-  },
-  {
-    "id": "papá-n",
-    "lemma": "papá",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "dad",
-        "parents",
-        "team that usually defeats other team"
-      ]
-    },
-    "count": 245772.66666666666,
-    "inflections": [
-      "papás",
-      "mamá",
-      "mamás"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "papás",
-      "fem": "mamá"
-    }
   },
   {
     "id": "hoy-adv",
@@ -11899,8 +12213,13 @@
       "tantísimo"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "tantos"
+    "formsByPos": {
+      "det": {
+        "plural": "tantos"
+      },
+      "noun": {
+        "plural": "tantos"
+      }
     }
   },
   {
@@ -12076,8 +12395,10 @@
       "nombres"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "nombres"
+    "formsByPos": {
+      "noun": {
+        "plural": "nombres"
+      }
     }
   },
   {
@@ -12470,8 +12791,10 @@
       "partes"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "partes"
+    "formsByPos": {
+      "noun": {
+        "plural": "partes"
+      }
     }
   },
   {
@@ -12495,87 +12818,10 @@
       "manas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "manos",
-      "fem": "mana"
+    "formsByPos": {
+      "noun": {
+        "plural": "manos"
+      }
     }
-  },
-  {
-    "id": "mío-pron",
-    "lemma": "mío",
-    "posCandidates": [
-      "pron",
-      "det"
-    ],
-    "glosses": {
-      "pron": [
-        "mine; of mine"
-      ],
-      "det": [
-        "mine, my; of mine"
-      ]
-    },
-    "count": 227166.5,
-    "inflections": [
-      "of singular masculine",
-      "míos",
-      "mía",
-      "mías"
-    ],
-    "forms": {
-      "fem": "mía"
-    }
-  },
-  {
-    "id": "mierda-n",
-    "lemma": "mierda",
-    "posCandidates": [
-      "noun",
-      "pron",
-      "interj",
-      "adv"
-    ],
-    "glosses": {
-      "noun": [
-        "shit (solid excretory product evacuated from the bowels; feces.)",
-        "shit (in expressions)",
-        "piece of shit; a bad thing; an object of poor quality.",
-        "thing"
-      ],
-      "pron": [
-        "nothing"
-      ],
-      "interj": [
-        "shit! fuck! (expression of worry, failure, shock, only for negative situations)"
-      ],
-      "adv": [
-        "the fuck"
-      ]
-    },
-    "count": 224903,
-    "inflections": [
-      "mierdas",
-      "mrd",
-      "mrda"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "mierdas"
-    }
-  },
-  {
-    "id": "conmigo-adv",
-    "lemma": "conmigo",
-    "posCandidates": [
-      "adv"
-    ],
-    "glosses": {
-      "adv": [
-        "with me",
-        "with myself"
-      ]
-    },
-    "count": 224527,
-    "inflections": []
   }
 ]

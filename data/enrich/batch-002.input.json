@@ -1,5 +1,92 @@
 [
   {
+    "id": "mío-pron",
+    "lemma": "mío",
+    "posCandidates": [
+      "pron",
+      "det"
+    ],
+    "glosses": {
+      "pron": [
+        "mine; of mine"
+      ],
+      "det": [
+        "mine, my; of mine"
+      ]
+    },
+    "count": 227166.5,
+    "inflections": [
+      "of singular masculine",
+      "míos",
+      "mía",
+      "mías"
+    ],
+    "formsByPos": {
+      "pron": {
+        "plural": "míos",
+        "fem": "mía"
+      },
+      "det": {
+        "plural": "míos",
+        "fem": "mía"
+      }
+    }
+  },
+  {
+    "id": "mierda-n",
+    "lemma": "mierda",
+    "posCandidates": [
+      "noun",
+      "pron",
+      "interj",
+      "adv"
+    ],
+    "glosses": {
+      "noun": [
+        "shit (solid excretory product evacuated from the bowels; feces.)",
+        "shit (in expressions)",
+        "piece of shit; a bad thing; an object of poor quality.",
+        "thing"
+      ],
+      "pron": [
+        "nothing"
+      ],
+      "interj": [
+        "shit! fuck! (expression of worry, failure, shock, only for negative situations)"
+      ],
+      "adv": [
+        "the fuck"
+      ]
+    },
+    "count": 224903,
+    "inflections": [
+      "mierdas",
+      "mrd",
+      "mrda"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "mierdas"
+      }
+    }
+  },
+  {
+    "id": "conmigo-adv",
+    "lemma": "conmigo",
+    "posCandidates": [
+      "adv"
+    ],
+    "glosses": {
+      "adv": [
+        "with me",
+        "with myself"
+      ]
+    },
+    "count": 224527,
+    "inflections": []
+  },
+  {
     "id": "último-adj",
     "lemma": "último",
     "posCandidates": [
@@ -19,8 +106,11 @@
       "ultimísimo",
       "ultimo"
     ],
-    "forms": {
-      "fem": "última"
+    "formsByPos": {
+      "adj": {
+        "plural": "últimos",
+        "fem": "última"
+      }
     }
   },
   {
@@ -48,9 +138,15 @@
       "chicas"
     ],
     "gender": "m",
-    "forms": {
-      "fem": "chica",
-      "plural": "chicos"
+    "formsByPos": {
+      "adj": {
+        "plural": "chicos",
+        "fem": "chica"
+      },
+      "noun": {
+        "plural": "chicos",
+        "fem": "chica"
+      }
     }
   },
   {
@@ -71,8 +167,11 @@
       "pequeñas",
       "pequeñísimo"
     ],
-    "forms": {
-      "fem": "pequeña"
+    "formsByPos": {
+      "adj": {
+        "plural": "pequeños",
+        "fem": "pequeña"
+      }
     }
   },
   {
@@ -593,8 +692,10 @@
       "vivires"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "vivires"
+    "formsByPos": {
+      "noun": {
+        "plural": "vivires"
+      }
     }
   },
   {
@@ -633,9 +734,15 @@
       "ciertos",
       "ciertas"
     ],
-    "forms": {
-      "fem": "cierta",
-      "plural": "ciertos"
+    "formsByPos": {
+      "adj": {
+        "plural": "ciertos",
+        "fem": "cierta"
+      },
+      "det": {
+        "plural": "ciertos",
+        "fem": "cierta"
+      }
     }
   },
   {
@@ -1181,8 +1288,10 @@
       "razon"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "razones"
+    "formsByPos": {
+      "noun": {
+        "plural": "razones"
+      }
     }
   },
   {
@@ -1222,8 +1331,10 @@
       "quienes",
       "quien"
     ],
-    "forms": {
-      "plural": "quienes"
+    "formsByPos": {
+      "pron": {
+        "plural": "quienes"
+      }
     }
   },
   {
@@ -1250,8 +1361,10 @@
       "personas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "personas"
+    "formsByPos": {
+      "noun": {
+        "plural": "personas"
+      }
     }
   },
   {
@@ -1275,8 +1388,11 @@
       "serias",
       "serísimo"
     ],
-    "forms": {
-      "fem": "seria"
+    "formsByPos": {
+      "adj": {
+        "plural": "serios",
+        "fem": "seria"
+      }
     }
   },
   {
@@ -1303,8 +1419,52 @@
       "demasiadas",
       "demaciado"
     ],
-    "forms": {
-      "fem": "demasiada"
+    "formsByPos": {
+      "adj": {
+        "plural": "demasiados",
+        "fem": "demasiada"
+      }
+    }
+  },
+  {
+    "id": "primero-n",
+    "lemma": "primero",
+    "posCandidates": [
+      "noun",
+      "adj",
+      "adv"
+    ],
+    "glosses": {
+      "noun": [
+        "former (in contrast to the latter), first, first one",
+        "one of the five bids in the card game of Primero, consisting of a combination of four cards in the hand"
+      ],
+      "adj": [
+        "first, first up",
+        "top (head)",
+        "chief, fundamental",
+        "prime, initial, front"
+      ],
+      "adv": [
+        "first; first of all; firstly"
+      ]
+    },
+    "count": 204396.5,
+    "inflections": [
+      "primeros",
+      "before a noun primer",
+      "primera",
+      "primeras"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "primeros"
+      },
+      "adj": {
+        "plural": "primeros",
+        "fem": "primera"
+      }
     }
   },
   {
@@ -1324,8 +1484,10 @@
       "idéa"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "ideas"
+    "formsByPos": {
+      "noun": {
+        "plural": "ideas"
+      }
     }
   },
   {
@@ -1367,8 +1529,10 @@
       "tardes"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "tardes"
+    "formsByPos": {
+      "noun": {
+        "plural": "tardes"
+      }
     }
   },
   {
@@ -1594,8 +1758,11 @@
       "únicos",
       "únicas"
     ],
-    "forms": {
-      "fem": "única"
+    "formsByPos": {
+      "adj": {
+        "plural": "únicos",
+        "fem": "única"
+      }
     }
   },
   {
@@ -1616,8 +1783,10 @@
       "policías"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "policías"
+    "formsByPos": {
+      "noun": {
+        "plural": "policías"
+      }
     }
   },
   {
@@ -1842,8 +2011,49 @@
       "semanas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "semanas"
+    "formsByPos": {
+      "noun": {
+        "plural": "semanas"
+      }
+    }
+  },
+  {
+    "id": "cualquiera-pron",
+    "lemma": "cualquiera",
+    "posCandidates": [
+      "pron",
+      "det",
+      "noun"
+    ],
+    "glosses": {
+      "pron": [
+        "anyone, whoever, whomever"
+      ],
+      "det": [
+        "any, whatever, whichever"
+      ],
+      "noun": [
+        "a person of no importance; a nobody, zero",
+        "a female prostitute"
+      ]
+    },
+    "count": 193606,
+    "inflections": [
+      "cualesquiera",
+      "qualquiera",
+      "cualquieras"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "pron": {
+        "plural": "cualesquiera"
+      },
+      "det": {
+        "plural": "cualesquiera"
+      },
+      "noun": {
+        "plural": "cualquieras"
+      }
     }
   },
   {
@@ -1880,8 +2090,10 @@
       "minutos"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "minutos"
+    "formsByPos": {
+      "noun": {
+        "plural": "minutos"
+      }
     }
   },
   {
@@ -2041,8 +2253,10 @@
       "comeres"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "comeres"
+    "formsByPos": {
+      "noun": {
+        "plural": "comeres"
+      }
     }
   },
   {
@@ -2063,8 +2277,10 @@
       "familias"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "familias"
+    "formsByPos": {
+      "noun": {
+        "plural": "familias"
+      }
     }
   },
   {
@@ -2084,8 +2300,10 @@
       "amores"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "amores"
+    "formsByPos": {
+      "noun": {
+        "plural": "amores"
+      }
     }
   },
   {
@@ -2111,8 +2329,10 @@
       "vayas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "vayas"
+    "formsByPos": {
+      "noun": {
+        "plural": "vayas"
+      }
     }
   },
   {
@@ -2286,8 +2506,10 @@
       "cuentas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "cuentas"
+    "formsByPos": {
+      "noun": {
+        "plural": "cuentas"
+      }
     }
   },
   {
@@ -2332,8 +2554,11 @@
       "pasadas"
     ],
     "gender": "m",
-    "forms": {
-      "fem": "pasada"
+    "formsByPos": {
+      "adj": {
+        "plural": "pasados",
+        "fem": "pasada"
+      }
     }
   },
   {
@@ -2362,9 +2587,14 @@
       "muertas"
     ],
     "gender": "m",
-    "forms": {
-      "fem": "muerta",
-      "plural": "muertos"
+    "formsByPos": {
+      "adj": {
+        "plural": "muertos",
+        "fem": "muerta"
+      },
+      "noun": {
+        "plural": "muertos"
+      }
     }
   },
   {
@@ -2389,9 +2619,11 @@
       "hno"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "hermanos",
-      "fem": "hermana"
+    "formsByPos": {
+      "noun": {
+        "plural": "hermanos",
+        "fem": "hermana"
+      }
     }
   },
   {
@@ -2595,8 +2827,11 @@
       "juntas",
       "yunto"
     ],
-    "forms": {
-      "fem": "junta"
+    "formsByPos": {
+      "adj": {
+        "plural": "juntos",
+        "fem": "junta"
+      }
     }
   },
   {
@@ -2618,8 +2853,10 @@
       "casos"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "casos"
+    "formsByPos": {
+      "noun": {
+        "plural": "casos"
+      }
     }
   },
   {
@@ -2655,8 +2892,10 @@
       "cabezas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "cabezas"
+    "formsByPos": {
+      "noun": {
+        "plural": "cabezas"
+      }
     }
   },
   {
@@ -2678,8 +2917,10 @@
       "formas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "formas"
+    "formsByPos": {
+      "noun": {
+        "plural": "formas"
+      }
     }
   },
   {
@@ -3207,8 +3448,10 @@
       "lados"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "lados"
+    "formsByPos": {
+      "noun": {
+        "plural": "lados"
+      }
     }
   },
   {
@@ -3548,9 +3791,11 @@
       "cuánta",
       "cuántas"
     ],
-    "forms": {
-      "plural": "cuántos",
-      "fem": "cuánta"
+    "formsByPos": {
+      "det": {
+        "plural": "cuántos",
+        "fem": "cuánta"
+      }
     }
   },
   {
@@ -3783,8 +4028,10 @@
       "señorita"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "señoras"
+    "formsByPos": {
+      "noun": {
+        "plural": "señoras"
+      }
     }
   },
   {
@@ -3807,9 +4054,11 @@
       "ñiño"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "niños",
-      "fem": "niña"
+    "formsByPos": {
+      "noun": {
+        "plural": "niños",
+        "fem": "niña"
+      }
     }
   },
   {
@@ -3849,8 +4098,10 @@
       "porta"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "puertas"
+    "formsByPos": {
+      "noun": {
+        "plural": "puertas"
+      }
     }
   },
   {
@@ -3872,8 +4123,10 @@
       "cariños"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "cariños"
+    "formsByPos": {
+      "noun": {
+        "plural": "cariños"
+      }
     }
   },
   {
@@ -3904,9 +4157,14 @@
       "rapidísimo"
     ],
     "gender": "m",
-    "forms": {
-      "fem": "rápida",
-      "plural": "rápidos"
+    "formsByPos": {
+      "adj": {
+        "plural": "rápidos",
+        "fem": "rápida"
+      },
+      "noun": {
+        "plural": "rápidos"
+      }
     }
   },
   {
@@ -4143,45 +4401,15 @@
       "malísimo"
     ],
     "gender": "m",
-    "forms": {
-      "fem": "mala",
-      "plural": "malos"
-    }
-  },
-  {
-    "id": "primero-n",
-    "lemma": "primero",
-    "posCandidates": [
-      "noun",
-      "adj",
-      "adv"
-    ],
-    "glosses": {
-      "noun": [
-        "former (in contrast to the latter), first, first one",
-        "one of the five bids in the card game of Primero, consisting of a combination of four cards in the hand"
-      ],
-      "adj": [
-        "first, first up",
-        "top (head)",
-        "chief, fundamental",
-        "prime, initial, front"
-      ],
-      "adv": [
-        "first; first of all; firstly"
-      ]
-    },
-    "count": 152327.5,
-    "inflections": [
-      "primeros",
-      "before a noun primer",
-      "primera",
-      "primeras"
-    ],
-    "gender": "m",
-    "forms": {
-      "plural": "primeros",
-      "fem": "primera"
+    "formsByPos": {
+      "adj": {
+        "plural": "malos",
+        "fem": "mala"
+      },
+      "noun": {
+        "plural": "malos",
+        "fem": "mala"
+      }
     }
   },
   {
@@ -4370,7 +4598,12 @@
     "count": 150930,
     "inflections": [
       "geniales"
-    ]
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "geniales"
+      }
+    }
   },
   {
     "id": "manera-n",
@@ -4388,8 +4621,10 @@
       "maneras"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "maneras"
+    "formsByPos": {
+      "noun": {
+        "plural": "maneras"
+      }
     }
   },
   {
@@ -4436,7 +4671,15 @@
       "cuáles",
       "qual",
       "cuálo"
-    ]
+    ],
+    "formsByPos": {
+      "det": {
+        "plural": "cuáles"
+      },
+      "pron": {
+        "plural": "cuáles"
+      }
+    }
   },
   {
     "id": "feliz-adj",
@@ -4454,7 +4697,12 @@
     "count": 147481,
     "inflections": [
       "felices"
-    ]
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "felices"
+      }
+    }
   },
   {
     "id": "camino-n",
@@ -4474,8 +4722,10 @@
       "caminos"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "caminos"
+    "formsByPos": {
+      "noun": {
+        "plural": "caminos"
+      }
     }
   },
   {
@@ -4648,8 +4898,10 @@
       "historias"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "historias"
+    "formsByPos": {
+      "noun": {
+        "plural": "historias"
+      }
     }
   },
   {
@@ -4824,9 +5076,14 @@
       "supuestas"
     ],
     "gender": "m",
-    "forms": {
-      "fem": "supuesta",
-      "plural": "supuestos"
+    "formsByPos": {
+      "adj": {
+        "plural": "supuestos",
+        "fem": "supuesta"
+      },
+      "noun": {
+        "plural": "supuestos"
+      }
     }
   },
   {
@@ -4850,8 +5107,10 @@
       "adioses"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "adioses"
+    "formsByPos": {
+      "noun": {
+        "plural": "adioses"
+      }
     }
   },
   {
@@ -4896,8 +5155,10 @@
       "ojos"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "ojos"
+    "formsByPos": {
+      "noun": {
+        "plural": "ojos"
+      }
     }
   },
   {
@@ -4927,23 +5188,11 @@
       "contras"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "contras"
+    "formsByPos": {
+      "noun": {
+        "plural": "contras"
+      }
     }
-  },
-  {
-    "id": "quizá-adv",
-    "lemma": "quizá",
-    "posCandidates": [
-      "adv"
-    ],
-    "glosses": {
-      "adv": [
-        "perhaps, maybe"
-      ]
-    },
-    "count": 140794,
-    "inflections": []
   },
   {
     "id": "durante-prep",
@@ -4979,8 +5228,10 @@
       "ayudas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "ayudas"
+    "formsByPos": {
+      "noun": {
+        "plural": "ayudas"
+      }
     }
   },
   {
@@ -5396,8 +5647,10 @@
       "abrires"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "abrires"
+    "formsByPos": {
+      "noun": {
+        "plural": "abrires"
+      }
     }
   },
   {
@@ -5566,8 +5819,10 @@
       "palabras"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "palabras"
+    "formsByPos": {
+      "noun": {
+        "plural": "palabras"
+      }
     }
   },
   {
@@ -5736,7 +5991,12 @@
     "count": 135757,
     "inflections": [
       "importantes"
-    ]
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "importantes"
+      }
+    }
   },
   {
     "id": "ciudad-n",
@@ -5755,8 +6015,10 @@
       "cibdad"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "ciudades"
+    "formsByPos": {
+      "noun": {
+        "plural": "ciudades"
+      }
     }
   },
   {
@@ -6016,9 +6278,11 @@
       "tías"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "tíos",
-      "fem": "tía"
+    "formsByPos": {
+      "noun": {
+        "plural": "tíos",
+        "fem": "tía"
+      }
     }
   },
   {
@@ -6046,8 +6310,11 @@
       "listas",
       "listísimo"
     ],
-    "forms": {
-      "fem": "lista"
+    "formsByPos": {
+      "adj": {
+        "plural": "listos",
+        "fem": "lista"
+      }
     }
   },
   {
@@ -6077,7 +6344,7 @@
         "to be worthwhile, to have a pay off"
       ]
     },
-    "count": 129840,
+    "count": 129684.5,
     "inflections": [
       "pago",
       "pagué",
@@ -6235,8 +6502,11 @@
       "propias",
       "proprio"
     ],
-    "forms": {
-      "fem": "propia"
+    "formsByPos": {
+      "adj": {
+        "plural": "propios",
+        "fem": "propia"
+      }
     }
   },
   {
@@ -6263,9 +6533,11 @@
       "xefe"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "jefes",
-      "fem": "jefa"
+    "formsByPos": {
+      "noun": {
+        "plural": "jefes",
+        "fem": "jefa"
+      }
     }
   },
   {
@@ -6440,8 +6712,11 @@
       "prontas",
       "prontísimo"
     ],
-    "forms": {
-      "fem": "pronta"
+    "formsByPos": {
+      "adj": {
+        "plural": "prontos",
+        "fem": "pronta"
+      }
     }
   },
   {
@@ -6462,8 +6737,10 @@
       "muertes"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "muertes"
+    "formsByPos": {
+      "noun": {
+        "plural": "muertes"
+      }
     }
   },
   {
@@ -6489,9 +6766,217 @@
       "suertes"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "suertes"
+    "formsByPos": {
+      "noun": {
+        "plural": "suertes"
+      }
     }
+  },
+  {
+    "id": "echar-v",
+    "lemma": "echar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to throw, toss, cast, jettison (to release an object from one's grasp so that it moves through the air)",
+        "to pour (to cause to flow in a stream from a container)",
+        "to put in, add",
+        "to let out"
+      ]
+    },
+    "count": 127897,
+    "inflections": [
+      "echo",
+      "eché",
+      "echado",
+      "echar",
+      "echando",
+      "echada",
+      "echados",
+      "echadas",
+      "echas",
+      "echás",
+      "echa",
+      "echamos",
+      "echáis",
+      "echan",
+      "echaba",
+      "echabas",
+      "echábamos",
+      "echabais",
+      "echaban",
+      "echaste",
+      "echó",
+      "echasteis",
+      "echaron",
+      "echaré",
+      "echarás",
+      "echará",
+      "echaremos",
+      "echaréis",
+      "echarán",
+      "echaría",
+      "echarías",
+      "echaríamos",
+      "echaríais",
+      "echarían",
+      "eche",
+      "eches",
+      "echés",
+      "echemos",
+      "echéis",
+      "echen",
+      "echara",
+      "echaras",
+      "echáramos",
+      "echarais",
+      "echaran",
+      "echase",
+      "echases",
+      "echásemos",
+      "echaseis",
+      "echasen",
+      "echare",
+      "echares",
+      "echáremos",
+      "echareis",
+      "echaren",
+      "echá",
+      "echad",
+      "echarme",
+      "echarte",
+      "echarle",
+      "echarse",
+      "echarnos",
+      "echaros",
+      "echarles",
+      "echarlo",
+      "echarla",
+      "echarlos",
+      "echarlas",
+      "echándome",
+      "echándote",
+      "echándole",
+      "echándose",
+      "echándonos",
+      "echándoos",
+      "echándoles",
+      "echándolo",
+      "echándola",
+      "echándolos",
+      "echándolas",
+      "échame",
+      "échate",
+      "échale",
+      "échanos",
+      "échales",
+      "échalo",
+      "échala",
+      "échalos",
+      "échalas",
+      "echame",
+      "echate",
+      "echale",
+      "echanos",
+      "echales",
+      "echalo",
+      "echala",
+      "echalos",
+      "echalas",
+      "écheme",
+      "échele",
+      "échese",
+      "échenos",
+      "écheles",
+      "échelo",
+      "échela",
+      "échelos",
+      "échelas",
+      "echémoste",
+      "echémosle",
+      "echémonos",
+      "echémoos",
+      "echémosles",
+      "echémoslo",
+      "echémosla",
+      "echémoslos",
+      "echémoslas",
+      "echadme",
+      "echadle",
+      "echadnos",
+      "echaos",
+      "echadles",
+      "echadlo",
+      "echadla",
+      "echadlos",
+      "echadlas",
+      "échenme",
+      "échenle",
+      "échennos",
+      "échenles",
+      "échense",
+      "échenlo",
+      "échenla",
+      "échenlos",
+      "échenlas",
+      "me echo",
+      "te echas",
+      "te echás",
+      "se echa",
+      "nos echamos",
+      "os echáis",
+      "se echan",
+      "me echaba",
+      "te echabas",
+      "se echaba",
+      "nos echábamos",
+      "os echabais",
+      "se echaban",
+      "me eché",
+      "te echaste",
+      "se echó",
+      "os echasteis",
+      "se echaron",
+      "me echaré",
+      "te echarás",
+      "se echará",
+      "nos echaremos",
+      "os echaréis",
+      "se echarán",
+      "me echaría",
+      "te echarías",
+      "se echaría",
+      "nos echaríamos",
+      "os echaríais",
+      "se echarían",
+      "me eche",
+      "te eches",
+      "te echés",
+      "se eche",
+      "nos echemos",
+      "os echéis",
+      "se echen",
+      "me echara",
+      "te echaras",
+      "se echara",
+      "nos echáramos",
+      "os echarais",
+      "se echaran",
+      "me echase",
+      "te echases",
+      "se echase",
+      "nos echásemos",
+      "os echaseis",
+      "se echasen",
+      "me echare",
+      "te echares",
+      "se echare",
+      "nos echáremos",
+      "os echareis",
+      "se echaren"
+    ]
   },
   {
     "id": "casar-v",
@@ -6700,212 +7185,6 @@
     ]
   },
   {
-    "id": "echar-v",
-    "lemma": "echar",
-    "posCandidates": [
-      "verb"
-    ],
-    "glosses": {
-      "verb": [
-        "to throw, toss, cast, jettison (to release an object from one's grasp so that it moves through the air)",
-        "to pour (to cause to flow in a stream from a container)",
-        "to put in, add",
-        "to let out"
-      ]
-    },
-    "count": 127676,
-    "inflections": [
-      "echo",
-      "eché",
-      "echado",
-      "echar",
-      "echando",
-      "echada",
-      "echados",
-      "echadas",
-      "echas",
-      "echás",
-      "echa",
-      "echamos",
-      "echáis",
-      "echan",
-      "echaba",
-      "echabas",
-      "echábamos",
-      "echabais",
-      "echaban",
-      "echaste",
-      "echó",
-      "echasteis",
-      "echaron",
-      "echaré",
-      "echarás",
-      "echará",
-      "echaremos",
-      "echaréis",
-      "echarán",
-      "echaría",
-      "echarías",
-      "echaríamos",
-      "echaríais",
-      "echarían",
-      "eche",
-      "eches",
-      "echés",
-      "echemos",
-      "echéis",
-      "echen",
-      "echara",
-      "echaras",
-      "echáramos",
-      "echarais",
-      "echaran",
-      "echase",
-      "echases",
-      "echásemos",
-      "echaseis",
-      "echasen",
-      "echare",
-      "echares",
-      "echáremos",
-      "echareis",
-      "echaren",
-      "echá",
-      "echad",
-      "echarme",
-      "echarte",
-      "echarle",
-      "echarse",
-      "echarnos",
-      "echaros",
-      "echarles",
-      "echarlo",
-      "echarla",
-      "echarlos",
-      "echarlas",
-      "echándome",
-      "echándote",
-      "echándole",
-      "echándose",
-      "echándonos",
-      "echándoos",
-      "echándoles",
-      "echándolo",
-      "echándola",
-      "echándolos",
-      "echándolas",
-      "échame",
-      "échate",
-      "échale",
-      "échanos",
-      "échales",
-      "échalo",
-      "échala",
-      "échalos",
-      "échalas",
-      "echame",
-      "echate",
-      "echale",
-      "echanos",
-      "echales",
-      "echalo",
-      "echala",
-      "echalos",
-      "echalas",
-      "écheme",
-      "échele",
-      "échese",
-      "échenos",
-      "écheles",
-      "échelo",
-      "échela",
-      "échelos",
-      "échelas",
-      "echémoste",
-      "echémosle",
-      "echémonos",
-      "echémoos",
-      "echémosles",
-      "echémoslo",
-      "echémosla",
-      "echémoslos",
-      "echémoslas",
-      "echadme",
-      "echadle",
-      "echadnos",
-      "echaos",
-      "echadles",
-      "echadlo",
-      "echadla",
-      "echadlos",
-      "echadlas",
-      "échenme",
-      "échenle",
-      "échennos",
-      "échenles",
-      "échense",
-      "échenlo",
-      "échenla",
-      "échenlos",
-      "échenlas",
-      "me echo",
-      "te echas",
-      "te echás",
-      "se echa",
-      "nos echamos",
-      "os echáis",
-      "se echan",
-      "me echaba",
-      "te echabas",
-      "se echaba",
-      "nos echábamos",
-      "os echabais",
-      "se echaban",
-      "me eché",
-      "te echaste",
-      "se echó",
-      "os echasteis",
-      "se echaron",
-      "me echaré",
-      "te echarás",
-      "se echará",
-      "nos echaremos",
-      "os echaréis",
-      "se echarán",
-      "me echaría",
-      "te echarías",
-      "se echaría",
-      "nos echaríamos",
-      "os echaríais",
-      "se echarían",
-      "me eche",
-      "te eches",
-      "te echés",
-      "se eche",
-      "nos echemos",
-      "os echéis",
-      "se echen",
-      "me echara",
-      "te echaras",
-      "se echara",
-      "nos echáramos",
-      "os echarais",
-      "se echaran",
-      "me echase",
-      "te echases",
-      "se echase",
-      "nos echásemos",
-      "os echaseis",
-      "se echasen",
-      "me echare",
-      "te echares",
-      "se echare",
-      "nos echáremos",
-      "os echareis",
-      "se echaren"
-    ]
-  },
-  {
     "id": "punto-n",
     "lemma": "punto",
     "posCandidates": [
@@ -6932,8 +7211,10 @@
       "puento"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "puntos"
+    "formsByPos": {
+      "noun": {
+        "plural": "puntos"
+      }
     }
   },
   {
@@ -6961,9 +7242,14 @@
       "ii"
     ],
     "gender": "m",
-    "forms": {
-      "fem": "segunda",
-      "plural": "segundos"
+    "formsByPos": {
+      "adj": {
+        "plural": "segundos",
+        "fem": "segunda"
+      },
+      "noun": {
+        "plural": "segundos"
+      }
     }
   },
   {
@@ -7017,9 +7303,15 @@
       "viejito"
     ],
     "gender": "m",
-    "forms": {
-      "fem": "vieja",
-      "plural": "viejos"
+    "formsByPos": {
+      "adj": {
+        "plural": "viejos",
+        "fem": "vieja"
+      },
+      "noun": {
+        "plural": "viejos",
+        "fem": "vieja"
+      }
     }
   },
   {
@@ -7051,9 +7343,15 @@
       "loquísimo"
     ],
     "gender": "m",
-    "forms": {
-      "fem": "loca",
-      "plural": "locos"
+    "formsByPos": {
+      "adj": {
+        "plural": "locos",
+        "fem": "loca"
+      },
+      "noun": {
+        "plural": "locos",
+        "fem": "loca"
+      }
     }
   },
   {
@@ -7204,6 +7502,45 @@
       "léanlos",
       "léanlas"
     ]
+  },
+  {
+    "id": "os-pron",
+    "lemma": "os",
+    "posCandidates": [
+      "pron"
+    ],
+    "glosses": {
+      "pron": [
+        "dative and accusative of vosotros: you, to you, for you"
+      ]
+    },
+    "count": 122754,
+    "inflections": []
+  },
+  {
+    "id": "difícil-adj",
+    "lemma": "difícil",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "difficult, hard, tough, challenging, rough, tricky, trying, arduous, testing",
+        "unlikely (i.e. improbable)",
+        "awkward (e.g. situation or position)",
+        "rocky, bumpy (e.g. start, road)"
+      ]
+    },
+    "count": 122441,
+    "inflections": [
+      "difíciles",
+      "dificilísimo"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "difíciles"
+      }
+    }
   },
   {
     "id": "hey-interj",
@@ -7589,8 +7926,10 @@
       "realidades"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "realidades"
+    "formsByPos": {
+      "noun": {
+        "plural": "realidades"
+      }
     }
   },
   {
@@ -7609,8 +7948,10 @@
       "miedos"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "miedos"
+    "formsByPos": {
+      "noun": {
+        "plural": "miedos"
+      }
     }
   },
   {
@@ -7629,8 +7970,10 @@
       "preguntas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "preguntas"
+    "formsByPos": {
+      "noun": {
+        "plural": "preguntas"
+      }
     }
   },
   {
@@ -7650,8 +7993,10 @@
       "llamas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "llamas"
+    "formsByPos": {
+      "noun": {
+        "plural": "llamas"
+      }
     }
   },
   {
@@ -7679,8 +8024,11 @@
       "justas",
       "justísimo"
     ],
-    "forms": {
-      "fem": "justa"
+    "formsByPos": {
+      "adj": {
+        "plural": "justos",
+        "fem": "justa"
+      }
     }
   },
   {
@@ -7703,8 +8051,10 @@
       "cor"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "corazones"
+    "formsByPos": {
+      "noun": {
+        "plural": "corazones"
+      }
     }
   },
   {
@@ -7726,8 +8076,10 @@
       "equipos"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "equipos"
+    "formsByPos": {
+      "noun": {
+        "plural": "equipos"
+      }
     }
   },
   {
@@ -7767,9 +8119,14 @@
       "baxo"
     ],
     "gender": "m",
-    "forms": {
-      "fem": "baja",
-      "plural": "bajos"
+    "formsByPos": {
+      "adj": {
+        "plural": "bajos",
+        "fem": "baja"
+      },
+      "noun": {
+        "plural": "bajos"
+      }
     }
   },
   {
@@ -7786,7 +8143,12 @@
     "count": 118336,
     "inflections": [
       "suficientes"
-    ]
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "suficientes"
+      }
+    }
   },
   {
     "id": "juego-n",
@@ -7807,8 +8169,10 @@
       "juegos"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "juegos"
+    "formsByPos": {
+      "noun": {
+        "plural": "juegos"
+      }
     }
   },
   {
@@ -7831,8 +8195,10 @@
       "awa"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "aguas"
+    "formsByPos": {
+      "noun": {
+        "plural": "aguas"
+      }
     }
   },
   {
@@ -7854,8 +8220,10 @@
       "caras"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "caras"
+    "formsByPos": {
+      "noun": {
+        "plural": "caras"
+      }
     }
   },
   {
@@ -7877,29 +8245,11 @@
       "coches"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "coches"
+    "formsByPos": {
+      "noun": {
+        "plural": "coches"
+      }
     }
-  },
-  {
-    "id": "difícil-adj",
-    "lemma": "difícil",
-    "posCandidates": [
-      "adj"
-    ],
-    "glosses": {
-      "adj": [
-        "difficult, hard, tough, challenging, rough, tricky, trying, arduous, testing",
-        "unlikely (i.e. improbable)",
-        "awkward (e.g. situation or position)",
-        "rocky, bumpy (e.g. start, road)"
-      ]
-    },
-    "count": 116139,
-    "inflections": [
-      "difíciles",
-      "dificilísimo"
-    ]
   },
   {
     "id": "recibir-v",
@@ -8078,9 +8428,14 @@
       "malditas"
     ],
     "gender": "m",
-    "forms": {
-      "fem": "maldita",
-      "plural": "malditos"
+    "formsByPos": {
+      "adj": {
+        "plural": "malditos",
+        "fem": "maldita"
+      },
+      "noun": {
+        "plural": "malditos"
+      }
     }
   },
   {
@@ -8103,8 +8458,10 @@
       "cuelpo"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "cuerpos"
+    "formsByPos": {
+      "noun": {
+        "plural": "cuerpos"
+      }
     }
   },
   {
@@ -8128,8 +8485,10 @@
       "haula"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "hablas"
+    "formsByPos": {
+      "noun": {
+        "plural": "hablas"
+      }
     }
   },
   {
@@ -8146,6 +8505,37 @@
     },
     "count": 114109,
     "inflections": []
+  },
+  {
+    "id": "joven-adj",
+    "lemma": "joven",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "young, youthful"
+      ],
+      "noun": [
+        "youth, young person, youngster"
+      ]
+    },
+    "count": 113858,
+    "inflections": [
+      "jóvenes",
+      "jovencísimo",
+      "menor"
+    ],
+    "gender": "mf",
+    "formsByPos": {
+      "adj": {
+        "plural": "jóvenes"
+      },
+      "noun": {
+        "plural": "jóvenes"
+      }
+    }
   },
   {
     "id": "cuidado-interj",
@@ -8178,9 +8568,14 @@
       "cuidadas"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "cuidados",
-      "fem": "cuidada"
+    "formsByPos": {
+      "noun": {
+        "plural": "cuidados"
+      },
+      "adj": {
+        "plural": "cuidados",
+        "fem": "cuidada"
+      }
     }
   },
   {
@@ -8352,8 +8747,10 @@
       "escuchas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "escuchas"
+    "formsByPos": {
+      "noun": {
+        "plural": "escuchas"
+      }
     }
   },
   {
@@ -8378,7 +8775,12 @@
     "count": 113273,
     "inflections": [
       "bastantes"
-    ]
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "bastantes"
+      }
+    }
   },
   {
     "id": "adelante-adv",
@@ -8615,34 +9017,10 @@
       "correres"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "correres"
-    }
-  },
-  {
-    "id": "joven-adj",
-    "lemma": "joven",
-    "posCandidates": [
-      "adj",
-      "noun"
-    ],
-    "glosses": {
-      "adj": [
-        "young, youthful"
-      ],
-      "noun": [
-        "youth, young person, youngster"
-      ]
-    },
-    "count": 112850,
-    "inflections": [
-      "jóvenes",
-      "jovencísimo",
-      "menor"
-    ],
-    "gender": "mf",
-    "forms": {
-      "plural": "jóvenes"
+    "formsByPos": {
+      "noun": {
+        "plural": "correres"
+      }
     }
   },
   {
@@ -8665,8 +9043,10 @@
       "cincos"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "cincos"
+    "formsByPos": {
+      "noun": {
+        "plural": "cincos"
+      }
     }
   },
   {
@@ -8688,8 +9068,34 @@
       "tierras"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "tierras"
+    "formsByPos": {
+      "noun": {
+        "plural": "tierras"
+      }
+    }
+  },
+  {
+    "id": "fin-n",
+    "lemma": "fin",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "end",
+        "purpose, aim, objective, goal",
+        "end, stop, halt, close, finish (ending point)"
+      ]
+    },
+    "count": 111399.33333333333,
+    "inflections": [
+      "fines"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "fines"
+      }
     }
   },
   {
@@ -8711,8 +9117,10 @@
       "tomas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "tomas"
+    "formsByPos": {
+      "noun": {
+        "plural": "tomas"
+      }
     }
   },
   {
@@ -8739,8 +9147,10 @@
       "cercas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "cercas"
+    "formsByPos": {
+      "noun": {
+        "plural": "cercas"
+      }
     }
   },
   {
@@ -9539,8 +9949,10 @@
       "números"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "números"
+    "formsByPos": {
+      "noun": {
+        "plural": "números"
+      }
     }
   },
   {
@@ -9564,9 +9976,11 @@
       "dotor"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "doctores",
-      "fem": "doctora"
+    "formsByPos": {
+      "noun": {
+        "plural": "doctores",
+        "fem": "doctora"
+      }
     }
   },
   {
@@ -9601,8 +10015,13 @@
       "iwal"
     ],
     "gender": "mf",
-    "forms": {
-      "plural": "iguales"
+    "formsByPos": {
+      "adj": {
+        "plural": "iguales"
+      },
+      "noun": {
+        "plural": "iguales"
+      }
     }
   },
   {
@@ -9621,8 +10040,10 @@
       "armas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "armas"
+    "formsByPos": {
+      "noun": {
+        "plural": "armas"
+      }
     }
   },
   {
@@ -9871,8 +10292,10 @@
       "fiestas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "fiestas"
+    "formsByPos": {
+      "noun": {
+        "plural": "fiestas"
+      }
     }
   },
   {
@@ -10055,8 +10478,10 @@
       "guerras"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "guerras"
+    "formsByPos": {
+      "noun": {
+        "plural": "guerras"
+      }
     }
   },
   {
@@ -10386,8 +10811,13 @@
       "fuertecito"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "fuertes"
+    "formsByPos": {
+      "adj": {
+        "plural": "fuertes"
+      },
+      "noun": {
+        "plural": "fuertes"
+      }
     }
   },
   {
@@ -10412,8 +10842,11 @@
       "inclusos",
       "inclusas"
     ],
-    "forms": {
-      "fem": "inclusa"
+    "formsByPos": {
+      "adj": {
+        "plural": "inclusos",
+        "fem": "inclusa"
+      }
     }
   },
   {
@@ -10606,8 +11039,10 @@
       "cuatros"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "cuatros"
+    "formsByPos": {
+      "noun": {
+        "plural": "cuatros"
+      }
     }
   },
   {
@@ -10629,24 +11064,11 @@
       "clases"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "clases"
+    "formsByPos": {
+      "noun": {
+        "plural": "clases"
+      }
     }
-  },
-  {
-    "id": "mas-conj",
-    "lemma": "mas",
-    "posCandidates": [
-      "conj"
-    ],
-    "glosses": {
-      "conj": [
-        "but",
-        "however"
-      ]
-    },
-    "count": 103445,
-    "inflections": []
   },
   {
     "id": "allá-adv",
@@ -10681,8 +11103,10 @@
       "oportunidades"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "oportunidades"
+    "formsByPos": {
+      "noun": {
+        "plural": "oportunidades"
+      }
     }
   },
   {
@@ -10704,8 +11128,10 @@
       "teléfonos"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "teléfonos"
+    "formsByPos": {
+      "noun": {
+        "plural": "teléfonos"
+      }
     }
   },
   {
@@ -10749,9 +11175,11 @@
       "muchachas"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "muchachos",
-      "fem": "muchacha"
+    "formsByPos": {
+      "noun": {
+        "plural": "muchachos",
+        "fem": "muchacha"
+      }
     }
   },
   {
@@ -10929,8 +11357,13 @@
       "mayores"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "mayores"
+    "formsByPos": {
+      "adj": {
+        "plural": "mayores"
+      },
+      "noun": {
+        "plural": "mayores"
+      }
     }
   },
   {
@@ -10949,8 +11382,10 @@
       "sangres"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "sangres"
+    "formsByPos": {
+      "noun": {
+        "plural": "sangres"
+      }
     }
   },
   {
@@ -10972,8 +11407,10 @@
       "vueltas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "vueltas"
+    "formsByPos": {
+      "noun": {
+        "plural": "vueltas"
+      }
     }
   },
   {
@@ -10999,8 +11436,13 @@
       "finalísimo"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "finales"
+    "formsByPos": {
+      "adj": {
+        "plural": "finales"
+      },
+      "noun": {
+        "plural": "finales"
+      }
     }
   },
   {
@@ -11017,7 +11459,12 @@
     "count": 97673,
     "inflections": [
       "posibles"
-    ]
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "posibles"
+      }
+    }
   },
   {
     "id": "cuanto-pron",
@@ -11055,9 +11502,14 @@
       "quántum"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "cuantos",
-      "fem": "cuanta"
+    "formsByPos": {
+      "det": {
+        "plural": "cuantos",
+        "fem": "cuanta"
+      },
+      "noun": {
+        "plural": "cuantos"
+      }
     }
   },
   {
@@ -11079,8 +11531,10 @@
       "planes"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "planes"
+    "formsByPos": {
+      "noun": {
+        "plural": "planes"
+      }
     }
   },
   {
@@ -11256,8 +11710,11 @@
       "vivas",
       "vivísimo"
     ],
-    "forms": {
-      "fem": "viva"
+    "formsByPos": {
+      "adj": {
+        "plural": "vivos",
+        "fem": "viva"
+      }
     }
   },
   {
@@ -11426,8 +11883,10 @@
       "bebe"
     ],
     "gender": "mf",
-    "forms": {
-      "plural": "bebés"
+    "formsByPos": {
+      "noun": {
+        "plural": "bebés"
+      }
     }
   },
   {
@@ -11448,7 +11907,7 @@
         "sonar (a device that uses hydrophones to locate objects underwater)"
       ]
     },
-    "count": 94538,
+    "count": 94723,
     "inflections": [
       "sueno",
       "soné",
@@ -11585,8 +12044,35 @@
       "suénenlas"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "sonares"
+    "formsByPos": {
+      "noun": {
+        "plural": "sonares"
+      }
+    }
+  },
+  {
+    "id": "habitación-n",
+    "lemma": "habitación",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "room (separate part of a building)",
+        "bedroom (room with a bed for sleeping)",
+        "habitation (the act of inhabiting)",
+        "habitat (place where an organism occurs)"
+      ]
+    },
+    "count": 94691,
+    "inflections": [
+      "habitaciones"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "habitaciones"
+      }
     }
   },
   {
@@ -11609,31 +12095,10 @@
       "órden"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "órdenes"
-    }
-  },
-  {
-    "id": "habitación-n",
-    "lemma": "habitación",
-    "posCandidates": [
-      "noun"
-    ],
-    "glosses": {
-      "noun": [
-        "room (separate part of a building)",
-        "bedroom (room with a bed for sleeping)",
-        "habitation (the act of inhabiting)",
-        "habitat (place where an organism occurs)"
-      ]
-    },
-    "count": 94448,
-    "inflections": [
-      "habitaciones"
-    ],
-    "gender": "f",
-    "forms": {
-      "plural": "habitaciones"
+    "formsByPos": {
+      "noun": {
+        "plural": "órdenes"
+      }
     }
   },
   {
@@ -11805,8 +12270,10 @@
       "escuelas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "escuelas"
+    "formsByPos": {
+      "noun": {
+        "plural": "escuelas"
+      }
     }
   },
   {
@@ -11825,8 +12292,10 @@
       "libros"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "libros"
+    "formsByPos": {
+      "noun": {
+        "plural": "libros"
+      }
     }
   },
   {
@@ -12170,8 +12639,10 @@
       "culpas"
     ],
     "gender": "f",
-    "forms": {
-      "plural": "culpas"
+    "formsByPos": {
+      "noun": {
+        "plural": "culpas"
+      }
     }
   },
   {
@@ -12191,8 +12662,10 @@
       "recuerdos"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "recuerdos"
+    "formsByPos": {
+      "noun": {
+        "plural": "recuerdos"
+      }
     }
   },
   {
@@ -12217,7 +12690,12 @@
     "inflections": [
       "fáciles",
       "facilísimo"
-    ]
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "fáciles"
+      }
+    }
   },
   {
     "id": "mes-n",
@@ -12235,8 +12713,10 @@
       "meses"
     ],
     "gender": "m",
-    "forms": {
-      "plural": "meses"
+    "formsByPos": {
+      "noun": {
+        "plural": "meses"
+      }
     }
   },
   {
@@ -12252,105 +12732,5 @@
     },
     "count": 91598,
     "inflections": []
-  },
-  {
-    "id": "correcto-adj",
-    "lemma": "correcto",
-    "posCandidates": [
-      "adj"
-    ],
-    "glosses": {
-      "adj": [
-        "correct, right",
-        "well-behaved"
-      ]
-    },
-    "count": 91316,
-    "inflections": [
-      "correcta",
-      "correctos",
-      "correctas"
-    ],
-    "forms": {
-      "fem": "correcta"
-    }
-  },
-  {
-    "id": "abajo-adv",
-    "lemma": "abajo",
-    "posCandidates": [
-      "adv",
-      "interj"
-    ],
-    "glosses": {
-      "adv": [
-        "down, downwards",
-        "downstairs",
-        "below"
-      ],
-      "interj": [
-        "down with, away with"
-      ]
-    },
-    "count": 91298,
-    "inflections": [
-      "abaxo"
-    ]
-  },
-  {
-    "id": "bonito-adj",
-    "lemma": "bonito",
-    "posCandidates": [
-      "adj",
-      "noun"
-    ],
-    "glosses": {
-      "adj": [
-        "pretty, cute",
-        "nice, lovely, sweet, fine, charming, great"
-      ],
-      "noun": [
-        "tuna; bonito",
-        "skipjack"
-      ]
-    },
-    "count": 91240,
-    "inflections": [
-      "bonita",
-      "bonitos",
-      "bonitas"
-    ],
-    "gender": "m",
-    "forms": {
-      "fem": "bonita",
-      "plural": "bonitos"
-    }
-  },
-  {
-    "id": "ido-adj",
-    "lemma": "ido",
-    "posCandidates": [
-      "adj",
-      "noun"
-    ],
-    "glosses": {
-      "adj": [
-        "away with the fairies; absent-minded",
-        "nuts; cuckoo; bonkers (crazy)"
-      ],
-      "noun": [
-        "Ido (language)"
-      ]
-    },
-    "count": 90945.33333333334,
-    "inflections": [
-      "ida",
-      "idos",
-      "idas"
-    ],
-    "gender": "m",
-    "forms": {
-      "fem": "ida"
-    }
   }
 ]
