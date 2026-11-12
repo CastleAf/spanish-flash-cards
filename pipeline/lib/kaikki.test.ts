@@ -79,6 +79,38 @@ describe('buildLexicon', () => {
     });
   });
 
+  test('an adjective plural is its masculine (or common) plural', async () => {
+    const lex = await buildLexicon([
+      {
+        word: 'rojo',
+        pos: 'adj',
+        lang_code: 'es',
+        forms: [
+          { form: 'roja', tags: ['feminine'] },
+          { form: 'rojos', tags: ['masculine', 'plural'] },
+          { form: 'rojas', tags: ['feminine', 'plural'] },
+        ],
+        senses: [{ glosses: ['red'] }],
+      },
+      {
+        word: 'joven',
+        pos: 'adj',
+        lang_code: 'es',
+        forms: [
+          { form: 'jóvenes', tags: ['feminine', 'masculine', 'plural'] },
+          { form: 'jovencísimo', tags: ['superlative'] },
+        ],
+        senses: [{ glosses: ['young'] }],
+      },
+    ]);
+    expect(lex.headwords.get('rojo')?.formsByPos).toEqual({
+      adj: { plural: 'rojos', fem: 'roja' },
+    });
+    expect(lex.headwords.get('joven')?.formsByPos).toEqual({
+      adj: { plural: 'jóvenes' },
+    });
+  });
+
   test('caps glosses at 120 characters and 4 per POS', async () => {
     const lex = await buildLexicon(FIXTURE);
     expect(lex.headwords.get('perro')?.glosses.adj?.[0]).toHaveLength(120);

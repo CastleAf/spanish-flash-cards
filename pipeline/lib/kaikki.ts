@@ -102,9 +102,12 @@ function addLemma(map: Map<string, string[]>, form: string, lemma: string) {
 
 function exactlyTagged(
   forms: NonNullable<KaikkiEntry['forms']>,
-  tag: string,
+  ...tags: string[]
 ): string | undefined {
-  return forms.find((f) => f.tags?.length === 1 && f.tags[0] === tag)?.form;
+  return forms.find(
+    (f) =>
+      f.tags?.length === tags.length && tags.every((t) => f.tags!.includes(t)),
+  )?.form;
 }
 
 /**
@@ -172,7 +175,11 @@ export async function buildLexicon(
       if (!headword.inflections.includes(form)) headword.inflections.push(form);
       addLemma(lemmasOfForm, form, entry.word);
     }
-    const plural = exactlyTagged(forms, 'plural');
+    // Adjectives tag their plural masculine (rojos) or common to both genders (jóvenes).
+    const plural =
+      exactlyTagged(forms, 'plural') ??
+      exactlyTagged(forms, 'masculine', 'plural') ??
+      exactlyTagged(forms, 'feminine', 'masculine', 'plural');
     const fem = exactlyTagged(forms, 'feminine');
     // Only the first entry of a POS (the one that also sets a noun's gender) gives its forms:
     // a second etymology (mano 'bro', m) must not add fem 'mana' to mano 'hand' (f).
