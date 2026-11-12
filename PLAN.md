@@ -292,6 +292,32 @@ Split in two plans (2026-11-11):
 - Settings and export/import; the iOS install sheet; `storage.persist()`.
 - ✅ Done when I can do daily reviews offline on my iPhone for a week without issues.
 
+#### Carried over into Phase 2 (raise these when planning it)
+**Audio, verified in production on 2026-11-12:**
+- **Fix first:** a missing `/audio/*.mp3` returns `200 text/html` (Cloudflare's SPA fallback). The Workbox audio route accepts any 200, so it could cache HTML as a clip. Add `headers: { 'content-type': 'audio/mpeg' }` to `cacheableResponse` in `vite.config.ts`.
+- Cloudflare static assets ignore `Range` and always return 200. Playback works only because the service worker answers ranges from its cache. The player must therefore store the whole file with `(await caches.open('audio')).add(url)` first (not a bare `fetch`, which races the cache write), and call `play()` synchronously inside the tap when the clip is cached, catching and showing any rejection. See `public/audio-check.html` and spec `docs/superpowers/specs/2026-11-12-phase-1b-audio-design.md` §5.1.
+- Delete `public/audio-check.html` once the card UI plays audio. The audio route and the word-JSON precache stay.
+- Retest offline playback in the **installed** Home Screen app. Phase 1b only tested Safari, and an installed app's storage is separate from Safari's.
+
+**Deferred audio-pipeline minors** (from the Phase 1b review; fix only if wanted):
+- `public/audio/*.tmp` is not git-ignored.
+- The missing-credential message names both env vars, not just the missing one.
+- A DNS or network error (e.g. a mistyped region) gives a bare "fetch failed", and the run summary isn't printed on failure.
+- Orphans are deleted before generation, and any non-mp3 entry counts as an orphan (a subdirectory would throw).
+- Response bodies aren't cancelled before a retry.
+- No test pins that `withAudio` and `collectClips` agree for an NFD lemma with an override.
+- Voice samples are written without `.tmp`/rename.
+
+**Open word-data decisions from Phase 1a** (deferred at the spot-check, not rejected):
+- A `register` field (vulgar/colloquial) for words like *mierda*, *joder*, *puta*, *carajo*.
+- 9 duplicate example sentences across cards (tener/tengo, querer/quiero, voy/metro…).
+- One card per lemma means *la mañana* / *la tarde* have no noun cards; their adverb cards carry "morning"/"afternoon" (see the §2.9 backlog).
+- *vacaciones* (A1) is just outside the top 1,000: a force-headword candidate for the next chunk.
+- The stressed-a article rule has no exemption for person nouns (*la árbitra*); fix it before such words enter.
+- Fix the short-last-chunk filename before Phase 5's second chunk.
+
+**Before the public launch (Phase 7):** verify the Microsoft Product Terms clause granting paid-tier commercial use of TTS output. It was quoted from Microsoft Q&A; the terms page blocks automated fetches.
+
 ### Phase 3 — More study modes
 - Endless practice, topic/level practice, typed answers (accent helper row, tolerant checking), multiple choice, listening mode.
 
