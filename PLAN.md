@@ -1,6 +1,6 @@
 # Spanish Flash Cards — Plan
 
-> Status: **Phase 0 done** · Last updated: 2026-11-11
+> Status: **Phase 1b in progress** · Last updated: 2026-11-12
 > Owner: CastleAf · Repo: `CastleAf/spanish-flash-cards`
 
 A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
@@ -22,7 +22,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 | Dataset | Scripted pipeline: open sources + LLM enrichment, versioned JSON in repo |
 | Word unit | Lemmas + key irregular forms as their own cards (`hay`, `fue`, `voy`…) |
 | Card fields | Word + article/gender + part of speech + EN translation(s) + example sentence (ES+EN) + audio |
-| Audio | Pre-generated neural TTS (Azure Speech, es-ES), static MP3s, cached offline |
+| Audio | Pre-generated neural TTS (Azure Speech, paid S0 tier, voice `es-ES-ElviraNeural`), one static MP3 per unique text (the bare word, and the example sentence), cached offline |
 | Icons on cards | None (moved to the backlog, §2.9) |
 | Accents in typed answers | Accepted but flagged ("Mind the accent: canción"); a setting switches to strict |
 | New word order | By frequency (most common first) |
@@ -30,7 +30,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 | Progress | Streak + daily goal, stats dashboard, word list with status, daily reminders (later phase) |
 | Stack | Vite + React + TypeScript + Tailwind + `vite-plugin-pwa` + Dexie + `ts-fsrs` |
 | Hosting | Cloudflare Workers static assets (app; Pages is now part of Workers). Audio is served as static assets with the app until the 20,000-file limit nears (around 10k words, Phase 5), then moves to Cloudflare R2 on a custom domain |
-| Enrichment cost | Done in Claude Code batches (no API key), validated by scripts; Azure TTS free tier |
+| Enrichment cost | Done in Claude Code batches (no API key), validated by scripts; Azure TTS paid S0 tier (under $1 per 1,000 words) |
 | Visual style | "Pizarra viva": slate blue + apricot on near-white, Manrope, soft tinted shadows. Spec: `docs/superpowers/specs/2026-11-11-visual-design-design.md` |
 | MVP | Core loop (see Phase 2) |
 
@@ -116,7 +116,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 ---
 
 ## 3. Non-functional requirements
-- **N1 Offline-first:** after the first load the app fully works offline. The data for unlocked words is precached; audio is cached when first played, and the next ~50 new cards plus all due cards are prefetched.
+- **N1 Offline-first:** after the first load the app fully works offline. The data for unlocked words is precached; audio is cached when first played (the whole file is stored with `cache.add()` before it plays, because Safari's Range requests return 206 responses the service worker can't cache at runtime), and the next ~50 new cards plus all due cards are prefetched.
 - **N2 Mobile UX:** one-thumb use; a card renders in under 100 ms; swipes run at 60 fps; respects iOS safe areas; no zoom on input focus.
 - **N3 Installable:** a manifest, icons, splash screens, and an iOS "Add to Home Screen" instruction sheet (iOS has no install prompt).
 - **N4 Durability:** call `navigator.storage.persist()`; IndexedDB schema migrations are versioned; export is always available.
@@ -169,7 +169,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
   review/          spot-check review sheet (generated)
   curated/         hand-curated inputs: irregular-forms, excluded-lemmas,
                    kept-homographs, gender-overrides, force-headwords,
-                   ignored-forms, retired (JSON)
+                   ignored-forms, retired, tts-overrides (JSON)
   SOURCES.md       licences and attribution
 /docs              design mockups, decisions
 PLAN.md
@@ -198,7 +198,7 @@ interface Word {
   topics: string[];        // from a fixed taxonomy (28 topics)
   freqRank: number;        // 1 = most frequent
   example: { es: string; en: string };
-  audio?: { word: string; example: string }; // hashed file names; added by the audio pipeline (Phase 1b)
+  audio?: { word: string; example: string }; // file names in /audio/: sha256(text, voice, format, override) cut to 16 hex; pipeline:build always sets it
   variant: 'es-ES';
   dataVersion: number;
 }
@@ -244,7 +244,11 @@ The pipeline runs locally, and its output is committed so the build is determini
 3. **Base lexical data from Wiktionary (kaikki.org):** POS, gender, plural/feminine forms, and verb conjugations (used later for grammar).
 4. **LLM enrichment (Claude Code, batches of ~200):** EN translations, disambiguation, CEFR level, topics (from the fixed taxonomy), and one natural es-ES example sentence with its translation. Rules: Spain usage (`vosotros`, `ordenador`, `móvil`, `coche`), sentences of 5–12 words, and a vocabulary level of the sentence ≤ the word's level.
 5. **Validation (`pipeline/lib/validate.ts`):** a zod schema, unique IDs, valid topic/CEFR values, an article/gender consistency check, the example must contain the word or a form of it, sentence length limits. Batches that fail are fixed before commit.
-6. **Audio (Azure Speech, es-ES neural voice, e.g. `es-ES-ElviraNeural`):** generate word and example MP3s (mono, 48 kbps); file name = hash(text + voice + settings), so regeneration is idempotent; served as static assets with the app (R2 later, see Phase 5). Budget: ~10k words (~70k chars) plus ~10k sentences (~400k chars) is about 470k chars, close to the free tier's 500k/month, so it's spread over 2 months together with the extra irregular forms. The first 1,000 words fit easily.
+6. **Audio (Azure Speech, paid S0 tier, `es-ES-ElviraNeural`):** `pipeline:audio` generates one MP3 (24 kHz mono, 48 kbps) per unique text: the bare lemma (no article) and the example sentence.
+   - File name = the first 16 hex characters of sha256(text + voice + format + override). Regeneration is idempotent: only new or changed texts are synthesized, and files nothing references are deleted.
+   - Files are committed under `public/audio/` and served with the app (R2 later, see Phase 5).
+   - Mispronunciations are fixed with SSML entries in `data/curated/tts-overrides.json`, found with the listening review page (`pipeline:audio-review`: every word of 3 letters or fewer, every word ending in *-ón*, and seeded samples).
+   - The paid tier is used because free-tier (F0) output isn't licensed for commercial use. Cost is about $15 per 1M characters: the first chunk was 52k characters (under $1), and 10k words is about 470k.
 7. **Build:** emit `words-0001-1000.json`, `words-1001-2000.json`, … plus `index.json` (search index) into `public/data/`.
 
 ### 6.1 Scale plan
@@ -260,7 +264,7 @@ The fixed taxonomy (28 topics) lives in `pipeline/taxonomy.ts`; each word has 1�
 ### 6.4 Licensing (important for going public or paid)
 - **Wiktionary/kaikki** data is CC BY-SA. Anything derived from it is **share-alike**: the *word dataset* must stay CC BY-SA (with attribution), while the **app code can remain proprietary**. This is fine for a paid app, but the dataset itself can't be locked down.
 - **Frequency list:** FrequencyWords is CC BY-SA 4.0 (verified).
-- **Azure TTS output:** commercial use is allowed under the Azure terms (to verify at that point).
+- **Azure TTS output:** generated on the paid S0 tier. Microsoft's Product Terms, as quoted on Microsoft Q&A, allow commercial use of prebuilt neural voice output for paid-tier customers only. Confirm the exact wording before the public launch.
 - LLM-generated translations and sentences: no third-party licence issues.
 - All of this goes in `data/SOURCES.md` and the in-app "About & credits" screen.
 
@@ -278,7 +282,7 @@ Each phase ends with a deploy to Cloudflare (Workers static assets) and a push t
 ### Phase 1 — Data pipeline v1
 Split in two plans (2026-11-11):
 - **1a — Word data:** steps 1–5 and 7 of §6 for the **top 1,000 lemmas plus key irregular forms**. ✅ Done when `public/data/words-0001-1000.json` and `index.json` pass validation and I've spot-checked the review sheet.
-- **1b — Audio:** step 6 of §6 (Azure TTS, voice chosen from samples), served as static assets with the app; verified with offline playback on the iPhone. ✅ Done when every word and example in the chunk has audio.
+- **1b — Audio:** step 6 of §6 (Azure TTS, voice chosen from samples), served as static assets with the app; verified with offline playback on the iPhone via the temporary `/audio-check.html` page (airplane mode, after a force-quit). Voice: Elvira, chosen from samples on 2026-11-12. ✅ Done when every word and example in the chunk has audio.
 
 ### Phase 2 — MVP: core loop (first real daily use)
 - Dexie schema, FSRS scheduler wrapper, session builder (due + new, sibling burying, EN→ES unlock).
@@ -295,7 +299,7 @@ Split in two plans (2026-11-11):
 - Daily goal, streak, stats dashboard (per-level progress, heatmap, retention, forecast).
 
 ### Phase 5 — Content scale-up
-- 2k → 5k → 10k lemmas through the pipeline; lazy-loaded chunks; audio generation spread over the free-tier months.
+- 2k → 5k → 10k lemmas through the pipeline; lazy-loaded chunks; audio generation for each new chunk.
 - Cross-check the frequency ranking with a written-corpus list (deferred from §6 step 1).
 - Before audio passes ~18,000 files: move it to an R2 bucket on a custom domain (the `r2.dev` URL is rate-limited and not for production) with CORS allowing the app origin.
 
@@ -329,7 +333,7 @@ Split in two plans (2026-11-11):
 - **No install prompt.** Show a custom "Share → Add to Home Screen" guide.
 - **Storage:** Safari may clear site data for non-installed sites. Installed home-screen apps are more durable but not guaranteed, so request `persist()` and offer export.
 - **Audio autoplay** needs a user gesture. The first tap in a session unlocks audio; keep one shared `AudioContext`/`<audio>` element.
-- **Cached audio and Range requests:** Safari requests audio with `Range` headers, and a plain cached response fails to play offline. The audio runtime cache needs Workbox's `RangeRequestsPlugin`, and R2 must send CORS headers so cached responses aren't opaque. Test offline playback on a real iPhone in Phase 2.
+- **Cached audio and Range requests:** Safari requests audio with `Range` headers, and a plain cached response fails to play offline. The audio runtime cache needs Workbox's `RangeRequestsPlugin`, and R2 must send CORS headers so cached responses aren't opaque. The audio route (CacheFirst + range requests) and the `/audio-check.html` page land in Phase 1b, where offline playback is tested on a real iPhone. Phase 2 retests it with the real card UI. Store the whole file with `cache.add()` before the first play.
 - **Web Push** only works when the app is installed to the Home Screen (iOS 16.4+), and it needs a push server.
 - **No vibration API** in iOS Safari, so swipe feedback is visual (and audio) only.
 - Keep `viewport-fit=cover` + safe-area insets, and 16px+ inputs to avoid zoom on focus.
@@ -341,7 +345,7 @@ Split in two plans (2026-11-11):
 |---|---|
 | LLM data errors (wrong CEFR/translation) | Schema validation, spot checks, report button, iterative versions |
 | Licence surprises when going public | Track every source in `SOURCES.md` from day 1; commercial-safe sources only |
-| TTS free-tier limits | Hash-based idempotent generation; spread over months; only ~470k chars total |
+| TTS cost and licence | Paid S0 tier (commercial use for paid-tier output; confirm the Product Terms wording before public launch). Hash-based idempotent generation, so only new or changed texts cost anything |
 | iOS storage eviction | `persist()`, backup reminders, sync in Phase 7 |
 | Scope creep (it's a big feature list) | Strict phase gates; MVP first and used daily before moving on |
 
@@ -349,6 +353,6 @@ Split in two plans (2026-11-11):
 
 ## 11. Open questions (non-blocking)
 - What's your current Spanish level? It decides whether the placement sort is worth building in the MVP.
-- Your preferred TTS voice (female `Elvira` / male `Álvaro` / alternate per card)? I'll generate samples in Phase 1.
+- ~~Your preferred TTS voice?~~ Resolved 2026-11-12: Elvira (`es-ES-ElviraNeural`), one voice for words and examples.
 - The app name/branding for the public version ("Spanish Flash Cards" for now).
 - Do you want CEFR levels and topics visible on the front of the card, or only on the back?
