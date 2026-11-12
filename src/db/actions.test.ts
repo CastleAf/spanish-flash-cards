@@ -144,4 +144,24 @@ describe('actions', () => {
       replayCard('perro-n:es-en', perro, pool),
     );
   });
+
+  it('undoLast walks back through actions even when the clock stepped back', async () => {
+    await gradeCard(ctx, { ...good, wordId: 'w1-n' }, T1);
+    await gradeCard(ctx, { ...good, wordId: 'w2-n' }, T2);
+    const early = new Date(T0.getTime() - 60_000);
+    expect(await undoLast(ctx, early)).toEqual(['w2-n:es-en']);
+    expect(await undoLast(ctx, early)).toEqual(['w1-n:es-en']);
+    expect(await undoLast(ctx, early)).toEqual([]);
+  });
+
+  it('undoing a multi-event action after an earlier undo removes both directions', async () => {
+    await markWordKnown(ctx, 'w1-n', 'manual', T0);
+    await gradeCard(ctx, { ...good, wordId: 'w2-n' }, T1);
+    expect(await undoLast(ctx, T2)).toEqual(['w2-n:es-en']);
+    expect((await undoLast(ctx, T3)).sort()).toEqual([
+      'w1-n:en-es',
+      'w1-n:es-en',
+    ]);
+    expect(await db.cards.count()).toBe(0);
+  });
 });

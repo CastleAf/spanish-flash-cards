@@ -14,6 +14,7 @@ export interface ActionContext {
   db: AppDb;
   pool: SchedulerPool;
   deviceId: string;
+  /** The retention in effect for new events; rebuild the context after `saveSettings` changes it. */
   retention: number;
 }
 
@@ -122,18 +123,21 @@ export async function undoLast(
   ctx: ActionContext,
   now: Date,
 ): Promise<string[]> {
+  // Gather every undone id first: an undo event need not be newer than its target.
   const undone = new Set<string>();
+  await ctx.db.events
+    .filter((e) => e.kind === 'undo')
+    .each((e) => {
+      if (e.undoes) undone.add(e.undoes);
+    });
   const targets: ReviewLog[] = [];
   let actionAt: string | undefined;
-  // Newest first: an undo event is always newer than its target.
   await ctx.db.events
     .orderBy('at')
     .reverse()
     .until((e) => actionAt !== undefined && e.at !== actionAt)
     .each((e) => {
-      if (e.kind === 'undo') {
-        if (e.undoes) undone.add(e.undoes);
-      } else if (!undone.has(e.id)) {
+      if (e.kind !== 'undo' && !undone.has(e.id)) {
         actionAt ??= e.at;
         targets.push(e);
       }
