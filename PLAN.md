@@ -1,6 +1,6 @@
 # Spanish Flash Cards — Plan
 
-> Status: **Phase 1b in progress** · Last updated: 2026-11-12
+> Status: **Phase 1b done** · Last updated: 2026-11-12
 > Owner: CastleAf · Repo: `CastleAf/spanish-flash-cards`
 
 A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
