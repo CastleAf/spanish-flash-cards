@@ -59,6 +59,7 @@ src/ui/                       HeaderBubble, Button, Chip (only parts used by two
 - **Clock:** UI code reads the clock (`new Date()`) and passes `now` to 2a and the domain. `src/domain/` and `src/db/` stay clock-free.
 - **Session hook (`useDailySession`):**
   - **Loading and acting:** it loads with `loadDailySession(db, words, now)`. `grade`, `knowIt` and `undo` each await the 2a action and then reload the session from the db, so the screen never holds its own card state.
+  - An action resolves only once the newest reload is in state (a reload superseded by a `visibilitychange` reload commits nothing). If the write succeeds but the reload fails, there is no save error (a retry would write twice): the old queue is kept minus the cards just acted on, and the next action or `visibilitychange` reloads.
   - **One action at a time:** while an action is running, further calls are ignored. This covers double taps (PLAN "For 2b" notes).
   - **Undo scope:** the hook counts the actions of *this visit*. Undo is enabled only when the count is above 0.
   - **After an undo:** the undone card is pinned to the front of the queue, and shown on its front.
