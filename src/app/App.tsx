@@ -11,6 +11,9 @@ export function AppRoutes() {
       <Route path="/" element={<TodayScreen />} />
       <Route path="/review" element={<ReviewScreen />} />
       <Route path="/placement" element={<PlacementScreen />} />
+      <Route path="/words" element={<Navigate to="/" replace />} />
+      <Route path="/words/:id" element={<Navigate to="/" replace />} />
+      <Route path="/settings" element={<Navigate to="/" replace />} />
       <Route path="*" element={<Navigate to="/" />} />
     </Routes>
   );

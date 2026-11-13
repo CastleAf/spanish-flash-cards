@@ -1,14 +1,21 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router';
+import {
+  INSTALL_BANNER_KEY,
+  isIosSafari,
+  isStandalone,
+} from '../../app/install';
 import { useAppData } from '../../app/useAppData';
 import { clipUrl } from '../../audio/player';
 import { loadTodaySummary, type TodaySummary } from '../../db/dailySession';
 import { Button } from '../../ui/Button';
 import { HeaderBubble } from '../../ui/HeaderBubble';
+import { safeLocalStorage } from '../../design/theme';
+import { InstallSheet } from '../../ui/InstallSheet';
 import { StatPanel } from '../../ui/StatPanel';
+import { TAB_BAR_SPACE, TabBar } from '../../ui/TabBar';
 
-const SHELL =
-  'flex min-h-dvh flex-col bg-bg pr-[env(safe-area-inset-right)] pb-[calc(env(safe-area-inset-bottom)+30px)] pl-[env(safe-area-inset-left)] text-ink';
+const SHELL = `flex min-h-dvh flex-col bg-bg pr-[env(safe-area-inset-right)] pl-[env(safe-area-inset-left)] text-ink ${TAB_BAR_SPACE}`;
 
 export default function TodayScreen() {
   const { db, words, settings, player } = useAppData();
@@ -19,6 +26,10 @@ export default function TodayScreen() {
   } | null>(null);
 
   const [failed, setFailed] = useState(false);
+  const [sheetOpen, setSheetOpen] = useState(false);
+  const [bannerHidden, setBannerHidden] = useState(
+    () => safeLocalStorage()?.getItem(INSTALL_BANNER_KEY) === '1',
+  );
   const latest = useRef(0);
 
   const load = useCallback(async () => {
@@ -72,6 +83,7 @@ export default function TodayScreen() {
             </Button>
           </div>
         )}
+        <TabBar />
       </main>
     );
 
@@ -155,6 +167,45 @@ export default function TodayScreen() {
             }
           />
         </div>
+        {!bannerHidden && isIosSafari() && !isStandalone() && (
+          <div className="mt-3.5 flex h-[52px] items-center rounded-control bg-accent-soft text-accent-deep">
+            <button
+              type="button"
+              onClick={() => setSheetOpen(true)}
+              className="flex h-full flex-1 items-center justify-between pr-2 pl-4 text-[14px] font-bold"
+            >
+              <span>Install the app for offline use</span>
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M9 6l6 6-6 6" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              aria-label="Hide install tip"
+              onClick={() => {
+                try {
+                  safeLocalStorage()?.setItem(INSTALL_BANNER_KEY, '1');
+                } catch {
+                  // Hidden for this visit only.
+                }
+                setBannerHidden(true);
+              }}
+              className="flex size-11 flex-none items-center justify-center text-[20px] leading-none"
+            >
+              <span aria-hidden="true">×</span>
+            </button>
+          </div>
+        )}
         {isToday && (
           <p className="mt-3.5 px-2 text-center text-[13px] leading-[1.45] text-muted">
             Production cards ask for the Spanish, for words you have already
@@ -197,6 +248,8 @@ export default function TodayScreen() {
           </Button>
         </div>
       </div>
+      <TabBar />
+      <InstallSheet open={sheetOpen} onClose={() => setSheetOpen(false)} />
     </main>
   );
 }

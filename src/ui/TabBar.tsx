@@ -1,0 +1,74 @@
+import type { ReactNode } from 'react';
+import { NavLink } from 'react-router';
+
+// Bar 54 + padding 12 + offset 22, plus the safe area and breathing room.
+export const TAB_BAR_SPACE = 'pb-[calc(env(safe-area-inset-bottom)+110px)]';
+
+const TABS: { to: string; label: string; end?: boolean; icon: ReactNode }[] = [
+  {
+    to: '/',
+    label: 'Today',
+    end: true,
+    icon: (
+      <>
+        <rect x="5" y="4" width="14" height="16" rx="4" />
+        <path d="M9 10h6M9 14h4" />
+      </>
+    ),
+  },
+  {
+    to: '/words',
+    label: 'Words',
+    icon: <path d="M5 6h14M5 12h14M5 18h9" />,
+  },
+  {
+    to: '/settings',
+    label: 'Settings',
+    icon: (
+      <>
+        <path d="M4 8h10M18 8h2M4 16h4M12 16h8" />
+        <circle cx="16" cy="8" r="2" />
+        <circle cx="10" cy="16" r="2" />
+      </>
+    ),
+  },
+];
+
+export function TabBar() {
+  return (
+    <nav
+      aria-label="Main"
+      className="fixed right-4 bottom-[calc(22px+env(safe-area-inset-bottom))] left-4 z-10 grid grid-cols-3 gap-1.5 rounded-nav bg-surface p-1.5 shadow-nav"
+    >
+      {TABS.map(({ to, label, end, icon }) => (
+        <NavLink
+          key={to}
+          to={to}
+          end={end}
+          className={({ isActive }) =>
+            `flex h-[54px] flex-col items-center justify-center gap-[3px] rounded-nav-item text-[12px] ${
+              isActive
+                ? 'bg-primary-soft font-extrabold text-primary'
+                : 'font-semibold text-muted'
+            }`
+          }
+        >
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.9"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            {icon}
+          </svg>
+          {label}
+        </NavLink>
+      ))}
+    </nav>
+  );
+}

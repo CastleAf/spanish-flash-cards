@@ -1,5 +1,11 @@
 import 'fake-indexeddb/auto';
-import { fireEvent, render, screen, waitFor } from '@testing-library/react';
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from '@testing-library/react';
 import { MemoryRouter, Route, Routes, useLocation } from 'react-router';
 import TodayScreen from './TodayScreen';
 import { AppRoutes } from '../../app/App';
@@ -7,6 +13,13 @@ import { AppDataProvider } from '../../app/AppDataProvider';
 import type { AppData } from '../../app/appData';
 import { gradeCard } from '../../db/actions';
 import { testAppData } from '../../test/appData';
+
+const platform = vi.hoisted(() => ({ ios: false, standalone: false }));
+vi.mock('../../app/install', async (orig) => ({
+  ...(await orig<typeof import('../../app/install')>()),
+  isIosSafari: () => platform.ios,
+  isStandalone: () => platform.standalone,
+}));
 
 function renderApp(open: () => Promise<AppData>) {
   return render(
@@ -149,4 +162,57 @@ it("prefetches the first card's word and example clips once the summary loads", 
     '/audio/w1.mp3',
     '/audio/e1.mp3',
   ]);
+});
+
+describe('install banner', () => {
+  async function setup(ios: boolean, standalone = false) {
+    platform.ios = ios;
+    platform.standalone = standalone;
+    const data = await testAppData();
+    renderApp(() => Promise.resolve(data));
+    await screen.findByRole('heading', { level: 1, name: 'Today' });
+  }
+  const BANNER = /Install the app for offline use/;
+
+  beforeEach(() => localStorage.removeItem('sfc.installBannerHidden'));
+
+  it('Today shows the install banner only in iOS Safari outside the app, and × hides it for good', async () => {
+    await setup(false);
+    expect(screen.queryByText(BANNER)).not.toBeInTheDocument();
+    cleanup();
+
+    await setup(true, true);
+    expect(screen.queryByText(BANNER)).not.toBeInTheDocument();
+    cleanup();
+
+    await setup(true);
+    expect(screen.getByText(BANNER)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Hide install tip' }));
+    expect(screen.queryByText(BANNER)).not.toBeInTheDocument();
+    expect(localStorage.getItem('sfc.installBannerHidden')).toBe('1');
+    cleanup();
+
+    await setup(true);
+    expect(screen.queryByText(BANNER)).not.toBeInTheDocument();
+  });
+
+  it('tapping the banner opens the install sheet', async () => {
+    await setup(true);
+    fireEvent.click(screen.getByText(BANNER));
+    expect(
+      screen.getByRole('dialog', { name: 'Add to your Home Screen' }),
+    ).toBeInTheDocument();
+  });
+
+  it('shows the banner and the tab bar in the Done state too', async () => {
+    platform.ios = true;
+    platform.standalone = false;
+    const data = await testAppData({ settings: { newPerDay: 0 } });
+    renderApp(() => Promise.resolve(data));
+    await screen.findByRole('heading', { level: 1, name: 'Done for today' });
+    expect(screen.getByText(BANNER)).toBeInTheDocument();
+    expect(
+      screen.getByRole('navigation', { name: 'Main' }),
+    ).toBeInTheDocument();
+  });
 });
