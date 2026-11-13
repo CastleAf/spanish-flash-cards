@@ -7,7 +7,9 @@ import {
   gradeCard,
   markWordKnown,
   resetWord,
+  rebuildCards,
   setWordSuspended,
+  undoEvents,
   undoLast,
   type ActionContext,
 } from './actions';
@@ -163,5 +165,92 @@ describe('actions', () => {
       'w1-n:es-en',
     ]);
     expect(await db.cards.count()).toBe(0);
+  });
+  it('word actions return the ids they appended', async () => {
+    const ids = await markWordKnown(ctx, 'perro-n', 'manual', T0);
+    expect(ids).toHaveLength(2);
+    expect(
+      (await db.events.bulkGet(ids)).every((e) => e?.kind === 'mark-known'),
+    ).toBe(true);
+  });
+
+  it('undoEvents reverts exactly those events even when a later action exists', async () => {
+    const ids = await markWordKnown(ctx, 'perro-n', 'manual', T0);
+    await gradeCard(
+      ctx,
+      {
+        wordId: 'gato-n',
+        direction: 'es-en',
+        rating: 'good',
+        mode: 'daily',
+        answerMs: 0,
+      },
+      T1,
+    );
+    const changed = await undoEvents(ctx, ids, T2);
+    expect(changed.sort()).toEqual(['perro-n:en-es', 'perro-n:es-en']);
+    expect(await db.cards.get('perro-n:es-en')).toBeUndefined();
+    expect(await db.cards.get('gato-n:es-en')).toBeDefined();
+  });
+
+  it('undoEvents skips ids already undone and returns []', async () => {
+    const ids = await markWordKnown(ctx, 'perro-n', 'manual', T0);
+    await undoEvents(ctx, ids, T1);
+    const before = await db.events.count();
+    expect(await undoEvents(ctx, ids, T2)).toEqual([]);
+    expect(await undoEvents(ctx, ['unknown-id'], T2)).toEqual([]);
+    expect(await db.events.count()).toBe(before);
+  });
+
+  it('rebuildCards writes replayed rows and deletes fully undone ones', async () => {
+    const base = {
+      deviceId: 'dev',
+      retention: 0.9,
+      answerMs: 0,
+      scheduled: true,
+      mode: 'manual' as const,
+    };
+    await db.events.bulkAdd([
+      {
+        ...base,
+        id: 'a1',
+        cardId: 'perro-n:es-en',
+        kind: 'mark-known',
+        at: T0.toISOString(),
+      },
+      {
+        ...base,
+        id: 'b1',
+        cardId: 'gato-n:es-en',
+        kind: 'mark-known',
+        at: T0.toISOString(),
+      },
+      {
+        ...base,
+        id: 'b2',
+        cardId: 'gato-n:es-en',
+        kind: 'undo',
+        undoes: 'b1',
+        at: T1.toISOString(),
+      },
+    ]);
+    await db.cards.put({
+      ...replayCard(
+        'perro-n:es-en',
+        await db.events.where('cardId').equals('perro-n:es-en').toArray(),
+        pool,
+      )!,
+      id: 'gato-n:es-en',
+      wordId: 'gato-n',
+    });
+    await rebuildCards(ctx, ['perro-n:es-en', 'gato-n:es-en']);
+    expect(await db.cards.get('perro-n:es-en')).toEqual(
+      replayCard(
+        'perro-n:es-en',
+        await db.events.where('cardId').equals('perro-n:es-en').toArray(),
+        pool,
+      ),
+    );
+    expect(await db.cards.get('gato-n:es-en')).toBeUndefined();
   });
 });

@@ -21,12 +21,26 @@ export interface ActionContext {
 export type NewEvent = Pick<ReviewLog, 'cardId' | 'kind' | 'mode'> &
   Partial<Pick<ReviewLog, 'rating' | 'undoes' | 'answerMs'>>;
 
-/** The only writer of `db.cards`: events and replayed cards commit together. */
+/** Replays each card from its events and writes the row (or deletes it). Call inside a `rw` transaction on cards and events. */
+async function replayInto(
+  db: AppDb,
+  pool: SchedulerPool,
+  cardIds: readonly string[],
+): Promise<void> {
+  for (const cardId of cardIds) {
+    const log = await db.events.where('cardId').equals(cardId).toArray();
+    const card = replayCard(cardId, log, pool);
+    if (card) await db.cards.put(card);
+    else await db.cards.delete(cardId);
+  }
+}
+
+/** One of two writers of `db.cards` (the other is `rebuildCards`): events and replayed cards commit together. Returns the ids appended. */
 export async function appendEvents(
   ctx: ActionContext,
   events: NewEvent[],
   now: Date,
-): Promise<void> {
+): Promise<string[]> {
   const { db, pool } = ctx;
   const cardIds = [...new Set(events.map((e) => e.cardId))];
   // Schedulers are async to build, so load them before the transaction.
@@ -46,13 +60,57 @@ export async function appendEvents(
 
   await db.transaction('rw', db.events, db.cards, async () => {
     await db.events.bulkAdd(rows);
-    for (const cardId of cardIds) {
-      const log = await db.events.where('cardId').equals(cardId).toArray();
-      const card = replayCard(cardId, log, pool);
-      if (card) await db.cards.put(card);
-      else await db.cards.delete(cardId);
-    }
+    await replayInto(db, pool, cardIds);
   });
+  return rows.map((r) => r.id);
+}
+
+/** Rebuilds the given cards from their events (e.g. after an import). The other writer of `db.cards`. */
+export async function rebuildCards(
+  ctx: ActionContext,
+  cardIds: readonly string[],
+): Promise<void> {
+  const { db, pool } = ctx;
+  const existing = await db.events
+    .where('cardId')
+    .anyOf([...cardIds])
+    .toArray();
+  await pool.ensure(existing.map((e) => e.retention));
+  await db.transaction('rw', db.events, db.cards, () =>
+    replayInto(db, pool, cardIds),
+  );
+}
+
+/** Undoes exactly the given events (skipping any already undone); returns the card ids changed. */
+export async function undoEvents(
+  ctx: ActionContext,
+  ids: readonly string[],
+  now: Date,
+): Promise<string[]> {
+  const targets = (await ctx.db.events.bulkGet([...ids])).filter(
+    (e): e is ReviewLog => !!e && e.kind !== 'undo',
+  );
+  if (targets.length === 0) return [];
+  const undone = new Set<string>();
+  await ctx.db.events
+    .where('cardId')
+    .anyOf([...new Set(targets.map((t) => t.cardId))])
+    .each((e) => {
+      if (e.kind === 'undo' && e.undoes) undone.add(e.undoes);
+    });
+  const live = targets.filter((t) => !undone.has(t.id));
+  if (live.length === 0) return [];
+  await appendEvents(
+    ctx,
+    live.map((t) => ({
+      cardId: t.cardId,
+      kind: 'undo' as const,
+      undoes: t.id,
+      mode: 'manual' as const,
+    })),
+    now,
+  );
+  return [...new Set(live.map((t) => t.cardId))];
 }
 
 export async function gradeCard(
@@ -96,7 +154,7 @@ export function markWordKnown(
   wordId: string,
   mode: StudyMode,
   now: Date,
-): Promise<void> {
+): Promise<string[]> {
   return appendEvents(ctx, wordEvents(wordId, 'mark-known', mode), now);
 }
 
@@ -104,7 +162,7 @@ export function resetWord(
   ctx: ActionContext,
   wordId: string,
   now: Date,
-): Promise<void> {
+): Promise<string[]> {
   return appendEvents(ctx, wordEvents(wordId, 'reset', 'manual'), now);
 }
 
@@ -113,7 +171,7 @@ export function setWordSuspended(
   wordId: string,
   suspended: boolean,
   now: Date,
-): Promise<void> {
+): Promise<string[]> {
   const kind = suspended ? 'suspend' : 'unsuspend';
   return appendEvents(ctx, wordEvents(wordId, kind, 'manual'), now);
 }
