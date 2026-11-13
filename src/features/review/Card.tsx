@@ -79,7 +79,10 @@ function Speaker(props: {
   };
 
   return (
-    <span className="relative z-10 flex items-center gap-2">
+    // `relative` (no z-index) keeps the speaker above the face's tap button,
+    // which comes first in the markup. A z-index would give it its own layer,
+    // and WebKit paints that layer through the flipped-away face.
+    <span className="relative flex items-center gap-2">
       {failed && (
         <span role="status" className="text-xs font-semibold text-muted">
           Audio unavailable

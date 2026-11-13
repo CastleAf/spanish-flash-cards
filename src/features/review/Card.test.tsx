@@ -56,6 +56,16 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
+it('nothing inside a card face sets a z-index (WebKit paints such layers through the flipped-away face)', () => {
+  setup();
+  for (const face of [front(), back()]) {
+    const layered = [...face.querySelectorAll<HTMLElement>('*')].filter((el) =>
+      [...el.classList].some((c) => /^-?z-/.test(c)),
+    );
+    expect(layered).toEqual([]);
+  }
+});
+
 it('ES→EN front shows article, lemma (lang=es), level chip, speaker, and "Tap to reveal"', () => {
   setup();
   const f = within(front());

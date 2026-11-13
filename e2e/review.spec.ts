@@ -51,6 +51,30 @@ test('a full session: Today → grade by button and by swipe → back on Today',
   await expect(newWords(page)).toHaveText(/^8/);
 });
 
+test('speakers stay the tap target above the card on both faces', async ({
+  page,
+}) => {
+  const topButtonAt = (name: string) =>
+    page.getByRole('button', { name }).evaluate((el) => {
+      const r = el.getBoundingClientRect();
+      return document
+        .elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)
+        ?.closest('button')
+        ?.getAttribute('aria-label');
+    });
+
+  await page.goto('/');
+  await page.getByRole('button', { name: /Start review/ }).click();
+  await cardReady(page);
+  expect(await topButtonAt('Play pronunciation')).toBe('Play pronunciation');
+
+  await page.getByRole('button', { name: 'Reveal the answer' }).click();
+  await expect(
+    page.getByRole('button', { name: 'Play example' }),
+  ).toBeVisible();
+  expect(await topButtonAt('Play example')).toBe('Play example');
+});
+
 test('placement: three words marked known disappear from review', async ({
   page,
 }) => {
