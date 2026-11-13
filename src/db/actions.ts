@@ -65,20 +65,37 @@ export async function appendEvents(
   return rows.map((r) => r.id);
 }
 
-/** Rebuilds the given cards from their events (e.g. after an import). The other writer of `db.cards`. */
+/**
+ * Rebuilds the given cards from their events (e.g. after an import). The other writer of `db.cards`.
+ * `add` events (an import) are inserted in the same transaction unless their id is already stored;
+ * returns how many were actually added.
+ */
 export async function rebuildCards(
   ctx: ActionContext,
   cardIds: readonly string[],
-): Promise<void> {
+  add: readonly ReviewLog[] = [],
+): Promise<number> {
   const { db, pool } = ctx;
   const existing = await db.events
     .where('cardId')
     .anyOf([...cardIds])
     .toArray();
-  await pool.ensure(existing.map((e) => e.retention));
-  await db.transaction('rw', db.events, db.cards, () =>
-    replayInto(db, pool, cardIds),
-  );
+  await pool.ensure([
+    ...existing.map((e) => e.retention),
+    ...add.map((e) => e.retention),
+  ]);
+  return db.transaction('rw', db.events, db.cards, async () => {
+    const have = await db.events.bulkGet(add.map((e) => e.id));
+    const seen = new Set<string>();
+    const fresh = add.filter((e, i) => {
+      if (have[i] || seen.has(e.id)) return false;
+      seen.add(e.id);
+      return true;
+    });
+    if (fresh.length > 0) await db.events.bulkAdd(fresh);
+    await replayInto(db, pool, cardIds);
+    return fresh.length;
+  });
 }
 
 /** Undoes exactly the given events (skipping any already undone); returns the card ids changed. */

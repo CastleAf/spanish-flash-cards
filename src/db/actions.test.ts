@@ -253,4 +253,36 @@ describe('actions', () => {
     );
     expect(await db.cards.get('gato-n:es-en')).toBeUndefined();
   });
+
+  it('rebuildCards adds only the events not already present and returns that count', async () => {
+    const base = {
+      deviceId: 'dev',
+      retention: 0.9,
+      answerMs: 0,
+      scheduled: true,
+      mode: 'manual' as const,
+      kind: 'mark-known' as const,
+      cardId: 'perro-n:es-en',
+    };
+    const have = { ...base, id: 'a1', at: T0.toISOString() };
+    const fresh = {
+      ...base,
+      id: 'a2',
+      cardId: 'gato-n:es-en',
+      at: T1.toISOString(),
+    };
+    await db.events.add(have);
+    const added = await rebuildCards(
+      ctx,
+      ['perro-n:es-en', 'gato-n:es-en'],
+      [{ ...have, at: T4.toISOString() }, fresh],
+    );
+    expect(added).toBe(1);
+    expect(await db.events.count()).toBe(2);
+    expect((await db.events.get('a1'))!.at).toBe(T0.toISOString());
+    expect((await db.cards.toArray()).map((c) => c.id).sort()).toEqual([
+      'gato-n:es-en',
+      'perro-n:es-en',
+    ]);
+  });
 });
