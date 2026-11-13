@@ -1,0 +1,149 @@
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { useAppData } from '../../app/AppDataProvider';
+import { gradeCard, markWordKnown, undoLast } from '../../db/actions';
+import { loadDailySession } from '../../db/dailySession';
+import type { QueueItem } from '../../domain/session';
+import type { Rating } from '../../domain/types';
+
+export const SAVE_ERROR = "Couldn't save. Try again.";
+
+export interface DailySessionApi {
+  status: 'loading' | 'ready';
+  /** Fresh from the db after every action. */
+  queue: QueueItem[];
+  doneToday: number;
+  /** An action is in flight; further calls are ignored. */
+  busy: boolean;
+  /** SAVE_ERROR after a rejected write. */
+  error: string | null;
+  /** Actions this visit > 0. */
+  canUndo: boolean;
+  /** False if ignored or failed. */
+  grade(item: QueueItem, rating: Rating, answerMs: number): Promise<boolean>;
+  knowIt(item: QueueItem): Promise<boolean>;
+  /** Card ids restored; the first restored id still queued is pinned to the front. */
+  undo(): Promise<string[]>;
+  reload(): Promise<void>;
+}
+
+function pinFirst(queue: QueueItem[], ids: readonly string[]): QueueItem[] {
+  for (const id of ids) {
+    const i = queue.findIndex((q) => q.cardId === id);
+    if (i >= 0) return [queue[i]!, ...queue.slice(0, i), ...queue.slice(i + 1)];
+  }
+  return queue;
+}
+
+export function useDailySession(): DailySessionApi {
+  const { db, words, ctx } = useAppData();
+  const [session, setSession] = useState<{
+    queue: QueueItem[];
+    doneToday: number;
+  } | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [actions, setActions] = useState(0);
+  // Refs, not state: two clicks in the same tick must see each other.
+  const inFlight = useRef(false);
+  const pinned = useRef<string[]>([]);
+  const latest = useRef(0);
+
+  const reload = useCallback(async () => {
+    const token = ++latest.current;
+    const s = await loadDailySession(db, words, new Date());
+    if (token !== latest.current) return;
+    setSession({
+      queue: pinFirst(s.queue, pinned.current),
+      doneToday: s.doneToday,
+    });
+  }, [db, words]);
+
+  useEffect(() => {
+    const counter = latest;
+    reload().catch(() => {});
+    return () => {
+      counter.current++; // drop results that arrive after unmount
+    };
+  }, [reload]);
+
+  const run = useCallback(
+    async <T>(write: () => Promise<T>, fallback: T): Promise<T> => {
+      if (inFlight.current) return fallback;
+      inFlight.current = true;
+      setBusy(true);
+      setError(null);
+      try {
+        const result = await write();
+        await reload();
+        return result;
+      } catch {
+        setError(SAVE_ERROR);
+        return fallback;
+      } finally {
+        inFlight.current = false;
+        setBusy(false);
+      }
+    },
+    [reload],
+  );
+
+  const grade = useCallback(
+    (item: QueueItem, rating: Rating, answerMs: number) =>
+      run(async () => {
+        await gradeCard(
+          ctx,
+          {
+            wordId: item.word.id,
+            direction: item.direction,
+            rating,
+            mode: 'daily',
+            answerMs,
+          },
+          new Date(),
+        );
+        pinned.current = [];
+        setActions((n) => n + 1);
+        return true;
+      }, false),
+    [ctx, run],
+  );
+
+  const knowIt = useCallback(
+    (item: QueueItem) =>
+      run(async () => {
+        await markWordKnown(ctx, item.word.id, 'daily', new Date());
+        pinned.current = [];
+        setActions((n) => n + 1);
+        return true;
+      }, false),
+    [ctx, run],
+  );
+
+  const undo = useCallback(
+    () =>
+      actions === 0
+        ? Promise.resolve([])
+        : run(async () => {
+            const ids = await undoLast(ctx, new Date());
+            if (ids.length > 0) {
+              pinned.current = ids;
+              setActions((n) => n - 1);
+            }
+            return ids;
+          }, [] as string[]),
+    [actions, ctx, run],
+  );
+
+  return {
+    status: session ? 'ready' : 'loading',
+    queue: session?.queue ?? [],
+    doneToday: session?.doneToday ?? 0,
+    busy,
+    error,
+    canUndo: actions > 0,
+    grade,
+    knowIt,
+    undo,
+    reload,
+  };
+}
