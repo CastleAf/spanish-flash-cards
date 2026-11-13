@@ -16,10 +16,11 @@ function Probe() {
   return (
     <div>
       <p>newPerDay {settings.newPerDay}</p>
-      <p>retention {ctx.retention}</p>
+      <p>settings.retention {settings.retention}</p>
+      <p>ctx.retention {ctx.retention}</p>
       <p>persisted {String(storagePersisted)}</p>
       <button
-        onClick={() => void updateSettings({ newPerDay: 7, retention: 0.9 })}
+        onClick={() => void updateSettings({ newPerDay: 7, retention: 0.85 })}
       >
         save
       </button>
@@ -41,6 +42,7 @@ function Saver({ label }: { label: string }) {
 
 it('updateSettings saves, updates useAppData().settings and ctx.retention', async () => {
   const data = await testAppData();
+  const ensure = vi.spyOn(data.ctx.pool, 'ensure');
   render(
     <AppDataProvider open={() => Promise.resolve(data)}>
       <Probe />
@@ -52,12 +54,15 @@ it('updateSettings saves, updates useAppData().settings and ctx.retention', asyn
       'persisted null',
     ),
   );
+  expect(screen.getByText('ctx.retention 0.9')).toBeTruthy();
   fireEvent.click(screen.getByText('save'));
   await screen.findByText('newPerDay 7');
-  expect(screen.getByText('retention 0.9')).toBeTruthy();
+  expect(screen.getByText('settings.retention 0.85')).toBeTruthy();
+  expect(screen.getByText('ctx.retention 0.85')).toBeTruthy();
+  expect(ensure).toHaveBeenCalledWith([0.85]);
   expect((await data.db.meta.get('settings'))?.value).toMatchObject({
     newPerDay: 7,
-    retention: 0.9,
+    retention: 0.85,
   });
 });
 
@@ -79,7 +84,7 @@ it('the audio-save run continues after the consumer unmounts (Review Focus 3)', 
   const open = () => Promise.resolve(data);
   const view = render(
     <AppDataProvider open={open}>
-      <Saver label="A" />
+      <Saver key="A" label="A" />
     </AppDataProvider>,
   );
   fireEvent.click(await screen.findByText('start A'));
@@ -87,9 +92,10 @@ it('the audio-save run continues after the consumer unmounts (Review Focus 3)', 
   // swap the consumer while the provider stays mounted
   view.rerender(
     <AppDataProvider open={open}>
-      <Saver label="B" />
+      <Saver key="B" label="B" />
     </AppDataProvider>,
   );
+  expect(screen.queryByText(/^A /)).toBeNull();
   await screen.findByText(/B running/);
   await act(async () => release());
   await screen.findByText(/B done 60\/60/);
