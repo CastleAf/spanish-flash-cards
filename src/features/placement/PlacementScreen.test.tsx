@@ -12,6 +12,7 @@ import { AppDataProvider } from '../../app/AppDataProvider';
 import type { AppData } from '../../app/appData';
 import { gradeCard } from '../../db/actions';
 import { cardIdOf } from '../../domain/ids';
+import { liveEvents } from '../../domain/replay';
 import { testAppData } from '../../test/appData';
 import { makeWord } from '../../test/fixtures';
 
@@ -56,7 +57,10 @@ const someWords = (n: number) =>
   Array.from({ length: n }, (_, i) => makeWord(`palabra${i + 1}`, i + 1));
 
 beforeEach(stubReducedMotion);
-afterEach(() => vi.unstubAllGlobals());
+afterEach(() => {
+  vi.useRealTimers();
+  vi.unstubAllGlobals();
+});
 
 it('I know it marks both directions known; Don’t know writes nothing', async () => {
   const data = await testAppData({ words: someWords(3) });
@@ -101,15 +105,61 @@ it('undo after I know it removes the mark and shows that card again', async () =
   expect(screen.getByText('1 of 3')).toBeInTheDocument();
 });
 
-it('undo after Don’t know just steps back and writes nothing', async () => {
+it('undo after Don’t know steps back and writes nothing', async () => {
   const data = await testAppData({ words: someWords(3) });
   renderPlacement(data);
   await showing('palabra1');
-  fireEvent.click(button(/Don't know/));
+  fireEvent.click(button(/I know it/));
   await showing('palabra2');
+  fireEvent.click(button(/Don't know/));
+  await showing('palabra3');
+  const before = await events(data);
+  expect(before.length).toBeGreaterThan(0);
+  fireEvent.click(button('Undo last answer'));
+  await showing('palabra2');
+  expect(await events(data)).toEqual(before);
+  expect(before.some((e) => e.kind === 'undo')).toBe(false);
+});
+
+it('walks back through I know it, Don’t know, I know it', async () => {
+  vi.useFakeTimers({ toFake: ['Date'] });
+  vi.setSystemTime(new Date(2026, 10, 12, 10, 0, 0));
+  const data = await testAppData({ words: someWords(4) });
+  renderPlacement(data);
+  const tick = () => vi.setSystemTime(new Date(Date.now() + 1000));
+  const live = async () =>
+    liveEvents(await events(data)).filter((e) => e.kind === 'mark-known');
+  const liveWords = async () =>
+    [...new Set((await live()).map((e) => e.cardId.split(':')[0]))].sort();
+  await showing('palabra1');
+  fireEvent.click(button(/I know it/));
+  await showing('palabra2');
+  tick();
+  fireEvent.click(button(/Don't know/));
+  await showing('palabra3');
+  tick();
+  fireEvent.click(button(/I know it/));
+  await showing('palabra4');
+  const [a, , c] = data.words.map((w) => w.id);
+  expect(await liveWords()).toEqual([a, c].sort());
+  const total = (await events(data)).length;
+
+  tick();
+  fireEvent.click(button('Undo last answer'));
+  await showing('palabra3');
+  expect(await liveWords()).toEqual([a]);
+  const afterFirst = await events(data);
+  expect(afterFirst.length).toBeGreaterThan(total);
+
+  fireEvent.click(button('Undo last answer'));
+  await showing('palabra2');
+  expect(await events(data)).toEqual(afterFirst);
+
+  tick();
   fireEvent.click(button('Undo last answer'));
   await showing('palabra1');
-  expect(await events(data)).toHaveLength(0);
+  expect(await live()).toHaveLength(0);
+  expect(button('Undo last answer')).toBeDisabled();
 });
 
 it('shows the end panel with the count, and the empty message when no words are left', async () => {
