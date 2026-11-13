@@ -64,7 +64,9 @@ export default function PlacementScreen() {
         if (!live) return;
         setBatch(b);
         player.prefetch(
-          b.flatMap((w) => (w.audio ? [clipUrl(w.audio.word)] : [])),
+          b.flatMap((w) =>
+            w.audio ? [clipUrl(w.audio.word), clipUrl(w.audio.example)] : [],
+          ),
         );
       })
       .catch(() => {});

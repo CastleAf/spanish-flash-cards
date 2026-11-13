@@ -297,6 +297,32 @@ it('reloads the queue when the page becomes visible after 04:00 (Review Focus 2)
   expect(await screen.findByText(/^1 of \d+$/)).toBeInTheDocument();
 });
 
+it('review prefetches session clips on load and again after a visibility reload', async () => {
+  const data = await testAppData();
+  renderReview(data);
+  await showing('palabra1');
+  await waitFor(() => expect(data.player.prefetch).toHaveBeenCalledTimes(1));
+  // Grading changes the queue but must not prefetch again.
+  fireEvent.click(button('Knew it'));
+  await showing('palabra2');
+  expect(data.player.prefetch).toHaveBeenCalledTimes(1);
+
+  Object.defineProperty(document, 'visibilityState', {
+    configurable: true,
+    get: () => 'visible',
+  });
+  act(() => {
+    document.dispatchEvent(new Event('visibilitychange'));
+  });
+  await waitFor(() => expect(data.player.prefetch).toHaveBeenCalledTimes(2));
+  expect(data.player.prefetch).toHaveBeenLastCalledWith(
+    expect.arrayContaining(['/audio/w2.mp3', '/audio/e10.mp3']),
+  );
+  expect(data.player.prefetch).toHaveBeenLastCalledWith(
+    expect.not.arrayContaining(['/audio/w1.mp3']),
+  );
+});
+
 it('autoplay plays the ES→EN word on arrival but not the first card after Start', async () => {
   const fresh = await testAppData();
   const { unmount } = renderReview(fresh);

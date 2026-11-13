@@ -217,6 +217,23 @@ it('a double tap on I know it marks one word', async () => {
   expect(screen.getByText('2 of 3')).toBeInTheDocument();
 });
 
+it('placement prefetches example clips too', async () => {
+  const data = await testAppData({
+    words: [
+      makeWord('palabra1', 1, { audio: { word: 'w1.mp3', example: 'e1.mp3' } }),
+      makeWord('palabra2', 2, { audio: { word: 'w2.mp3', example: 'e2.mp3' } }),
+    ],
+  });
+  renderPlacement(data);
+  await showing('palabra1');
+  expect(data.player.prefetch).toHaveBeenCalledWith([
+    '/audio/w1.mp3',
+    '/audio/e1.mp3',
+    '/audio/w2.mp3',
+    '/audio/e2.mp3',
+  ]);
+});
+
 it('autoplays each arriving card and prefetches the clips once', async () => {
   const data = await testAppData({
     words: [

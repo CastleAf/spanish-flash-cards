@@ -8,10 +8,10 @@ import { GradeBar } from './GradeBar';
 import { ReviewHeader } from './ReviewHeader';
 import { ReviewLayout } from './ReviewLayout';
 import type { SwipeDir } from './swipe';
+import { sessionClipUrls } from './prefetch';
 import { useDailySession } from './useDailySession';
 
 const EXIT_MS = 330;
-const PREFETCH_ITEMS = 50;
 
 function exitDelay(): number {
   const reduced =
@@ -46,7 +46,9 @@ export default function ReviewScreen() {
   const skipAutoplay = useRef(
     (location.state as { autoplayed?: boolean } | null)?.autoplayed === true,
   );
-  const prefetched = useRef(false);
+  // Bumped by each visibility reload; the effect prefetches once per value.
+  const [loadGen, setLoadGen] = useState(0);
+  const prefetchedGen = useRef(-1);
 
   const { status, queue, reload } = api;
 
@@ -66,23 +68,19 @@ export default function ReviewScreen() {
     acting.current = false;
   }, [nonce]);
 
+  // Prefetch after the first load and after each visibility reload, not after grades.
   useEffect(() => {
-    if (status !== 'ready' || prefetched.current) return;
-    prefetched.current = true;
-    player.prefetch(
-      queue
-        .slice(0, PREFETCH_ITEMS)
-        .flatMap(({ word }) =>
-          word.audio
-            ? [clipUrl(word.audio.word), clipUrl(word.audio.example)]
-            : [],
-        ),
-    );
-  }, [status, queue, player]);
+    if (status !== 'ready' || prefetchedGen.current === loadGen) return;
+    prefetchedGen.current = loadGen;
+    player.prefetch(sessionClipUrls(queue));
+  }, [status, queue, player, loadGen]);
 
   useEffect(() => {
     const onVisible = () => {
-      if (document.visibilityState === 'visible') reload().catch(() => {});
+      if (document.visibilityState === 'visible')
+        reload()
+          .then(() => setLoadGen((n) => n + 1))
+          .catch(() => {});
     };
     document.addEventListener('visibilitychange', onVisible);
     return () => document.removeEventListener('visibilitychange', onVisible);
