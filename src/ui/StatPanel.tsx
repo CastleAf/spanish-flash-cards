@@ -20,6 +20,8 @@ export function StatPanel({
       {items.map((item, i) => (
         <div
           key={item.label}
+          role="group"
+          aria-label={item.label}
           className={`flex min-w-0 flex-col items-center gap-0.5 ${i === 1 ? 'border-x border-line' : ''}`}
         >
           <span

@@ -321,9 +321,26 @@ it('card.css: enter fill is backwards, perspective sits on the mover, reduced mo
   expect(css).not.toMatch(/card-enter[^;]*both/);
   expect(css).toMatch(/\.card-mover \{[^}]*perspective: 1600px/);
   expect(css).toMatch(/reduce\) \{[^}]*\.card-speaker/);
+  expect(css).toMatch(/\.card-mover \{[^}]*container-type: size/);
+  expect(css).toMatch(/@container \(max-height: 360px\) \{[^}]*\.card-chips/);
 });
 
-it('the back face scrolls inside the card when its content is long', () => {
+it('the back face never scrolls (it would cancel touch swipes) and its type is height-aware and clamped', () => {
   setup({ flipped: true });
-  expect(back()).toHaveClass('overflow-y-auto');
+  expect(back().className).not.toMatch(/overflow-y-(auto|scroll)/);
+  expect(back()).toHaveClass('gap-[clamp(6px,calc(8.4cqh-18px),18px)]');
+  const translation = within(back()).getByText('brother, sibling');
+  expect(translation).toHaveClass(
+    'text-[length:clamp(22px,calc(10.8cqh-10.4px),36px)]',
+    'line-clamp-3',
+    'break-words',
+  );
+  expect(within(back()).getByText('Mi hermano vive aquí.')).toHaveClass(
+    'line-clamp-3',
+    'break-words',
+  );
+  expect(within(back()).getByText('My brother lives here.')).toHaveClass(
+    'line-clamp-3',
+    'break-words',
+  );
 });

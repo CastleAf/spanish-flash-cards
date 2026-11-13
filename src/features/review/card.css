@@ -4,6 +4,8 @@
 .card-mover {
   perspective: 1600px;
   touch-action: none;
+  /* The back face sizes its type and gaps from the card height (cqh). */
+  container-type: size;
   animation: card-enter 460ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
 }
 
@@ -28,6 +30,13 @@
 
 .card-face-back {
   transform: rotateY(180deg);
+}
+
+/* On short cards the back drops its chip row (the level is on the front) so the text fits. */
+@container (max-height: 360px) {
+  .card-chips {
+    display: none;
+  }
 }
 
 @keyframes card-enter {

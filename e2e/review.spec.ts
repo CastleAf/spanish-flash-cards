@@ -1,7 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 
-const newWords = (page: Page) =>
-  page.getByText('new words').locator('xpath=preceding-sibling::span');
+const newWords = (page: Page) => page.getByRole('group', { name: 'new words' });
 
 /** The header advances while the old card is still exiting; wait for the new one. */
 const cardReady = (page: Page) =>
@@ -23,7 +22,7 @@ test('a full session: Today → grade by button and by swipe → back on Today',
 }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { name: 'Today' })).toBeVisible();
-  await expect(newWords(page)).toHaveText('10');
+  await expect(newWords(page)).toHaveText(/^10/);
 
   await page.getByRole('button', { name: /Start review/ }).click();
   await expect(page.getByText('1 of 10')).toBeVisible();
@@ -49,13 +48,14 @@ test('a full session: Today → grade by button and by swipe → back on Today',
 
   await page.getByRole('button', { name: 'End session' }).click();
   await expect(page.getByRole('heading', { name: 'Today' })).toBeVisible();
-  await expect(newWords(page)).toHaveText('8');
+  await expect(newWords(page)).toHaveText(/^8/);
 });
 
 test('placement: three words marked known disappear from review', async ({
   page,
 }) => {
   await page.goto('/');
+  await expect(newWords(page)).toHaveText(/^10/);
   await page.getByRole('button', { name: 'Skip words I know' }).click();
   const known: string[] = [];
   for (let i = 0; i < 3; i++) {
@@ -68,6 +68,7 @@ test('placement: three words marked known disappear from review', async ({
   expect(new Set(known).size).toBe(3);
   await page.getByRole('button', { name: 'Back to today' }).click();
   await expect(page.getByRole('heading', { name: 'Today' })).toBeVisible();
+  await expect(newWords(page)).toHaveText(/^10/);
 
   await page.getByRole('button', { name: /Start review/ }).click();
   for (let i = 1; i <= 7; i++) {
@@ -123,13 +124,42 @@ for (const [width, height] of [
           pageX: doc.scrollWidth - doc.clientWidth,
           backX: back.scrollWidth - back.clientWidth,
           backY: back.scrollHeight - back.clientHeight,
-          overflowY: getComputedStyle(back).overflowY,
         };
       });
       expect(m.pageX).toBe(0);
       expect(m.backX).toBeLessThanOrEqual(0);
-      // Not clipped: everything fits, or the face scrolls.
-      expect(m.backY <= 0 || /auto|scroll/.test(m.overflowY)).toBe(true);
+      // The back face fits: nothing is clipped, and nothing scrolls.
+      expect(m.backY).toBeLessThanOrEqual(0);
+    });
+
+    test('the back still fits with the longest real content (three translations, a form note, a long example)', async ({
+      page,
+    }) => {
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      await page.goto('/');
+      await page.getByRole('button', { name: /Start review/ }).click();
+      await page.getByRole('button', { name: 'Reveal the answer' }).click();
+      const overflow = await page.evaluate(() => {
+        const back = document.querySelector<HTMLElement>(
+          '[data-testid="face-back"]',
+        )!;
+        const translation = [...back.querySelectorAll('span')].find((el) =>
+          el.className.includes('extrabold'),
+        )!;
+        translation.textContent =
+          '(that) I go out, (that) he/she goes out, (that) he/she leaves';
+        const note = document.createElement('span');
+        note.className = 'text-sm text-muted';
+        note.textContent = '1st/3rd person singular present subjunctive';
+        translation.after(note);
+        const es = [...back.querySelectorAll('span[lang="es"]')].at(-1)!;
+        es.textContent =
+          'Respecto a tu pregunta, no tengo una respuesta clara.';
+        es.nextElementSibling!.textContent =
+          "Regarding your question, I don't have a clear answer.";
+        return back.scrollHeight - back.clientHeight;
+      });
+      expect(overflow).toBeLessThanOrEqual(0);
     });
   });
 }

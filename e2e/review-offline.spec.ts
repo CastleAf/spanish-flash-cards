@@ -52,11 +52,12 @@ test('a cached clip plays within the tap, and play errors are shown', async ({
       playError: string | null;
       lastTap: number;
     };
-    // The speaker plays on pointerup, so time from pointerdown.
-    for (const type of ['pointerdown', 'click'])
-      document.addEventListener(type, () => (w.lastTap = performance.now()), {
-        capture: true,
-      });
+    // The speaker plays on pointerup; `click` fires after play() has run, so time from pointerdown.
+    document.addEventListener(
+      'pointerdown',
+      () => (w.lastTap = performance.now()),
+      { capture: true },
+    );
     w.slowCaches = false;
     w.playCalls = [];
     w.playError = null;
@@ -100,7 +101,7 @@ test('a cached clip plays within the tap, and play errors are shown', async ({
     return { calls: w.playCalls, lastTap: w.lastTap };
   });
   expect(calls).toHaveLength(1);
-  // Synchronous play() is ~0 ms after the tap; awaiting the slowed cache
+  // A cached clip's play() runs within the tap (~0 ms after pointerdown); awaiting the slowed cache
   // would take at least 1,000 ms.
   expect(calls[0]! - lastTap).toBeLessThan(200);
 

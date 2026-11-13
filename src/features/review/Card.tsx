@@ -145,9 +145,11 @@ export function Card(props: {
     />
   ) : null;
 
-  const translations = (
+  const translations = (size: string) => (
     <>
-      <span className="text-4xl leading-[1.1] font-extrabold tracking-[-0.02em]">
+      <span
+        className={`${size} leading-[1.1] font-extrabold tracking-[-0.02em] break-words`}
+      >
         {word.en.join(', ')}
       </span>
       {word.enNote && <span className="text-sm text-muted">{word.enNote}</span>}
@@ -187,7 +189,7 @@ export function Card(props: {
   );
 
   const faceClass =
-    'card-face box-border flex flex-col rounded-card bg-surface p-[22px] shadow-card';
+    'card-face box-border flex flex-col rounded-card bg-surface p-[clamp(16px,5cqh,22px)] shadow-card';
 
   return (
     // Fills its container; the card takes clamp(300px, that height, 460px), centred.
@@ -226,7 +228,7 @@ export function Card(props: {
               </div>
             ) : (
               <div className="flex flex-1 flex-col items-center justify-center gap-1 text-center">
-                {translations}
+                {translations('text-4xl')}
               </div>
             )}
             <span className="text-center text-[13px] font-semibold text-muted">
@@ -236,7 +238,7 @@ export function Card(props: {
 
           <div
             data-testid="face-back"
-            className={`${faceClass} card-face-back gap-[18px] overflow-y-auto`}
+            className={`${faceClass} card-face-back gap-[clamp(6px,calc(8.4cqh-18px),18px)]`}
             aria-hidden={!flipped}
             inert={!flipped}
           >
@@ -246,7 +248,9 @@ export function Card(props: {
                 <span className="text-sm font-semibold text-muted">
                   <span lang="es">{spanishLine}</span> · {posLabel(word)}
                 </span>
-                {translations}
+                {translations(
+                  'text-[length:clamp(22px,calc(10.8cqh-10.4px),36px)] line-clamp-3',
+                )}
                 {word.formOf && (
                   <span className="text-sm text-muted">
                     {word.formOf.description}
@@ -255,15 +259,15 @@ export function Card(props: {
               </div>
               {direction === 'en-es' && wordSpeaker}
             </div>
-            <div className="flex items-start justify-between gap-2 rounded-control bg-primary-soft p-4">
+            <div className="flex items-start justify-between gap-2 rounded-control bg-primary-soft p-[clamp(12px,3.7cqh,16px)]">
               <div className="flex min-w-0 flex-col gap-1.5">
                 <span
                   lang="es"
-                  className="text-[17px] leading-[1.4] font-semibold"
+                  className="line-clamp-3 text-[length:clamp(15px,4cqh,17px)] leading-[1.4] font-semibold break-words"
                 >
                   {word.example.es}
                 </span>
-                <span className="text-sm leading-[1.45] text-muted">
+                <span className="line-clamp-3 text-[length:clamp(12px,3.3cqh,14px)] leading-[1.45] break-words text-muted">
                   {word.example.en}
                 </span>
               </div>
@@ -276,7 +280,7 @@ export function Card(props: {
               )}
             </div>
             <div className="flex-1" />
-            <div className="flex gap-1.5">
+            <div className="card-chips flex gap-1.5">
               {levelChip}
               {word.topics[0] && (
                 <span className="rounded-full border border-line px-3 py-[5px] text-[13px] font-semibold text-muted">

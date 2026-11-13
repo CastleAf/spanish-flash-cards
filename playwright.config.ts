@@ -12,12 +12,17 @@ export default defineConfig({
     {
       name: 'iphone',
       use: { ...devices['iPhone 15'] },
-      testIgnore: /offline\.spec/,
+      testIgnore: /offline\.spec|touch\.spec/,
     },
     {
       name: 'chromium-offline',
       use: { ...devices['Pixel 7'] },
       testMatch: /offline\.spec/,
+    },
+    {
+      name: 'chromium-touch',
+      use: { ...devices['Pixel 7'] },
+      testMatch: /touch\.spec/,
     },
   ],
   webServer: process.env.E2E_BASE_URL
