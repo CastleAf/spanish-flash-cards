@@ -38,6 +38,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 - **New words per day:** 10 (setting: 0–50). **Max reviews per day:** unlimited (setting).
 - **Day boundary:** a study day rolls over at 04:00 local time (not midnight, not UTC). "Today" for new-card limits, sibling burying, streaks and the daily goal all use this boundary.
 - **"Known" status (word list):** a card is `known` when it is in FSRS `Review` state with a scheduled interval ≥ 21 days, or was marked known manually. `learning` = FSRS `Learning`/`Relearning`, or `Review` under 21 days.
+- **One status per word (word list), decided 2026-11-13:** a word's status is its ES→EN card's status (or `suspended` when the word is suspended). The EN→ES card's progress shows only on the word's detail page. Why: otherwise simple words already known in ES→EN would still show as `new`, because EN→ES only unlocks after ES→EN is passed. To revisit (see §11).
 - **EN→ES card unlock:** the production card for a word is introduced only after its ES→EN card's first successful review, so beginners aren't overloaded.
 - **Sibling burying:** the two directions of the same word are never shown on the same day.
 - **"I already know this" and manual mark-known** are word-level: one event per direction, both with the same time. Each card is pushed 180 days out. Marking known doesn't use up the new-card budget. A later `Again` clears the mark.
@@ -419,5 +420,6 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 - ~~What's your current Spanish level?~~ Resolved 2026-11-12: the placement sort is in the MVP.
 - ~~Your preferred TTS voice?~~ Resolved 2026-11-12: Elvira (`es-ES-ElviraNeural`), one voice for words and examples.
 - ~~New-card cadence.~~ Resolved 2026-11-12: a separate budget per direction, same number. (Unlocked EN→ES cards of earlier words used to share the `newPerDay` budget, which gave 10 new ES→EN words on odd days and 0 on even days.)
+- **Revisit: the word-list status rule.** Since 2026-11-13 a word's status follows its ES→EN card only (§1). Alternatives considered: "known" only when both directions are known (stricter, but early words would sit in `learning` or `new` for a long time), or two small pills per row, one per direction. Revisit once there's real use data.
 - The app name/branding for the public version ("Spanish Flash Cards" for now).
 - ~~Do you want CEFR levels and topics visible on the front of the card, or only on the back?~~ Resolved by the visual spec: a level chip on the front.
