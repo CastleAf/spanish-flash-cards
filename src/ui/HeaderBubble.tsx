@@ -9,7 +9,7 @@ export function HeaderBubble({
   height,
   children,
 }: {
-  height: 176 | 210;
+  height: 176 | 182 | 210;
   children: ReactNode;
 }) {
   return (
@@ -19,7 +19,9 @@ export function HeaderBubble({
         className={`absolute inset-x-0 top-0 rounded-b-bubble bg-header shadow-bubble ${
           height === 176
             ? 'h-[calc(176px+env(safe-area-inset-top))]'
-            : 'h-[calc(210px+env(safe-area-inset-top))]'
+            : height === 182
+              ? 'h-[calc(182px+env(safe-area-inset-top))]'
+              : 'h-[calc(210px+env(safe-area-inset-top))]'
         }`}
       />
       <div className="relative flex flex-col gap-1.5">{children}</div>

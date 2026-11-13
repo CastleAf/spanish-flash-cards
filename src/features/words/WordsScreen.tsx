@@ -150,7 +150,7 @@ export default function WordsScreen() {
 
   return (
     <main className={SHELL}>
-      <HeaderBubble height={176}>
+      <HeaderBubble height={182}>
         <div className="flex items-baseline justify-between">
           <h1 className="text-[28px] leading-[1.1] font-extrabold tracking-[-0.02em] text-header-text">
             Words
@@ -160,7 +160,7 @@ export default function WordsScreen() {
           </span>
         </div>
       </HeaderBubble>
-      <div className="relative mx-6 mt-[34px]">
+      <div className="relative mx-6 mt-[22px]">
         <label htmlFor="words-search" className="sr-only">
           Search words
         </label>
@@ -171,7 +171,7 @@ export default function WordsScreen() {
           placeholder="Search Spanish or English"
           value={params.get('q') ?? ''}
           onChange={(e) => setParam('q', e.target.value, true)}
-          className="h-[52px] w-full rounded-control bg-surface pr-[18px] pl-12 text-[16px] text-ink shadow-button placeholder:text-muted"
+          className="h-[52px] w-full rounded-control bg-surface pr-[18px] pl-12 text-[16px] text-ink shadow-raised placeholder:text-muted"
         />
         <svg
           width="19"
@@ -255,7 +255,7 @@ export default function WordsScreen() {
           />
         ))}
       </div>
-      <div className="mx-4 mt-1.5 rounded-t-list bg-surface px-1 shadow-button">
+      <div className="mx-4 mt-1.5 rounded-t-list bg-surface px-1 shadow-raised">
         {shown.length === 0 ? (
           <div className="flex flex-col items-center gap-4 px-6 py-10 text-center">
             <p className="text-[14px] text-muted">No words match.</p>
