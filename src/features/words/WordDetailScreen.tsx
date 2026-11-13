@@ -146,8 +146,17 @@ function Detail({
 
   const fem = word.forms?.fem;
   const formParts = [
-    word.forms?.plural && `Plural: ${word.forms.plural}`,
-    fem && `feminine: ${word.pos === 'noun' ? 'la ' : ''}${fem}`,
+    word.forms?.plural && (
+      <span key="plural">
+        Plural: <span lang="es">{word.forms.plural}</span>
+      </span>
+    ),
+    fem && (
+      <span key="fem">
+        feminine:{' '}
+        <span lang="es">{`${word.pos === 'noun' ? 'la ' : ''}${fem}`}</span>
+      </span>
+    ),
   ].filter(Boolean);
   const lemmas = (word.formOf?.lemmaIds ?? [])
     .map((id) => words.find((w) => w.id === id))
@@ -217,7 +226,7 @@ function Detail({
           )}
           {formParts.length > 0 && (
             <span className="text-[13px] text-muted">
-              {formParts.join(' · ')}
+              {formParts.flatMap((part, i) => (i ? [' · ', part] : [part]))}
             </span>
           )}
           {word.formOf && (
@@ -401,9 +410,16 @@ export default function WordDetailScreen() {
   const { id } = useParams();
   const { search } = useLocation();
   const word = useMemo(() => words.find((w) => w.id === id), [words, id]);
-  const [detail, setDetail] = useState<WordDetailData | null>(null);
-  const [loadedAt, setLoadedAt] = useState(() => new Date());
-  const [failed, setFailed] = useState(false);
+  const [loaded, setLoaded] = useState<{
+    wordId: string;
+    data: WordDetailData;
+    at: Date;
+  } | null>(null);
+  const [failedFor, setFailedFor] = useState<string | null>(null);
+  const current = useRef(id);
+  useEffect(() => {
+    current.current = id;
+  });
   const alive = useRef(true);
   useEffect(() => {
     alive.current = true;
@@ -412,21 +428,23 @@ export default function WordDetailScreen() {
     };
   }, []);
 
+  // Results for a word the screen has since moved away from are dropped.
   const reload = useCallback(async () => {
     if (!word) return;
-    const next = await loadWordDetail(db, word.id);
-    if (alive.current) {
-      setFailed(false);
-      setDetail(next);
-      setLoadedAt(new Date());
+    const data = await loadWordDetail(db, word.id);
+    if (alive.current && current.current === word.id) {
+      setFailedFor(null);
+      setLoaded({ wordId: word.id, data, at: new Date() });
     }
   }, [db, word]);
 
   useEffect(() => {
+    const wordId = word?.id;
     reload().catch(() => {
-      if (alive.current) setFailed(true);
+      if (alive.current && wordId && current.current === wordId)
+        setFailedFor(wordId);
     });
-  }, [reload]);
+  }, [reload, word]);
 
   useEffect(() => {
     const onVisible = () => {
@@ -449,6 +467,9 @@ export default function WordDetailScreen() {
       </main>
     );
 
+  const detail = loaded?.wordId === word.id ? loaded : null;
+  const failed = failedFor === word.id;
+
   if (!detail)
     return (
       <main className={SHELL}>
@@ -459,7 +480,7 @@ export default function WordDetailScreen() {
             </p>
             <Button
               variant="primary"
-              onClick={() => reload().catch(() => setFailed(true))}
+              onClick={() => reload().catch(() => setFailedFor(word.id))}
               className="px-8"
             >
               Retry
@@ -470,5 +491,13 @@ export default function WordDetailScreen() {
       </main>
     );
 
-  return <Detail word={word} detail={detail} now={loadedAt} reload={reload} />;
+  return (
+    <Detail
+      key={word.id}
+      word={word}
+      detail={detail.data}
+      now={detail.at}
+      reload={reload}
+    />
+  );
 }

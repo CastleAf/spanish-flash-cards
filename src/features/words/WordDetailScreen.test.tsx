@@ -97,9 +97,10 @@ it('shows every field, both speakers, and per-direction progress lines', async (
   ).toBeInTheDocument();
   expect(screen.getByText('dog, hound')).toBeInTheDocument();
   expect(screen.getByText('the animal')).toBeInTheDocument();
-  expect(screen.getByText(/Plural:/)).toHaveTextContent(
-    'Plural: perros · feminine: la perra',
-  );
+  const forms = screen.getByText(/Plural:/).parentElement!;
+  expect(forms).toHaveTextContent('Plural: perros · feminine: la perra');
+  expect(within(forms).getByText('perros')).toHaveAttribute('lang', 'es');
+  expect(within(forms).getByText('la perra')).toHaveAttribute('lang', 'es');
   expect(screen.getByText('El perro ladra.')).toHaveAttribute('lang', 'es');
   expect(screen.getByText('The dog barks.')).toBeInTheDocument();
   expect(
@@ -161,6 +162,58 @@ it('shows the form description with links to lemmas that exist', async () => {
   const link = screen.getByRole('link', { name: 'comer' });
   expect(link).toHaveAttribute('href', '/words/comer-v?q=c');
   expect(screen.queryByText('gone-v')).toBeNull();
+});
+
+function renderWithLinks(data: AppData) {
+  return render(
+    <AppDataProvider open={() => Promise.resolve(data)}>
+      <MemoryRouter initialEntries={['/words/comi-v']}>
+        <Routes>
+          <Route path="/words/:id" element={<WordDetailScreen />} />
+        </Routes>
+      </MemoryRouter>
+    </AppDataProvider>,
+  );
+}
+
+it('following a lemma link shows the new word, not the old note or progress', async () => {
+  const data = await testAppData({ words: WORDS });
+  await gradeCard(
+    data.ctx,
+    {
+      wordId: 'comer-v',
+      direction: 'es-en',
+      rating: 'good',
+      mode: 'daily',
+      answerMs: 900,
+    },
+    NOW,
+  );
+  renderWithLinks(data);
+  fireEvent.click(await screen.findByRole('button', { name: 'Mark known' }));
+  expect(await screen.findByText('Marked as known.')).toBeInTheDocument();
+  fireEvent.click(screen.getByRole('link', { name: 'comer' }));
+  expect(
+    await screen.findByRole('heading', { level: 1, name: 'comer' }),
+  ).toBeInTheDocument();
+  const rows = await screen.findAllByTestId('progress-row');
+  expect(within(rows[0]!).getByText('Learning')).toBeInTheDocument();
+  expect(screen.queryByText('Marked as known.')).toBeNull();
+  expect(screen.queryByRole('button', { name: 'Undo' })).toBeNull();
+});
+
+it('a failed load on the next word shows the error, not the old data', async () => {
+  const data = await testAppData({ words: WORDS });
+  renderWithLinks(data);
+  fireEvent.click(await screen.findByRole('button', { name: 'Mark known' }));
+  await screen.findByText('Marked as known.');
+  vi.spyOn(data.db, 'transaction').mockRejectedValueOnce(new Error('boom'));
+  fireEvent.click(screen.getByRole('link', { name: 'comer' }));
+  expect(
+    await screen.findByText("Couldn't load your progress."),
+  ).toBeInTheDocument();
+  expect(screen.queryByTestId('progress-row')).toBeNull();
+  expect(screen.queryByText('Marked as known.')).toBeNull();
 });
 
 it('recent answers list, or "No answers yet."', async () => {
