@@ -6,14 +6,12 @@ import type { QueueItem } from '../../domain/session';
 import { Card, type CardExit } from './Card';
 import { GradeBar } from './GradeBar';
 import { ReviewHeader } from './ReviewHeader';
+import { ReviewLayout } from './ReviewLayout';
 import type { SwipeDir } from './swipe';
 import { useDailySession } from './useDailySession';
 
 const EXIT_MS = 330;
 const PREFETCH_ITEMS = 50;
-
-const SHELL =
-  'flex min-h-dvh flex-col overflow-x-hidden bg-bg pr-[env(safe-area-inset-right)] pb-[calc(env(safe-area-inset-bottom)+30px)] pl-[env(safe-area-inset-left)] text-ink';
 
 function exitDelay(): number {
   const reduced =
@@ -167,9 +165,8 @@ export default function ReviewScreen() {
   };
 
   return (
-    <main className={SHELL}>
-      {/* The bubble is taller than its content: keep the card below it. */}
-      <div className="h-[calc(176px+env(safe-area-inset-top))] shrink-0">
+    <ReviewLayout
+      header={
         <ReviewHeader
           doneToday={api.doneToday}
           remaining={queue.length}
@@ -177,9 +174,9 @@ export default function ReviewScreen() {
           onBack={() => navigate('/')}
           onUndo={onUndo}
         />
-      </div>
-      <div className="flex flex-1 flex-col justify-center py-5">
-        {shown && (
+      }
+      card={
+        shown && (
           <Card
             key={`${shown.cardId}#${nonce}`}
             item={shown}
@@ -192,28 +189,30 @@ export default function ReviewScreen() {
             onSwipe={onGrade}
             onPlay={(url, slow) => player.play(url, { slow })}
           />
-        )}
-      </div>
-      <div className="relative px-6">
-        {api.error && (
-          <p
-            role="alert"
-            className="absolute inset-x-6 bottom-full mb-3 rounded-control bg-accent-soft px-4 py-3 text-center text-[14px] font-semibold text-accent-deep"
-          >
-            {api.error}
-          </p>
-        )}
-        {shown && (
-          <GradeBar
-            mode={pendingNext ? 'next' : 'grade'}
-            isNew={shown.isNew}
-            disabled={locked}
-            onGrade={onGrade}
-            onNext={next}
-            onKnowIt={onKnowIt}
-          />
-        )}
-      </div>
-    </main>
+        )
+      }
+      footer={
+        <>
+          {api.error && (
+            <p
+              role="alert"
+              className="absolute inset-x-6 bottom-full mb-3 rounded-control bg-accent-soft px-4 py-3 text-center text-[14px] font-semibold text-accent-deep"
+            >
+              {api.error}
+            </p>
+          )}
+          {shown && (
+            <GradeBar
+              mode={pendingNext ? 'next' : 'grade'}
+              isNew={shown.isNew}
+              disabled={locked}
+              onGrade={onGrade}
+              onNext={next}
+              onKnowIt={onKnowIt}
+            />
+          )}
+        </>
+      }
+    />
   );
 }

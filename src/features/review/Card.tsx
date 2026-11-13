@@ -190,10 +190,11 @@ export function Card(props: {
     'card-face box-border flex flex-col rounded-card bg-surface p-[22px] shadow-card';
 
   return (
-    <div className="card-scene px-6">
+    // Fills its container; the card takes clamp(300px, that height, 460px), centred.
+    <div className="card-scene flex h-full flex-col justify-center px-6">
       <div
         data-testid="card-mover"
-        className="card-mover relative h-[clamp(360px,51dvh,460px)] select-none"
+        className="card-mover relative h-[clamp(300px,100%,460px)] shrink-0 select-none"
         style={moverStyle}
         {...swipe.bind}
       >
