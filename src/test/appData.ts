@@ -36,6 +36,7 @@ export async function testAppData(
       ensureCached: vi.fn(() => Promise.resolve(true)),
       play: vi.fn(() => Promise.resolve()),
       prefetch: vi.fn(),
+      unlock: vi.fn(),
     },
   };
 }

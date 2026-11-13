@@ -6,6 +6,8 @@ export interface AudioPlayer {
   ensureCached(url: string): Promise<boolean>;
   play(url: string, opts?: { slow?: boolean }): Promise<void>;
   prefetch(urls: readonly string[]): void;
+  /** Call inside a tap: lets later, effect-driven play() calls through on iOS. Silent. */
+  unlock(): void;
 }
 
 export function clipUrl(file: string): string {
@@ -99,5 +101,16 @@ export function createAudioPlayer(
     for (let i = 0; i < PREFETCH_CONCURRENCY; i++) void worker();
   }
 
-  return { ensureCached, play, prefetch };
+  function unlock(): void {
+    // No source, so nothing is heard. Called inside a tap, play() still lifts
+    // WebKit's user-gesture restriction on the element. Its promise rejects, or
+    // stays pending until the next clip plays, so it is only caught (never paused).
+    if (audio.src) {
+      audio.removeAttribute('src');
+      audio.load();
+    }
+    audio.play().catch(() => {});
+  }
+
+  return { ensureCached, play, prefetch, unlock };
 }

@@ -5,6 +5,7 @@ import TodayScreen from './TodayScreen';
 import { AppRoutes } from '../../app/App';
 import { AppDataProvider } from '../../app/AppDataProvider';
 import type { AppData } from '../../app/appData';
+import { gradeCard } from '../../db/actions';
 import { testAppData } from '../../test/appData';
 
 function renderApp(open: () => Promise<AppData>) {
@@ -87,4 +88,65 @@ it('with autoplay off, Start review does not play and navigates without state', 
   fireEvent.click(await screen.findByRole('button', { name: /Start review/ }));
   expect((await screen.findByTestId('state')).textContent).toBe('null');
   expect(data.player.play).not.toHaveBeenCalled();
+});
+
+it('Start review unlocks audio inside the tap, before playing the first ES→EN word', async () => {
+  const data = await testAppData();
+  renderApp(() => Promise.resolve(data));
+  fireEvent.click(await screen.findByRole('button', { name: /Start review/ }));
+  expect(data.player.unlock).toHaveBeenCalledTimes(1);
+  expect(data.player.unlock).toHaveBeenCalledBefore(
+    vi.mocked(data.player.play),
+  );
+});
+
+it('Start review unlocks audio even when the first card is EN→ES', async () => {
+  const data = await testAppData();
+  // An EN→ES review due today comes first.
+  await gradeCard(
+    data.ctx,
+    {
+      wordId: data.words[0]!.id,
+      direction: 'en-es',
+      rating: 'easy',
+      mode: 'daily',
+      answerMs: 0,
+    },
+    new Date(Date.now() - 60 * 86_400_000),
+  );
+  renderApp(() => Promise.resolve(data));
+  fireEvent.click(await screen.findByRole('button', { name: /Start review/ }));
+  expect(data.player.unlock).toHaveBeenCalledTimes(1);
+  expect(data.player.play).not.toHaveBeenCalled();
+});
+
+it('Skip words I know unlocks audio inside the tap', async () => {
+  const data = await testAppData();
+  renderApp(() => Promise.resolve(data));
+  fireEvent.click(
+    await screen.findByRole('button', { name: 'Skip words I know' }),
+  );
+  expect(data.player.unlock).toHaveBeenCalledTimes(1);
+});
+
+it('with autoplay off, neither Start review nor Skip words I know unlocks audio', async () => {
+  const data = await testAppData({ settings: { autoplay: false } });
+  const { unmount } = renderApp(() => Promise.resolve(data));
+  fireEvent.click(await screen.findByRole('button', { name: /Start review/ }));
+  unmount();
+  renderApp(() => Promise.resolve(data));
+  fireEvent.click(
+    await screen.findByRole('button', { name: 'Skip words I know' }),
+  );
+  expect(data.player.unlock).not.toHaveBeenCalled();
+});
+
+it("prefetches the first card's word and example clips once the summary loads", async () => {
+  const data = await testAppData();
+  renderApp(() => Promise.resolve(data));
+  await screen.findByRole('button', { name: /Start review/ });
+  expect(data.player.prefetch).toHaveBeenCalledWith([
+    '/audio/w1.mp3',
+    '/audio/e1.mp3',
+  ]);
 });

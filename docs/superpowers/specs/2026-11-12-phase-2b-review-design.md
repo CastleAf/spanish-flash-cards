@@ -166,7 +166,9 @@ A tap anywhere on the card (not on the speaker) flips it. The exit animation run
 - **Autoplay** (when `settings.autoplay`) plays the Spanish word when the Spanish side appears: the front of ES→EN cards when they arrive, and the back of EN→ES cards when flipped.
 - **Speaker buttons:** a tap replays at 1×. A press of 500 ms or more plays at 0.75× (`playbackRate`; pitch is preserved). The example panel has its own speaker.
 - **iOS unlock:** iOS allows `play()` on an element only after a user gesture has played it once. All playback therefore uses **one shared `<audio crossorigin="anonymous">` element**.
+  - With autoplay on, the Start review and Skip words I know taps first call `player.unlock()` (a silent `play()` on the shared element, inside the tap), so later autoplay works even on a fresh install or when the first card is EN→ES.
   - The Start review tap plays the first card's clip synchronously (when it is cached and autoplay is on), which unlocks the element for later autoplay.
+  - Today prefetches the first card's word and example clips as soon as its summary loads, so that clip is usually cached by the Start tap.
   - If that fails, the first speaker tap unlocks it.
 - **Errors:** a play rejection or a missing clip shows "Audio unavailable" (12/600 `muted`) beside the button for 3 s. Grading is never blocked.
 
@@ -179,6 +181,7 @@ A tap anywhere on the card (not on the speaker) flips it. The exit animation run
 - **`play(url, { slow }): Promise<void>`:**
   - If the clip is known to be cached (an in-memory set, filled by `ensureCached` and at start-up from `cache.keys()`), it sets `src` and `playbackRate` and calls `play()` synchronously, then returns its promise.
   - Otherwise it awaits `ensureCached`, then plays. On iOS this may reject outside the gesture, which is the "Audio unavailable" path.
+- **`unlock(): void`:** called inside a tap. It drops any previous `src` and calls `play()` on the shared element without a source, so nothing is heard; the rejection is caught. WebKit still lifts its user-gesture restriction on the element.
 - **`prefetch(urls): void`:** after a session or placement batch loads, it caches the word and example clips of the first 50 items, 3 at a time, skipping cached ones. Failures are silent.
 - **URLs:** `/audio/<word.audio.word>` and `/audio/<word.audio.example>`. A word without `audio` has no speaker buttons.
 - **Unchanged:** the Workbox audio route (CacheFirst, range requests, `audio/mpeg` header check) stays, because it serves the range requests from the cache.

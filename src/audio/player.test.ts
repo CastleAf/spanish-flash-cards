@@ -151,5 +151,32 @@ describe('audio player', () => {
     await flush();
   });
 
+  it('unlock calls play synchronously on the shared element and swallows a rejection', async () => {
+    const rejection = vi.fn();
+    window.addEventListener('unhandledrejection', rejection);
+    audio.play.mockReturnValue(Promise.reject(new Error('NotSupportedError')));
+    const p = make();
+    p.unlock();
+    expect(audio.play).toHaveBeenCalledTimes(1);
+    expect(audio.src).toBe('');
+    await flush();
+    window.removeEventListener('unhandledrejection', rejection);
+    expect(rejection).not.toHaveBeenCalled();
+  });
+
+  it('unlock first drops a previous clip, so nothing audible plays', () => {
+    const removeAttribute = vi.fn(() => void (audio.src = ''));
+    const load = vi.fn();
+    Object.assign(audio, {
+      src: 'http://localhost/audio/old.mp3',
+      removeAttribute,
+      load,
+    });
+    make().unlock();
+    expect(removeAttribute).toHaveBeenCalledWith('src');
+    expect(load).toHaveBeenCalledBefore(audio.play);
+    expect(audio.play).toHaveBeenCalledTimes(1);
+  });
+
   it('clipUrl', () => expect(clipUrl('abc.mp3')).toBe('/audio/abc.mp3'));
 });

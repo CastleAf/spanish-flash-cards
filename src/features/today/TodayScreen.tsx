@@ -34,10 +34,13 @@ export default function TodayScreen() {
       });
       setFailed(false);
       setLoaded({ summary, date });
+      // So Start review usually finds the first clip cached and plays it inside the tap.
+      const audio = summary.session.queue[0]?.word.audio;
+      if (audio) player.prefetch([clipUrl(audio.word), clipUrl(audio.example)]);
     } catch {
       if (token === latest.current) setFailed(true);
     }
-  }, [db, words]);
+  }, [db, words, player]);
 
   useEffect(() => {
     const counter = latest;
@@ -77,7 +80,13 @@ export default function TodayScreen() {
   const { counts } = session;
   const isToday = counts.reviews + counts.newWords + counts.production > 0;
 
+  // Inside the tap, so iOS lets later autoplay through.
+  const unlockAudio = () => {
+    if (settings.autoplay) player.unlock();
+  };
+
   const start = () => {
+    unlockAudio();
     const first = session.queue[0];
     if (settings.autoplay && first?.direction === 'es-en' && first.word.audio) {
       // Inside the tap, so iOS allows it.
@@ -177,7 +186,13 @@ export default function TodayScreen() {
               </svg>
             </Button>
           )}
-          <Button variant="secondary" onClick={() => navigate('/placement')}>
+          <Button
+            variant="secondary"
+            onClick={() => {
+              unlockAudio();
+              navigate('/placement');
+            }}
+          >
             Skip words I know
           </Button>
         </div>

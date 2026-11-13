@@ -315,6 +315,7 @@ Split in three plans (2026-11-12):
     - the card flip shows only the front or back (Playwright's Windows WebKit mis-renders it);
     - swipe feel and thresholds;
     - the layout on the SE-size screen with its 20 px top inset.
+    - autoplay works on first launch and on a day whose first card is EN→ES.
 - **2c — Word list and settings:** word list with search, filters, statuses, leech flag and a detail page; settings; export/import; the iOS install sheet; `storage.persist()`.
 
 In the MVP: the F7 leech flag and the placement sort (§8 item 1). Moved out: the F30 backup reminder (Phase 4) and "Report a problem" (Phase 5).
