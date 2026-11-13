@@ -1,6 +1,7 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router';
 import PlacementScreen from '../features/placement/PlacementScreen';
 import ReviewScreen from '../features/review/ReviewScreen';
+import SettingsScreen from '../features/settings/SettingsScreen';
 import TodayScreen from '../features/today/TodayScreen';
 import WordsScreen from '../features/words/WordsScreen';
 import WordDetailScreen from '../features/words/WordDetailScreen';
@@ -15,7 +16,7 @@ export function AppRoutes() {
       <Route path="/placement" element={<PlacementScreen />} />
       <Route path="/words" element={<WordsScreen />} />
       <Route path="/words/:id" element={<WordDetailScreen />} />
-      <Route path="/settings" element={<Navigate to="/" replace />} />
+      <Route path="/settings" element={<SettingsScreen />} />
       <Route path="*" element={<Navigate to="/" />} />
     </Routes>
   );
