@@ -97,7 +97,7 @@ Measurements, tokens and motion follow the visual spec (§2–§4) and the G moc
     - translations joined with ", " (36/800), with `enNote` under them (14 `muted`) when present;
     - the `formOf.description` line (14 `muted`) for irregular-form cards;
     - the example panel: the Spanish sentence with its own speaker button, the English below;
-    - level and topic chips.
+    - level and topic chips (hidden on cards 360 px tall or shorter; see visual spec §3.1).
 - **EN→ES card:**
   - **Front:** level chip, the translations (36/800) with `enNote`, no speaker, and "Tap to reveal".
   - **Back:** the same as an ES→EN back, with the speaker for the word in the top row.
