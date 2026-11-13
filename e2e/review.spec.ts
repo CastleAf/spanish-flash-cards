@@ -62,16 +62,23 @@ test('speakers stay the tap target above the card on both faces', async ({
         ?.closest('button')
         ?.getAttribute('aria-label');
     });
+  // Hit-test only once the card is still: mid-flip, Linux WebKit hit-tests
+  // the turning card inconsistently (the CI runner saw "undefined").
+  const settled = () =>
+    page
+      .getByTestId('card-mover')
+      .evaluate((el) =>
+        Promise.all(el.getAnimations({ subtree: true }).map((a) => a.finished)),
+      );
 
   await page.goto('/');
   await page.getByRole('button', { name: /Start review/ }).click();
   await cardReady(page);
+  await settled();
   expect(await topButtonAt('Play pronunciation')).toBe('Play pronunciation');
 
   await page.getByRole('button', { name: 'Reveal the answer' }).click();
-  await expect(
-    page.getByRole('button', { name: 'Play example' }),
-  ).toBeVisible();
+  await settled();
   expect(await topButtonAt('Play example')).toBe('Play example');
 });
 
