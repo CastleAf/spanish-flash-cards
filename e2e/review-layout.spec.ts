@@ -48,5 +48,25 @@ for (const [width, height] of [
       ).toBeVisible();
       expect(await mover.boundingBox()).toEqual(before);
     });
+
+    test('the placement screen fits without scrolling, both buttons inside', async ({
+      page,
+    }) => {
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      await page.goto('/placement');
+      await expect(page.getByText('Tap to check the meaning')).toBeVisible();
+      const overflow = await page.evaluate(
+        () =>
+          document.documentElement.scrollHeight -
+          document.documentElement.clientHeight,
+      );
+      expect(overflow).toBeLessThanOrEqual(0);
+      for (const name of [/Don't know/, /I know it/]) {
+        const box = await page.getByRole('button', { name }).boundingBox();
+        expect(box).not.toBeNull();
+        expect(box!.y).toBeGreaterThanOrEqual(0);
+        expect(box!.y + box!.height).toBeLessThanOrEqual(height);
+      }
+    });
   });
 }

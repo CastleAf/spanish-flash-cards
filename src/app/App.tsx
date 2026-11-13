@@ -1,4 +1,5 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router';
+import PlacementScreen from '../features/placement/PlacementScreen';
 import ReviewScreen from '../features/review/ReviewScreen';
 import TodayScreen from '../features/today/TodayScreen';
 import type { AppData } from './appData';
@@ -9,8 +10,7 @@ export function AppRoutes() {
     <Routes>
       <Route path="/" element={<TodayScreen />} />
       <Route path="/review" element={<ReviewScreen />} />
-      {/* Replaced by the placement screen in Task 6. */}
-      <Route path="/placement" element={<Navigate to="/" />} />
+      <Route path="/placement" element={<PlacementScreen />} />
       <Route path="*" element={<Navigate to="/" />} />
     </Routes>
   );

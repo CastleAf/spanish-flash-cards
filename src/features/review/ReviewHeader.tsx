@@ -30,6 +30,9 @@ export function ReviewHeader(props: {
   canUndo: boolean;
   onBack(): void;
   onUndo(): void;
+  title?: string;
+  backLabel?: string;
+  undoLabel?: string;
 }) {
   const total = props.doneToday + props.remaining;
   const n = props.doneToday + 1;
@@ -38,7 +41,7 @@ export function ReviewHeader(props: {
       <div className="-mx-4 -mt-8 flex items-center justify-between">
         <button
           type="button"
-          aria-label="End session"
+          aria-label={props.backLabel ?? 'End session'}
           onClick={props.onBack}
           className={ICON_BUTTON}
         >
@@ -46,7 +49,7 @@ export function ReviewHeader(props: {
         </button>
         <button
           type="button"
-          aria-label="Undo last grade"
+          aria-label={props.undoLabel ?? 'Undo last grade'}
           disabled={!props.canUndo}
           onClick={props.onUndo}
           className={ICON_BUTTON}
@@ -60,7 +63,7 @@ export function ReviewHeader(props: {
       <div className="flex flex-col gap-3 pt-0.5">
         <div className="flex items-baseline justify-between">
           <h1 className="text-[24px] font-extrabold tracking-[-0.02em] text-header-text">
-            Daily review
+            {props.title ?? 'Daily review'}
           </h1>
           {total > 0 && (
             <span className="text-[14px] font-bold text-header-muted">
