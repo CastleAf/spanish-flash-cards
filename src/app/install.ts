@@ -21,6 +21,7 @@ export function isIosSafari(
   const ua = nav.userAgent;
   if (IN_APP_BROWSERS.test(ua)) return false;
   return (
-    /iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && nav.maxTouchPoints > 1)
+    /iPhone|iPad|iPod/.test(ua) ||
+    (/Macintosh/.test(ua) && nav.maxTouchPoints > 1)
   );
 }
