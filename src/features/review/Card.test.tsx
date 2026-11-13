@@ -322,3 +322,8 @@ it('card.css: enter fill is backwards, perspective sits on the mover, reduced mo
   expect(css).toMatch(/\.card-mover \{[^}]*perspective: 1600px/);
   expect(css).toMatch(/reduce\) \{[^}]*\.card-speaker/);
 });
+
+it('the back face scrolls inside the card when its content is long', () => {
+  setup({ flipped: true });
+  expect(back()).toHaveClass('overflow-y-auto');
+});

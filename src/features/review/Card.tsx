@@ -236,7 +236,7 @@ export function Card(props: {
 
           <div
             data-testid="face-back"
-            className={`${faceClass} card-face-back gap-[18px]`}
+            className={`${faceClass} card-face-back gap-[18px] overflow-y-auto`}
             aria-hidden={!flipped}
             inert={!flipped}
           >

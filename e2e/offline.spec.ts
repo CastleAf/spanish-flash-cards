@@ -6,7 +6,7 @@ test('works offline after the first visit, including deep links and the manifest
 }) => {
   const heading = page.getByRole('heading', {
     level: 1,
-    name: 'Spanish Flash Cards',
+    name: 'Today',
   });
   await page.goto('/');
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);

@@ -1,6 +1,6 @@
 # Spanish Flash Cards — Plan
 
-> Status: **Phase 2a done** · Last updated: 2026-11-12
+> Status: **Phase 2b done** · Last updated: 2026-11-13
 > Owner: CastleAf · Repo: `CastleAf/spanish-flash-cards`
 
 A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
@@ -43,7 +43,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 - **"I already know this" and manual mark-known** are word-level: one event per direction, both with the same time. Each card is pushed 180 days out. Marking known doesn't use up the new-card budget. A later `Again` clears the mark.
 - **Daily queue order:**
   1. Due reviews, most overdue first: Review-state cards due before the next 04:00, plus (re)learning cards due now.
-  2. New cards in frequency order (ES→EN before EN→ES at equal rank), capped at new-per-day minus the cards introduced today.
+  2. New cards in frequency order (ES→EN before EN→ES at equal rank), capped per direction: new ES→EN cards at new-per-day minus ES→EN cards introduced today, and new EN→ES cards likewise.
   3. (Re)learning cards due later today, soonest first, so "it comes back later today" holds and the session can finish in one sitting.
 
   Then siblings are buried: a card is dropped if its sibling has a live review today or appears earlier in the queue. Suspended cards and cards whose word was retired are skipped. Max reviews (when set) caps the Review-state cards of part 1 (never the (re)learning cards due now), minus the reviews already done today. A card reviewed today counts toward the cap unless it was introduced today.
@@ -309,7 +309,12 @@ Split in two plans (2026-11-11):
 ### Phase 2 — MVP: core loop (first real daily use)
 Split in three plans (2026-11-12):
 - **2a — Core (✅ done):** a UI-free study core on branch `phase-2a-core`: `src/domain/` (types, ids, study day, settings, scheduler, replay, status, session), `src/db/` (Dexie, atomic `appendEvents`, undo, the daily-session query) and the word loader. Dependencies added: `ts-fsrs` 6.0.0 (exact), `dexie`, `fake-indexeddb` (dev). It changes nothing visible except the audio cache header check.
-- **2b — Review:** card UI (flip, swipe left/right/up, undo, audio with autoplay + replay + slow, example, gender/POS), "I already know this", the placement sort UI, the Today screen with a Done summary, and deleting `public/audio-check.html`.
+- **2b — Review (✅ done):** card UI (flip, swipe left/right/up, undo, audio with autoplay + replay + slow, example, gender/POS), "I already know this", the placement sort UI, the Today screen with a Done summary, and deleting `public/audio-check.html`.
+  - Manual iPhone checks still to do (Playwright's Windows WebKit cannot cover them):
+    - offline playback in the installed app after a force-quit;
+    - the card flip shows only the front or back (Playwright's Windows WebKit mis-renders it);
+    - swipe feel and thresholds;
+    - the layout on the SE-size screen with its 20 px top inset.
 - **2c — Word list and settings:** word list with search, filters, statuses, leech flag and a detail page; settings; export/import; the iOS install sheet; `storage.persist()`.
 
 In the MVP: the F7 leech flag and the placement sort (§8 item 1). Moved out: the F30 backup reminder (Phase 4) and "Report a problem" (Phase 5).
@@ -320,13 +325,13 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 #### Carried over into Phase 2 (raise these when planning it)
 **Audio, verified in production on 2026-11-12:**
 - ✅ Done in Phase 2a: a missing `/audio/*.mp3` returns `200 text/html` (Cloudflare's SPA fallback), and the Workbox audio route accepted any 200. `cacheableResponse` in `vite.config.ts` now requires `headers: { 'content-type': 'audio/mpeg' }`.
-- **For 2b:** `cache.add()` stores any 2xx response, including the SPA's HTML fallback for a missing clip. The player must check `content-type: audio/mpeg` before caching, so it uses `fetch` + `cache.put`, not `cache.add()`.
-- **For 2b:** run undo calls one at a time. Overlapping `undoLast` calls target the same action.
-- **For 2b:** serialise grade calls too (a double tap otherwise grades twice): ignore a second grade until the first `gradeCard` resolves.
-- **For 2b:** rebuild the `ActionContext` after `saveSettings`.
-- Cloudflare static assets ignore `Range` and always return 200. Playback works only because the service worker answers ranges from its cache. The player must therefore store the whole file first with `fetch`, a `content-type: audio/mpeg` check and `(await caches.open('audio')).put(url, response)` (awaited, so playback doesn't race the cache write), and call `play()` synchronously inside the tap when the clip is cached, catching and showing any rejection. See `public/audio-check.html` and spec `docs/superpowers/specs/2026-11-12-phase-1b-audio-design.md` §5.1.
-- Delete `public/audio-check.html` once the card UI plays audio. The audio route and the word-JSON precache stay.
-- Retest offline playback in the **installed** Home Screen app. Phase 1b only tested Safari, and an installed app's storage is separate from Safari's.
+- ✅ Done in 2b: `cache.add()` stores any 2xx response, including the SPA's HTML fallback for a missing clip. The player must check `content-type: audio/mpeg` before caching, so it uses `fetch` + `cache.put`, not `cache.add()`.
+- ✅ Done in 2b: run undo calls one at a time. Overlapping `undoLast` calls target the same action.
+- ✅ Done in 2b: serialise grade calls too (a double tap otherwise grades twice): ignore a second grade until the first `gradeCard` resolves.
+- **For 2c:** rebuild the `ActionContext` after `saveSettings` (2b has no settings UI).
+- Cloudflare static assets ignore `Range` and always return 200. Playback works only because the service worker answers ranges from its cache. The player must therefore store the whole file first with `fetch`, a `content-type: audio/mpeg` check and `(await caches.open('audio')).put(url, response)` (awaited, so playback doesn't race the cache write), and call `play()` synchronously inside the tap when the clip is cached, catching and showing any rejection. See spec `docs/superpowers/specs/2026-11-12-phase-1b-audio-design.md` §5.1.
+- ✅ Done in 2b: deleted `public/audio-check.html`. The audio route and the word-JSON precache stay.
+- Manual step, still open: retest offline playback in the **installed** Home Screen app. Phase 1b only tested Safari, and an installed app's storage is separate from Safari's.
 
 **Deferred audio-pipeline minors** (from the Phase 1b review; fix only if wanted):
 - ✅ Done in Phase 2a: `public/audio/*.tmp` is now git-ignored.
@@ -411,6 +416,6 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 ## 11. Open questions (non-blocking)
 - ~~What's your current Spanish level?~~ Resolved 2026-11-12: the placement sort is in the MVP.
 - ~~Your preferred TTS voice?~~ Resolved 2026-11-12: Elvira (`es-ES-ElviraNeural`), one voice for words and examples.
-- **New-card cadence (decide before planning 2b).** Unlocked EN→ES cards of earlier words sort ahead of new ES→EN cards and share the `newPerDay` budget, so a learner who grades everything Good gets 10 new ES→EN words on odd days and 0 on even days. Options: a separate budget per direction, a budget counted in words, or interleaving the two directions.
+- ~~New-card cadence.~~ Resolved 2026-11-12: a separate budget per direction, same number. (Unlocked EN→ES cards of earlier words used to share the `newPerDay` budget, which gave 10 new ES→EN words on odd days and 0 on even days.)
 - The app name/branding for the public version ("Spanish Flash Cards" for now).
 - ~~Do you want CEFR levels and topics visible on the front of the card, or only on the back?~~ Resolved by the visual spec: a level chip on the front.
