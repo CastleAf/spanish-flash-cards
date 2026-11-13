@@ -316,6 +316,7 @@ Split in three plans (2026-11-12):
     - swipe feel and thresholds;
     - the layout on the SE-size screen with its 20 px top inset.
     - autoplay works on first launch and on a day whose first card is EN→ES.
+  - **Known bug (backlog, fix before the Phase 2 week-long check), found 2026-11-13 on the iPhone:** in airplane mode, the example-sentence speaker on the back of the card shows "Audio unavailable", while the word's own audio plays fine; online, both work. Check first whether the review screen's prefetch really caches the example clips (it covers only the first 50 queue items), and note that the placement screen prefetches word clips only.
 - **2c — Word list and settings:** word list with search, filters, statuses, leech flag and a detail page; settings; export/import; the iOS install sheet; `storage.persist()`.
 
 In the MVP: the F7 leech flag and the placement sort (§8 item 1). Moved out: the F30 backup reminder (Phase 4) and "Report a problem" (Phase 5).
