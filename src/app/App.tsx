@@ -3,6 +3,7 @@ import PlacementScreen from '../features/placement/PlacementScreen';
 import ReviewScreen from '../features/review/ReviewScreen';
 import TodayScreen from '../features/today/TodayScreen';
 import WordsScreen from '../features/words/WordsScreen';
+import WordDetailScreen from '../features/words/WordDetailScreen';
 import type { AppData } from './appData';
 import { AppDataProvider } from './AppDataProvider';
 
@@ -13,7 +14,7 @@ export function AppRoutes() {
       <Route path="/review" element={<ReviewScreen />} />
       <Route path="/placement" element={<PlacementScreen />} />
       <Route path="/words" element={<WordsScreen />} />
-      <Route path="/words/:id" element={<Navigate to="/" replace />} />
+      <Route path="/words/:id" element={<WordDetailScreen />} />
       <Route path="/settings" element={<Navigate to="/" replace />} />
       <Route path="*" element={<Navigate to="/" />} />
     </Routes>

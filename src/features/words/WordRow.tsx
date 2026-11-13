@@ -1,16 +1,7 @@
 import { Link } from 'react-router';
 import type { CardStatus } from '../../domain/status';
+import { STATUS_PILL } from './statusPill';
 import type { Word } from '../../domain/types';
-
-const PILL: Record<CardStatus, { label: string; look: string }> = {
-  known: { label: 'Known', look: 'bg-primary-soft text-primary' },
-  learning: { label: 'Learning', look: 'bg-accent-soft text-accent-deep' },
-  new: { label: 'New', look: 'text-muted ring-1 ring-line ring-inset' },
-  suspended: {
-    label: 'Suspended',
-    look: 'text-muted ring-1 ring-line ring-inset',
-  },
-};
 
 export function WordRow({
   word,
@@ -23,7 +14,7 @@ export function WordRow({
   leech: boolean;
   href: string;
 }) {
-  const pill = PILL[status];
+  const pill = STATUS_PILL[status];
   return (
     <Link
       to={href}
