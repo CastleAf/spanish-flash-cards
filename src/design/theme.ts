@@ -37,6 +37,20 @@ export function safeLocalStorage(): Storage | null {
   }
 }
 
+export function setThemePreference(
+  pref: ThemePreference,
+  storage: Pick<Storage, 'setItem'> | null,
+  root: HTMLElement,
+  media: Pick<MediaQueryList, 'matches'>,
+): void {
+  try {
+    storage?.setItem(THEME_STORAGE_KEY, pref);
+  } catch {
+    // storage unavailable: still apply for this session
+  }
+  root.dataset.theme = resolveTheme(pref, media.matches);
+}
+
 export function startThemeSync(
   root: HTMLElement,
   storage: ThemeStorage | null,

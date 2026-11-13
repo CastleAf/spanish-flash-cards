@@ -6,6 +6,9 @@ export interface AudioPlayer {
   ensureCached(url: string): Promise<boolean>;
   play(url: string, opts?: { slow?: boolean }): Promise<void>;
   prefetch(urls: readonly string[]): void;
+  isCached(url: string): boolean;
+  /** How many of `urls` are known to be in the cache (in-memory set). */
+  cachedCount(urls: readonly string[]): number;
   /** Call inside a tap: lets later, effect-driven play() calls through on iOS. Silent. */
   unlock(): void;
 }
@@ -101,6 +104,10 @@ export function createAudioPlayer(
     for (let i = 0; i < PREFETCH_CONCURRENCY; i++) void worker();
   }
 
+  const isCached = (url: string) => cached.has(pathOf(url));
+  const cachedCount = (urls: readonly string[]) =>
+    new Set(urls.filter(isCached)).size;
+
   function unlock(): void {
     // No source, so nothing is heard. Called inside a tap, play() still lifts
     // WebKit's user-gesture restriction on the element. Its promise rejects, or
@@ -112,5 +119,5 @@ export function createAudioPlayer(
     audio.play().catch(() => {});
   }
 
-  return { ensureCached, play, prefetch, unlock };
+  return { ensureCached, play, prefetch, isCached, cachedCount, unlock };
 }

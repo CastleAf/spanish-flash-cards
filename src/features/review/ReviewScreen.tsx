@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Navigate, useLocation, useNavigate } from 'react-router';
-import { useAppData } from '../../app/AppDataProvider';
+import { useAppData } from '../../app/useAppData';
 import { clipUrl, type AudioPlayer } from '../../audio/player';
 import type { QueueItem } from '../../domain/session';
 import { Card, type CardExit } from './Card';

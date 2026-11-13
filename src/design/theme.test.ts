@@ -4,6 +4,7 @@ import {
   THEME_STORAGE_KEY,
   readThemePreference,
   resolveTheme,
+  setThemePreference,
   startThemeSync,
 } from './theme';
 
@@ -81,4 +82,16 @@ test('index.html sets the theme in an inline script before the app bundle', () =
   expect(html.indexOf(THEME_STORAGE_KEY)).toBeLessThan(
     html.indexOf('<script type="module"'),
   );
+});
+
+test('setThemePreference stores and applies immediately', () => {
+  const root = document.createElement('html');
+  const setItem = vi.fn();
+  setThemePreference('dark', { setItem }, root, { matches: false });
+  expect(setItem).toHaveBeenCalledWith(THEME_STORAGE_KEY, 'dark');
+  expect(root.dataset.theme).toBe('dark');
+  setThemePreference('system', { setItem }, root, { matches: false });
+  expect(root.dataset.theme).toBe('light');
+  setThemePreference('dark', null, root, { matches: false });
+  expect(root.dataset.theme).toBe('dark');
 });

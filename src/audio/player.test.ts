@@ -180,3 +180,20 @@ describe('audio player', () => {
 
   it('clipUrl', () => expect(clipUrl('abc.mp3')).toBe('/audio/abc.mp3'));
 });
+
+describe('audio player cached set', () => {
+  it('cachedCount and isCached reflect clips cached in memory', async () => {
+    const store = new Map<string, Response>([['/audio/x.mp3', mpeg()]]);
+    const player = createAudioPlayer({
+      audio: { play: vi.fn() } as unknown as HTMLAudioElement,
+      fetchFn: async () => mpeg(),
+      cachesApi: fakeCaches(store),
+    });
+    await flush();
+    expect(player.isCached('/audio/x.mp3')).toBe(true);
+    expect(player.isCached('/audio/y.mp3')).toBe(false);
+    expect(player.cachedCount(['/audio/x.mp3', '/audio/y.mp3'])).toBe(1);
+    await player.ensureCached('/audio/y.mp3');
+    expect(player.cachedCount(['/audio/x.mp3', '/audio/y.mp3'])).toBe(2);
+  });
+});

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router';
-import { useAppData } from '../../app/AppDataProvider';
+import { useAppData } from '../../app/useAppData';
 import { clipUrl } from '../../audio/player';
 import { loadTodaySummary, type TodaySummary } from '../../db/dailySession';
 import { Button } from '../../ui/Button';

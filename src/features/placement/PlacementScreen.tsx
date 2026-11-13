@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router';
-import { useAppData } from '../../app/AppDataProvider';
+import { useAppData } from '../../app/useAppData';
 import { clipUrl } from '../../audio/player';
 import { markWordKnown, undoLast } from '../../db/actions';
 import { loadPlacementBatch } from '../../db/placement';

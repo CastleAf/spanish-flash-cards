@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { useAppData } from '../../app/AppDataProvider';
+import { useAppData } from '../../app/useAppData';
 import { gradeCard, markWordKnown, undoLast } from '../../db/actions';
 import { loadDailySession } from '../../db/dailySession';
 import type { QueueItem } from '../../domain/session';
