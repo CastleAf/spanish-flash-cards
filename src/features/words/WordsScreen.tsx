@@ -2,6 +2,7 @@ import {
   useCallback,
   useDeferredValue,
   useEffect,
+  useLayoutEffect,
   useMemo,
   useState,
 } from 'react';
@@ -82,10 +83,18 @@ function Chip({
   );
 }
 
+// Back to the list must land where it was left. The browser can't restore the
+// scroll while the list is empty, so the last loaded cards render at once
+// (and are reloaded behind them), and the scroll is saved per history entry.
+let lastLoaded: { db: unknown; cards: CardMap } | null = null;
+const scrollByKey = new Map<string, number>();
+
 export default function WordsScreen() {
   const { db, words } = useAppData();
   const [params, setParams] = useSearchParams();
-  const [cards, setCards] = useState<CardMap | null>(null);
+  const [cards, setCards] = useState<CardMap | null>(() =>
+    lastLoaded?.db === db ? lastLoaded.cards : null,
+  );
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const reload = useCallback(() => setAttempt((n) => n + 1), []);
@@ -96,6 +105,7 @@ export default function WordsScreen() {
     loadCardMap(db).then(
       (map) => {
         if (!current) return;
+        lastLoaded = { db, cards: map };
         setFailed(false);
         setCards(map);
       },
@@ -133,6 +143,16 @@ export default function WordsScreen() {
   }
   // Filtering 1,000 rows stays off the keystroke path.
   const query = useDeferredValue(text);
+
+  const ready = cards !== null;
+  useLayoutEffect(() => {
+    if (!ready) return;
+    const y = scrollByKey.get(location.key);
+    if (y !== undefined) window.scrollTo(0, y);
+    return () => {
+      scrollByKey.set(location.key, window.scrollY);
+    };
+  }, [location.key, ready]);
 
   const shown = useMemo(
     () =>

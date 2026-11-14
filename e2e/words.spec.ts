@@ -49,6 +49,32 @@ test('fast typing and a mid-word edit keep every character and the caret', async
   await expect(page).toHaveURL(/[?&]q=cancion/);
 });
 
+test('Back from a word restores the list scroll position', async ({ page }) => {
+  await page.goto('/words');
+  const rows = page.locator('main a[href^="/words/"]');
+  await rows.first().waitFor();
+  await page.evaluate(() => window.scrollTo(0, 6000));
+  await expect
+    .poll(() => page.evaluate(() => window.scrollY))
+    .toBeGreaterThan(5000);
+  const saved = await page.evaluate(() => window.scrollY);
+  // The first row fully inside the viewport, below the fold of the page.
+  const index = await page.evaluate(() =>
+    [
+      ...document.querySelectorAll<HTMLElement>('main a[href^="/words/"]'),
+    ].findIndex((a) => a.getBoundingClientRect().top > 100),
+  );
+  await rows.nth(index).click();
+  await expect(page.getByTestId('progress-row').first()).toBeVisible();
+  await page.goBack();
+  await expect(page.getByRole('heading', { name: 'Words' })).toBeVisible();
+  await expect
+    .poll(async () =>
+      Math.abs((await page.evaluate(() => window.scrollY)) - saved),
+    )
+    .toBeLessThanOrEqual(50);
+});
+
 test('mark known on the detail page, then Undo', async ({ page }) => {
   await page.goto('/words');
   await page.locator('main a[href^="/words/"]').first().click();
