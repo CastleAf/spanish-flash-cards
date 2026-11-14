@@ -326,8 +326,7 @@ Split in three plans (2026-11-12):
     - the storage line ("Storage kept by the browser" or the warning);
     - Save all audio (progress, Cancel, finishing);
     - offline example audio after the prefetch fix: review online, check "Audio saved for offline", then airplane mode;
-    - word-list scrolling smoothness;
-    - revisit the word-list status rule (2c spec).
+    - word-list scrolling smoothness.
 
 In the MVP: the F7 leech flag and the placement sort (§8 item 1). Moved out: the F30 backup reminder (Phase 4) and "Report a problem" (Phase 5).
 
