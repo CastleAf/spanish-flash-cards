@@ -1,5 +1,11 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
-import { useSearchParams } from 'react-router';
+import {
+  useCallback,
+  useDeferredValue,
+  useEffect,
+  useMemo,
+  useState,
+} from 'react';
+import { useLocation, useNavigationType, useSearchParams } from 'react-router';
 import { TOPICS, type Topic } from '../../../pipeline/taxonomy';
 import { useAppData } from '../../app/useAppData';
 import { loadCardMap } from '../../db/words';
@@ -111,7 +117,23 @@ export default function WordsScreen() {
   }, [reload]);
 
   const filter = readFilter(params);
-  const { query, status, level, topic } = filter;
+  const { status, level, topic } = filter;
+
+  // The input keeps its own text: the router updates the URL in a transition,
+  // so a value read back from it lags the keystrokes and React would revert
+  // the input. The text follows the URL only when the location changes from
+  // elsewhere (Back, Clear filters, a tab tap), never on our own replace.
+  const location = useLocation();
+  const navigationType = useNavigationType();
+  const [text, setText] = useState(filter.query);
+  const [seenKey, setSeenKey] = useState(location.key);
+  if (location.key !== seenKey) {
+    setSeenKey(location.key);
+    if (navigationType !== 'REPLACE') setText(filter.query);
+  }
+  // Filtering 1,000 rows stays off the keystroke path.
+  const query = useDeferredValue(text);
+
   const shown = useMemo(
     () =>
       cards ? filterWords(words, cards, { query, status, level, topic }) : [],
@@ -169,8 +191,11 @@ export default function WordsScreen() {
           type="search"
           aria-label="Search words"
           placeholder="Search Spanish or English"
-          value={params.get('q') ?? ''}
-          onChange={(e) => setParam('q', e.target.value, true)}
+          value={text}
+          onChange={(e) => {
+            setText(e.target.value);
+            setParam('q', e.target.value, true);
+          }}
           className="h-[52px] w-full rounded-control bg-surface pr-[18px] pl-12 text-[16px] text-ink shadow-raised placeholder:text-muted"
         />
         <svg

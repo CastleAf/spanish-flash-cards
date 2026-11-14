@@ -33,6 +33,22 @@ test('search "cancion" opens canción; Back restores the search', async ({
   await expect(search).toHaveValue('cancion');
 });
 
+test('fast typing and a mid-word edit keep every character and the caret', async ({
+  page,
+}) => {
+  await page.goto('/words');
+  await page.locator('main a[href^="/words/"]').first().waitFor();
+  const search = page.getByRole('searchbox', { name: 'Search words' });
+  await search.click();
+  await search.pressSequentially('cancon', { delay: 0 });
+  await search.press('ArrowLeft');
+  await search.press('ArrowLeft');
+  await search.press('i');
+  await expect(search).toHaveValue('cancion');
+  await expect(page.getByRole('link', { name: /canción/ })).toBeVisible();
+  await expect(page).toHaveURL(/[?&]q=cancion/);
+});
+
 test('mark known on the detail page, then Undo', async ({ page }) => {
   await page.goto('/words');
   await page.locator('main a[href^="/words/"]').first().click();
