@@ -235,12 +235,12 @@ export default function SettingsScreen() {
 
   return (
     <main className={SHELL}>
-      <HeaderBubble height={176}>
+      <HeaderBubble height={112}>
         <h1 className="text-[28px] leading-[1.1] font-extrabold tracking-[-0.02em] text-header-text">
           Settings
         </h1>
       </HeaderBubble>
-      <div className="mt-[34px] flex flex-col gap-2.5 px-4">
+      <div className="mt-[52px] flex flex-col gap-2.5 px-4">
         <h2 className={SECTION}>Study</h2>
         <div className={`${PANEL} px-[18px] py-1`}>
           <Row>

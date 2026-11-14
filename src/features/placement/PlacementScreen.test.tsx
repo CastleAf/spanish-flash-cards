@@ -170,6 +170,10 @@ it('shows the end panel with the count, and the empty message when no words are 
   await showing('palabra2');
   fireEvent.click(button(/Don't know/));
   expect(await screen.findByText('Marked 1 word as known.')).toBeVisible();
+  // A <button> shrinks to its text in block flow; the footer one must fill the row.
+  expect(
+    screen.getAllByRole('button', { name: 'Back to today' }).at(-1),
+  ).toHaveClass('w-full');
   fireEvent.click(
     screen.getAllByRole('button', { name: 'Back to today' }).at(-1)!,
   );

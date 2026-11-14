@@ -3,6 +3,49 @@ import { test, expect } from '@playwright/test';
 const tabs = (page: import('@playwright/test').Page) =>
   page.getByRole('navigation', { name: 'Main' });
 
+/** True when the point just inside the element's top edge hits the element itself. */
+const topIsUncovered = (loc: import('@playwright/test').Locator) =>
+  loc.evaluate((el) => {
+    const r = el.getBoundingClientRect();
+    const hit = document.elementFromPoint(r.left + r.width / 2, r.top + 3);
+    return !!hit && el.contains(hit);
+  });
+
+test('the header bubble covers neither the Words filter chips nor the first Settings card', async ({
+  page,
+}) => {
+  await page.goto('/words');
+  for (const name of ['All', 'New', 'Learning', 'Known'])
+    expect(
+      await topIsUncovered(
+        page
+          .getByRole('group', { name: 'Status' })
+          .getByRole('button', { name, exact: true }),
+      ),
+      name,
+    ).toBe(true);
+
+  await page.goto('/settings');
+  await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible();
+  expect(await topIsUncovered(page.getByText('New words per day'))).toBe(true);
+  expect(
+    await topIsUncovered(page.getByRole('heading', { name: 'Study' })),
+  ).toBe(true);
+});
+
+test('the tab bar is docked to the bottom edge, full width', async ({
+  page,
+}) => {
+  await page.goto('/words');
+  // The loading screen has its own tab bar; measure the loaded one.
+  await page.locator('main a[href^="/words/"]').first().waitFor();
+  const box = await tabs(page).boundingBox();
+  const vp = page.viewportSize()!;
+  expect(box!.x).toBe(0);
+  expect(box!.width).toBe(vp.width);
+  expect(Math.round(box!.y + box!.height)).toBe(vp.height);
+});
+
 test('tabs move between Today, Words and Settings', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { name: 'Today' })).toBeVisible();

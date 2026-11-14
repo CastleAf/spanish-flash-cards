@@ -213,7 +213,11 @@ export default function PlacementScreen() {
             </p>
           )}
           {finished ? (
-            <Button variant="primary" onClick={() => navigate('/')}>
+            <Button
+              variant="primary"
+              onClick={() => navigate('/')}
+              className="w-full"
+            >
               Back to today
             </Button>
           ) : (

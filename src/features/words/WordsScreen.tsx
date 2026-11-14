@@ -236,7 +236,7 @@ export default function WordsScreen() {
       <div
         role="group"
         aria-label="Status"
-        className="mt-4 flex gap-2 overflow-x-auto px-6 [scrollbar-width:none]"
+        className="mt-[44px] flex gap-2 overflow-x-auto px-6 [scrollbar-width:none]"
       >
         {STATUS_CHIPS.map((c) => (
           <Chip

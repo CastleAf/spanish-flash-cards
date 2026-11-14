@@ -140,7 +140,7 @@ All measurements are for the 390 × 844 reference viewport; the layout is fluid 
   - Known: `primary-soft` / `primary`.
   - Learning: `accent-soft` / `accent-deep`.
   - New: transparent with a `line` outline, `muted` text.
-- **Floating tab bar:** `surface`, radius 26, 16 px from the sides, 22 px + safe area from the bottom, `shadow-nav`. Tabs: Today, Words, Settings. Active tab: `primary-soft` background, `primary` icon and label (800).
+- **Tab bar:** docked to the bottom edge, full width (changed from floating on 2026-11-14 after iPhone use): `surface`, a `line` top border, 16 px side padding, the bottom safe area below the tabs. Tabs: Today, Words, Settings. Active tab: `primary-soft` background, `primary` icon and label (800).
 
 ### 3.3 Done for today
 

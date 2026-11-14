@@ -1,8 +1,8 @@
 import type { ReactNode } from 'react';
 import { NavLink } from 'react-router';
 
-// Bar 54 + padding 12 + offset 22, plus the safe area and breathing room.
-export const TAB_BAR_SPACE = 'pb-[calc(env(safe-area-inset-bottom)+110px)]';
+// Bar 54 + padding 12, plus the safe area and breathing room.
+export const TAB_BAR_SPACE = 'pb-[calc(env(safe-area-inset-bottom)+90px)]';
 
 const TABS: { to: string; label: string; end?: boolean; icon: ReactNode }[] = [
   {
@@ -38,7 +38,7 @@ export function TabBar() {
   return (
     <nav
       aria-label="Main"
-      className="fixed right-4 bottom-[calc(22px+env(safe-area-inset-bottom))] left-4 z-10 grid grid-cols-3 gap-1.5 rounded-nav bg-surface p-1.5 shadow-nav"
+      className="fixed inset-x-0 bottom-0 z-10 grid grid-cols-3 gap-1.5 border-t border-line bg-surface pt-1.5 pr-[calc(env(safe-area-inset-right)+16px)] pb-[calc(env(safe-area-inset-bottom)+6px)] pl-[calc(env(safe-area-inset-left)+16px)]"
     >
       {TABS.map(({ to, label, end, icon }) => (
         <NavLink

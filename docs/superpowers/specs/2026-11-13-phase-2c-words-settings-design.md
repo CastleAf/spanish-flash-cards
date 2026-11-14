@@ -50,7 +50,7 @@ What the user wants from each part, in their words where possible:
 | Export delivery | **Share sheet first, download as fallback:** `navigator.share({ files: [file] })` when `navigator.canShare({ files })` is true, otherwise an `<a download>` of a Blob URL. Reason: in an installed iOS app, plain downloads often open in an unhelpful preview. |
 | Import | **Merge by event ID:** add the events the phone lacks, then rebuild every affected card by replay, in one transaction. Importing the same file twice changes nothing. Settings and theme from the file are applied. |
 | Settings | Saved on every change and applied immediately. The app-level provider rebuilds the `ActionContext` (retention) and exposes the new settings to every screen. |
-| Navigation | A floating tab bar (Today · Words · Settings) on `/`, `/words`, `/words/:id` and `/settings`. It is hidden on `/review` and `/placement`. |
+| Navigation | A tab bar docked to the bottom edge (Today · Words · Settings) on `/`, `/words`, `/words/:id` and `/settings`. It is hidden on `/review` and `/placement`. |
 | Install help | An apricot banner on Today when running in iOS Safari outside the installed app. It opens a bottom sheet with three steps. The same sheet opens from Settings. |
 | Persistent storage | `navigator.storage.persist()` is called once at start-up if `persisted()` is false. Settings shows the result. |
 
@@ -70,7 +70,7 @@ What the user wants from each part, in their words where possible:
 Layout, sizes and copy follow the mockups. Tokens come from `src/design/tokens.css` only.
 
 ### 5.1 Tab bar (visual spec §3.2)
-- **Container:** `surface`, radius 26, 16 px from the sides, 22 px plus the bottom safe area from the bottom, `shadow-nav`.
+- **Container:** docked to the bottom edge, full width (changed from floating on 2026-11-14): `surface`, a `line` top border, 16 px side padding, the bottom safe area below the tabs.
 - **Tabs:** Today, Words, Settings, with icons as in the mockups. The active tab is `primary-soft` with `primary` and 800 weight, plus `aria-current="page"`.
 - **Space:** screens with the tab bar reserve bottom padding so content never sits under it.
 - **Today:** gains the tab bar too.
