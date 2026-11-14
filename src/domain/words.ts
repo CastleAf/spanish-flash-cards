@@ -50,7 +50,11 @@ export function matchesQuery(word: Word, query: string): boolean {
     ...(word.forms?.fem ? [word.forms.fem] : []),
     ...word.en,
   ].map(normalizeForSearch);
-  return targets.some((t) => t.startsWith(q) || t.includes(' ' + q));
+  // A word starts the target or follows a space, slash, opening bracket or hyphen.
+  const start = new RegExp(
+    '(^|[\\s/(\\-])' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
+  );
+  return targets.some((t) => start.test(t));
 }
 
 export function filterWords(

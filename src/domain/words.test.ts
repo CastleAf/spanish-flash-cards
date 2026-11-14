@@ -92,6 +92,18 @@ describe('matchesQuery', () => {
     expect(matchesQuery(coger, 'catch')).toBe(true);
     expect(matchesQuery(coger, 'atch')).toBe(false);
   });
+  it('a word starts after a slash, an opening bracket or a hyphen too', () => {
+    const he = makeWord('es', 9, { id: 'ser-v', en: ['he/she is'] });
+    const usted = makeWord('usted', 10, { en: ['you (formal)'] });
+    const famous = makeWord('conocido', 11, { en: ['well-known'] });
+    expect(matchesQuery(he, 'she')).toBe(true);
+    expect(matchesQuery(he, 'he/she')).toBe(true);
+    expect(matchesQuery(usted, 'formal')).toBe(true);
+    expect(matchesQuery(usted, 'you (f')).toBe(true);
+    expect(matchesQuery(famous, 'known')).toBe(true);
+    expect(matchesQuery(famous, 'nown')).toBe(false);
+    expect(matchesQuery(cancion, 'ancion')).toBe(false);
+  });
 });
 
 describe('filterWords', () => {
