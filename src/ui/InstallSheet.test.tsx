@@ -31,18 +31,19 @@ it('InstallSheet traps focus, closes on Got it, scrim and Escape, and returns fo
     name: 'Add to your Home Screen',
   });
   expect(dialog).toHaveAttribute('aria-modal', 'true');
-  expect(dialog.contains(document.activeElement)).toBe(true);
+  expect(
+    screen.getByRole('heading', { name: 'Add to your Home Screen' }),
+  ).toHaveFocus();
 
-  // Tab from the last control wraps to the first, Shift+Tab the other way.
+  // Got it is the only Tab stop, so it is both the first and the last:
+  // Tab and Shift+Tab both wrap onto it and never leave the sheet.
   const gotIt = screen.getByRole('button', { name: 'Got it' });
-  gotIt.focus();
-  fireEvent.keyDown(dialog, { key: 'Tab' });
-  expect(document.activeElement).not.toBe(gotIt);
-  expect(dialog.contains(document.activeElement)).toBe(true);
-  const first = document.activeElement as HTMLElement;
-  fireEvent.keyDown(dialog, { key: 'Tab', shiftKey: true });
-  expect(document.activeElement).toBe(gotIt);
-  expect(first).not.toBe(gotIt);
+  expect(fireEvent.keyDown(dialog, { key: 'Tab', shiftKey: true })).toBe(false);
+  expect(gotIt).toHaveFocus();
+  expect(fireEvent.keyDown(dialog, { key: 'Tab', shiftKey: true })).toBe(false);
+  expect(gotIt).toHaveFocus();
+  expect(fireEvent.keyDown(dialog, { key: 'Tab' })).toBe(false);
+  expect(gotIt).toHaveFocus();
 
   fireEvent.click(gotIt);
   expect(screen.queryByRole('dialog')).not.toBeInTheDocument();

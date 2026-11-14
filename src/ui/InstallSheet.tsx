@@ -1,5 +1,6 @@
-import { useEffect, useRef, type KeyboardEvent } from 'react';
+import { useRef } from 'react';
 import { createPortal } from 'react-dom';
+import { useModalFocus } from './useModalFocus';
 
 const STEPS = [
   {
@@ -20,46 +21,12 @@ export function InstallSheet({
   open: boolean;
   onClose(): void;
 }) {
+  return open ? <Sheet onClose={onClose} /> : null;
+}
+
+function Sheet({ onClose }: { onClose(): void }) {
   const dialogRef = useRef<HTMLDivElement>(null);
-  const headingRef = useRef<HTMLHeadingElement>(null);
-  const onCloseRef = useRef(onClose);
-  useEffect(() => {
-    onCloseRef.current = onClose;
-  });
-
-  useEffect(() => {
-    if (!open) return;
-    const opener = document.activeElement as HTMLElement | null;
-    headingRef.current?.focus();
-    const onKey = (e: globalThis.KeyboardEvent) => {
-      if (e.key === 'Escape') onCloseRef.current();
-    };
-    document.addEventListener('keydown', onKey);
-    return () => {
-      document.removeEventListener('keydown', onKey);
-      opener?.focus();
-    };
-  }, [open]);
-
-  if (!open) return null;
-
-  // Cycle Tab inside the dialog; the heading is focusable, so it is a stop.
-  const trap = (e: KeyboardEvent) => {
-    if (e.key !== 'Tab') return;
-    const stops =
-      dialogRef.current?.querySelectorAll<HTMLElement>('h2, button');
-    if (!stops?.length) return;
-    const first = stops[0]!;
-    const last = stops[stops.length - 1]!;
-    const active = document.activeElement;
-    if (e.shiftKey && active === first) {
-      e.preventDefault();
-      last.focus();
-    } else if (!e.shiftKey && active === last) {
-      e.preventDefault();
-      first.focus();
-    }
-  };
+  useModalFocus(dialogRef, onClose);
 
   return createPortal(
     <>
@@ -74,7 +41,6 @@ export function InstallSheet({
         role="dialog"
         aria-modal="true"
         aria-labelledby="install-title"
-        onKeyDown={trap}
         className="fixed right-0 bottom-0 left-0 z-30 flex flex-col gap-[18px] rounded-t-card bg-surface px-6 pt-3 pb-[calc(env(safe-area-inset-bottom)+34px)] shadow-card"
       >
         <span
@@ -84,7 +50,6 @@ export function InstallSheet({
         <div className="flex flex-col gap-1.5">
           <h2
             id="install-title"
-            ref={headingRef}
             tabIndex={-1}
             className="text-[22px] font-extrabold tracking-[-0.02em] outline-none"
           >

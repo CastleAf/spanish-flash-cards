@@ -1,61 +1,31 @@
-import { useEffect, useRef, type KeyboardEvent } from 'react';
+import { useRef } from 'react';
 import { createPortal } from 'react-dom';
+import { useModalFocus } from './useModalFocus';
 
-export function ConfirmDialog({
-  open,
-  title,
-  body,
-  confirmLabel,
-  onConfirm,
-  onCancel,
-}: {
-  open: boolean;
+interface DialogProps {
   title: string;
   body: string;
   confirmLabel: string;
   onConfirm(): void;
   onCancel(): void;
-}) {
+}
+
+export function ConfirmDialog({
+  open,
+  ...props
+}: DialogProps & { open: boolean }) {
+  return open ? <Dialog {...props} /> : null;
+}
+
+function Dialog({
+  title,
+  body,
+  confirmLabel,
+  onConfirm,
+  onCancel,
+}: DialogProps) {
   const dialogRef = useRef<HTMLDivElement>(null);
-  const headingRef = useRef<HTMLHeadingElement>(null);
-  const onCancelRef = useRef(onCancel);
-  useEffect(() => {
-    onCancelRef.current = onCancel;
-  });
-
-  useEffect(() => {
-    if (!open) return;
-    const opener = document.activeElement as HTMLElement | null;
-    headingRef.current?.focus();
-    const onKey = (e: globalThis.KeyboardEvent) => {
-      if (e.key === 'Escape') onCancelRef.current();
-    };
-    document.addEventListener('keydown', onKey);
-    return () => {
-      document.removeEventListener('keydown', onKey);
-      opener?.focus();
-    };
-  }, [open]);
-
-  if (!open) return null;
-
-  // Cycle Tab inside the dialog; the heading is focusable, so it is a stop.
-  const trap = (e: KeyboardEvent) => {
-    if (e.key !== 'Tab') return;
-    const stops =
-      dialogRef.current?.querySelectorAll<HTMLElement>('h2, button');
-    if (!stops?.length) return;
-    const first = stops[0]!;
-    const last = stops[stops.length - 1]!;
-    const active = document.activeElement;
-    if (e.shiftKey && active === first) {
-      e.preventDefault();
-      last.focus();
-    } else if (!e.shiftKey && active === last) {
-      e.preventDefault();
-      first.focus();
-    }
-  };
+  useModalFocus(dialogRef, onCancel);
 
   return createPortal(
     <>
@@ -70,13 +40,11 @@ export function ConfirmDialog({
         role="dialog"
         aria-modal="true"
         aria-labelledby="confirm-title"
-        onKeyDown={trap}
         className="fixed top-1/2 left-1/2 z-30 flex w-[calc(100%-48px)] max-w-sm -translate-x-1/2 -translate-y-1/2 flex-col gap-4 rounded-card bg-surface p-6 shadow-card"
       >
         <div className="flex flex-col gap-1.5">
           <h2
             id="confirm-title"
-            ref={headingRef}
             tabIndex={-1}
             className="text-[20px] font-extrabold tracking-[-0.02em] outline-none"
           >
