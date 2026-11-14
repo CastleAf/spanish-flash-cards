@@ -1,6 +1,6 @@
 # Spanish Flash Cards — Plan
 
-> Status: **Phase 2c done** · Last updated: 2026-11-13
+> Status: **Phase 2c done** · Last updated: 2026-11-14
 > Owner: CastleAf · Repo: `CastleAf/spanish-flash-cards`
 
 A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
@@ -120,6 +120,10 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
   - a curated list of which lemmas get extra senses;
   - an enrichment pass for them;
   - a word-list/detail view that groups the senses under one word.
+- **Help: how swiping works** (after all phases are done; added 2026-11-14). A short intro to the gestures, available from a Help entry and possibly shown once before the first review:
+  - **Review:** swipe right = knew it (`Good`), left = forgot (`Again`; the card flips to show the answer), up = too easy (`Easy`); tap to flip; Undo reverts the last grade; the buttons below the card do the same as the swipes.
+  - **Skip words I know:** right = I know it (marked known), left = don't know (stays new).
+  - Mentions that cards can be graded from the front without flipping (F3).
 
 ---
 
