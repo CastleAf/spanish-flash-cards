@@ -1,6 +1,6 @@
 # Phase 2c: Words, Settings and Data — Design
 
-> Status: **Design approved in conversation, spec under review** · 2026-11-13
+> Status: **Approved; implemented on branch phase-2c-words-settings** · 2026-11-14
 > Implements: `PLAN.md` §7 Phase 2, plan **2c**: word list (F13–F15, F7 leech flag), settings (F29), export/import (F30, without the reminder), the iOS install sheet (N3), `storage.persist()` (N4). It also covers the 2c follow-ups in PLAN §7 (rebuild the `ActionContext` after a settings change; the offline example-audio bug).
 > Builds on: Phase 2a (`src/domain/`, `src/db/`) and 2b (`src/app/`, `src/features/`, `src/ui/`, `src/audio/player.ts`). Visual spec: `docs/superpowers/specs/2026-11-11-visual-design-design.md`.
 > Mockups: https://claude.ai/artifact/WRE2azvjqiRWwbwJjYfbhG, row **G · Pizarra viva**: `G-List2c`, `G-WordDetail`, `G-Settings`, `G-Install`.
@@ -169,6 +169,9 @@ Layout, sizes and copy follow the mockups. Tokens come from `src/design/tokens.c
 - **`recentAnswers(events, limit)`:** builds the detail page's history list from live events, per §5.3.
 
 ### 6.2 Database (`src/db/`)
+
+Implemented names: `loadCardMap` (for `loadWordListState`), `parseBackup` + `mergeBackupEvents` (for `importProgress`), `exportProgress(db, deviceId, theme, now)`.
+
 - **`loadWordListState(db)`:** returns all `CardState` rows. It is one read; filtering happens in memory.
 - **`loadWordDetail(db, wordId)`:** returns both cards' `CardState` and the events of both card IDs.
 - **`exportProgress(db, now)`:** returns the export object (§7).
