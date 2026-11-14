@@ -133,6 +133,8 @@ All measurements are for the 390 × 844 reference viewport; the layout is fluid 
 - **Header bubble** (height 182 + top safe area) **encloses the search field**:
   - "Words" (28/800) left, "312 of 1,000 known" (14/700 `header-muted`) right.
   - Search field 52 px, `surface`, radius 18, `shadow-raised`, search icon in `primary`, sitting inside the bubble with ~29 px of header colour below it.
+- **Second chip row** (topics, 32 px chips, small text) and a **Level ▾** chip at the end of the status row (a native select behind a chip; shows the level when set, in the selected style).
+- **Leech tag:** an outlined `accent-deep` "Leech" tag beside the status pill.
 - **Filter chips** below the bubble (16 px gap): 36 px, fully round. Selected: `primary` / `on-primary` + `shadow-primary`; others: `surface` + `shadow-chip`. The row **scrolls horizontally with no visible scrollbar**.
 - **List panel:** `surface`, top corners 24, `shadow-raised`, 16 px side margin. Rows 60 px: article (`muted`, 500) + lemma (17/700), English gloss (13 `muted`) below; status pill right:
   - Known: `primary-soft` / `primary`.
@@ -151,7 +153,9 @@ All measurements are for the 390 × 844 reference viewport; the layout is fluid 
 
 Today and the placement sort are designed in the mockups (`G-Today`, `G-Placement`). Until Phases 3 and 4, Done drops the streak panel and Keep practicing (`G-Done2b`).
 
-Settings, word detail, practice modes, stats and grammar are designed later **from these tokens and components**, without new colours, radii or shadows unless this spec is amended.
+Designed in 2c: the word list with its second chip row (`G-List2c`), the word detail (`G-WordDetail`), Settings (`G-Settings`) and the install banner and sheet (`G-Install`).
+
+Practice modes, stats and grammar are designed later **from these tokens and components**, without new colours, radii or shadows unless this spec is amended.
 
 ## 4. Interaction and motion
 

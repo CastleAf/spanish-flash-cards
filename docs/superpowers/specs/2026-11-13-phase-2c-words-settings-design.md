@@ -245,7 +245,7 @@ Layout, sizes and copy follow the mockups. Tokens come from `src/design/tokens.c
 ## 9. Error handling
 - **Word list:** a load failure shows "Couldn't load your progress." with Retry. The word data itself is already loaded by the provider.
 - **Detail actions:** a failed write shows "Couldn't save. Try again." inline, with the buttons re-enabled (same copy as review).
-- **Export failure** (share rejected for a reason other than cancel, or Blob creation failing): "Couldn't export. Try again."
+- **Export failure** (Blob creation failing): "Couldn't export. Try again." A share error other than a cancel falls back to a download (changed in implementation, 2026-11-13).
 - **Import:** see §7. A failure inside the transaction writes nothing.
 - **Persistence APIs missing:** this counts as "not persisted", with no error.
 

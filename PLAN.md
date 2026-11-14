@@ -1,6 +1,6 @@
 # Spanish Flash Cards — Plan
 
-> Status: **Phase 2b done** · Last updated: 2026-11-13
+> Status: **Phase 2c done** · Last updated: 2026-11-13
 > Owner: CastleAf · Repo: `CastleAf/spanish-flash-cards`
 
 A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
@@ -317,8 +317,17 @@ Split in three plans (2026-11-12):
     - swipe feel and thresholds;
     - the layout on the SE-size screen with its 20 px top inset.
     - autoplay works on first launch and on a day whose first card is EN→ES.
-  - **Known bug (backlog, fix before the Phase 2 week-long check), found 2026-11-13 on the iPhone:** in airplane mode, the example-sentence speaker on the back of the card shows "Audio unavailable", while the word's own audio plays fine; online, both work. Check first whether the review screen's prefetch really caches the example clips (it covers only the first 50 queue items), and note that the placement screen prefetches word clips only.
-- **2c — Word list and settings:** word list with search, filters, statuses, leech flag and a detail page; settings; export/import; the iOS install sheet; `storage.persist()`.
+  - **Known bug, fixed in 2c (on-device check pending), found 2026-11-13 on the iPhone:** in airplane mode, the example-sentence speaker on the back of the card shows "Audio unavailable", while the word's own audio plays fine; online, both work. Check first whether the review screen's prefetch really caches the example clips (it covers only the first 50 queue items), and note that the placement screen prefetches word clips only. Task 9 changed the prefetch so example clips are cached too (see the 2c spec §8). The device check is still pending: review online, check "Audio saved for offline" on Settings, then go to airplane mode and play an example.
+- **2c — Word list and settings (✅ done):** word list with search, filters, statuses, leech flag and a detail page; settings; export/import; the iOS install sheet; `storage.persist()`.
+  - **2c manual checks on the iPhone (still to do):**
+    - share-sheet export to Files. iOS only allows the share sheet within a short window after the tap; if export opens a download preview instead, report it;
+    - import from Files;
+    - the install banner appears only in Safari, not in the installed app;
+    - the storage line ("Storage kept by the browser" or the warning);
+    - Save all audio (progress, Cancel, finishing);
+    - offline example audio after the prefetch fix: review online, check "Audio saved for offline", then airplane mode;
+    - word-list scrolling smoothness;
+    - revisit the word-list status rule (2c spec).
 
 In the MVP: the F7 leech flag and the placement sort (§8 item 1). Moved out: the F30 backup reminder (Phase 4) and "Report a problem" (Phase 5).
 
@@ -331,7 +340,7 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 - ✅ Done in 2b: `cache.add()` stores any 2xx response, including the SPA's HTML fallback for a missing clip. The player must check `content-type: audio/mpeg` before caching, so it uses `fetch` + `cache.put`, not `cache.add()`.
 - ✅ Done in 2b: run undo calls one at a time. Overlapping `undoLast` calls target the same action.
 - ✅ Done in 2b: serialise grade calls too (a double tap otherwise grades twice): ignore a second grade until the first `gradeCard` resolves.
-- **For 2c:** rebuild the `ActionContext` after `saveSettings` (2b has no settings UI).
+- ✅ Done in 2c: rebuild the `ActionContext` after `saveSettings` (2b has no settings UI).
 - Cloudflare static assets ignore `Range` and always return 200. Playback works only because the service worker answers ranges from its cache. The player must therefore store the whole file first with `fetch`, a `content-type: audio/mpeg` check and `(await caches.open('audio')).put(url, response)` (awaited, so playback doesn't race the cache write), and call `play()` synchronously inside the tap when the clip is cached, catching and showing any rejection. See spec `docs/superpowers/specs/2026-11-12-phase-1b-audio-design.md` §5.1.
 - ✅ Done in 2b: deleted `public/audio-check.html`. The audio route and the word-JSON precache stay.
 - Manual step, still open: retest offline playback in the **installed** Home Screen app. Phase 1b only tested Safari, and an installed app's storage is separate from Safari's.

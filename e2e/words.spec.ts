@@ -1,0 +1,90 @@
+import { test, expect } from '@playwright/test';
+
+const tabs = (page: import('@playwright/test').Page) =>
+  page.getByRole('navigation', { name: 'Main' });
+
+test('tabs move between Today, Words and Settings', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByRole('heading', { name: 'Today' })).toBeVisible();
+  await tabs(page).getByRole('link', { name: 'Words' }).click();
+  await expect(page).toHaveURL(/\/words$/);
+  await expect(page.getByRole('heading', { name: 'Words' })).toBeVisible();
+  await tabs(page).getByRole('link', { name: 'Settings' }).click();
+  await expect(page).toHaveURL(/\/settings$/);
+  await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible();
+  await tabs(page).getByRole('link', { name: 'Today' }).click();
+  await expect(page.getByRole('heading', { name: 'Today' })).toBeVisible();
+});
+
+test('search "cancion" opens canción; Back restores the search', async ({
+  page,
+}) => {
+  await page.goto('/words');
+  const search = page.getByRole('searchbox', { name: 'Search words' });
+  await search.fill('cancion');
+  await expect(page).toHaveURL(/[?&]q=cancion/);
+  await page.getByRole('link', { name: /canción/ }).click();
+  await expect(page).toHaveURL(/\/words\/canción-n|\/words\/canci%C3%B3n-n/);
+  await expect(page.getByRole('heading', { level: 1 })).toContainText(
+    'canción',
+  );
+  await page.getByRole('link', { name: 'Back to words' }).click();
+  await expect(page).toHaveURL(/\/words\?.*q=cancion/);
+  await expect(search).toHaveValue('cancion');
+});
+
+test('mark known on the detail page, then Undo', async ({ page }) => {
+  await page.goto('/words');
+  await page.locator('main a[href^="/words/"]').first().click();
+  const first = page.getByTestId('progress-row').first();
+  await expect(first).toContainText('Not started');
+  await page.getByRole('button', { name: 'Mark known' }).click();
+  await expect(page.getByRole('status')).toContainText('Marked as known.');
+  await expect(first).not.toContainText('Not started');
+  await page.getByRole('button', { name: 'Undo' }).click();
+  await expect(first).toContainText('Not started');
+});
+
+test.describe('smallest iPhone width', () => {
+  test.use({ viewport: { width: 320, height: 568 } });
+
+  const noXScroll = (page: import('@playwright/test').Page) =>
+    page.evaluate(
+      () =>
+        document.documentElement.scrollWidth -
+        document.documentElement.clientWidth,
+    );
+
+  test('no horizontal scroll at 320 px on Words, a word detail and Settings; the tab bar never covers the last row', async ({
+    page,
+  }) => {
+    await page.goto('/words');
+    await expect(page.getByRole('heading', { name: 'Words' })).toBeVisible();
+    await page.locator('main a[href^="/words/"]').first().waitFor();
+    expect(await noXScroll(page)).toBeLessThanOrEqual(0);
+
+    const { rowBottom, barTop } = await page.evaluate(async () => {
+      window.scrollTo(0, document.documentElement.scrollHeight);
+      await new Promise((r) => requestAnimationFrame(() => r(null)));
+      const rows = [
+        ...document.querySelectorAll<HTMLElement>('main a[href^="/words/"]'),
+      ];
+      return {
+        rowBottom: rows.at(-1)!.getBoundingClientRect().bottom,
+        barTop: document
+          .querySelector('nav[aria-label="Main"]')!
+          .getBoundingClientRect().top,
+      };
+    });
+    expect(rowBottom).toBeLessThanOrEqual(barTop);
+
+    await page.goto('/words');
+    await page.locator('main a[href^="/words/"]').first().click();
+    await expect(page.getByTestId('progress-row').first()).toBeVisible();
+    expect(await noXScroll(page)).toBeLessThanOrEqual(0);
+
+    await page.goto('/settings');
+    await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible();
+    expect(await noXScroll(page)).toBeLessThanOrEqual(0);
+  });
+});
