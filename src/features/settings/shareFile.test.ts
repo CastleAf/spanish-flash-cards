@@ -57,12 +57,22 @@ it('shareOrDownload prefers share, falls back to download, and maps AbortError t
   expect(one.a.click).toHaveBeenCalledOnce();
   expect(one.a.remove).toHaveBeenCalledOnce();
 
-  // no share support at all downloads, and the URL is revoked
-  const two = fakeDoc();
-  expect(await shareOrDownload(f, {} as Navigator, two.doc)).toBe('downloaded');
-  await vi.waitFor(() =>
-    expect(URL.revokeObjectURL).toHaveBeenCalledWith('blob:x'),
-  );
+  // no share support at all downloads, and the URL is revoked a minute later,
+  // so Safari can still load the download. This file touches no IndexedDB, so
+  // faking setTimeout here is safe.
+  vi.useFakeTimers({ toFake: ['setTimeout'] });
+  try {
+    const two = fakeDoc();
+    expect(await shareOrDownload(f, {} as Navigator, two.doc)).toBe(
+      'downloaded',
+    );
+    vi.advanceTimersByTime(59_999);
+    expect(URL.revokeObjectURL).not.toHaveBeenCalled();
+    vi.advanceTimersByTime(1);
+    expect(URL.revokeObjectURL).toHaveBeenCalledWith('blob:x');
+  } finally {
+    vi.useRealTimers();
+  }
 
   // canShare false downloads
   const three = fakeDoc();
