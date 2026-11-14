@@ -120,8 +120,18 @@ function Detail({
 
   const onPlay = (url: string, slow: boolean) => player.play(url, { slow });
 
+  const showNote = (next: { text: string; ids: string[] }) => {
+    setNote(next);
+    noteTimer.current = window.setTimeout(() => setNote(null), UNDO_MS);
+  };
+
   // Synchronous guard: undoEvents checks then writes, so a double tap must not reach it twice.
-  const run = async (write: () => Promise<string[]>, text: string | null) => {
+  // A failed Undo brings its note back (`restore`), so Undo can be tapped again.
+  const run = async (
+    write: () => Promise<string[]>,
+    text: string | null,
+    restore?: { text: string; ids: string[] },
+  ) => {
     if (guard.current) return;
     guard.current = true;
     setBusy(true);
@@ -132,12 +142,10 @@ function Detail({
       const ids = await write();
       // The write is done; a failed refresh is not a save error.
       await reload().catch(() => {});
-      if (text) {
-        setNote({ text, ids });
-        noteTimer.current = window.setTimeout(() => setNote(null), UNDO_MS);
-      }
+      if (text) showNote({ text, ids });
     } catch {
       setError(true);
+      if (restore) showNote(restore);
     } finally {
       guard.current = false;
       setBusy(false);
@@ -380,7 +388,7 @@ function Detail({
             type="button"
             disabled={busy}
             onClick={() =>
-              run(() => undoEvents(ctx, note.ids, new Date()), null)
+              run(() => undoEvents(ctx, note.ids, new Date()), null, note)
             }
             className="h-11 rounded-control px-4 text-[14px] font-bold text-primary disabled:opacity-50"
           >

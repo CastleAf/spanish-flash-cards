@@ -383,6 +383,27 @@ it('a failed write shows the save error and leaves the buttons usable', async ()
   expect(screen.getByRole('button', { name: 'Suspend' })).toBeEnabled();
 });
 
+it('a failed Undo shows the save error and keeps Undo, which works when tapped again', async () => {
+  const data = await testAppData({ words: WORDS });
+  renderDetail(data);
+  fireEvent.click(await screen.findByRole('button', { name: 'Mark known' }));
+  await screen.findByText('Marked as known.');
+  vi.spyOn(data.db, 'transaction').mockRejectedValueOnce(new Error('boom'));
+  fireEvent.click(screen.getByRole('button', { name: 'Undo' }));
+  expect(await screen.findByRole('alert')).toHaveTextContent(
+    "Couldn't save. Try again.",
+  );
+  expect(screen.getByText('Marked as known.')).toBeInTheDocument();
+  const undo = screen.getByRole('button', { name: 'Undo' });
+  await waitFor(() => expect(undo).toBeEnabled());
+  fireEvent.click(undo);
+  expect(
+    await screen.findByRole('button', { name: 'Mark known' }),
+  ).toBeInTheDocument();
+  expect(screen.queryByText('Marked as known.')).toBeNull();
+  expect(screen.queryByRole('alert')).toBeNull();
+});
+
 it('an unknown id shows "This word isn\'t in the word list." (Review Focus 2)', async () => {
   const data = await testAppData({ words: WORDS });
   renderDetail(data, '/words/retired-n?q=x');
