@@ -1,4 +1,5 @@
 import { TOPICS } from '../../../pipeline/taxonomy';
+import { LEVELS } from '../../domain/progress';
 import {
   NO_FILTER,
   type StatusFilter,
@@ -12,7 +13,6 @@ export const STATUS_CHIPS: { value: StatusFilter; label: string }[] = [
   { value: 'known', label: 'Known' },
   { value: 'leech', label: 'Leeches' },
 ];
-export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const;
 
 /** The Words filters, as kept in the URL of the list and of practice. */
 export function readFilter(params: URLSearchParams): WordFilter {

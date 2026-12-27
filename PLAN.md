@@ -1,6 +1,6 @@
 # Spanish Flash Cards — Plan
 
-> Status: **Phases 2 and 5a (5,000 words) done; Phase 3 (study modes) built; next: Phase 4** · Last updated: 2026-12-27
+> Status: **Phases 2 and 5a (5,000 words) done; Phases 3 (study modes) and 4 (progress) built; next: Phase 6** · Last updated: 2026-12-27
 > Owner: CastleAf · Repo: `CastleAf/spanish-flash-cards`
 
 A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
@@ -82,8 +82,8 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 - **F15** Manual actions: suspend, reset, mark as known.
 
 ### 2.4 Progress (Phase 4)
-- **F16** Daily goal (cards/day) with streak counting (one streak freeze per week, optional).
-- **F17** Stats: words known per CEFR level, a calendar heatmap, true retention, a 30-day review forecast, and time studied.
+- **F16** Daily goal (cards/day) with streak counting (one streak freeze per week, optional). As built: default 10 cards, every answered card counts (practice included), and each day is judged by the goal it had, so changing the goal never rewrites the streak. The freeze is automatic, one missed day per Monday–Sunday week, with a setting to turn it off. Shown on Today.
+- **F17** Stats: words known per CEFR level, a calendar heatmap, true retention, a 30-day review forecast, and time studied. As built: a Stats tab. True retention = the first review of a card on a day, for cards introduced on an earlier day, last 30 days. Time counts at most 1 minute per card. Everything is computed from the event log; nothing new is stored.
 - **F18** Daily reminder push notifications (Phase 7, which needs a backend; iOS requires the installed PWA).
 
 ### 2.5 Grammar (Phase 6)
@@ -103,7 +103,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 - **F28** Variant switch es-ES ↔ Latin American Spanish (vocabulary differences such as `ordenador/computadora` and `coche/carro`, *ustedes* instead of *vosotros*, and a seseo voice).
 
 ### 2.8 Settings and data
-- **F29** Settings: new/day, max reviews, retention, audio autoplay, typed daily review, accent strictness, required article, and theme (light/dark/system).
+- **F29** Settings: new/day, max reviews, retention, audio autoplay, daily goal, streak freeze, typed daily review, accent strictness, required article, and theme (light/dark/system).
 - **F30** Export/import all progress as a JSON file (the backup before sync exists). A reminder appears if no backup has been made in 14 days (the reminder is built in Phase 4; Phase 2 ships export/import only).
 
 ### 2.9 Backlog (ideas, not planned)
@@ -254,6 +254,8 @@ interface Settings {            // Dexie `meta` row `settings`
   typeInReview: boolean;        // default false
   strictAccents: boolean;       // default false
   requireArticle: boolean;      // default false
+  goals: { from: string; cards: number }[]; // daily goals by start day; default 10 cards, range 5–200
+  streakFreeze: boolean;        // default true
 }
 // The theme stays in localStorage (`sfc.theme`, read before paint).
 ```
@@ -377,8 +379,8 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 - ✅ Built 2026-12-27: topic/level practice (F9), endless practice (F8), typed answers (F10), multiple choice (F11), listening (F12).
 
 ### Phase 4 — Progress and motivation
-- Daily goal, streak, stats dashboard (per-level progress, heatmap, retention, forecast).
-- Backup reminder (F30): shown when no export has been made in 14 days. Moved here from Phase 2.
+- ✅ Built 2026-12-27: daily goal, streak, stats dashboard (per-level progress, heatmap, retention, forecast).
+- ✅ Built 2026-12-27: backup reminder (F30), on Today, shown when no export has been made in 14 days. Moved here from Phase 2.
 
 ### Phase 5 — Content scale-up
 - **5a (done 2026-12-27):** 1k → 5k lemmas through the pipeline, with audio, still served as static assets.

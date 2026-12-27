@@ -14,6 +14,7 @@ import { safeLocalStorage } from '../../design/theme';
 import { InstallSheet } from '../../ui/InstallSheet';
 import { StatPanel } from '../../ui/StatPanel';
 import { TAB_BAR_SPACE, TabBar } from '../../ui/TabBar';
+import { StreakPanel } from './StreakPanel';
 
 const SHELL = `flex min-h-dvh flex-col bg-bg pr-[env(safe-area-inset-right)] pl-[env(safe-area-inset-left)] text-ink ${TAB_BAR_SPACE}`;
 
@@ -167,47 +168,61 @@ export default function TodayScreen() {
             }
           />
         </div>
-        {!bannerHidden && isIosSafari() && !isStandalone() && (
-          <div className="mt-3.5 flex h-[52px] items-center rounded-control bg-accent-soft text-accent-deep">
-            <button
-              type="button"
-              onClick={() => setSheetOpen(true)}
-              className="flex h-full flex-1 items-center justify-between pr-2 pl-4 text-[14px] font-bold"
-            >
-              <span>Install the app for offline use</span>
-              <svg
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M9 6l6 6-6 6" />
-              </svg>
-            </button>
-            <button
-              type="button"
-              aria-label="Hide install tip"
-              onClick={() => {
-                try {
-                  safeLocalStorage()?.setItem(INSTALL_BANNER_KEY, '1');
-                } catch {
-                  // Hidden for this visit only.
-                }
-                setBannerHidden(true);
-              }}
-              className="flex size-11 flex-none items-center justify-center text-[20px] leading-none"
-            >
-              <span aria-hidden="true">×</span>
-            </button>
-          </div>
+        <StreakPanel refresh={loaded} />
+        {summary.backupDue && (
+          <button
+            type="button"
+            onClick={() => navigate('/settings')}
+            className="mt-3.5 min-h-[52px] rounded-control bg-accent-soft px-4 py-2 text-left text-[14px] font-bold text-accent-deep"
+          >
+            Back up your progress: export it in Settings
+          </button>
         )}
+        {/* One banner at a time, so Start review stays on screen. */}
+        {!summary.backupDue &&
+          !bannerHidden &&
+          isIosSafari() &&
+          !isStandalone() && (
+            <div className="mt-3.5 flex h-[52px] items-center rounded-control bg-accent-soft text-accent-deep">
+              <button
+                type="button"
+                onClick={() => setSheetOpen(true)}
+                className="flex h-full flex-1 items-center justify-between pr-2 pl-4 text-[14px] font-bold"
+              >
+                <span>Install the app for offline use</span>
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M9 6l6 6-6 6" />
+                </svg>
+              </button>
+              <button
+                type="button"
+                aria-label="Hide install tip"
+                onClick={() => {
+                  try {
+                    safeLocalStorage()?.setItem(INSTALL_BANNER_KEY, '1');
+                  } catch {
+                    // Hidden for this visit only.
+                  }
+                  setBannerHidden(true);
+                }}
+                className="flex size-11 flex-none items-center justify-center text-[20px] leading-none"
+              >
+                <span aria-hidden="true">×</span>
+              </button>
+            </div>
+          )}
         {isToday && (
-          <p className="mt-3.5 px-2 text-center text-[13px] leading-[1.45] text-muted">
+          <p className="my-3.5 px-2 text-center text-[13px] leading-[1.45] text-muted">
             Production cards ask for the Spanish, for words you have already
             learned.
           </p>

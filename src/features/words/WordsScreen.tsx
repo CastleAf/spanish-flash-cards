@@ -16,6 +16,7 @@ import {
 import { TOPICS, type Topic } from '../../../pipeline/taxonomy';
 import { useAppData } from '../../app/useAppData';
 import { loadCardMap } from '../../db/words';
+import { LEVELS } from '../../domain/progress';
 import {
   filterWords,
   isLeech,
@@ -26,7 +27,7 @@ import { Button } from '../../ui/Button';
 import { HeaderBubble } from '../../ui/HeaderBubble';
 import { TAB_BAR_SPACE, TabBar } from '../../ui/TabBar';
 import { TOPIC_LABELS } from '../review/labels';
-import { LEVELS, readFilter, STATUS_CHIPS } from './filterParams';
+import { readFilter, STATUS_CHIPS } from './filterParams';
 import { WordRow } from './WordRow';
 
 const SHELL = `flex min-h-dvh flex-col bg-bg pr-[env(safe-area-inset-right)] pl-[env(safe-area-inset-left)] text-ink ${TAB_BAR_SPACE}`;

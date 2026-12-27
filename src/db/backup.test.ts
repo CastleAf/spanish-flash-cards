@@ -1,6 +1,7 @@
 // @vitest-environment node
 import 'fake-indexeddb/auto';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { DEFAULT_SETTINGS } from '../domain/settings';
 import { createSchedulerPool, type SchedulerPool } from '../domain/scheduler';
 import type { ReviewLog } from '../domain/types';
 import {
@@ -13,6 +14,7 @@ import {
   backupFileName,
   exportProgress,
   getLastExportAt,
+  isBackupDue,
   markExported,
   mergeBackupEvents,
   parseBackup,
@@ -239,19 +241,22 @@ describe('backup', () => {
     expect(r.ok && r.backup.events[0]!.at).toBe('2026-11-13T09:00:00.000Z');
   });
 
+  it('a backup is due 14 days after the last one, or after the first answer', async () => {
+    const after = (days: number) => new Date(T0.getTime() + days * 86_400_000);
+    expect(await isBackupDue(ctx.db, T0)).toBe(false);
+    await gradeCard(ctx, { ...good }, T0);
+    expect(await isBackupDue(ctx.db, after(13))).toBe(false);
+    expect(await isBackupDue(ctx.db, after(14))).toBe(true);
+    await markExported(ctx.db, after(14));
+    expect(await isBackupDue(ctx.db, after(20))).toBe(false);
+    expect(await isBackupDue(ctx.db, after(28))).toBe(true);
+  });
+
   it('normalises missing settings instead of rejecting', () => {
     const r = parseBackup(
       '{"app":"spanish-flash-cards","format":1,"theme":"light","events":[]}',
     );
-    expect(r.ok && r.backup.settings).toEqual({
-      newPerDay: 10,
-      maxReviews: null,
-      retention: 0.9,
-      autoplay: true,
-      typeInReview: false,
-      strictAccents: false,
-      requireArticle: false,
-    });
+    expect(r.ok && r.backup.settings).toEqual(DEFAULT_SETTINGS);
   });
 
   it('a failure inside the merge writes nothing', async () => {

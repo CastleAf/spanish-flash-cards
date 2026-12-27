@@ -22,6 +22,11 @@ const TABS: { to: string; label: string; end?: boolean; icon: ReactNode }[] = [
     icon: <path d="M5 6h14M5 12h14M5 18h9" />,
   },
   {
+    to: '/stats',
+    label: 'Stats',
+    icon: <path d="M6 19v-6M12 19V5M18 19v-9" />,
+  },
+  {
     to: '/settings',
     label: 'Settings',
     icon: (
@@ -38,7 +43,7 @@ export function TabBar() {
   return (
     <nav
       aria-label="Main"
-      className="fixed inset-x-0 bottom-0 z-10 grid grid-cols-3 gap-1.5 border-t border-line bg-surface pt-1.5 pr-[calc(env(safe-area-inset-right)+16px)] pb-[calc(env(safe-area-inset-bottom)+6px)] pl-[calc(env(safe-area-inset-left)+16px)]"
+      className="fixed inset-x-0 bottom-0 z-10 grid grid-cols-4 gap-1.5 border-t border-line bg-surface pt-1.5 pr-[calc(env(safe-area-inset-right)+16px)] pb-[calc(env(safe-area-inset-bottom)+6px)] pl-[calc(env(safe-area-inset-left)+16px)]"
     >
       {TABS.map(({ to, label, end, icon }) => (
         <NavLink

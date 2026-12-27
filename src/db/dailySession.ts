@@ -7,6 +7,7 @@ import {
 } from '../domain/stats';
 import { studyDayStart } from '../domain/studyDay';
 import type { Word } from '../domain/types';
+import { isBackupDue } from './backup';
 import { getSettings, type AppDb } from './db';
 
 function readState(db: AppDb, now: Date) {
@@ -35,6 +36,7 @@ export interface TodaySummary {
   session: DailySession;
   stats: TodayStats;
   tomorrow: TomorrowPreview;
+  backupDue: boolean;
 }
 
 export async function loadTodaySummary(
@@ -47,5 +49,6 @@ export async function loadTodaySummary(
     session: buildDailySession({ words, cards, todayEvents, settings, now }),
     stats: todayStats({ cards, todayEvents, now }),
     tomorrow: tomorrowPreview({ words, cards, settings, now }),
+    backupDue: await isBackupDue(db, now),
   };
 }

@@ -344,3 +344,26 @@ it('Add to Home Screen opens the install sheet', async () => {
   fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
   expect(screen.queryByRole('dialog')).toBeNull();
 });
+
+it('the goal and answer switches save', async () => {
+  const data = await testAppData();
+  renderSettings(data);
+  fireEvent.click(await screen.findByLabelText('Higher daily goal'));
+  await waitFor(() =>
+    expect(screen.getByTestId('daily-goal')).toHaveTextContent('15'),
+  );
+  expect((await getSettings(data.db)).goals.map((g) => g.cards)).toEqual([
+    10, 15,
+  ]);
+  for (const [name, key, value] of [
+    ['Streak freeze', 'streakFreeze', false],
+    ['Type Spanish in daily review', 'typeInReview', true],
+    ['Strict accents', 'strictAccents', true],
+    ['Require the article', 'requireArticle', true],
+  ] as const) {
+    fireEvent.click(screen.getByRole('switch', { name }));
+    await waitFor(async () =>
+      expect((await getSettings(data.db))[key]).toBe(value),
+    );
+  }
+});

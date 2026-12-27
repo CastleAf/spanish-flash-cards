@@ -27,6 +27,18 @@ describe('normalizeSettings', () => {
       retention: 0.82,
     });
   });
+  it('goals: keeps valid ones in order, and always has one from the start', () => {
+    const late = { from: '2026-11-12T04:00:00.000Z', cards: 20 };
+    const first = { from: '', cards: 15 };
+    expect(normalizeSettings({ goals: [late, first] }).goals).toEqual([
+      first,
+      late,
+    ]);
+    expect(
+      normalizeSettings({ goals: [{ ...late, cards: 999 }, { from: 1 }, null] })
+        .goals,
+    ).toEqual([...DEFAULT_SETTINGS.goals, { ...late, cards: 200 }]);
+  });
   it('keeps null maxReviews (unlimited) and drops wrong types field by field', () => {
     expect(
       normalizeSettings({ maxReviews: null, newPerDay: 'x', autoplay: 'yes' }),

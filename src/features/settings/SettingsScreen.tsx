@@ -23,6 +23,7 @@ import {
   setThemePreference,
   type ThemePreference,
 } from '../../design/theme';
+import { withGoal } from '../../domain/progress';
 import type { Settings } from '../../domain/settings';
 import { HeaderBubble } from '../../ui/HeaderBubble';
 import { InstallSheet } from '../../ui/InstallSheet';
@@ -199,6 +200,10 @@ export default function SettingsScreen() {
     return () => el.removeEventListener('change', onChange);
   }, []);
 
+  const goal = settings.goals.at(-1)!.cards;
+  const setGoal = (cards: number) =>
+    void save({ goals: withGoal(settings.goals, cards, new Date()) });
+
   const retentionPct = retentionDraft ?? Math.round(settings.retention * 100);
 
   const pickTheme = (pref: ThemePreference) => {
@@ -372,6 +377,42 @@ export default function SettingsScreen() {
               Lower means fewer reviews; higher means stronger memory.
             </span>
           </div>
+          <Row>
+            <span className="flex flex-col">
+              <span className="text-[15px] font-bold">Daily goal</span>
+              <span className="text-[12px] text-muted">
+                Cards per day, practice included
+              </span>
+            </span>
+            <span className="flex items-center">
+              <StepButton
+                label="Lower daily goal"
+                disabled={goal <= 5}
+                onClick={() => setGoal(goal - 5)}
+              >
+                −
+              </StepButton>
+              <span
+                data-testid="daily-goal"
+                className="min-w-8 text-center text-[16px] font-extrabold"
+              >
+                {goal}
+              </span>
+              <StepButton
+                label="Higher daily goal"
+                disabled={goal >= 200}
+                onClick={() => setGoal(goal + 5)}
+              >
+                +
+              </StepButton>
+            </span>
+          </Row>
+          <SwitchRow
+            label="Streak freeze"
+            note="One missed day a week keeps your streak"
+            on={settings.streakFreeze}
+            onChange={(streakFreeze) => void save({ streakFreeze })}
+          />
           <SwitchRow
             label="Autoplay word audio"
             on={settings.autoplay}

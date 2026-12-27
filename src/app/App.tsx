@@ -3,6 +3,7 @@ import PlacementScreen from '../features/placement/PlacementScreen';
 import PracticeScreen from '../features/practice/PracticeScreen';
 import ReviewScreen from '../features/review/ReviewScreen';
 import SettingsScreen from '../features/settings/SettingsScreen';
+import StatsScreen from '../features/stats/StatsScreen';
 import TodayScreen from '../features/today/TodayScreen';
 import WordsScreen from '../features/words/WordsScreen';
 import WordDetailScreen from '../features/words/WordDetailScreen';
@@ -19,6 +20,7 @@ export function AppRoutes() {
       <Route path="/practice/endless" element={<PracticeScreen endless />} />
       <Route path="/words" element={<WordsScreen />} />
       <Route path="/words/:id" element={<WordDetailScreen />} />
+      <Route path="/stats" element={<StatsScreen />} />
       <Route path="/settings" element={<SettingsScreen />} />
       <Route path="*" element={<Navigate to="/" />} />
     </Routes>

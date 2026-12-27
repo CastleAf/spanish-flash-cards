@@ -1,3 +1,4 @@
+import { BACKUP_REMINDER_DAYS } from '../domain/constants';
 import { parseCardId } from '../domain/ids';
 import { normalizeSettings, type Settings } from '../domain/settings';
 import type { EventKind, Rating, ReviewLog, StudyMode } from '../domain/types';
@@ -189,6 +190,16 @@ export async function mergeBackupEvents(
 
 export async function markExported(db: AppDb, now: Date): Promise<void> {
   await db.meta.put({ key: 'lastExportAt', value: now.toISOString() });
+}
+
+/** No export in the last 14 days, counted from the first answer if there never was one. */
+export async function isBackupDue(db: AppDb, now: Date): Promise<boolean> {
+  const since =
+    (await getLastExportAt(db)) ?? (await db.events.orderBy('at').first())?.at;
+  return (
+    since !== undefined &&
+    now.getTime() - Date.parse(since) >= BACKUP_REMINDER_DAYS * 86_400_000
+  );
 }
 
 export async function getLastExportAt(db: AppDb): Promise<string | null> {
