@@ -432,3 +432,15 @@ it('a reset word reads New again', async () => {
   const rows = await screen.findAllByTestId('progress-row');
   expect(within(rows[0]!).getByText('New')).toBeInTheDocument();
 });
+
+it('Report a problem opens a prefilled GitHub issue for the word', async () => {
+  const data = await testAppData({ words: WORDS });
+  renderDetail(data);
+  const link = await screen.findByRole('link', { name: 'Report a problem' });
+  const url = new URL(link.getAttribute('href')!);
+  expect(url.origin + url.pathname).toBe(
+    'https://github.com/CastleAf/spanish-flash-cards/issues/new',
+  );
+  expect(url.searchParams.get('title')).toBe('Word problem: perro');
+  expect(url.searchParams.get('body')).toContain('perro-n');
+});

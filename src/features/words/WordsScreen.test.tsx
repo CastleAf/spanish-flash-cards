@@ -1,5 +1,6 @@
 import 'fake-indexeddb/auto';
 import {
+  act,
   cleanup,
   fireEvent,
   render,
@@ -8,6 +9,7 @@ import {
   within,
 } from '@testing-library/react';
 import { MemoryRouter, useLocation } from 'react-router';
+import { vi } from 'vitest';
 import WordsScreen from './WordsScreen';
 import { AppDataProvider } from '../../app/AppDataProvider';
 import type { AppData } from '../../app/appData';
@@ -202,4 +204,27 @@ it('Retry recovers after a failed progress load', async () => {
   fireEvent.click(screen.getByRole('button', { name: 'Retry' }));
   expect(await screen.findByText('1 of 5 known')).toBeInTheDocument();
   spy.mockRestore();
+});
+
+it('renders 100 rows first, and more when the end of the list comes near', async () => {
+  let nearEnd = () => {};
+  vi.stubGlobal(
+    'IntersectionObserver',
+    class {
+      constructor(cb: (entries: { isIntersecting: boolean }[]) => void) {
+        nearEnd = () => cb([{ isIntersecting: true }]);
+      }
+      observe() {}
+      disconnect() {}
+    },
+  );
+  const many = Array.from({ length: 150 }, (_, i) =>
+    makeWord(`palabra${i}`, i + 1),
+  );
+  renderWords(await testAppData({ words: many }));
+  await screen.findByText('palabra0');
+  expect(screen.queryByText('palabra100')).toBeNull();
+  act(() => nearEnd());
+  expect(screen.getByText('palabra149')).toBeInTheDocument();
+  vi.unstubAllGlobals();
 });

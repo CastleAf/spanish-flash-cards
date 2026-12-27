@@ -27,6 +27,15 @@ import { posLabel, TOPIC_LABELS } from '../review/labels';
 import { SAVE_ERROR } from '../review/useDailySession';
 import { STATUS_PILL } from './statusPill';
 
+/** A prefilled GitHub issue: the word only, never the learner's progress. */
+const reportUrl = (word: Word) =>
+  `https://github.com/CastleAf/spanish-flash-cards/issues/new?${new URLSearchParams(
+    {
+      title: `Word problem: ${word.lemma}`,
+      body: `Word: ${word.id}\nExample: ${word.example.es}\n\nWhat is wrong?\n`,
+    },
+  )}`;
+
 const SHELL = `flex min-h-dvh flex-col bg-bg pr-[env(safe-area-inset-right)] pl-[env(safe-area-inset-left)] text-ink ${TAB_BAR_SPACE}`;
 const UNDO_MS = 6000;
 const DIRECTION_SHORT = { 'es-en': 'ES→EN', 'en-es': 'EN→ES' } as const;
@@ -396,6 +405,15 @@ function Detail({
           </button>
         </p>
       )}
+
+      <a
+        href={reportUrl(word)}
+        target="_blank"
+        rel="noreferrer"
+        className="mx-auto mt-1 flex h-11 items-center px-4 text-[13px] font-semibold text-primary underline"
+      >
+        Report a problem
+      </a>
 
       <ConfirmDialog
         open={confirming}

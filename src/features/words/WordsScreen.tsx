@@ -4,6 +4,7 @@ import {
   useEffect,
   useLayoutEffect,
   useMemo,
+  useRef,
   useState,
 } from 'react';
 import { useLocation, useNavigationType, useSearchParams } from 'react-router';
@@ -89,6 +90,13 @@ function Chip({
 let lastLoaded: { db: unknown; cards: CardMap } | null = null;
 const scrollByKey = new Map<string, number>();
 
+// Rows render a page at a time: 5,000 at once take seconds on a phone.
+const PAGE = 100;
+const MIN_ROW_HEIGHT = 60; // WordRow's min-h
+/** Enough rows to restore the saved scroll of a history entry. */
+const rowsFor = (key: string) =>
+  PAGE + Math.ceil((scrollByKey.get(key) ?? 0) / MIN_ROW_HEIGHT);
+
 export default function WordsScreen() {
   const { db, words } = useAppData();
   const [params, setParams] = useSearchParams();
@@ -137,11 +145,13 @@ export default function WordsScreen() {
   const navigationType = useNavigationType();
   const [text, setText] = useState(filter.query);
   const [seenKey, setSeenKey] = useState(location.key);
+  const [limit, setLimit] = useState(() => rowsFor(location.key));
   if (location.key !== seenKey) {
     setSeenKey(location.key);
+    setLimit((n) => Math.max(n, rowsFor(location.key)));
     if (navigationType !== 'REPLACE') setText(filter.query);
   }
-  // Filtering 1,000 rows stays off the keystroke path.
+  // Filtering thousands of rows stays off the keystroke path.
   const query = useDeferredValue(text);
 
   const ready = cards !== null;
@@ -159,6 +169,20 @@ export default function WordsScreen() {
       cards ? filterWords(words, cards, { query, status, level, topic }) : [],
     [words, cards, query, status, level, topic],
   );
+  const more = useRef<HTMLDivElement>(null);
+  const hasMore = shown.length > limit;
+  useEffect(() => {
+    if (!hasMore) return;
+    // Re-created after each page, so it fires again while the end is still near.
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry?.isIntersecting) setLimit((n) => n + PAGE);
+      },
+      { rootMargin: '3000px' },
+    );
+    observer.observe(more.current!);
+    return () => observer.disconnect();
+  }, [hasMore, limit]);
   const knownCount = useMemo(
     () =>
       cards ? words.filter((w) => wordStatus(w, cards) === 'known').length : 0,
@@ -313,16 +337,19 @@ export default function WordsScreen() {
             </Button>
           </div>
         ) : (
-          shown.map((w) => (
-            <WordRow
-              key={w.id}
-              word={w}
-              status={wordStatus(w, cards)}
-              leech={isLeech(w, cards)}
-              href={`/words/${w.id}${search ? `?${search}` : ''}`}
-            />
-          ))
+          shown
+            .slice(0, limit)
+            .map((w) => (
+              <WordRow
+                key={w.id}
+                word={w}
+                status={wordStatus(w, cards)}
+                leech={isLeech(w, cards)}
+                href={`/words/${w.id}${search ? `?${search}` : ''}`}
+              />
+            ))
         )}
+        {hasMore && <div ref={more} />}
       </div>
       <TabBar />
     </main>

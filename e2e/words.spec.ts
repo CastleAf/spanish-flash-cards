@@ -96,10 +96,15 @@ test('Back from a word restores the list scroll position', async ({ page }) => {
   await page.goto('/words');
   const rows = page.locator('main a[href^="/words/"]');
   await rows.first().waitFor();
-  await page.evaluate(() => window.scrollTo(0, 6000));
+  // Past the first page of rows, which render as you scroll.
   await expect
-    .poll(() => page.evaluate(() => window.scrollY))
-    .toBeGreaterThan(5000);
+    .poll(() =>
+      page.evaluate(() => {
+        window.scrollTo(0, 20_000);
+        return window.scrollY;
+      }),
+    )
+    .toBe(20_000);
   const saved = await page.evaluate(() => window.scrollY);
   // The first row fully inside the viewport, below the fold of the page.
   const index = await page.evaluate(() =>
@@ -148,6 +153,9 @@ test.describe('smallest iPhone width', () => {
     await page.locator('main a[href^="/words/"]').first().waitFor();
     expect(await noXScroll(page)).toBeLessThanOrEqual(0);
 
+    // A filter with one page of rows, so the last row is really the last.
+    await page.goto('/words?topic=numbers');
+    await page.locator('main a[href^="/words/"]').first().waitFor();
     const { rowBottom, barTop } = await page.evaluate(async () => {
       window.scrollTo(0, document.documentElement.scrollHeight);
       await new Promise((r) => requestAnimationFrame(() => r(null)));
