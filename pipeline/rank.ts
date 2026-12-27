@@ -3,7 +3,7 @@ import { parseFrequencyList } from './lib/frequency.ts';
 import { buildLexicon, readKaikki, type POS } from './lib/kaikki.ts';
 import { creditCounts, rankLemmas, uncreditedForms } from './lib/rank.ts';
 
-const LIMIT = 1500;
+const LIMIT = 6500;
 const GUARD_TOP = 2500;
 const read = <T>(path: string) => JSON.parse(readFileSync(path, 'utf8')) as T;
 

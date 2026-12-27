@@ -12,17 +12,15 @@ const words = readdirSync('public/data')
   )
   .sort((a, b) => a.freqRank - b.freqRank);
 
-const picked = words.filter(
-  (w) => w.cefr === 'A1' || w.cefr === 'A2' || rand() < 0.1,
-);
+const picked = words.filter(() => rand() < 0.01);
 const md = [
-  '# Review sheet (words-0001-1000)',
+  '# Review sheet',
   '',
-  'Every A1/A2 word plus a seeded 10% sample of the rest.',
+  'A seeded 1% sample of all words.',
   '',
   ...reviewTable(picked),
   '',
 ].join('\n');
 mkdirSync('data/review', { recursive: true });
-writeFileSync('data/review/review-0001-1000.md', md);
+writeFileSync('data/review/review.md', md);
 console.log(`wrote ${picked.length} of ${words.length} words to review sheet`);

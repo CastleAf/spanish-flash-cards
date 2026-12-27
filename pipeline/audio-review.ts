@@ -13,9 +13,9 @@ const words = readdirSync('public/data')
 const clips = selectAudioReview(words, mulberry32(20261112));
 mkdirSync('data/review', { recursive: true });
 writeFileSync(
-  'data/review/audio-review-0001-1000.html',
+  'data/review/audio-review.html',
   listenPageHtml({
-    title: 'Audio review (words-0001-1000)',
+    title: 'Audio review',
     columns: ['clip'],
     rows: clips.map((c) => ({
       label: c.reason,

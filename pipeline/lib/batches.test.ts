@@ -44,6 +44,28 @@ describe('makeBatchItems', () => {
     expect(items[1]!.gender).toBeUndefined();
   });
 
+  test('noFeminine drops the noun feminine, and nothing else', () => {
+    const forms = { plural: 'destructores', fem: 'destructora' };
+    const formsByPos = { noun: forms, adj: forms };
+    const items = makeBatchItems(
+      [
+        ranked('destructor', 1, { formsByPos }),
+        ranked('médico', 2, { formsByPos }),
+      ],
+      [],
+      2,
+      [],
+      [],
+      [],
+      ['destructor'],
+    );
+    expect(items[0]!.formsByPos).toEqual({
+      noun: { plural: 'destructores' },
+      adj: forms,
+    });
+    expect(items[1]!.formsByPos).toEqual(formsByPos);
+  });
+
   test('covers the top lemmaCount lemmas; id uses posCandidates[0]', () => {
     const items = makeBatchItems(lemmas, [], 2);
     expect(items.map((i) => i.id)).toEqual(['perro-n', 'ser-v']);

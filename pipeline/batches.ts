@@ -3,7 +3,9 @@ import { makeBatchItems, splitBatches } from './lib/batches.ts';
 import type { IrregularCandidate, IrregularForm } from './lib/irregulars.ts';
 import type { RankedLemma } from './lib/rank.ts';
 
-const LEMMA_COUNT = 1000;
+const LEMMA_COUNT = 5000;
+// Batches 001-006 (the first 1,000 lemmas, then the irregular forms) are already enriched, so later lemmas go after them.
+const FIRST_LEMMAS = 1000;
 const read = <T>(path: string) => JSON.parse(readFileSync(path, 'utf8')) as T;
 
 const ranked = read<RankedLemma[]>('data/interim/ranked.json');
@@ -32,6 +34,9 @@ const kept = read<{ lemma: string; reason: string }[]>(
 const genderOverrides = read<
   { lemma: string; gender: 'm' | 'f' | 'mf'; reason: string }[]
 >('data/curated/gender-overrides.json');
+const noFeminine = read<{ lemma: string; reason: string }[]>(
+  'data/curated/no-feminine.json',
+).map((e) => e.lemma);
 const items = makeBatchItems(
   ranked,
   irregulars,
@@ -39,6 +44,7 @@ const items = makeBatchItems(
   excluded,
   kept,
   genderOverrides,
+  noFeminine,
 );
 const clash = curated.filter((f) => f.lemmas.some((l) => excluded.includes(l)));
 if (clash.length > 0) {
@@ -48,7 +54,12 @@ if (clash.length > 0) {
   process.exit(1);
 }
 mkdirSync('data/enrich', { recursive: true });
-const batches = splitBatches(items);
+const lemmas = items.filter((i) => !i.formOf);
+const forms = items.filter((i) => i.formOf);
+const batches = [
+  ...splitBatches([...lemmas.slice(0, FIRST_LEMMAS), ...forms]),
+  ...splitBatches(lemmas.slice(FIRST_LEMMAS)),
+];
 batches.forEach((batch, i) => {
   const name = String(i + 1).padStart(3, '0');
   writeFileSync(

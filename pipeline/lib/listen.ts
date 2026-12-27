@@ -83,7 +83,7 @@ const RULES: [ReviewClip['reason'], (t: string) => boolean][] = [
   ['k/w/y+consonant', (t) => /[kw]/.test(t) || /^y[^aeiouáéíóú]/.test(t)],
 ];
 
-/** Risk-based word clips first, then a seeded 10% of other word clips and 5% of example clips. */
+/** Risk-based word clips first, then a seeded 2% of other word clips and 1% of example clips. */
 export function selectAudioReview(
   words: Word[],
   rand: () => number,
@@ -103,13 +103,13 @@ export function selectAudioReview(
     for (const c of wordClips)
       if (!seen.has(c.text) && matches(c.text)) add(c.text, c.file, reason);
   for (const c of wordClips)
-    if (!seen.has(c.text) && rand() < 0.1) add(c.text, c.file, 'sample');
+    if (!seen.has(c.text) && rand() < 0.02) add(c.text, c.file, 'sample');
   const examples = new Set<string>();
   for (const w of sorted) {
     const text = normalizeText(w.example.es);
     if (examples.has(text) || seen.has(text)) continue;
     examples.add(text);
-    if (rand() < 0.05) add(text, w.audio!.example, 'example sample');
+    if (rand() < 0.01) add(text, w.audio!.example, 'example sample');
   }
   return picked;
 }

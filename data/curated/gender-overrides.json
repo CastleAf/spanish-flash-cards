@@ -8,5 +8,30 @@
     "lemma": "fin",
     "gender": "m",
     "reason": "Wiktionary's gender is 'm,f<l:archaic>' (no usable gender); modern Spanish uses el fin"
+  },
+  {
+    "lemma": "moto",
+    "gender": "f",
+    "reason": "short for motocicleta (la moto); Wiktionary lists the masculine sense first"
+  },
+  {
+    "lemma": "capital",
+    "gender": "f",
+    "reason": "the card teaches la capital (city); Wiktionary lists el capital (money) first"
+  },
+  {
+    "lemma": "canalla",
+    "gender": "mf",
+    "reason": "taught as a person (el/la canalla); Wiktionary lists the collective la canalla first"
+  },
+  {
+    "lemma": "sobreviviente",
+    "gender": "mf",
+    "reason": "el/la sobreviviente"
+  },
+  {
+    "lemma": "terminal",
+    "gender": "f",
+    "reason": "the card teaches la terminal (airport, station); Wiktionary lists el terminal first"
   }
 ]

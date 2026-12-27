@@ -1,0 +1,8402 @@
+[
+  {
+    "id": "elemento-n",
+    "lemma": "elemento",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "element (part of which something consists)",
+        "element (one of four building block of matter)",
+        "element (group of people with a common characteristic)",
+        "individual (person considered alone)"
+      ]
+    },
+    "count": 9623,
+    "inflections": [
+      "elementos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "elementos"
+      }
+    }
+  },
+  {
+    "id": "reaccionar-v",
+    "lemma": "reaccionar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to react"
+      ]
+    },
+    "count": 9616,
+    "inflections": [
+      "reacciono",
+      "reaccioné",
+      "reaccionado",
+      "reaccionar",
+      "reaccionando",
+      "reaccionada",
+      "reaccionados",
+      "reaccionadas",
+      "reaccionas",
+      "reaccionás",
+      "reacciona",
+      "reaccionamos",
+      "reaccionáis",
+      "reaccionan",
+      "reaccionaba",
+      "reaccionabas",
+      "reaccionábamos",
+      "reaccionabais",
+      "reaccionaban",
+      "reaccionaste",
+      "reaccionó",
+      "reaccionasteis",
+      "reaccionaron",
+      "reaccionaré",
+      "reaccionarás",
+      "reaccionará",
+      "reaccionaremos",
+      "reaccionaréis",
+      "reaccionarán",
+      "reaccionaría",
+      "reaccionarías",
+      "reaccionaríamos",
+      "reaccionaríais",
+      "reaccionarían",
+      "reaccione",
+      "reacciones",
+      "reaccionés",
+      "reaccionemos",
+      "reaccionéis",
+      "reaccionen",
+      "reaccionara",
+      "reaccionaras",
+      "reaccionáramos",
+      "reaccionarais",
+      "reaccionaran",
+      "reaccionase",
+      "reaccionases",
+      "reaccionásemos",
+      "reaccionaseis",
+      "reaccionasen",
+      "reaccionare",
+      "reaccionares",
+      "reaccionáremos",
+      "reaccionareis",
+      "reaccionaren",
+      "reaccioná",
+      "reaccionad",
+      "reaccionarme",
+      "reaccionarte",
+      "reaccionarle",
+      "reaccionarse",
+      "reaccionarnos",
+      "reaccionaros",
+      "reaccionarles",
+      "reaccionarlo",
+      "reaccionarla",
+      "reaccionarlos",
+      "reaccionarlas",
+      "reaccionándome",
+      "reaccionándote",
+      "reaccionándole",
+      "reaccionándose",
+      "reaccionándonos",
+      "reaccionándoos",
+      "reaccionándoles",
+      "reaccionándolo",
+      "reaccionándola",
+      "reaccionándolos",
+      "reaccionándolas",
+      "reaccióname",
+      "reacciónate",
+      "reacciónale",
+      "reacciónanos",
+      "reacciónales",
+      "reacciónalo",
+      "reacciónala",
+      "reacciónalos",
+      "reacciónalas",
+      "reaccioname",
+      "reaccionate",
+      "reaccionale",
+      "reaccionanos",
+      "reaccionales",
+      "reaccionalo",
+      "reaccionala",
+      "reaccionalos",
+      "reaccionalas",
+      "reaccióneme",
+      "reacciónele",
+      "reacciónese",
+      "reacciónenos",
+      "reaccióneles",
+      "reacciónelo",
+      "reacciónela",
+      "reacciónelos",
+      "reacciónelas",
+      "reaccionémoste",
+      "reaccionémosle",
+      "reaccionémonos",
+      "reaccionémoos",
+      "reaccionémosles",
+      "reaccionémoslo",
+      "reaccionémosla",
+      "reaccionémoslos",
+      "reaccionémoslas",
+      "reaccionadme",
+      "reaccionadle",
+      "reaccionadnos",
+      "reaccionaos",
+      "reaccionadles",
+      "reaccionadlo",
+      "reaccionadla",
+      "reaccionadlos",
+      "reaccionadlas",
+      "reacciónenme",
+      "reacciónenle",
+      "reacciónennos",
+      "reacciónenles",
+      "reacciónense",
+      "reacciónenlo",
+      "reacciónenla",
+      "reacciónenlos",
+      "reacciónenlas"
+    ]
+  },
+  {
+    "id": "furioso-adj",
+    "lemma": "furioso",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "furious, raging",
+        "relentless"
+      ]
+    },
+    "count": 9614,
+    "inflections": [
+      "furiosa",
+      "furiosos",
+      "furiosas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "furiosos",
+        "fem": "furiosa"
+      }
+    }
+  },
+  {
+    "id": "alcance-n",
+    "lemma": "alcance",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "reach, range, scope (maximum distance something can reach)"
+      ]
+    },
+    "count": 9613,
+    "inflections": [
+      "alcances"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "alcances"
+      }
+    }
+  },
+  {
+    "id": "tatuaje-n",
+    "lemma": "tatuaje",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "tattoo"
+      ]
+    },
+    "count": 9583,
+    "inflections": [
+      "tatuajes"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "tatuajes"
+      }
+    }
+  },
+  {
+    "id": "plaza-n",
+    "lemma": "plaza",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "plaza, town square",
+        "fortified town",
+        "seat",
+        "position"
+      ]
+    },
+    "count": 9578,
+    "inflections": [
+      "plazas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "plazas"
+      }
+    }
+  },
+  {
+    "id": "apellido-n",
+    "lemma": "apellido",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "surname, last name",
+        "a trait, activity, or action closely associated with or aptly describing a person; an appellation"
+      ]
+    },
+    "count": 9566,
+    "inflections": [
+      "apellidos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "apellidos"
+      }
+    }
+  },
+  {
+    "id": "prohibido-adj",
+    "lemma": "prohibido",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "forbidden; prohibited"
+      ]
+    },
+    "count": 9564.5,
+    "inflections": [
+      "prohibida",
+      "prohibidos",
+      "prohibidas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "prohibidos",
+        "fem": "prohibida"
+      }
+    }
+  },
+  {
+    "id": "arreglado-adj",
+    "lemma": "arreglado",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "tidy"
+      ]
+    },
+    "count": 9563.5,
+    "inflections": [
+      "arreglada",
+      "arreglados",
+      "arregladas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "arreglados",
+        "fem": "arreglada"
+      }
+    }
+  },
+  {
+    "id": "nervio-n",
+    "lemma": "nervio",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "nerve"
+      ]
+    },
+    "count": 9562,
+    "inflections": [
+      "nervios"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "nervios"
+      }
+    }
+  },
+  {
+    "id": "instinto-n",
+    "lemma": "instinto",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "instinct",
+        "gut, gut feeling"
+      ]
+    },
+    "count": 9555,
+    "inflections": [
+      "instintos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "instintos"
+      }
+    }
+  },
+  {
+    "id": "escolar-adj",
+    "lemma": "escolar",
+    "posCandidates": [
+      "adj",
+      "noun",
+      "verb"
+    ],
+    "glosses": {
+      "adj": [
+        "scholar; school"
+      ],
+      "noun": [
+        "student, schoolchild, schoolboy, schoolgirl",
+        "university student"
+      ],
+      "verb": [
+        "to go through a narrow place"
+      ]
+    },
+    "count": 9550.5,
+    "inflections": [
+      "escolares",
+      "escuelo",
+      "escolé",
+      "escolado",
+      "escolar",
+      "escolando",
+      "escolada",
+      "escolados",
+      "escoladas",
+      "escuelas",
+      "escolás",
+      "escuela",
+      "escolamos",
+      "escoláis",
+      "escuelan",
+      "escolaba",
+      "escolabas",
+      "escolábamos",
+      "escolabais",
+      "escolaban",
+      "escolaste",
+      "escoló",
+      "escolasteis",
+      "escolaron",
+      "escolaré",
+      "escolarás",
+      "escolará",
+      "escolaremos",
+      "escolaréis",
+      "escolarán",
+      "escolaría",
+      "escolarías",
+      "escolaríamos",
+      "escolaríais",
+      "escolarían",
+      "escuele",
+      "escueles",
+      "escolés",
+      "escolemos",
+      "escoléis",
+      "escuelen",
+      "escolara",
+      "escolaras",
+      "escoláramos",
+      "escolarais",
+      "escolaran",
+      "escolase",
+      "escolases",
+      "escolásemos",
+      "escolaseis",
+      "escolasen",
+      "escolare",
+      "escoláremos",
+      "escolareis",
+      "escolaren",
+      "escolá",
+      "escolad",
+      "escolarse",
+      "escolándose",
+      "escolarme",
+      "escolarte",
+      "escolarnos",
+      "escolaros",
+      "escolándome",
+      "escolándote",
+      "escolándonos",
+      "escolándoos",
+      "me escuelo",
+      "te escuelas",
+      "te escolás",
+      "se escuela",
+      "nos escolamos",
+      "os escoláis",
+      "se escuelan",
+      "me escolaba",
+      "te escolabas",
+      "se escolaba",
+      "nos escolábamos",
+      "os escolabais",
+      "se escolaban",
+      "me escolé",
+      "te escolaste",
+      "se escoló",
+      "os escolasteis",
+      "se escolaron",
+      "me escolaré",
+      "te escolarás",
+      "se escolará",
+      "nos escolaremos",
+      "os escolaréis",
+      "se escolarán",
+      "me escolaría",
+      "te escolarías",
+      "se escolaría",
+      "nos escolaríamos",
+      "os escolaríais",
+      "se escolarían",
+      "me escuele",
+      "te escueles",
+      "te escolés",
+      "se escuele",
+      "nos escolemos",
+      "os escoléis",
+      "se escuelen",
+      "me escolara",
+      "te escolaras",
+      "se escolara",
+      "nos escoláramos",
+      "os escolarais",
+      "se escolaran",
+      "me escolase",
+      "te escolases",
+      "se escolase",
+      "nos escolásemos",
+      "os escolaseis",
+      "se escolasen",
+      "me escolare",
+      "te escolares",
+      "se escolare",
+      "nos escoláremos",
+      "os escolareis",
+      "se escolaren",
+      "escuélate",
+      "escolate",
+      "escuélese",
+      "escolémonos",
+      "escolaos",
+      "escuélense"
+    ],
+    "gender": "mf",
+    "formsByPos": {
+      "adj": {
+        "plural": "escolares"
+      },
+      "noun": {
+        "plural": "escolares"
+      }
+    }
+  },
+  {
+    "id": "vendedor-n",
+    "lemma": "vendedor",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "salesman"
+      ]
+    },
+    "count": 9542,
+    "inflections": [
+      "vendedores",
+      "vendedora",
+      "vendedoras"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "vendedores",
+        "fem": "vendedora"
+      }
+    }
+  },
+  {
+    "id": "crema-n",
+    "lemma": "crema",
+    "posCandidates": [
+      "noun",
+      "adj"
+    ],
+    "glosses": {
+      "noun": [
+        "cream (cosmetic product)",
+        "cream (dairy product)",
+        "soup with cream",
+        "custard"
+      ],
+      "adj": [
+        "cream, creamy (cream-colored)"
+      ]
+    },
+    "count": 9540.5,
+    "inflections": [
+      "cremas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "cremas"
+      }
+    }
+  },
+  {
+    "id": "decente-adj",
+    "lemma": "decente",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "decent (showing integrity and moral uprightness)",
+        "decent (good enough; okay)",
+        "clean, tidy"
+      ]
+    },
+    "count": 9530.5,
+    "inflections": [
+      "decentes"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "decentes"
+      }
+    }
+  },
+  {
+    "id": "físico-adj",
+    "lemma": "físico",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "physical"
+      ],
+      "noun": [
+        "physique (natural constitution, or physical structure, of a person)",
+        "physicist"
+      ]
+    },
+    "count": 9524.5,
+    "inflections": [
+      "física",
+      "físicos",
+      "físicas"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "adj": {
+        "plural": "físicos",
+        "fem": "física"
+      },
+      "noun": {
+        "plural": "físicos"
+      }
+    }
+  },
+  {
+    "id": "patata-n",
+    "lemma": "patata",
+    "posCandidates": [
+      "noun",
+      "interj"
+    ],
+    "glosses": {
+      "noun": [
+        "potato",
+        "piece of rubbish"
+      ],
+      "interj": [
+        "cheese! Said while being photographed"
+      ]
+    },
+    "count": 9508,
+    "inflections": [
+      "patatas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "patatas"
+      }
+    }
+  },
+  {
+    "id": "expresar-v",
+    "lemma": "expresar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to express",
+        "to specify",
+        "to express oneself"
+      ]
+    },
+    "count": 9488.5,
+    "inflections": [
+      "expreso",
+      "expresé",
+      "expresado",
+      "expresar",
+      "expresando",
+      "expresada",
+      "expresados",
+      "expresadas",
+      "expresas",
+      "expresás",
+      "expresa",
+      "expresamos",
+      "expresáis",
+      "expresan",
+      "expresaba",
+      "expresabas",
+      "expresábamos",
+      "expresabais",
+      "expresaban",
+      "expresaste",
+      "expresó",
+      "expresasteis",
+      "expresaron",
+      "expresaré",
+      "expresarás",
+      "expresará",
+      "expresaremos",
+      "expresaréis",
+      "expresarán",
+      "expresaría",
+      "expresarías",
+      "expresaríamos",
+      "expresaríais",
+      "expresarían",
+      "exprese",
+      "expreses",
+      "expresés",
+      "expresemos",
+      "expreséis",
+      "expresen",
+      "expresara",
+      "expresaras",
+      "expresáramos",
+      "expresarais",
+      "expresaran",
+      "expresase",
+      "expresases",
+      "expresásemos",
+      "expresaseis",
+      "expresasen",
+      "expresare",
+      "expresares",
+      "expresáremos",
+      "expresareis",
+      "expresaren",
+      "expresá",
+      "expresad",
+      "expresarme",
+      "expresarte",
+      "expresarle",
+      "expresarse",
+      "expresarnos",
+      "expresaros",
+      "expresarles",
+      "expresarlo",
+      "expresarla",
+      "expresarlos",
+      "expresarlas",
+      "expresándome",
+      "expresándote",
+      "expresándole",
+      "expresándose",
+      "expresándonos",
+      "expresándoos",
+      "expresándoles",
+      "expresándolo",
+      "expresándola",
+      "expresándolos",
+      "expresándolas",
+      "exprésame",
+      "exprésate",
+      "exprésale",
+      "exprésanos",
+      "exprésales",
+      "exprésalo",
+      "exprésala",
+      "exprésalos",
+      "exprésalas",
+      "expresame",
+      "expresate",
+      "expresale",
+      "expresanos",
+      "expresales",
+      "expresalo",
+      "expresala",
+      "expresalos",
+      "expresalas",
+      "expréseme",
+      "exprésele",
+      "exprésese",
+      "exprésenos",
+      "expréseles",
+      "expréselo",
+      "exprésela",
+      "expréselos",
+      "expréselas",
+      "expresémoste",
+      "expresémosle",
+      "expresémonos",
+      "expresémoos",
+      "expresémosles",
+      "expresémoslo",
+      "expresémosla",
+      "expresémoslos",
+      "expresémoslas",
+      "expresadme",
+      "expresadle",
+      "expresadnos",
+      "expresaos",
+      "expresadles",
+      "expresadlo",
+      "expresadla",
+      "expresadlos",
+      "expresadlas",
+      "exprésenme",
+      "exprésenle",
+      "exprésennos",
+      "exprésenles",
+      "exprésense",
+      "exprésenlo",
+      "exprésenla",
+      "exprésenlos",
+      "exprésenlas",
+      "me expreso",
+      "te expresas",
+      "te expresás",
+      "se expresa",
+      "nos expresamos",
+      "os expresáis",
+      "se expresan",
+      "me expresaba",
+      "te expresabas",
+      "se expresaba",
+      "nos expresábamos",
+      "os expresabais",
+      "se expresaban",
+      "me expresé",
+      "te expresaste",
+      "se expresó",
+      "os expresasteis",
+      "se expresaron",
+      "me expresaré",
+      "te expresarás",
+      "se expresará",
+      "nos expresaremos",
+      "os expresaréis",
+      "se expresarán",
+      "me expresaría",
+      "te expresarías",
+      "se expresaría",
+      "nos expresaríamos",
+      "os expresaríais",
+      "se expresarían",
+      "me exprese",
+      "te expreses",
+      "te expresés",
+      "se exprese",
+      "nos expresemos",
+      "os expreséis",
+      "se expresen",
+      "me expresara",
+      "te expresaras",
+      "se expresara",
+      "nos expresáramos",
+      "os expresarais",
+      "se expresaran",
+      "me expresase",
+      "te expresases",
+      "se expresase",
+      "nos expresásemos",
+      "os expresaseis",
+      "se expresasen",
+      "me expresare",
+      "te expresares",
+      "se expresare",
+      "nos expresáremos",
+      "os expresareis",
+      "se expresaren"
+    ]
+  },
+  {
+    "id": "prácticamente-adv",
+    "lemma": "prácticamente",
+    "posCandidates": [
+      "adv"
+    ],
+    "glosses": {
+      "adv": [
+        "practically"
+      ]
+    },
+    "count": 9476,
+    "inflections": []
+  },
+  {
+    "id": "lidiar-v",
+    "lemma": "lidiar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to fight, battle",
+        "to bullfight until the animal dies",
+        "to oppose someone",
+        "to attempt to negotiate with an annoying person"
+      ]
+    },
+    "count": 9473,
+    "inflections": [
+      "lidio",
+      "lidié",
+      "lidiado",
+      "lidiar",
+      "lidiando",
+      "lidiada",
+      "lidiados",
+      "lidiadas",
+      "lidias",
+      "lidiás",
+      "lidia",
+      "lidiamos",
+      "lidiáis",
+      "lidian",
+      "lidiaba",
+      "lidiabas",
+      "lidiábamos",
+      "lidiabais",
+      "lidiaban",
+      "lidiaste",
+      "lidió",
+      "lidiasteis",
+      "lidiaron",
+      "lidiaré",
+      "lidiarás",
+      "lidiará",
+      "lidiaremos",
+      "lidiaréis",
+      "lidiarán",
+      "lidiaría",
+      "lidiarías",
+      "lidiaríamos",
+      "lidiaríais",
+      "lidiarían",
+      "lidie",
+      "lidies",
+      "lidiés",
+      "lidiemos",
+      "lidiéis",
+      "lidien",
+      "lidiara",
+      "lidiaras",
+      "lidiáramos",
+      "lidiarais",
+      "lidiaran",
+      "lidiase",
+      "lidiases",
+      "lidiásemos",
+      "lidiaseis",
+      "lidiasen",
+      "lidiare",
+      "lidiares",
+      "lidiáremos",
+      "lidiareis",
+      "lidiaren",
+      "lidiá",
+      "lidiad",
+      "lidiarme",
+      "lidiarte",
+      "lidiarle",
+      "lidiarse",
+      "lidiarnos",
+      "lidiaros",
+      "lidiarles",
+      "lidiarlo",
+      "lidiarla",
+      "lidiarlos",
+      "lidiarlas",
+      "lidiándome",
+      "lidiándote",
+      "lidiándole",
+      "lidiándose",
+      "lidiándonos",
+      "lidiándoos",
+      "lidiándoles",
+      "lidiándolo",
+      "lidiándola",
+      "lidiándolos",
+      "lidiándolas",
+      "lídiame",
+      "lídiate",
+      "lídiale",
+      "lídianos",
+      "lídiales",
+      "lídialo",
+      "lídiala",
+      "lídialos",
+      "lídialas",
+      "lidiame",
+      "lidiate",
+      "lidiale",
+      "lidianos",
+      "lidiales",
+      "lidialo",
+      "lidiala",
+      "lidialos",
+      "lidialas",
+      "lídieme",
+      "lídiele",
+      "lídiese",
+      "lídienos",
+      "lídieles",
+      "lídielo",
+      "lídiela",
+      "lídielos",
+      "lídielas",
+      "lidiémoste",
+      "lidiémosle",
+      "lidiémonos",
+      "lidiémoos",
+      "lidiémosles",
+      "lidiémoslo",
+      "lidiémosla",
+      "lidiémoslos",
+      "lidiémoslas",
+      "lidiadme",
+      "lidiadle",
+      "lidiadnos",
+      "lidiaos",
+      "lidiadles",
+      "lidiadlo",
+      "lidiadla",
+      "lidiadlos",
+      "lidiadlas",
+      "lídienme",
+      "lídienle",
+      "lídiennos",
+      "lídienles",
+      "lídiense",
+      "lídienlo",
+      "lídienla",
+      "lídienlos",
+      "lídienlas"
+    ]
+  },
+  {
+    "id": "pasaporte-n",
+    "lemma": "pasaporte",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "passport"
+      ]
+    },
+    "count": 9467,
+    "inflections": [
+      "pasaportes"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "pasaportes"
+      }
+    }
+  },
+  {
+    "id": "flota-n",
+    "lemma": "flota",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "fleet",
+        "crowd"
+      ]
+    },
+    "count": 9457.5,
+    "inflections": [
+      "flotas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "flotas"
+      }
+    }
+  },
+  {
+    "id": "golf-n",
+    "lemma": "golf",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "golf"
+      ]
+    },
+    "count": 9456,
+    "inflections": [],
+    "gender": "m"
+  },
+  {
+    "id": "imaginación-n",
+    "lemma": "imaginación",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "imagination"
+      ]
+    },
+    "count": 9448,
+    "inflections": [
+      "imaginaciones"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "imaginaciones"
+      }
+    }
+  },
+  {
+    "id": "diseño-n",
+    "lemma": "diseño",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "design",
+        "layout",
+        "a rough map required to accompany Spanish and Mexican land grant petitions made in Alta California prior to the Mexican–"
+      ]
+    },
+    "count": 9446,
+    "inflections": [
+      "diseños"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "diseños"
+      }
+    }
+  },
+  {
+    "id": "guion-n",
+    "lemma": "guion",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "script, scenario",
+        "hyphen, dash",
+        "script"
+      ]
+    },
+    "count": 9440.5,
+    "inflections": [
+      "guiones",
+      "guión"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "guiones"
+      }
+    }
+  },
+  {
+    "id": "tradición-n",
+    "lemma": "tradición",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "tradition",
+        "lore"
+      ]
+    },
+    "count": 9439,
+    "inflections": [
+      "tradiciones"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "tradiciones"
+      }
+    }
+  },
+  {
+    "id": "tubo-n",
+    "lemma": "tubo",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "tube",
+        "receiver (on a telephone)"
+      ]
+    },
+    "count": 9436,
+    "inflections": [
+      "tubos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "tubos"
+      }
+    }
+  },
+  {
+    "id": "treinta-num",
+    "lemma": "treinta",
+    "posCandidates": [
+      "num"
+    ],
+    "glosses": {
+      "num": [
+        "thirty"
+      ]
+    },
+    "count": 9426,
+    "inflections": []
+  },
+  {
+    "id": "garantizar-v",
+    "lemma": "garantizar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to guarantee"
+      ]
+    },
+    "count": 9421.5,
+    "inflections": [
+      "garantizo",
+      "garanticé",
+      "garantizado",
+      "garantizar",
+      "garantizando",
+      "garantizada",
+      "garantizados",
+      "garantizadas",
+      "garantizas",
+      "garantizás",
+      "garantiza",
+      "garantizamos",
+      "garantizáis",
+      "garantizan",
+      "garantizaba",
+      "garantizabas",
+      "garantizábamos",
+      "garantizabais",
+      "garantizaban",
+      "garantizaste",
+      "garantizó",
+      "garantizasteis",
+      "garantizaron",
+      "garantizaré",
+      "garantizarás",
+      "garantizará",
+      "garantizaremos",
+      "garantizaréis",
+      "garantizarán",
+      "garantizaría",
+      "garantizarías",
+      "garantizaríamos",
+      "garantizaríais",
+      "garantizarían",
+      "garantice",
+      "garantices",
+      "garanticés",
+      "garanticemos",
+      "garanticéis",
+      "garanticen",
+      "garantizara",
+      "garantizaras",
+      "garantizáramos",
+      "garantizarais",
+      "garantizaran",
+      "garantizase",
+      "garantizases",
+      "garantizásemos",
+      "garantizaseis",
+      "garantizasen",
+      "garantizare",
+      "garantizares",
+      "garantizáremos",
+      "garantizareis",
+      "garantizaren",
+      "garantizá",
+      "garantizad",
+      "garantizarme",
+      "garantizarte",
+      "garantizarle",
+      "garantizarse",
+      "garantizarnos",
+      "garantizaros",
+      "garantizarles",
+      "garantizarlo",
+      "garantizarla",
+      "garantizarlos",
+      "garantizarlas",
+      "garantizándome",
+      "garantizándote",
+      "garantizándole",
+      "garantizándose",
+      "garantizándonos",
+      "garantizándoos",
+      "garantizándoles",
+      "garantizándolo",
+      "garantizándola",
+      "garantizándolos",
+      "garantizándolas",
+      "garantízame",
+      "garantízate",
+      "garantízale",
+      "garantízanos",
+      "garantízales",
+      "garantízalo",
+      "garantízala",
+      "garantízalos",
+      "garantízalas",
+      "garantizame",
+      "garantizate",
+      "garantizale",
+      "garantizanos",
+      "garantizales",
+      "garantizalo",
+      "garantizala",
+      "garantizalos",
+      "garantizalas",
+      "garantíceme",
+      "garantícele",
+      "garantícese",
+      "garantícenos",
+      "garantíceles",
+      "garantícelo",
+      "garantícela",
+      "garantícelos",
+      "garantícelas",
+      "garanticémoste",
+      "garanticémosle",
+      "garanticémonos",
+      "garanticémoos",
+      "garanticémosles",
+      "garanticémoslo",
+      "garanticémosla",
+      "garanticémoslos",
+      "garanticémoslas",
+      "garantizadme",
+      "garantizadle",
+      "garantizadnos",
+      "garantizaos",
+      "garantizadles",
+      "garantizadlo",
+      "garantizadla",
+      "garantizadlos",
+      "garantizadlas",
+      "garantícenme",
+      "garantícenle",
+      "garantícennos",
+      "garantícenles",
+      "garantícense",
+      "garantícenlo",
+      "garantícenla",
+      "garantícenlos",
+      "garantícenlas"
+    ]
+  },
+  {
+    "id": "adonde-adv",
+    "lemma": "adonde",
+    "posCandidates": [
+      "adv"
+    ],
+    "glosses": {
+      "adv": [
+        "to where, whither",
+        "whereto"
+      ]
+    },
+    "count": 9417,
+    "inflections": [
+      "a donde"
+    ]
+  },
+  {
+    "id": "pulso-n",
+    "lemma": "pulso",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "pulse",
+        "arm-wrestle",
+        "aim"
+      ]
+    },
+    "count": 9399,
+    "inflections": [
+      "pulsos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "pulsos"
+      }
+    }
+  },
+  {
+    "id": "temporal-adj",
+    "lemma": "temporal",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "temporal (of or relating to time)",
+        "temporary",
+        "temporal (of the temples of the head)"
+      ],
+      "noun": [
+        "storm"
+      ]
+    },
+    "count": 9390,
+    "inflections": [
+      "temporales"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "adj": {
+        "plural": "temporales"
+      },
+      "noun": {
+        "plural": "temporales"
+      }
+    }
+  },
+  {
+    "id": "activo-adj",
+    "lemma": "activo",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "active",
+        "up (a website, server, system, etc.; usually used when a website or server was previously \"down\" but is now back online)",
+        "top"
+      ],
+      "noun": [
+        "asset (any property or material right of an enterprise or individual)"
+      ]
+    },
+    "count": 9389,
+    "inflections": [
+      "activa",
+      "activos",
+      "activas"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "adj": {
+        "plural": "activos",
+        "fem": "activa"
+      },
+      "noun": {
+        "plural": "activos"
+      }
+    }
+  },
+  {
+    "id": "barra-n",
+    "lemma": "barra",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "bar, rod (a solid, more or less rigid object of metal or other material with a uniform cross-section smaller than its le",
+        "bar (a counter, or simply a cabinet, from which alcoholic drinks are served in a private house or a hotel room.)",
+        "bar (various lines used as punctuation or diacritics, such as the pipe ⟨|⟩, fraction bar (as in ¹⁄₂))",
+        "slash (\"/\" symbol)"
+      ]
+    },
+    "count": 9383,
+    "inflections": [
+      "barras"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "barras"
+      }
+    }
+  },
+  {
+    "id": "hambriento-adj",
+    "lemma": "hambriento",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "very hungry, famished",
+        "hungry"
+      ],
+      "noun": [
+        "the hungry"
+      ]
+    },
+    "count": 9369,
+    "inflections": [
+      "hambrienta",
+      "hambrientos",
+      "hambrientas"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "adj": {
+        "plural": "hambrientos",
+        "fem": "hambrienta"
+      },
+      "noun": {
+        "plural": "hambrientos",
+        "fem": "hambrienta"
+      }
+    }
+  },
+  {
+    "id": "unión-n",
+    "lemma": "unión",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "union",
+        "unity, togetherness",
+        "binding, junction"
+      ]
+    },
+    "count": 9355,
+    "inflections": [
+      "uniones"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "uniones"
+      }
+    }
+  },
+  {
+    "id": "botón-n",
+    "lemma": "botón",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "button (clothing, mechanical)",
+        "key (on a musical instrument)",
+        "bud (newly formed leaf or flower that has not yet unfolded)",
+        "button (blunted tip of a foil)"
+      ]
+    },
+    "count": 9354,
+    "inflections": [
+      "botones"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "botones"
+      }
+    }
+  },
+  {
+    "id": "apropiado-adj",
+    "lemma": "apropiado",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "appropriate, suitable"
+      ]
+    },
+    "count": 9351.5,
+    "inflections": [
+      "apropiada",
+      "apropiados",
+      "apropiadas",
+      "apropriado"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "apropiados",
+        "fem": "apropiada"
+      }
+    }
+  },
+  {
+    "id": "delicado-adj",
+    "lemma": "delicado",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "delicate",
+        "fragile",
+        "dainty, fine, refined",
+        "fussy"
+      ]
+    },
+    "count": 9342,
+    "inflections": [
+      "delicada",
+      "delicados",
+      "delicadas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "delicados",
+        "fem": "delicada"
+      }
+    }
+  },
+  {
+    "id": "combustible-adj",
+    "lemma": "combustible",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "combustible"
+      ],
+      "noun": [
+        "fuel"
+      ]
+    },
+    "count": 9325,
+    "inflections": [
+      "combustibles"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "adj": {
+        "plural": "combustibles"
+      },
+      "noun": {
+        "plural": "combustibles"
+      }
+    }
+  },
+  {
+    "id": "cerebral-adj",
+    "lemma": "cerebral",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "cerebral"
+      ]
+    },
+    "count": 9306,
+    "inflections": [
+      "cerebrales"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "cerebrales"
+      }
+    }
+  },
+  {
+    "id": "armado-adj",
+    "lemma": "armado",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "armed"
+      ]
+    },
+    "count": 9301.166666666666,
+    "inflections": [
+      "armada",
+      "armados",
+      "armadas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "armados",
+        "fem": "armada"
+      }
+    }
+  },
+  {
+    "id": "igualmente-adv",
+    "lemma": "igualmente",
+    "posCandidates": [
+      "adv",
+      "interj"
+    ],
+    "glosses": {
+      "adv": [
+        "equally",
+        "likewise"
+      ],
+      "interj": [
+        "likewise; the same to you"
+      ]
+    },
+    "count": 9286,
+    "inflections": []
+  },
+  {
+    "id": "señalar-v",
+    "lemma": "señalar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to signal",
+        "to show, to indicate, to point out, to flag, to flag up",
+        "to point (with the fingers)"
+      ]
+    },
+    "count": 9284.666666666666,
+    "inflections": [
+      "señalo",
+      "señalé",
+      "señalado",
+      "señalar",
+      "señalando",
+      "señalada",
+      "señalados",
+      "señaladas",
+      "señalas",
+      "señalás",
+      "señala",
+      "señalamos",
+      "señaláis",
+      "señalan",
+      "señalaba",
+      "señalabas",
+      "señalábamos",
+      "señalabais",
+      "señalaban",
+      "señalaste",
+      "señaló",
+      "señalasteis",
+      "señalaron",
+      "señalaré",
+      "señalarás",
+      "señalará",
+      "señalaremos",
+      "señalaréis",
+      "señalarán",
+      "señalaría",
+      "señalarías",
+      "señalaríamos",
+      "señalaríais",
+      "señalarían",
+      "señale",
+      "señales",
+      "señalés",
+      "señalemos",
+      "señaléis",
+      "señalen",
+      "señalara",
+      "señalaras",
+      "señaláramos",
+      "señalarais",
+      "señalaran",
+      "señalase",
+      "señalases",
+      "señalásemos",
+      "señalaseis",
+      "señalasen",
+      "señalare",
+      "señalares",
+      "señaláremos",
+      "señalareis",
+      "señalaren",
+      "señalá",
+      "señalad",
+      "señalarme",
+      "señalarte",
+      "señalarle",
+      "señalarse",
+      "señalarnos",
+      "señalaros",
+      "señalarles",
+      "señalarlo",
+      "señalarla",
+      "señalarlos",
+      "señalarlas",
+      "señalándome",
+      "señalándote",
+      "señalándole",
+      "señalándose",
+      "señalándonos",
+      "señalándoos",
+      "señalándoles",
+      "señalándolo",
+      "señalándola",
+      "señalándolos",
+      "señalándolas",
+      "señálame",
+      "señálate",
+      "señálale",
+      "señálanos",
+      "señálales",
+      "señálalo",
+      "señálala",
+      "señálalos",
+      "señálalas",
+      "señalame",
+      "señalate",
+      "señalale",
+      "señalanos",
+      "señalales",
+      "señalalo",
+      "señalala",
+      "señalalos",
+      "señalalas",
+      "señáleme",
+      "señálele",
+      "señálese",
+      "señálenos",
+      "señáleles",
+      "señálelo",
+      "señálela",
+      "señálelos",
+      "señálelas",
+      "señalémoste",
+      "señalémosle",
+      "señalémonos",
+      "señalémoos",
+      "señalémosles",
+      "señalémoslo",
+      "señalémosla",
+      "señalémoslos",
+      "señalémoslas",
+      "señaladme",
+      "señaladle",
+      "señaladnos",
+      "señalaos",
+      "señaladles",
+      "señaladlo",
+      "señaladla",
+      "señaladlos",
+      "señaladlas",
+      "señálenme",
+      "señálenle",
+      "señálennos",
+      "señálenles",
+      "señálense",
+      "señálenlo",
+      "señálenla",
+      "señálenlos",
+      "señálenlas"
+    ]
+  },
+  {
+    "id": "planeado-adj",
+    "lemma": "planeado",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "planned"
+      ]
+    },
+    "count": 9271.5,
+    "inflections": [
+      "planeada",
+      "planeados",
+      "planeadas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "planeados",
+        "fem": "planeada"
+      }
+    }
+  },
+  {
+    "id": "túnel-n",
+    "lemma": "túnel",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "tunnel",
+        "nutmeg"
+      ]
+    },
+    "count": 9270.5,
+    "inflections": [
+      "túneles",
+      "túnels",
+      "tónel",
+      "tánel"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "túneles"
+      }
+    }
+  },
+  {
+    "id": "preciso-adj",
+    "lemma": "preciso",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "precise",
+        "necessary"
+      ]
+    },
+    "count": 9252,
+    "inflections": [
+      "precisa",
+      "precisos",
+      "precisas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "precisos",
+        "fem": "precisa"
+      }
+    }
+  },
+  {
+    "id": "aceite-n",
+    "lemma": "aceite",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "oil",
+        "olive oil"
+      ]
+    },
+    "count": 9251.5,
+    "inflections": [
+      "aceites"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "aceites"
+      }
+    }
+  },
+  {
+    "id": "razonable-adj",
+    "lemma": "razonable",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "reasonable"
+      ]
+    },
+    "count": 9233,
+    "inflections": [
+      "razonables"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "razonables"
+      }
+    }
+  },
+  {
+    "id": "esperado-adj",
+    "lemma": "esperado",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "expected"
+      ]
+    },
+    "count": 9225.5,
+    "inflections": [
+      "esperada",
+      "esperados",
+      "esperadas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "esperados",
+        "fem": "esperada"
+      }
+    }
+  },
+  {
+    "id": "comisaría-n",
+    "lemma": "comisaría",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "police station"
+      ]
+    },
+    "count": 9213.333333333334,
+    "inflections": [
+      "comisarías"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "comisarías"
+      }
+    }
+  },
+  {
+    "id": "posiblemente-adv",
+    "lemma": "posiblemente",
+    "posCandidates": [
+      "adv"
+    ],
+    "glosses": {
+      "adv": [
+        "possibly"
+      ]
+    },
+    "count": 9212,
+    "inflections": []
+  },
+  {
+    "id": "partida-n",
+    "lemma": "partida",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "departure",
+        "match, lot, game (of cards, video games etc.)",
+        "passing (death)",
+        "certificate"
+      ]
+    },
+    "count": 9201.333333333334,
+    "inflections": [
+      "partidas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "partidas"
+      }
+    }
+  },
+  {
+    "id": "enfrente-adv",
+    "lemma": "enfrente",
+    "posCandidates": [
+      "adv"
+    ],
+    "glosses": {
+      "adv": [
+        "in front of, across from, opposite, facing"
+      ]
+    },
+    "count": 9199,
+    "inflections": []
+  },
+  {
+    "id": "restos-n",
+    "lemma": "restos",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "plural of resto",
+        "remains"
+      ]
+    },
+    "count": 9196,
+    "inflections": []
+  },
+  {
+    "id": "aliento-n",
+    "lemma": "aliento",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "breath"
+      ]
+    },
+    "count": 9188,
+    "inflections": [
+      "alientos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "alientos"
+      }
+    }
+  },
+  {
+    "id": "imperio-n",
+    "lemma": "imperio",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "empire",
+        "imperium",
+        "rule (of law)",
+        "arrogance"
+      ]
+    },
+    "count": 9187,
+    "inflections": [
+      "imperios"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "imperios"
+      }
+    }
+  },
+  {
+    "id": "separado-adj",
+    "lemma": "separado",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "separated, apart"
+      ]
+    },
+    "count": 9163.5,
+    "inflections": [
+      "separada",
+      "separados",
+      "separadas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "separados",
+        "fem": "separada"
+      }
+    }
+  },
+  {
+    "id": "candidato-n",
+    "lemma": "candidato",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "candidate"
+      ]
+    },
+    "count": 9161,
+    "inflections": [
+      "candidatos",
+      "candidata",
+      "candidatas"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "candidatos",
+        "fem": "candidata"
+      }
+    }
+  },
+  {
+    "id": "convencido-adj",
+    "lemma": "convencido",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "convinced"
+      ]
+    },
+    "count": 9159,
+    "inflections": [
+      "convencida",
+      "convencidos",
+      "convencidas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "convencidos",
+        "fem": "convencida"
+      }
+    }
+  },
+  {
+    "id": "programar-v",
+    "lemma": "programar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to program",
+        "to schedule"
+      ]
+    },
+    "count": 9153,
+    "inflections": [
+      "programo",
+      "programé",
+      "programado",
+      "programar",
+      "programando",
+      "programada",
+      "programados",
+      "programadas",
+      "programas",
+      "programás",
+      "programa",
+      "programamos",
+      "programáis",
+      "programan",
+      "programaba",
+      "programabas",
+      "programábamos",
+      "programabais",
+      "programaban",
+      "programaste",
+      "programó",
+      "programasteis",
+      "programaron",
+      "programaré",
+      "programarás",
+      "programará",
+      "programaremos",
+      "programaréis",
+      "programarán",
+      "programaría",
+      "programarías",
+      "programaríamos",
+      "programaríais",
+      "programarían",
+      "programe",
+      "programes",
+      "programés",
+      "programemos",
+      "programéis",
+      "programen",
+      "programara",
+      "programaras",
+      "programáramos",
+      "programarais",
+      "programaran",
+      "programase",
+      "programases",
+      "programásemos",
+      "programaseis",
+      "programasen",
+      "programare",
+      "programares",
+      "programáremos",
+      "programareis",
+      "programaren",
+      "programá",
+      "programad",
+      "programarme",
+      "programarte",
+      "programarle",
+      "programarse",
+      "programarnos",
+      "programaros",
+      "programarles",
+      "programarlo",
+      "programarla",
+      "programarlos",
+      "programarlas",
+      "programándome",
+      "programándote",
+      "programándole",
+      "programándose",
+      "programándonos",
+      "programándoos",
+      "programándoles",
+      "programándolo",
+      "programándola",
+      "programándolos",
+      "programándolas",
+      "prográmame",
+      "prográmate",
+      "prográmale",
+      "prográmanos",
+      "prográmales",
+      "prográmalo",
+      "prográmala",
+      "prográmalos",
+      "prográmalas",
+      "programame",
+      "programate",
+      "programale",
+      "programanos",
+      "programales",
+      "programalo",
+      "programala",
+      "programalos",
+      "programalas",
+      "prográmeme",
+      "prográmele",
+      "prográmese",
+      "prográmenos",
+      "prográmeles",
+      "prográmelo",
+      "prográmela",
+      "prográmelos",
+      "prográmelas",
+      "programémoste",
+      "programémosle",
+      "programémonos",
+      "programémoos",
+      "programémosles",
+      "programémoslo",
+      "programémosla",
+      "programémoslos",
+      "programémoslas",
+      "programadme",
+      "programadle",
+      "programadnos",
+      "programaos",
+      "programadles",
+      "programadlo",
+      "programadla",
+      "programadlos",
+      "programadlas",
+      "prográmenme",
+      "prográmenle",
+      "prográmennos",
+      "prográmenles",
+      "prográmense",
+      "prográmenlo",
+      "prográmenla",
+      "prográmenlos",
+      "prográmenlas"
+    ]
+  },
+  {
+    "id": "construcción-n",
+    "lemma": "construcción",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "construction"
+      ]
+    },
+    "count": 9148,
+    "inflections": [
+      "construcciones"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "construcciones"
+      }
+    }
+  },
+  {
+    "id": "ánimo-n",
+    "lemma": "ánimo",
+    "posCandidates": [
+      "noun",
+      "interj"
+    ],
+    "glosses": {
+      "noun": [
+        "soul, spirit, mood",
+        "vigour"
+      ],
+      "interj": [
+        "have courage!, cheer up!, keep your head up!, good luck!, chin up!; you got this"
+      ]
+    },
+    "count": 9136,
+    "inflections": [
+      "ánimos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "ánimos"
+      }
+    }
+  },
+  {
+    "id": "junio-n",
+    "lemma": "junio",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "June"
+      ]
+    },
+    "count": 9131,
+    "inflections": [
+      "junios",
+      "jun"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "junios"
+      }
+    }
+  },
+  {
+    "id": "tarta-n",
+    "lemma": "tarta",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "pie, tart",
+        "cake",
+        "quiche"
+      ]
+    },
+    "count": 9131,
+    "inflections": [
+      "tartas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "tartas"
+      }
+    }
+  },
+  {
+    "id": "lectura-n",
+    "lemma": "lectura",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "reading",
+        "lecture",
+        "a medium size of type equated with the French cicéro and variously equal to 11 or 12 points"
+      ]
+    },
+    "count": 9128,
+    "inflections": [
+      "lecturas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "lecturas"
+      }
+    }
+  },
+  {
+    "id": "obligado-adj",
+    "lemma": "obligado",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "obliged, obligated",
+        "committed",
+        "coerced, forced"
+      ]
+    },
+    "count": 9128,
+    "inflections": [
+      "obligada",
+      "obligados",
+      "obligadas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "obligados",
+        "fem": "obligada"
+      }
+    }
+  },
+  {
+    "id": "pendiente-adj",
+    "lemma": "pendiente",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "pending, outstanding, unfinished",
+        "hanging",
+        "attentive, careful"
+      ],
+      "noun": [
+        "pendant (hanging piece of jewelry)",
+        "to-do; unresolved or unfinished task, thing, matter, issue or business",
+        "earring",
+        "slope (declivity)"
+      ]
+    },
+    "count": 9126,
+    "inflections": [
+      "pendientes"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "adj": {
+        "plural": "pendientes"
+      },
+      "noun": {
+        "plural": "pendientes"
+      }
+    }
+  },
+  {
+    "id": "cabaña-n",
+    "lemma": "cabaña",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "cabin, cottage, hut",
+        "all the livestock of a farm, ranch, region, or country"
+      ]
+    },
+    "count": 9121,
+    "inflections": [
+      "cabañas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "cabañas"
+      }
+    }
+  },
+  {
+    "id": "detectar-v",
+    "lemma": "detectar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to detect"
+      ]
+    },
+    "count": 9121,
+    "inflections": [
+      "detecto",
+      "detecté",
+      "detectado",
+      "detectar",
+      "detectando",
+      "detectada",
+      "detectados",
+      "detectadas",
+      "detectas",
+      "detectás",
+      "detecta",
+      "detectamos",
+      "detectáis",
+      "detectan",
+      "detectaba",
+      "detectabas",
+      "detectábamos",
+      "detectabais",
+      "detectaban",
+      "detectaste",
+      "detectó",
+      "detectasteis",
+      "detectaron",
+      "detectaré",
+      "detectarás",
+      "detectará",
+      "detectaremos",
+      "detectaréis",
+      "detectarán",
+      "detectaría",
+      "detectarías",
+      "detectaríamos",
+      "detectaríais",
+      "detectarían",
+      "detecte",
+      "detectes",
+      "detectés",
+      "detectemos",
+      "detectéis",
+      "detecten",
+      "detectara",
+      "detectaras",
+      "detectáramos",
+      "detectarais",
+      "detectaran",
+      "detectase",
+      "detectases",
+      "detectásemos",
+      "detectaseis",
+      "detectasen",
+      "detectare",
+      "detectares",
+      "detectáremos",
+      "detectareis",
+      "detectaren",
+      "detectá",
+      "detectad",
+      "detectarme",
+      "detectarte",
+      "detectarle",
+      "detectarse",
+      "detectarnos",
+      "detectaros",
+      "detectarles",
+      "detectarlo",
+      "detectarla",
+      "detectarlos",
+      "detectarlas",
+      "detectándome",
+      "detectándote",
+      "detectándole",
+      "detectándose",
+      "detectándonos",
+      "detectándoos",
+      "detectándoles",
+      "detectándolo",
+      "detectándola",
+      "detectándolos",
+      "detectándolas",
+      "detéctame",
+      "detéctate",
+      "detéctale",
+      "detéctanos",
+      "detéctales",
+      "detéctalo",
+      "detéctala",
+      "detéctalos",
+      "detéctalas",
+      "detectame",
+      "detectate",
+      "detectale",
+      "detectanos",
+      "detectales",
+      "detectalo",
+      "detectala",
+      "detectalos",
+      "detectalas",
+      "detécteme",
+      "detéctele",
+      "detéctese",
+      "detéctenos",
+      "detécteles",
+      "detéctelo",
+      "detéctela",
+      "detéctelos",
+      "detéctelas",
+      "detectémoste",
+      "detectémosle",
+      "detectémonos",
+      "detectémoos",
+      "detectémosles",
+      "detectémoslo",
+      "detectémosla",
+      "detectémoslos",
+      "detectémoslas",
+      "detectadme",
+      "detectadle",
+      "detectadnos",
+      "detectaos",
+      "detectadles",
+      "detectadlo",
+      "detectadla",
+      "detectadlos",
+      "detectadlas",
+      "detéctenme",
+      "detéctenle",
+      "detéctennos",
+      "detéctenles",
+      "detéctense",
+      "detéctenlo",
+      "detéctenla",
+      "detéctenlos",
+      "detéctenlas"
+    ]
+  },
+  {
+    "id": "naturalmente-adv",
+    "lemma": "naturalmente",
+    "posCandidates": [
+      "adv"
+    ],
+    "glosses": {
+      "adv": [
+        "naturally, of course"
+      ]
+    },
+    "count": 9113,
+    "inflections": []
+  },
+  {
+    "id": "gusano-n",
+    "lemma": "gusano",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "worm",
+        "insect larva, such as a grub, caterpillar, or maggot",
+        "worm, low person",
+        "Cuban reactionary or counter-revolutionary"
+      ]
+    },
+    "count": 9109,
+    "inflections": [
+      "gusanos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "gusanos"
+      }
+    }
+  },
+  {
+    "id": "sujetar-v",
+    "lemma": "sujetar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to steady, hold, secure, attach, fasten",
+        "to subject"
+      ]
+    },
+    "count": 9107.5,
+    "inflections": [
+      "sujeto",
+      "sujeté",
+      "sujetado",
+      "sujetar",
+      "sujetando",
+      "sujetada",
+      "sujetados",
+      "sujetadas",
+      "sujetas",
+      "sujetás",
+      "sujeta",
+      "sujetamos",
+      "sujetáis",
+      "sujetan",
+      "sujetaba",
+      "sujetabas",
+      "sujetábamos",
+      "sujetabais",
+      "sujetaban",
+      "sujetaste",
+      "sujetó",
+      "sujetasteis",
+      "sujetaron",
+      "sujetaré",
+      "sujetarás",
+      "sujetará",
+      "sujetaremos",
+      "sujetaréis",
+      "sujetarán",
+      "sujetaría",
+      "sujetarías",
+      "sujetaríamos",
+      "sujetaríais",
+      "sujetarían",
+      "sujete",
+      "sujetes",
+      "sujetés",
+      "sujetemos",
+      "sujetéis",
+      "sujeten",
+      "sujetara",
+      "sujetaras",
+      "sujetáramos",
+      "sujetarais",
+      "sujetaran",
+      "sujetase",
+      "sujetases",
+      "sujetásemos",
+      "sujetaseis",
+      "sujetasen",
+      "sujetare",
+      "sujetares",
+      "sujetáremos",
+      "sujetareis",
+      "sujetaren",
+      "sujetá",
+      "sujetad",
+      "sujetarme",
+      "sujetarte",
+      "sujetarle",
+      "sujetarse",
+      "sujetarnos",
+      "sujetaros",
+      "sujetarles",
+      "sujetarlo",
+      "sujetarla",
+      "sujetarlos",
+      "sujetarlas",
+      "sujetándome",
+      "sujetándote",
+      "sujetándole",
+      "sujetándose",
+      "sujetándonos",
+      "sujetándoos",
+      "sujetándoles",
+      "sujetándolo",
+      "sujetándola",
+      "sujetándolos",
+      "sujetándolas",
+      "sujétame",
+      "sujétate",
+      "sujétale",
+      "sujétanos",
+      "sujétales",
+      "sujétalo",
+      "sujétala",
+      "sujétalos",
+      "sujétalas",
+      "sujetame",
+      "sujetate",
+      "sujetale",
+      "sujetanos",
+      "sujetales",
+      "sujetalo",
+      "sujetala",
+      "sujetalos",
+      "sujetalas",
+      "sujéteme",
+      "sujétele",
+      "sujétese",
+      "sujétenos",
+      "sujételes",
+      "sujételo",
+      "sujétela",
+      "sujételos",
+      "sujételas",
+      "sujetémoste",
+      "sujetémosle",
+      "sujetémonos",
+      "sujetémoos",
+      "sujetémosles",
+      "sujetémoslo",
+      "sujetémosla",
+      "sujetémoslos",
+      "sujetémoslas",
+      "sujetadme",
+      "sujetadle",
+      "sujetadnos",
+      "sujetaos",
+      "sujetadles",
+      "sujetadlo",
+      "sujetadla",
+      "sujetadlos",
+      "sujetadlas",
+      "sujétenme",
+      "sujétenle",
+      "sujétennos",
+      "sujétenles",
+      "sujétense",
+      "sujétenlo",
+      "sujétenla",
+      "sujétenlos",
+      "sujétenlas",
+      "subjectar"
+    ]
+  },
+  {
+    "id": "cartera-n",
+    "lemma": "cartera",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "wallet, billfold",
+        "handbag",
+        "portfolio, position (post of responsibility)",
+        "female equivalent of cartero, female letter carrier"
+      ]
+    },
+    "count": 9107,
+    "inflections": [
+      "carteras"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "carteras"
+      }
+    }
+  },
+  {
+    "id": "borrar-v",
+    "lemma": "borrar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to erase, to delete"
+      ]
+    },
+    "count": 9099.5,
+    "inflections": [
+      "borro",
+      "borré",
+      "borrado",
+      "borrar",
+      "borrando",
+      "borrada",
+      "borrados",
+      "borradas",
+      "borras",
+      "borrás",
+      "borra",
+      "borramos",
+      "borráis",
+      "borran",
+      "borraba",
+      "borrabas",
+      "borrábamos",
+      "borrabais",
+      "borraban",
+      "borraste",
+      "borró",
+      "borrasteis",
+      "borraron",
+      "borraré",
+      "borrarás",
+      "borrará",
+      "borraremos",
+      "borraréis",
+      "borrarán",
+      "borraría",
+      "borrarías",
+      "borraríamos",
+      "borraríais",
+      "borrarían",
+      "borre",
+      "borres",
+      "borrés",
+      "borremos",
+      "borréis",
+      "borren",
+      "borrara",
+      "borraras",
+      "borráramos",
+      "borrarais",
+      "borraran",
+      "borrase",
+      "borrases",
+      "borrásemos",
+      "borraseis",
+      "borrasen",
+      "borrare",
+      "borrares",
+      "borráremos",
+      "borrareis",
+      "borraren",
+      "borrá",
+      "borrad",
+      "borrarme",
+      "borrarte",
+      "borrarle",
+      "borrarse",
+      "borrarnos",
+      "borraros",
+      "borrarles",
+      "borrarlo",
+      "borrarla",
+      "borrarlos",
+      "borrarlas",
+      "borrándome",
+      "borrándote",
+      "borrándole",
+      "borrándose",
+      "borrándonos",
+      "borrándoos",
+      "borrándoles",
+      "borrándolo",
+      "borrándola",
+      "borrándolos",
+      "borrándolas",
+      "bórrame",
+      "bórrate",
+      "bórrale",
+      "bórranos",
+      "bórrales",
+      "bórralo",
+      "bórrala",
+      "bórralos",
+      "bórralas",
+      "borrame",
+      "borrate",
+      "borrale",
+      "borranos",
+      "borrales",
+      "borralo",
+      "borrala",
+      "borralos",
+      "borralas",
+      "bórreme",
+      "bórrele",
+      "bórrese",
+      "bórrenos",
+      "bórreles",
+      "bórrelo",
+      "bórrela",
+      "bórrelos",
+      "bórrelas",
+      "borrémoste",
+      "borrémosle",
+      "borrémonos",
+      "borrémoos",
+      "borrémosles",
+      "borrémoslo",
+      "borrémosla",
+      "borrémoslos",
+      "borrémoslas",
+      "borradme",
+      "borradle",
+      "borradnos",
+      "borraos",
+      "borradles",
+      "borradlo",
+      "borradla",
+      "borradlos",
+      "borradlas",
+      "bórrenme",
+      "bórrenle",
+      "bórrennos",
+      "bórrenles",
+      "bórrense",
+      "bórrenlo",
+      "bórrenla",
+      "bórrenlos",
+      "bórrenlas"
+    ]
+  },
+  {
+    "id": "similar-adj",
+    "lemma": "similar",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "similar"
+      ]
+    },
+    "count": 9088,
+    "inflections": [
+      "similares"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "similares"
+      }
+    }
+  },
+  {
+    "id": "técnico-adj",
+    "lemma": "técnico",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "technical"
+      ],
+      "noun": [
+        "technician",
+        "face (a wrestler whose in-ring persona embodies heroic or virtuous traits)"
+      ]
+    },
+    "count": 9081,
+    "inflections": [
+      "técnica",
+      "técnicos",
+      "técnicas"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "adj": {
+        "plural": "técnicos",
+        "fem": "técnica"
+      },
+      "noun": {
+        "plural": "técnicos",
+        "fem": "técnica"
+      }
+    }
+  },
+  {
+    "id": "docena-n",
+    "lemma": "docena",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "dozen"
+      ]
+    },
+    "count": 9065,
+    "inflections": [
+      "docenas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "docenas"
+      }
+    }
+  },
+  {
+    "id": "interpretar-v",
+    "lemma": "interpretar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to interpret, explain, decipher",
+        "to interpret, translate (orally)",
+        "to act a part",
+        "to perform"
+      ]
+    },
+    "count": 9062,
+    "inflections": [
+      "interpreto",
+      "interpreté",
+      "interpretado",
+      "interpretar",
+      "interpretando",
+      "interpretada",
+      "interpretados",
+      "interpretadas",
+      "interpretas",
+      "interpretás",
+      "interpreta",
+      "interpretamos",
+      "interpretáis",
+      "interpretan",
+      "interpretaba",
+      "interpretabas",
+      "interpretábamos",
+      "interpretabais",
+      "interpretaban",
+      "interpretaste",
+      "interpretó",
+      "interpretasteis",
+      "interpretaron",
+      "interpretaré",
+      "interpretarás",
+      "interpretará",
+      "interpretaremos",
+      "interpretaréis",
+      "interpretarán",
+      "interpretaría",
+      "interpretarías",
+      "interpretaríamos",
+      "interpretaríais",
+      "interpretarían",
+      "interprete",
+      "interpretes",
+      "interpretés",
+      "interpretemos",
+      "interpretéis",
+      "interpreten",
+      "interpretara",
+      "interpretaras",
+      "interpretáramos",
+      "interpretarais",
+      "interpretaran",
+      "interpretase",
+      "interpretases",
+      "interpretásemos",
+      "interpretaseis",
+      "interpretasen",
+      "interpretare",
+      "interpretares",
+      "interpretáremos",
+      "interpretareis",
+      "interpretaren",
+      "interpretá",
+      "interpretad",
+      "interpretarme",
+      "interpretarte",
+      "interpretarle",
+      "interpretarse",
+      "interpretarnos",
+      "interpretaros",
+      "interpretarles",
+      "interpretarlo",
+      "interpretarla",
+      "interpretarlos",
+      "interpretarlas",
+      "interpretándome",
+      "interpretándote",
+      "interpretándole",
+      "interpretándose",
+      "interpretándonos",
+      "interpretándoos",
+      "interpretándoles",
+      "interpretándolo",
+      "interpretándola",
+      "interpretándolos",
+      "interpretándolas",
+      "interprétame",
+      "interprétate",
+      "interprétale",
+      "interprétanos",
+      "interprétales",
+      "interprétalo",
+      "interprétala",
+      "interprétalos",
+      "interprétalas",
+      "interpretame",
+      "interpretate",
+      "interpretale",
+      "interpretanos",
+      "interpretales",
+      "interpretalo",
+      "interpretala",
+      "interpretalos",
+      "interpretalas",
+      "interpréteme",
+      "interprétele",
+      "interprétese",
+      "interprétenos",
+      "interprételes",
+      "interprételo",
+      "interprétela",
+      "interprételos",
+      "interprételas",
+      "interpretémoste",
+      "interpretémosle",
+      "interpretémonos",
+      "interpretémoos",
+      "interpretémosles",
+      "interpretémoslo",
+      "interpretémosla",
+      "interpretémoslos",
+      "interpretémoslas",
+      "interpretadme",
+      "interpretadle",
+      "interpretadnos",
+      "interpretaos",
+      "interpretadles",
+      "interpretadlo",
+      "interpretadla",
+      "interpretadlos",
+      "interpretadlas",
+      "interprétenme",
+      "interprétenle",
+      "interprétennos",
+      "interprétenles",
+      "interprétense",
+      "interprétenlo",
+      "interprétenla",
+      "interprétenlos",
+      "interprétenlas"
+    ]
+  },
+  {
+    "id": "cantante-adj",
+    "lemma": "cantante",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "who sings, singing"
+      ],
+      "noun": [
+        "singer"
+      ]
+    },
+    "count": 9060,
+    "inflections": [
+      "cantantes"
+    ],
+    "gender": "mf",
+    "formsByPos": {
+      "adj": {
+        "plural": "cantantes"
+      },
+      "noun": {
+        "plural": "cantantes"
+      }
+    }
+  },
+  {
+    "id": "estrategia-n",
+    "lemma": "estrategia",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "strategy"
+      ]
+    },
+    "count": 9046,
+    "inflections": [
+      "estrategias"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "estrategias"
+      }
+    }
+  },
+  {
+    "id": "calidad-n",
+    "lemma": "calidad",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "quality (level of excellence)",
+        "kind, type"
+      ]
+    },
+    "count": 9043,
+    "inflections": [
+      "calidades"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "calidades"
+      }
+    }
+  },
+  {
+    "id": "molestia-n",
+    "lemma": "molestia",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "trouble, nuisance, inconvenience, bother",
+        "discomfort (health-related or bodily pain)"
+      ]
+    },
+    "count": 9043,
+    "inflections": [
+      "molestias"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "molestias"
+      }
+    }
+  },
+  {
+    "id": "tensión-n",
+    "lemma": "tensión",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "tension, tenseness",
+        "stress, strain",
+        "voltage"
+      ]
+    },
+    "count": 9041,
+    "inflections": [
+      "tensiones"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "tensiones"
+      }
+    }
+  },
+  {
+    "id": "pinta-n",
+    "lemma": "pinta",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "look, appearance",
+        "small spot, dot or stain",
+        "jail",
+        "fancy outfit, elegant clothing"
+      ]
+    },
+    "count": 9039.333333333334,
+    "inflections": [
+      "pintas",
+      "pint",
+      "pinto"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "pintas"
+      }
+    }
+  },
+  {
+    "id": "frecuencia-n",
+    "lemma": "frecuencia",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "frequency",
+        "repetition"
+      ]
+    },
+    "count": 9038,
+    "inflections": [
+      "frecuencias"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "frecuencias"
+      }
+    }
+  },
+  {
+    "id": "confundido-adj",
+    "lemma": "confundido",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "confused, addled"
+      ]
+    },
+    "count": 9032,
+    "inflections": [
+      "confundida",
+      "confundidos",
+      "confundidas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "confundidos",
+        "fem": "confundida"
+      }
+    }
+  },
+  {
+    "id": "egoísta-adj",
+    "lemma": "egoísta",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "egotistic (believing oneself to be superior)",
+        "selfish"
+      ],
+      "noun": [
+        "egotist"
+      ]
+    },
+    "count": 9031,
+    "inflections": [
+      "egoístas"
+    ],
+    "gender": "mf",
+    "formsByPos": {
+      "adj": {
+        "plural": "egoístas"
+      },
+      "noun": {
+        "plural": "egoístas"
+      }
+    }
+  },
+  {
+    "id": "guiar-v",
+    "lemma": "guiar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to guide",
+        "to lead, to conduct",
+        "to show the way",
+        "to drive, to steer"
+      ]
+    },
+    "count": 9024.5,
+    "inflections": [
+      "guío",
+      "guie",
+      "guiado",
+      "guiar",
+      "guiando",
+      "guiada",
+      "guiados",
+      "guiadas",
+      "guías",
+      "guias",
+      "guía",
+      "guiamos",
+      "guiais",
+      "guían",
+      "guiaba",
+      "guiabas",
+      "guiábamos",
+      "guiabais",
+      "guiaban",
+      "guiaste",
+      "guio",
+      "guiasteis",
+      "guiaron",
+      "guiaré",
+      "guiarás",
+      "guiará",
+      "guiaremos",
+      "guiaréis",
+      "guiarán",
+      "guiaría",
+      "guiarías",
+      "guiaríamos",
+      "guiaríais",
+      "guiarían",
+      "guíe",
+      "guíes",
+      "guies",
+      "guiemos",
+      "guieis",
+      "guíen",
+      "guiara",
+      "guiaras",
+      "guiáramos",
+      "guiarais",
+      "guiaran",
+      "guiase",
+      "guiases",
+      "guiásemos",
+      "guiaseis",
+      "guiasen",
+      "guiare",
+      "guiares",
+      "guiáremos",
+      "guiareis",
+      "guiaren",
+      "guia",
+      "guiad",
+      "guiarme",
+      "guiarte",
+      "guiarle",
+      "guiarse",
+      "guiarnos",
+      "guiaros",
+      "guiarles",
+      "guiarlo",
+      "guiarla",
+      "guiarlos",
+      "guiarlas",
+      "guiándome",
+      "guiándote",
+      "guiándole",
+      "guiándose",
+      "guiándonos",
+      "guiándoos",
+      "guiándoles",
+      "guiándolo",
+      "guiándola",
+      "guiándolos",
+      "guiándolas",
+      "guíame",
+      "guíate",
+      "guíale",
+      "guíanos",
+      "guíales",
+      "guíalo",
+      "guíala",
+      "guíalos",
+      "guíalas",
+      "guiame",
+      "guiate",
+      "guiale",
+      "guianos",
+      "guiales",
+      "guialo",
+      "guiala",
+      "guialos",
+      "guialas",
+      "guíeme",
+      "guíele",
+      "guíese",
+      "guíenos",
+      "guíeles",
+      "guíelo",
+      "guíela",
+      "guíelos",
+      "guíelas",
+      "guiémoste",
+      "guiémosle",
+      "guiémonos",
+      "guiémoos",
+      "guiémosles",
+      "guiémoslo",
+      "guiémosla",
+      "guiémoslos",
+      "guiémoslas",
+      "guiadme",
+      "guiadle",
+      "guiadnos",
+      "guiaos",
+      "guiadles",
+      "guiadlo",
+      "guiadla",
+      "guiadlos",
+      "guiadlas",
+      "guíenme",
+      "guíenle",
+      "guíennos",
+      "guíenles",
+      "guíense",
+      "guíenlo",
+      "guíenla",
+      "guíenlos",
+      "guíenlas"
+    ]
+  },
+  {
+    "id": "célula-n",
+    "lemma": "célula",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "cell (the basic unit of a living organism)",
+        "cell (a small group of people forming part of a larger organization)"
+      ]
+    },
+    "count": 9018,
+    "inflections": [
+      "células"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "células"
+      }
+    }
+  },
+  {
+    "id": "sinceramente-adv",
+    "lemma": "sinceramente",
+    "posCandidates": [
+      "adv"
+    ],
+    "glosses": {
+      "adv": [
+        "sincerely",
+        "honestly"
+      ]
+    },
+    "count": 8992,
+    "inflections": []
+  },
+  {
+    "id": "religión-n",
+    "lemma": "religión",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "religion"
+      ]
+    },
+    "count": 8977,
+    "inflections": [
+      "religiones"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "religiones"
+      }
+    }
+  },
+  {
+    "id": "campana-n",
+    "lemma": "campana",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "bell",
+        "a bell-shaped (or roughly) object or component (such as the canopy of a parachute)",
+        "hood (device to suck away smokes and fumes)",
+        "extractor hood"
+      ]
+    },
+    "count": 8975,
+    "inflections": [
+      "campanas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "campanas"
+      }
+    }
+  },
+  {
+    "id": "acceder-v",
+    "lemma": "acceder",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to accede, to agree, to concur",
+        "to access",
+        "to enter; to get (into)",
+        "to achieve"
+      ]
+    },
+    "count": 8974,
+    "inflections": [
+      "accedo",
+      "accedí",
+      "accedido",
+      "acceder",
+      "accediendo",
+      "accedida",
+      "accedidos",
+      "accedidas",
+      "accedes",
+      "accedés",
+      "accede",
+      "accedemos",
+      "accedéis",
+      "acceden",
+      "accedía",
+      "accedías",
+      "accedíamos",
+      "accedíais",
+      "accedían",
+      "accediste",
+      "accedió",
+      "accedimos",
+      "accedisteis",
+      "accedieron",
+      "accederé",
+      "accederás",
+      "accederá",
+      "accederemos",
+      "accederéis",
+      "accederán",
+      "accedería",
+      "accederías",
+      "accederíamos",
+      "accederíais",
+      "accederían",
+      "acceda",
+      "accedas",
+      "accedás",
+      "accedamos",
+      "accedáis",
+      "accedan",
+      "accediera",
+      "accedieras",
+      "accediéramos",
+      "accedierais",
+      "accedieran",
+      "accediese",
+      "accedieses",
+      "accediésemos",
+      "accedieseis",
+      "accediesen",
+      "accediere",
+      "accedieres",
+      "accediéremos",
+      "accediereis",
+      "accedieren",
+      "accedé",
+      "acceded",
+      "accederme",
+      "accederte",
+      "accederle",
+      "accederse",
+      "accedernos",
+      "accederos",
+      "accederles",
+      "accederlo",
+      "accederla",
+      "accederlos",
+      "accederlas",
+      "accediéndome",
+      "accediéndote",
+      "accediéndole",
+      "accediéndose",
+      "accediéndonos",
+      "accediéndoos",
+      "accediéndoles",
+      "accediéndolo",
+      "accediéndola",
+      "accediéndolos",
+      "accediéndolas",
+      "accédeme",
+      "accédete",
+      "accédele",
+      "accédenos",
+      "accédeles",
+      "accédelo",
+      "accédela",
+      "accédelos",
+      "accédelas",
+      "accedeme",
+      "accedete",
+      "accedele",
+      "accedenos",
+      "accedeles",
+      "accedelo",
+      "accedela",
+      "accedelos",
+      "accedelas",
+      "accédame",
+      "accédale",
+      "accédase",
+      "accédanos",
+      "accédales",
+      "accédalo",
+      "accédala",
+      "accédalos",
+      "accédalas",
+      "accedámoste",
+      "accedámosle",
+      "accedámonos",
+      "accedámoos",
+      "accedámosles",
+      "accedámoslo",
+      "accedámosla",
+      "accedámoslos",
+      "accedámoslas",
+      "accededme",
+      "accededle",
+      "accedednos",
+      "accedeos",
+      "accededles",
+      "accededlo",
+      "accededla",
+      "accededlos",
+      "accededlas",
+      "accédanme",
+      "accédanle",
+      "accédannos",
+      "accédanles",
+      "accédanse",
+      "accédanlo",
+      "accédanla",
+      "accédanlos",
+      "accédanlas"
+    ]
+  },
+  {
+    "id": "masa-n",
+    "lemma": "masa",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "dough",
+        "mass",
+        "drove (large amount)"
+      ]
+    },
+    "count": 8968.5,
+    "inflections": [
+      "masas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "masas"
+      }
+    }
+  },
+  {
+    "id": "propietario-adj",
+    "lemma": "propietario",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "proprietary",
+        "owning"
+      ],
+      "noun": [
+        "owner, proprietor (of land or business)",
+        "landlord"
+      ]
+    },
+    "count": 8967,
+    "inflections": [
+      "propietaria",
+      "propietarios",
+      "propietarias"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "adj": {
+        "plural": "propietarios",
+        "fem": "propietaria"
+      },
+      "noun": {
+        "plural": "propietarios",
+        "fem": "propietaria"
+      }
+    }
+  },
+  {
+    "id": "cueva-n",
+    "lemma": "cueva",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "cave",
+        "basement, cellar",
+        "black-market bureau de change; a place to exchange pesos for dólares blue"
+      ]
+    },
+    "count": 8966,
+    "inflections": [
+      "cuevas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "cuevas"
+      }
+    }
+  },
+  {
+    "id": "analizar-v",
+    "lemma": "analizar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to analyze (to subject to analysis)"
+      ]
+    },
+    "count": 8962,
+    "inflections": [
+      "analizo",
+      "analicé",
+      "analizado",
+      "analizar",
+      "analizando",
+      "analizada",
+      "analizados",
+      "analizadas",
+      "analizas",
+      "analizás",
+      "analiza",
+      "analizamos",
+      "analizáis",
+      "analizan",
+      "analizaba",
+      "analizabas",
+      "analizábamos",
+      "analizabais",
+      "analizaban",
+      "analizaste",
+      "analizó",
+      "analizasteis",
+      "analizaron",
+      "analizaré",
+      "analizarás",
+      "analizará",
+      "analizaremos",
+      "analizaréis",
+      "analizarán",
+      "analizaría",
+      "analizarías",
+      "analizaríamos",
+      "analizaríais",
+      "analizarían",
+      "analice",
+      "analices",
+      "analicés",
+      "analicemos",
+      "analicéis",
+      "analicen",
+      "analizara",
+      "analizaras",
+      "analizáramos",
+      "analizarais",
+      "analizaran",
+      "analizase",
+      "analizases",
+      "analizásemos",
+      "analizaseis",
+      "analizasen",
+      "analizare",
+      "analizares",
+      "analizáremos",
+      "analizareis",
+      "analizaren",
+      "analizá",
+      "analizad",
+      "analizarme",
+      "analizarte",
+      "analizarle",
+      "analizarse",
+      "analizarnos",
+      "analizaros",
+      "analizarles",
+      "analizarlo",
+      "analizarla",
+      "analizarlos",
+      "analizarlas",
+      "analizándome",
+      "analizándote",
+      "analizándole",
+      "analizándose",
+      "analizándonos",
+      "analizándoos",
+      "analizándoles",
+      "analizándolo",
+      "analizándola",
+      "analizándolos",
+      "analizándolas",
+      "analízame",
+      "analízate",
+      "analízale",
+      "analízanos",
+      "analízales",
+      "analízalo",
+      "analízala",
+      "analízalos",
+      "analízalas",
+      "analizame",
+      "analizate",
+      "analizale",
+      "analizanos",
+      "analizales",
+      "analizalo",
+      "analizala",
+      "analizalos",
+      "analizalas",
+      "analíceme",
+      "analícele",
+      "analícese",
+      "analícenos",
+      "analíceles",
+      "analícelo",
+      "analícela",
+      "analícelos",
+      "analícelas",
+      "analicémoste",
+      "analicémosle",
+      "analicémonos",
+      "analicémoos",
+      "analicémosles",
+      "analicémoslo",
+      "analicémosla",
+      "analicémoslos",
+      "analicémoslas",
+      "analizadme",
+      "analizadle",
+      "analizadnos",
+      "analizaos",
+      "analizadles",
+      "analizadlo",
+      "analizadla",
+      "analizadlos",
+      "analizadlas",
+      "analícenme",
+      "analícenle",
+      "analícennos",
+      "analícenles",
+      "analícense",
+      "analícenlo",
+      "analícenla",
+      "analícenlos",
+      "analícenlas"
+    ]
+  },
+  {
+    "id": "presentación-n",
+    "lemma": "presentación",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "presentation",
+        "presentation",
+        "slideshow",
+        "submission"
+      ]
+    },
+    "count": 8954,
+    "inflections": [
+      "presentaciones"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "presentaciones"
+      }
+    }
+  },
+  {
+    "id": "expediente-n",
+    "lemma": "expediente",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "case, file",
+        "dossier"
+      ]
+    },
+    "count": 8951,
+    "inflections": [
+      "expedientes"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "expedientes"
+      }
+    }
+  },
+  {
+    "id": "tigre-n",
+    "lemma": "tigre",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "tiger",
+        "jaguar",
+        "angry or fierce person",
+        "an energic or expert male lover"
+      ]
+    },
+    "count": 8932,
+    "inflections": [
+      "tigres",
+      "tigresa",
+      "tigresas"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "tigres",
+        "fem": "tigresa"
+      }
+    }
+  },
+  {
+    "id": "asistir-v",
+    "lemma": "asistir",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to attend (an event)",
+        "to assist"
+      ]
+    },
+    "count": 8920,
+    "inflections": [
+      "asisto",
+      "asistí",
+      "asistido",
+      "asistir",
+      "asistiendo",
+      "asistida",
+      "asistidos",
+      "asistidas",
+      "asistes",
+      "asistís",
+      "asiste",
+      "asistimos",
+      "asisten",
+      "asistía",
+      "asistías",
+      "asistíamos",
+      "asistíais",
+      "asistían",
+      "asististe",
+      "asistió",
+      "asististeis",
+      "asistieron",
+      "asistiré",
+      "asistirás",
+      "asistirá",
+      "asistiremos",
+      "asistiréis",
+      "asistirán",
+      "asistiría",
+      "asistirías",
+      "asistiríamos",
+      "asistiríais",
+      "asistirían",
+      "asista",
+      "asistas",
+      "asistás",
+      "asistamos",
+      "asistáis",
+      "asistan",
+      "asistiera",
+      "asistieras",
+      "asistiéramos",
+      "asistierais",
+      "asistieran",
+      "asistiese",
+      "asistieses",
+      "asistiésemos",
+      "asistieseis",
+      "asistiesen",
+      "asistiere",
+      "asistieres",
+      "asistiéremos",
+      "asistiereis",
+      "asistieren",
+      "asistid",
+      "asistirme",
+      "asistirte",
+      "asistirle",
+      "asistirse",
+      "asistirnos",
+      "asistiros",
+      "asistirles",
+      "asistirlo",
+      "asistirla",
+      "asistirlos",
+      "asistirlas",
+      "asistiéndome",
+      "asistiéndote",
+      "asistiéndole",
+      "asistiéndose",
+      "asistiéndonos",
+      "asistiéndoos",
+      "asistiéndoles",
+      "asistiéndolo",
+      "asistiéndola",
+      "asistiéndolos",
+      "asistiéndolas",
+      "asísteme",
+      "asístete",
+      "asístele",
+      "asístenos",
+      "asísteles",
+      "asístelo",
+      "asístela",
+      "asístelos",
+      "asístelas",
+      "asistime",
+      "asistite",
+      "asistile",
+      "asistinos",
+      "asistiles",
+      "asistilo",
+      "asistila",
+      "asistilos",
+      "asistilas",
+      "asístame",
+      "asístale",
+      "asístase",
+      "asístanos",
+      "asístales",
+      "asístalo",
+      "asístala",
+      "asístalos",
+      "asístalas",
+      "asistámoste",
+      "asistámosle",
+      "asistámonos",
+      "asistámoos",
+      "asistámosles",
+      "asistámoslo",
+      "asistámosla",
+      "asistámoslos",
+      "asistámoslas",
+      "asistidme",
+      "asistidle",
+      "asistidnos",
+      "asistíos",
+      "asistidles",
+      "asistidlo",
+      "asistidla",
+      "asistidlos",
+      "asistidlas",
+      "asístanme",
+      "asístanle",
+      "asístannos",
+      "asístanles",
+      "asístanse",
+      "asístanlo",
+      "asístanla",
+      "asístanlos",
+      "asístanlas"
+    ]
+  },
+  {
+    "id": "capital-adj",
+    "lemma": "capital",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "capital (important)",
+        "capital (relating to a death sentence)"
+      ],
+      "noun": [
+        "capital",
+        "capital (city)"
+      ]
+    },
+    "count": 8911,
+    "inflections": [
+      "capitales"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "adj": {
+        "plural": "capitales"
+      },
+      "noun": {
+        "plural": "capitales"
+      }
+    }
+  },
+  {
+    "id": "excelencia-n",
+    "lemma": "excelencia",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "excellency, brilliance",
+        "Excellency"
+      ]
+    },
+    "count": 8910,
+    "inflections": [
+      "excelencias"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "excelencias"
+      }
+    }
+  },
+  {
+    "id": "escape-n",
+    "lemma": "escape",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "escape",
+        "leak",
+        "exhaust pipe, tailpipe"
+      ]
+    },
+    "count": 8903.5,
+    "inflections": [
+      "escapes"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "escapes"
+      }
+    }
+  },
+  {
+    "id": "sorprendente-adj",
+    "lemma": "sorprendente",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "surprising"
+      ]
+    },
+    "count": 8900,
+    "inflections": [
+      "sorprendentes",
+      "sorpendente",
+      "sorprendiente"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "sorprendentes"
+      }
+    }
+  },
+  {
+    "id": "expresión-n",
+    "lemma": "expresión",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "expression"
+      ]
+    },
+    "count": 8889,
+    "inflections": [
+      "expresiones"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "expresiones"
+      }
+    }
+  },
+  {
+    "id": "toalla-n",
+    "lemma": "toalla",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "towel"
+      ]
+    },
+    "count": 8873,
+    "inflections": [
+      "toallas",
+      "toballa",
+      "tobaja"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "toallas"
+      }
+    }
+  },
+  {
+    "id": "sirviente-n",
+    "lemma": "sirviente",
+    "posCandidates": [
+      "noun",
+      "adj"
+    ],
+    "glosses": {
+      "noun": [
+        "servant"
+      ],
+      "adj": [
+        "that serves"
+      ]
+    },
+    "count": 8871,
+    "inflections": [
+      "sirvientes",
+      "sirviente",
+      "sirvienta",
+      "sirvientas"
+    ],
+    "gender": "mf",
+    "formsByPos": {
+      "noun": {
+        "plural": "sirvientes",
+        "fem": "sirviente"
+      },
+      "adj": {
+        "plural": "sirvientes"
+      }
+    }
+  },
+  {
+    "id": "pozo-n",
+    "lemma": "pozo",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "well (hole in the ground as a source of water or other fluids)"
+      ]
+    },
+    "count": 8863,
+    "inflections": [
+      "pozos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "pozos"
+      }
+    }
+  },
+  {
+    "id": "técnica-n",
+    "lemma": "técnica",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "technique"
+      ]
+    },
+    "count": 8863,
+    "inflections": [
+      "técnicas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "técnicas"
+      }
+    }
+  },
+  {
+    "id": "pata-n",
+    "lemma": "pata",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "paw, foot, leg (of an animal)",
+        "leg (of furniture)",
+        "human leg, foot (often used in anger)",
+        "footprint (often used in anger)"
+      ]
+    },
+    "count": 8856,
+    "inflections": [
+      "patas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "patas"
+      }
+    }
+  },
+  {
+    "id": "texto-n",
+    "lemma": "texto",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "text",
+        "a medium size of type standardized as 14-point",
+        "text message"
+      ]
+    },
+    "count": 8854,
+    "inflections": [
+      "textos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "textos"
+      }
+    }
+  },
+  {
+    "id": "manzana-n",
+    "lemma": "manzana",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "apple",
+        "an area corresponding to 10,000 varas, equivalent to c. 6987 m²",
+        "city block"
+      ]
+    },
+    "count": 8846,
+    "inflections": [
+      "manzanas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "manzanas"
+      }
+    }
+  },
+  {
+    "id": "sed-n",
+    "lemma": "sed",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "thirst"
+      ]
+    },
+    "count": 8845,
+    "inflections": [],
+    "gender": "f"
+  },
+  {
+    "id": "uña-n",
+    "lemma": "uña",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "fingernail, toenail, nail",
+        "claw, hoof, stinger"
+      ]
+    },
+    "count": 8838,
+    "inflections": [
+      "uñas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "uñas"
+      }
+    }
+  },
+  {
+    "id": "lealtad-n",
+    "lemma": "lealtad",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "loyalty"
+      ]
+    },
+    "count": 8835,
+    "inflections": [
+      "lealtades",
+      "lealdad"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "lealtades"
+      }
+    }
+  },
+  {
+    "id": "izquierdo-adj",
+    "lemma": "izquierdo",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "left; on the left side or toward the left; the opposite of right",
+        "left-handed",
+        "crooked"
+      ]
+    },
+    "count": 8820,
+    "inflections": [
+      "izquierda",
+      "izquierdos",
+      "izquierdas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "izquierdos",
+        "fem": "izquierda"
+      }
+    }
+  },
+  {
+    "id": "mago-adj",
+    "lemma": "mago",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "magician"
+      ],
+      "noun": [
+        "magician, sorcerer",
+        "Magi",
+        "farmer"
+      ]
+    },
+    "count": 8817,
+    "inflections": [
+      "maga",
+      "magos",
+      "magas"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "adj": {
+        "plural": "magos",
+        "fem": "maga"
+      },
+      "noun": {
+        "plural": "magos"
+      }
+    }
+  },
+  {
+    "id": "tiburón-n",
+    "lemma": "tiburón",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "shark",
+        "raider, share raider"
+      ]
+    },
+    "count": 8817,
+    "inflections": [
+      "tiburones"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "tiburones"
+      }
+    }
+  },
+  {
+    "id": "corona-n",
+    "lemma": "corona",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "crown",
+        "crown",
+        "crown (various units of currency)",
+        "corona"
+      ]
+    },
+    "count": 8812.5,
+    "inflections": [
+      "coronas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "coronas"
+      }
+    }
+  },
+  {
+    "id": "demandar-v",
+    "lemma": "demandar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to insist, ask (for something), request",
+        "to sue, file suit, implead",
+        "to take charge (of something)"
+      ]
+    },
+    "count": 8811.5,
+    "inflections": [
+      "demando",
+      "demandé",
+      "demandado",
+      "demandar",
+      "demandando",
+      "demandada",
+      "demandados",
+      "demandadas",
+      "demandas",
+      "demandás",
+      "demanda",
+      "demandamos",
+      "demandáis",
+      "demandan",
+      "demandaba",
+      "demandabas",
+      "demandábamos",
+      "demandabais",
+      "demandaban",
+      "demandaste",
+      "demandó",
+      "demandasteis",
+      "demandaron",
+      "demandaré",
+      "demandarás",
+      "demandará",
+      "demandaremos",
+      "demandaréis",
+      "demandarán",
+      "demandaría",
+      "demandarías",
+      "demandaríamos",
+      "demandaríais",
+      "demandarían",
+      "demande",
+      "demandes",
+      "demandés",
+      "demandemos",
+      "demandéis",
+      "demanden",
+      "demandara",
+      "demandaras",
+      "demandáramos",
+      "demandarais",
+      "demandaran",
+      "demandase",
+      "demandases",
+      "demandásemos",
+      "demandaseis",
+      "demandasen",
+      "demandare",
+      "demandares",
+      "demandáremos",
+      "demandareis",
+      "demandaren",
+      "demandá",
+      "demandad",
+      "demandarme",
+      "demandarte",
+      "demandarle",
+      "demandarse",
+      "demandarnos",
+      "demandaros",
+      "demandarles",
+      "demandarlo",
+      "demandarla",
+      "demandarlos",
+      "demandarlas",
+      "demandándome",
+      "demandándote",
+      "demandándole",
+      "demandándose",
+      "demandándonos",
+      "demandándoos",
+      "demandándoles",
+      "demandándolo",
+      "demandándola",
+      "demandándolos",
+      "demandándolas",
+      "demándame",
+      "demándate",
+      "demándale",
+      "demándanos",
+      "demándales",
+      "demándalo",
+      "demándala",
+      "demándalos",
+      "demándalas",
+      "demandame",
+      "demandate",
+      "demandale",
+      "demandanos",
+      "demandales",
+      "demandalo",
+      "demandala",
+      "demandalos",
+      "demandalas",
+      "demándeme",
+      "demándele",
+      "demándese",
+      "demándenos",
+      "demándeles",
+      "demándelo",
+      "demándela",
+      "demándelos",
+      "demándelas",
+      "demandémoste",
+      "demandémosle",
+      "demandémonos",
+      "demandémoos",
+      "demandémosles",
+      "demandémoslo",
+      "demandémosla",
+      "demandémoslos",
+      "demandémoslas",
+      "demandadme",
+      "demandadle",
+      "demandadnos",
+      "demandaos",
+      "demandadles",
+      "demandadlo",
+      "demandadla",
+      "demandadlos",
+      "demandadlas",
+      "demándenme",
+      "demándenle",
+      "demándennos",
+      "demándenles",
+      "demándense",
+      "demándenlo",
+      "demándenla",
+      "demándenlos",
+      "demándenlas"
+    ]
+  },
+  {
+    "id": "letra-n",
+    "lemma": "letra",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "letter (symbol)",
+        "handwriting",
+        "lyrics",
+        "installment, payment (of a loan or debt)"
+      ]
+    },
+    "count": 8808,
+    "inflections": [
+      "letras"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "letras"
+      }
+    }
+  },
+  {
+    "id": "horario-adj",
+    "lemma": "horario",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "hourly",
+        "hour, time"
+      ],
+      "noun": [
+        "timetable, schedule",
+        "hours",
+        "time"
+      ]
+    },
+    "count": 8794,
+    "inflections": [
+      "horaria",
+      "horarios",
+      "horarias"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "adj": {
+        "plural": "horarios",
+        "fem": "horaria"
+      },
+      "noun": {
+        "plural": "horarios"
+      }
+    }
+  },
+  {
+    "id": "caída-n",
+    "lemma": "caída",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "fall (act of falling)",
+        "crash (of a computer)",
+        "downfall"
+      ]
+    },
+    "count": 8783.666666666666,
+    "inflections": [
+      "caídas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "caídas"
+      }
+    }
+  },
+  {
+    "id": "arroz-n",
+    "lemma": "arroz",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "rice (cereal plants, Oryza sativa of the grass family whose seeds are used as food)",
+        "rice (the seeds of this plant used as food)"
+      ]
+    },
+    "count": 8783,
+    "inflections": [
+      "arroces"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "arroces"
+      }
+    }
+  },
+  {
+    "id": "resistencia-n",
+    "lemma": "resistencia",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "resistance",
+        "resistance",
+        "resistor (component that implements electrical resistance)",
+        "endurance, stamina"
+      ]
+    },
+    "count": 8783,
+    "inflections": [
+      "resistencias"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "resistencias"
+      }
+    }
+  },
+  {
+    "id": "alianza-n",
+    "lemma": "alianza",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "alliance",
+        "wedding ring, wedding band",
+        "political coalition",
+        "covenant"
+      ]
+    },
+    "count": 8782,
+    "inflections": [
+      "alianzas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "alianzas"
+      }
+    }
+  },
+  {
+    "id": "industria-n",
+    "lemma": "industria",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "industry (the tendency to work persistently)",
+        "industry (businesses of the same type)",
+        "industry (businesses that produce goods)"
+      ]
+    },
+    "count": 8773.5,
+    "inflections": [
+      "industrias"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "industrias"
+      }
+    }
+  },
+  {
+    "id": "miércoles-n",
+    "lemma": "miércoles",
+    "posCandidates": [
+      "noun",
+      "interj"
+    ],
+    "glosses": {
+      "noun": [
+        "Wednesday"
+      ],
+      "interj": [
+        "shoot!"
+      ]
+    },
+    "count": 8744,
+    "inflections": [
+      "miércoles"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "miércoles"
+      }
+    }
+  },
+  {
+    "id": "niñera-n",
+    "lemma": "niñera",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "babysitter (female)",
+        "car hauler (truck)"
+      ]
+    },
+    "count": 8743,
+    "inflections": [
+      "niñeras",
+      "niñero",
+      "niñeros"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "niñeras"
+      }
+    }
+  },
+  {
+    "id": "policial-adj",
+    "lemma": "policial",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "Related to the police, police force",
+        "police procedural",
+        "whodunit, whodunnit (UK)"
+      ]
+    },
+    "count": 8737,
+    "inflections": [
+      "policiales"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "policiales"
+      }
+    }
+  },
+  {
+    "id": "alegre-adj",
+    "lemma": "alegre",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "joyful, cheerful",
+        "happy, joyous, merry",
+        "lively",
+        "light-hearted"
+      ]
+    },
+    "count": 8722.5,
+    "inflections": [
+      "alegres"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "alegres"
+      }
+    }
+  },
+  {
+    "id": "explosivo-adj",
+    "lemma": "explosivo",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "explosive"
+      ],
+      "noun": [
+        "explosive"
+      ]
+    },
+    "count": 8721,
+    "inflections": [
+      "explosiva",
+      "explosivos",
+      "explosivas"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "adj": {
+        "plural": "explosivos",
+        "fem": "explosiva"
+      },
+      "noun": {
+        "plural": "explosivos"
+      }
+    }
+  },
+  {
+    "id": "despejado-adj",
+    "lemma": "despejado",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "clear, all-clear (free of obstacles)",
+        "clear (free of clouds)"
+      ]
+    },
+    "count": 8719,
+    "inflections": [
+      "despejada",
+      "despejados",
+      "despejadas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "despejados",
+        "fem": "despejada"
+      }
+    }
+  },
+  {
+    "id": "borde-n",
+    "lemma": "borde",
+    "posCandidates": [
+      "noun",
+      "adj"
+    ],
+    "glosses": {
+      "noun": [
+        "edge, border, brink, verge, rim, margin",
+        "brim, rim, lip (top edge of a vessel or container)",
+        "side (of the road, highway, freeway, etc.)",
+        "ledge (of a window)"
+      ],
+      "adj": [
+        "bastard (born out of wedlock)",
+        "rude, impertinent"
+      ]
+    },
+    "count": 8718,
+    "inflections": [
+      "bordes"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "bordes"
+      },
+      "adj": {
+        "plural": "bordes"
+      }
+    }
+  },
+  {
+    "id": "capítulo-n",
+    "lemma": "capítulo",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "chapter"
+      ]
+    },
+    "count": 8717,
+    "inflections": [
+      "capítulos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "capítulos"
+      }
+    }
+  },
+  {
+    "id": "negociar-v",
+    "lemma": "negociar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to negotiate",
+        "to trade",
+        "to make money, make profit"
+      ]
+    },
+    "count": 8709,
+    "inflections": [
+      "negocio",
+      "negocié",
+      "negociado",
+      "negociar",
+      "negociando",
+      "negociada",
+      "negociados",
+      "negociadas",
+      "negocias",
+      "negociás",
+      "negocia",
+      "negociamos",
+      "negociáis",
+      "negocian",
+      "negociaba",
+      "negociabas",
+      "negociábamos",
+      "negociabais",
+      "negociaban",
+      "negociaste",
+      "negoció",
+      "negociasteis",
+      "negociaron",
+      "negociaré",
+      "negociarás",
+      "negociará",
+      "negociaremos",
+      "negociaréis",
+      "negociarán",
+      "negociaría",
+      "negociarías",
+      "negociaríamos",
+      "negociaríais",
+      "negociarían",
+      "negocie",
+      "negocies",
+      "negociés",
+      "negociemos",
+      "negociéis",
+      "negocien",
+      "negociara",
+      "negociaras",
+      "negociáramos",
+      "negociarais",
+      "negociaran",
+      "negociase",
+      "negociases",
+      "negociásemos",
+      "negociaseis",
+      "negociasen",
+      "negociare",
+      "negociares",
+      "negociáremos",
+      "negociareis",
+      "negociaren",
+      "negociá",
+      "negociad",
+      "negociarme",
+      "negociarte",
+      "negociarle",
+      "negociarse",
+      "negociarnos",
+      "negociaros",
+      "negociarles",
+      "negociarlo",
+      "negociarla",
+      "negociarlos",
+      "negociarlas",
+      "negociándome",
+      "negociándote",
+      "negociándole",
+      "negociándose",
+      "negociándonos",
+      "negociándoos",
+      "negociándoles",
+      "negociándolo",
+      "negociándola",
+      "negociándolos",
+      "negociándolas",
+      "negóciame",
+      "negóciate",
+      "negóciale",
+      "negócianos",
+      "negóciales",
+      "negócialo",
+      "negóciala",
+      "negócialos",
+      "negócialas",
+      "negociame",
+      "negociate",
+      "negociale",
+      "negocianos",
+      "negociales",
+      "negocialo",
+      "negociala",
+      "negocialos",
+      "negocialas",
+      "negócieme",
+      "negóciele",
+      "negóciese",
+      "negócienos",
+      "negócieles",
+      "negócielo",
+      "negóciela",
+      "negócielos",
+      "negócielas",
+      "negociémoste",
+      "negociémosle",
+      "negociémonos",
+      "negociémoos",
+      "negociémosles",
+      "negociémoslo",
+      "negociémosla",
+      "negociémoslos",
+      "negociémoslas",
+      "negociadme",
+      "negociadle",
+      "negociadnos",
+      "negociaos",
+      "negociadles",
+      "negociadlo",
+      "negociadla",
+      "negociadlos",
+      "negociadlas",
+      "negócienme",
+      "negócienle",
+      "negóciennos",
+      "negócienles",
+      "negóciense",
+      "negócienlo",
+      "negócienla",
+      "negócienlos",
+      "negócienlas"
+    ]
+  },
+  {
+    "id": "empeorar-v",
+    "lemma": "empeorar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to worsen, to make worse, to exacerbate",
+        "to get worse, to deteriorate"
+      ]
+    },
+    "count": 8701,
+    "inflections": [
+      "empeoro",
+      "empeoré",
+      "empeorado",
+      "empeorar",
+      "empeorando",
+      "empeorada",
+      "empeorados",
+      "empeoradas",
+      "empeoras",
+      "empeorás",
+      "empeora",
+      "empeoramos",
+      "empeoráis",
+      "empeoran",
+      "empeoraba",
+      "empeorabas",
+      "empeorábamos",
+      "empeorabais",
+      "empeoraban",
+      "empeoraste",
+      "empeoró",
+      "empeorasteis",
+      "empeoraron",
+      "empeoraré",
+      "empeorarás",
+      "empeorará",
+      "empeoraremos",
+      "empeoraréis",
+      "empeorarán",
+      "empeoraría",
+      "empeorarías",
+      "empeoraríamos",
+      "empeoraríais",
+      "empeorarían",
+      "empeore",
+      "empeores",
+      "empeorés",
+      "empeoremos",
+      "empeoréis",
+      "empeoren",
+      "empeorara",
+      "empeoraras",
+      "empeoráramos",
+      "empeorarais",
+      "empeoraran",
+      "empeorase",
+      "empeorases",
+      "empeorásemos",
+      "empeoraseis",
+      "empeorasen",
+      "empeorare",
+      "empeorares",
+      "empeoráremos",
+      "empeorareis",
+      "empeoraren",
+      "empeorá",
+      "empeorad",
+      "empeorarme",
+      "empeorarte",
+      "empeorarle",
+      "empeorarse",
+      "empeorarnos",
+      "empeoraros",
+      "empeorarles",
+      "empeorarlo",
+      "empeorarla",
+      "empeorarlos",
+      "empeorarlas",
+      "empeorándome",
+      "empeorándote",
+      "empeorándole",
+      "empeorándose",
+      "empeorándonos",
+      "empeorándoos",
+      "empeorándoles",
+      "empeorándolo",
+      "empeorándola",
+      "empeorándolos",
+      "empeorándolas",
+      "empeórame",
+      "empeórate",
+      "empeórale",
+      "empeóranos",
+      "empeórales",
+      "empeóralo",
+      "empeórala",
+      "empeóralos",
+      "empeóralas",
+      "empeorame",
+      "empeorate",
+      "empeorale",
+      "empeoranos",
+      "empeorales",
+      "empeoralo",
+      "empeorala",
+      "empeoralos",
+      "empeoralas",
+      "empeóreme",
+      "empeórele",
+      "empeórese",
+      "empeórenos",
+      "empeóreles",
+      "empeórelo",
+      "empeórela",
+      "empeórelos",
+      "empeórelas",
+      "empeorémoste",
+      "empeorémosle",
+      "empeorémonos",
+      "empeorémoos",
+      "empeorémosles",
+      "empeorémoslo",
+      "empeorémosla",
+      "empeorémoslos",
+      "empeorémoslas",
+      "empeoradme",
+      "empeoradle",
+      "empeoradnos",
+      "empeoraos",
+      "empeoradles",
+      "empeoradlo",
+      "empeoradla",
+      "empeoradlos",
+      "empeoradlas",
+      "empeórenme",
+      "empeórenle",
+      "empeórennos",
+      "empeórenles",
+      "empeórense",
+      "empeórenlo",
+      "empeórenla",
+      "empeórenlos",
+      "empeórenlas"
+    ]
+  },
+  {
+    "id": "reto-n",
+    "lemma": "reto",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "challenge (a difficult task)",
+        "dare",
+        "scolding; insult"
+      ]
+    },
+    "count": 8700,
+    "inflections": [
+      "retos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "retos"
+      }
+    }
+  },
+  {
+    "id": "gimnasio-n",
+    "lemma": "gimnasio",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "gym, gymnasium (a room or building equipped for indoor sports)"
+      ]
+    },
+    "count": 8698,
+    "inflections": [
+      "gimnasios"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "gimnasios"
+      }
+    }
+  },
+  {
+    "id": "lenguaje-n",
+    "lemma": "lenguaje",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "language (the ability to communicate using words)",
+        "language (a body of words, and set of methods of combining them, understood by a community)",
+        "language (the expression of thought (the communication of meaning) in a specified way)",
+        "vocabulary"
+      ]
+    },
+    "count": 8691,
+    "inflections": [
+      "lenguajes"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "lenguajes"
+      }
+    }
+  },
+  {
+    "id": "preso-adj",
+    "lemma": "preso",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "imprisoned"
+      ],
+      "noun": [
+        "prisoner"
+      ]
+    },
+    "count": 8689,
+    "inflections": [
+      "presa",
+      "presos",
+      "presas"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "adj": {
+        "plural": "presos",
+        "fem": "presa"
+      },
+      "noun": {
+        "plural": "presos",
+        "fem": "presa"
+      }
+    }
+  },
+  {
+    "id": "símbolo-n",
+    "lemma": "símbolo",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "symbol",
+        "creed"
+      ]
+    },
+    "count": 8688,
+    "inflections": [
+      "símbolos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "símbolos"
+      }
+    }
+  },
+  {
+    "id": "verificar-v",
+    "lemma": "verificar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to verify, check"
+      ]
+    },
+    "count": 8688,
+    "inflections": [
+      "verifico",
+      "verifiqué",
+      "verificado",
+      "verificar",
+      "verificando",
+      "verificada",
+      "verificados",
+      "verificadas",
+      "verificas",
+      "verificás",
+      "verifica",
+      "verificamos",
+      "verificáis",
+      "verifican",
+      "verificaba",
+      "verificabas",
+      "verificábamos",
+      "verificabais",
+      "verificaban",
+      "verificaste",
+      "verificó",
+      "verificasteis",
+      "verificaron",
+      "verificaré",
+      "verificarás",
+      "verificará",
+      "verificaremos",
+      "verificaréis",
+      "verificarán",
+      "verificaría",
+      "verificarías",
+      "verificaríamos",
+      "verificaríais",
+      "verificarían",
+      "verifique",
+      "verifiques",
+      "verifiqués",
+      "verifiquemos",
+      "verifiquéis",
+      "verifiquen",
+      "verificara",
+      "verificaras",
+      "verificáramos",
+      "verificarais",
+      "verificaran",
+      "verificase",
+      "verificases",
+      "verificásemos",
+      "verificaseis",
+      "verificasen",
+      "verificare",
+      "verificares",
+      "verificáremos",
+      "verificareis",
+      "verificaren",
+      "verificá",
+      "verificad",
+      "verificarme",
+      "verificarte",
+      "verificarle",
+      "verificarse",
+      "verificarnos",
+      "verificaros",
+      "verificarles",
+      "verificarlo",
+      "verificarla",
+      "verificarlos",
+      "verificarlas",
+      "verificándome",
+      "verificándote",
+      "verificándole",
+      "verificándose",
+      "verificándonos",
+      "verificándoos",
+      "verificándoles",
+      "verificándolo",
+      "verificándola",
+      "verificándolos",
+      "verificándolas",
+      "verifícame",
+      "verifícate",
+      "verifícale",
+      "verifícanos",
+      "verifícales",
+      "verifícalo",
+      "verifícala",
+      "verifícalos",
+      "verifícalas",
+      "verificame",
+      "verificate",
+      "verificale",
+      "verificanos",
+      "verificales",
+      "verificalo",
+      "verificala",
+      "verificalos",
+      "verificalas",
+      "verifíqueme",
+      "verifíquele",
+      "verifíquese",
+      "verifíquenos",
+      "verifíqueles",
+      "verifíquelo",
+      "verifíquela",
+      "verifíquelos",
+      "verifíquelas",
+      "verifiquémoste",
+      "verifiquémosle",
+      "verifiquémonos",
+      "verifiquémoos",
+      "verifiquémosles",
+      "verifiquémoslo",
+      "verifiquémosla",
+      "verifiquémoslos",
+      "verifiquémoslas",
+      "verificadme",
+      "verificadle",
+      "verificadnos",
+      "verificaos",
+      "verificadles",
+      "verificadlo",
+      "verificadla",
+      "verificadlos",
+      "verificadlas",
+      "verifíquenme",
+      "verifíquenle",
+      "verifíquennos",
+      "verifíquenles",
+      "verifíquense",
+      "verifíquenlo",
+      "verifíquenla",
+      "verifíquenlos",
+      "verifíquenlas"
+    ]
+  },
+  {
+    "id": "exigir-v",
+    "lemma": "exigir",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to demand; to require; to call for",
+        "to exact",
+        "to hold (e.g., accountable)",
+        "to be required, to be demanded"
+      ]
+    },
+    "count": 8674,
+    "inflections": [
+      "exijo",
+      "exigí",
+      "exigido",
+      "exigir",
+      "exigiendo",
+      "exigida",
+      "exigidos",
+      "exigidas",
+      "exiges",
+      "exigís",
+      "exige",
+      "exigimos",
+      "exigen",
+      "exigía",
+      "exigías",
+      "exigíamos",
+      "exigíais",
+      "exigían",
+      "exigiste",
+      "exigió",
+      "exigisteis",
+      "exigieron",
+      "exigiré",
+      "exigirás",
+      "exigirá",
+      "exigiremos",
+      "exigiréis",
+      "exigirán",
+      "exigiría",
+      "exigirías",
+      "exigiríamos",
+      "exigiríais",
+      "exigirían",
+      "exija",
+      "exijas",
+      "exijás",
+      "exijamos",
+      "exijáis",
+      "exijan",
+      "exigiera",
+      "exigieras",
+      "exigiéramos",
+      "exigierais",
+      "exigieran",
+      "exigiese",
+      "exigieses",
+      "exigiésemos",
+      "exigieseis",
+      "exigiesen",
+      "exigiere",
+      "exigieres",
+      "exigiéremos",
+      "exigiereis",
+      "exigieren",
+      "exigid",
+      "exigirme",
+      "exigirte",
+      "exigirle",
+      "exigirse",
+      "exigirnos",
+      "exigiros",
+      "exigirles",
+      "exigirlo",
+      "exigirla",
+      "exigirlos",
+      "exigirlas",
+      "exigiéndome",
+      "exigiéndote",
+      "exigiéndole",
+      "exigiéndose",
+      "exigiéndonos",
+      "exigiéndoos",
+      "exigiéndoles",
+      "exigiéndolo",
+      "exigiéndola",
+      "exigiéndolos",
+      "exigiéndolas",
+      "exígeme",
+      "exígete",
+      "exígele",
+      "exígenos",
+      "exígeles",
+      "exígelo",
+      "exígela",
+      "exígelos",
+      "exígelas",
+      "exigime",
+      "exigite",
+      "exigile",
+      "exiginos",
+      "exigiles",
+      "exigilo",
+      "exigila",
+      "exigilos",
+      "exigilas",
+      "exíjame",
+      "exíjale",
+      "exíjase",
+      "exíjanos",
+      "exíjales",
+      "exíjalo",
+      "exíjala",
+      "exíjalos",
+      "exíjalas",
+      "exijámoste",
+      "exijámosle",
+      "exijámonos",
+      "exijámoos",
+      "exijámosles",
+      "exijámoslo",
+      "exijámosla",
+      "exijámoslos",
+      "exijámoslas",
+      "exigidme",
+      "exigidle",
+      "exigidnos",
+      "exigíos",
+      "exigidles",
+      "exigidlo",
+      "exigidla",
+      "exigidlos",
+      "exigidlas",
+      "exíjanme",
+      "exíjanle",
+      "exíjannos",
+      "exíjanles",
+      "exíjanse",
+      "exíjanlo",
+      "exíjanla",
+      "exíjanlos",
+      "exíjanlas"
+    ]
+  },
+  {
+    "id": "alternativa-n",
+    "lemma": "alternativa",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "alternative, option",
+        "alternation",
+        "ceremony in which a novillero becomes a matador for the first time, when the padrino allows him to make his first kill"
+      ]
+    },
+    "count": 8673.5,
+    "inflections": [
+      "alternativas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "alternativas"
+      }
+    }
+  },
+  {
+    "id": "progreso-n",
+    "lemma": "progreso",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "progress, headway, advancement"
+      ]
+    },
+    "count": 8670,
+    "inflections": [
+      "progresos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "progresos"
+      }
+    }
+  },
+  {
+    "id": "tragar-v",
+    "lemma": "tragar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to swallow (to cause to pass from the mouth into the stomach)",
+        "to swallow, consume, absorb (take (something) in so that it disappears)",
+        "to gulp, swallow, devour (eat quickly and eagerly)",
+        "to buy into, fall for (easily believe something without questioning)"
+      ]
+    },
+    "count": 8655.5,
+    "inflections": [
+      "trago",
+      "tragué",
+      "tragado",
+      "tragar",
+      "tragando",
+      "tragada",
+      "tragados",
+      "tragadas",
+      "tragas",
+      "tragás",
+      "traga",
+      "tragamos",
+      "tragáis",
+      "tragan",
+      "tragaba",
+      "tragabas",
+      "tragábamos",
+      "tragabais",
+      "tragaban",
+      "tragaste",
+      "tragó",
+      "tragasteis",
+      "tragaron",
+      "tragaré",
+      "tragarás",
+      "tragará",
+      "tragaremos",
+      "tragaréis",
+      "tragarán",
+      "tragaría",
+      "tragarías",
+      "tragaríamos",
+      "tragaríais",
+      "tragarían",
+      "trague",
+      "tragues",
+      "tragués",
+      "traguemos",
+      "traguéis",
+      "traguen",
+      "tragara",
+      "tragaras",
+      "tragáramos",
+      "tragarais",
+      "tragaran",
+      "tragase",
+      "tragases",
+      "tragásemos",
+      "tragaseis",
+      "tragasen",
+      "tragare",
+      "tragares",
+      "tragáremos",
+      "tragareis",
+      "tragaren",
+      "tragá",
+      "tragad",
+      "tragarme",
+      "tragarte",
+      "tragarle",
+      "tragarse",
+      "tragarnos",
+      "tragaros",
+      "tragarles",
+      "tragarlo",
+      "tragarla",
+      "tragarlos",
+      "tragarlas",
+      "tragándome",
+      "tragándote",
+      "tragándole",
+      "tragándose",
+      "tragándonos",
+      "tragándoos",
+      "tragándoles",
+      "tragándolo",
+      "tragándola",
+      "tragándolos",
+      "tragándolas",
+      "trágame",
+      "trágate",
+      "trágale",
+      "tráganos",
+      "trágales",
+      "trágalo",
+      "trágala",
+      "trágalos",
+      "trágalas",
+      "tragame",
+      "tragate",
+      "tragale",
+      "traganos",
+      "tragales",
+      "tragalo",
+      "tragala",
+      "tragalos",
+      "tragalas",
+      "trágueme",
+      "tráguele",
+      "tráguese",
+      "tráguenos",
+      "trágueles",
+      "tráguelo",
+      "tráguela",
+      "tráguelos",
+      "tráguelas",
+      "traguémoste",
+      "traguémosle",
+      "traguémonos",
+      "traguémoos",
+      "traguémosles",
+      "traguémoslo",
+      "traguémosla",
+      "traguémoslos",
+      "traguémoslas",
+      "tragadme",
+      "tragadle",
+      "tragadnos",
+      "tragaos",
+      "tragadles",
+      "tragadlo",
+      "tragadla",
+      "tragadlos",
+      "tragadlas",
+      "tráguenme",
+      "tráguenle",
+      "tráguennos",
+      "tráguenles",
+      "tráguense",
+      "tráguenlo",
+      "tráguenla",
+      "tráguenlos",
+      "tráguenlas",
+      "me trago",
+      "te tragas",
+      "te tragás",
+      "se traga",
+      "nos tragamos",
+      "os tragáis",
+      "se tragan",
+      "me tragaba",
+      "te tragabas",
+      "se tragaba",
+      "nos tragábamos",
+      "os tragabais",
+      "se tragaban",
+      "me tragué",
+      "te tragaste",
+      "se tragó",
+      "os tragasteis",
+      "se tragaron",
+      "me tragaré",
+      "te tragarás",
+      "se tragará",
+      "nos tragaremos",
+      "os tragaréis",
+      "se tragarán",
+      "me tragaría",
+      "te tragarías",
+      "se tragaría",
+      "nos tragaríamos",
+      "os tragaríais",
+      "se tragarían",
+      "me trague",
+      "te tragues",
+      "te tragués",
+      "se trague",
+      "nos traguemos",
+      "os traguéis",
+      "se traguen",
+      "me tragara",
+      "te tragaras",
+      "se tragara",
+      "nos tragáramos",
+      "os tragarais",
+      "se tragaran",
+      "me tragase",
+      "te tragases",
+      "se tragase",
+      "nos tragásemos",
+      "os tragaseis",
+      "se tragasen",
+      "me tragare",
+      "te tragares",
+      "se tragare",
+      "nos tragáremos",
+      "os tragareis",
+      "se tragaren"
+    ]
+  },
+  {
+    "id": "perfil-n",
+    "lemma": "perfil",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "profile",
+        "side view; side-on view",
+        "profile; profile page",
+        "profile"
+      ]
+    },
+    "count": 8647,
+    "inflections": [
+      "perfiles"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "perfiles"
+      }
+    }
+  },
+  {
+    "id": "corredor-n",
+    "lemma": "corredor",
+    "posCandidates": [
+      "noun",
+      "adj"
+    ],
+    "glosses": {
+      "noun": [
+        "corridor, hall",
+        "pass, passageway",
+        "runner",
+        "broker"
+      ],
+      "adj": [
+        "running",
+        "ratite"
+      ]
+    },
+    "count": 8639,
+    "inflections": [
+      "corredores",
+      "corredora",
+      "corredoras"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "corredores"
+      },
+      "adj": {
+        "plural": "corredores",
+        "fem": "corredora"
+      }
+    }
+  },
+  {
+    "id": "religioso-adj",
+    "lemma": "religioso",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "religious"
+      ]
+    },
+    "count": 8633,
+    "inflections": [
+      "religiosa",
+      "religiosos",
+      "religiosas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "religiosos",
+        "fem": "religiosa"
+      }
+    }
+  },
+  {
+    "id": "antecedente-adj",
+    "lemma": "antecedente",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "precedent"
+      ],
+      "noun": [
+        "precedent",
+        "antecedent",
+        "background"
+      ]
+    },
+    "count": 8630,
+    "inflections": [
+      "antecedentes"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "adj": {
+        "plural": "antecedentes"
+      },
+      "noun": {
+        "plural": "antecedentes"
+      }
+    }
+  },
+  {
+    "id": "garaje-n",
+    "lemma": "garaje",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "garage (domestic storage for a car or motor repair facility)",
+        "garage (car repair shop)",
+        "petrol station, gas station"
+      ]
+    },
+    "count": 8630,
+    "inflections": [
+      "garajes"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "garajes"
+      }
+    }
+  },
+  {
+    "id": "añadir-v",
+    "lemma": "añadir",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to augment",
+        "to add",
+        "to append",
+        "to annex"
+      ]
+    },
+    "count": 8622,
+    "inflections": [
+      "añado",
+      "añadí",
+      "añadido",
+      "añadir",
+      "añadiendo",
+      "añadida",
+      "añadidos",
+      "añadidas",
+      "añades",
+      "añadís",
+      "añade",
+      "añadimos",
+      "añaden",
+      "añadía",
+      "añadías",
+      "añadíamos",
+      "añadíais",
+      "añadían",
+      "añadiste",
+      "añadió",
+      "añadisteis",
+      "añadieron",
+      "añadiré",
+      "añadirás",
+      "añadirá",
+      "añadiremos",
+      "añadiréis",
+      "añadirán",
+      "añadiría",
+      "añadirías",
+      "añadiríamos",
+      "añadiríais",
+      "añadirían",
+      "añada",
+      "añadas",
+      "añadás",
+      "añadamos",
+      "añadáis",
+      "añadan",
+      "añadiera",
+      "añadieras",
+      "añadiéramos",
+      "añadierais",
+      "añadieran",
+      "añadiese",
+      "añadieses",
+      "añadiésemos",
+      "añadieseis",
+      "añadiesen",
+      "añadiere",
+      "añadieres",
+      "añadiéremos",
+      "añadiereis",
+      "añadieren",
+      "añadid",
+      "añadirme",
+      "añadirte",
+      "añadirle",
+      "añadirse",
+      "añadirnos",
+      "añadiros",
+      "añadirles",
+      "añadirlo",
+      "añadirla",
+      "añadirlos",
+      "añadirlas",
+      "añadiéndome",
+      "añadiéndote",
+      "añadiéndole",
+      "añadiéndose",
+      "añadiéndonos",
+      "añadiéndoos",
+      "añadiéndoles",
+      "añadiéndolo",
+      "añadiéndola",
+      "añadiéndolos",
+      "añadiéndolas",
+      "añádeme",
+      "añádete",
+      "añádele",
+      "añádenos",
+      "añádeles",
+      "añádelo",
+      "añádela",
+      "añádelos",
+      "añádelas",
+      "añadime",
+      "añadite",
+      "añadile",
+      "añadinos",
+      "añadiles",
+      "añadilo",
+      "añadila",
+      "añadilos",
+      "añadilas",
+      "añádame",
+      "añádale",
+      "añádase",
+      "añádanos",
+      "añádales",
+      "añádalo",
+      "añádala",
+      "añádalos",
+      "añádalas",
+      "añadámoste",
+      "añadámosle",
+      "añadámonos",
+      "añadámoos",
+      "añadámosles",
+      "añadámoslo",
+      "añadámosla",
+      "añadámoslos",
+      "añadámoslas",
+      "añadidme",
+      "añadidle",
+      "añadidnos",
+      "añadíos",
+      "añadidles",
+      "añadidlo",
+      "añadidla",
+      "añadidlos",
+      "añadidlas",
+      "añádanme",
+      "añádanle",
+      "añádannos",
+      "añádanles",
+      "añádanse",
+      "añádanlo",
+      "añádanla",
+      "añádanlos",
+      "añádanlas",
+      "añidir",
+      "eñadir"
+    ]
+  },
+  {
+    "id": "rubia-n",
+    "lemma": "rubia",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "female equivalent of rubio (“blonde”)",
+        "station wagon; estate car"
+      ]
+    },
+    "count": 8593,
+    "inflections": [
+      "rubias"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "rubias"
+      }
+    }
+  },
+  {
+    "id": "nazi-n",
+    "lemma": "nazi",
+    "posCandidates": [
+      "noun",
+      "adj"
+    ],
+    "glosses": {
+      "noun": [
+        "Nazi"
+      ],
+      "adj": [
+        "Nazi"
+      ]
+    },
+    "count": 8585,
+    "inflections": [
+      "nazis"
+    ],
+    "gender": "mf",
+    "formsByPos": {
+      "noun": {
+        "plural": "nazis"
+      },
+      "adj": {
+        "plural": "nazis"
+      }
+    }
+  },
+  {
+    "id": "guitarra-n",
+    "lemma": "guitarra",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "guitar",
+        "guitarfish",
+        "guitarist"
+      ]
+    },
+    "count": 8581,
+    "inflections": [
+      "guitarras"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "guitarras"
+      }
+    }
+  },
+  {
+    "id": "reparar-v",
+    "lemma": "reparar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to notice; to realize; to become aware",
+        "to repair; to mend; to fix (undo harm)",
+        "to stop (make a halt)"
+      ]
+    },
+    "count": 8576,
+    "inflections": [
+      "reparo",
+      "reparé",
+      "reparado",
+      "reparar",
+      "reparando",
+      "reparada",
+      "reparados",
+      "reparadas",
+      "reparas",
+      "reparás",
+      "repara",
+      "reparamos",
+      "reparáis",
+      "reparan",
+      "reparaba",
+      "reparabas",
+      "reparábamos",
+      "reparabais",
+      "reparaban",
+      "reparaste",
+      "reparó",
+      "reparasteis",
+      "repararon",
+      "repararé",
+      "repararás",
+      "reparará",
+      "repararemos",
+      "repararéis",
+      "repararán",
+      "repararía",
+      "repararías",
+      "repararíamos",
+      "repararíais",
+      "repararían",
+      "repare",
+      "repares",
+      "reparés",
+      "reparemos",
+      "reparéis",
+      "reparen",
+      "reparara",
+      "repararas",
+      "reparáramos",
+      "repararais",
+      "repararan",
+      "reparase",
+      "reparases",
+      "reparásemos",
+      "reparaseis",
+      "reparasen",
+      "reparare",
+      "reparares",
+      "reparáremos",
+      "reparareis",
+      "repararen",
+      "repará",
+      "reparad",
+      "repararme",
+      "repararte",
+      "repararle",
+      "repararse",
+      "repararnos",
+      "repararos",
+      "repararles",
+      "repararlo",
+      "repararla",
+      "repararlos",
+      "repararlas",
+      "reparándome",
+      "reparándote",
+      "reparándole",
+      "reparándose",
+      "reparándonos",
+      "reparándoos",
+      "reparándoles",
+      "reparándolo",
+      "reparándola",
+      "reparándolos",
+      "reparándolas",
+      "repárame",
+      "repárate",
+      "repárale",
+      "repáranos",
+      "repárales",
+      "repáralo",
+      "repárala",
+      "repáralos",
+      "repáralas",
+      "reparame",
+      "reparate",
+      "reparale",
+      "reparanos",
+      "reparales",
+      "reparalo",
+      "reparala",
+      "reparalos",
+      "reparalas",
+      "repáreme",
+      "repárele",
+      "repárese",
+      "repárenos",
+      "repáreles",
+      "repárelo",
+      "repárela",
+      "repárelos",
+      "repárelas",
+      "reparémoste",
+      "reparémosle",
+      "reparémonos",
+      "reparémoos",
+      "reparémosles",
+      "reparémoslo",
+      "reparémosla",
+      "reparémoslos",
+      "reparémoslas",
+      "reparadme",
+      "reparadle",
+      "reparadnos",
+      "reparaos",
+      "reparadles",
+      "reparadlo",
+      "reparadla",
+      "reparadlos",
+      "reparadlas",
+      "repárenme",
+      "repárenle",
+      "repárennos",
+      "repárenles",
+      "repárense",
+      "repárenlo",
+      "repárenla",
+      "repárenlos",
+      "repárenlas"
+    ]
+  },
+  {
+    "id": "lujo-n",
+    "lemma": "lujo",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "luxury, extravagance (wealthy and comfortable surroundings)",
+        "luxury (something desirable but expensive)",
+        "luxury, treat, indulgence (something pleasant but not necessary)",
+        "ritz, fanciness"
+      ]
+    },
+    "count": 8570,
+    "inflections": [
+      "lujos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "lujos"
+      }
+    }
+  },
+  {
+    "id": "ingeniero-n",
+    "lemma": "ingeniero",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "engineer"
+      ]
+    },
+    "count": 8565,
+    "inflections": [
+      "ingenieros",
+      "ingeniera",
+      "ingenieras"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "ingenieros",
+        "fem": "ingeniera"
+      }
+    }
+  },
+  {
+    "id": "prima-n",
+    "lemma": "prima",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "bonus",
+        "premium (amount to be paid for an insurance policy)",
+        "the highest-pitched string on a string instrument"
+      ]
+    },
+    "count": 8562.666666666666,
+    "inflections": [
+      "primas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "primas"
+      }
+    }
+  },
+  {
+    "id": "confesión-n",
+    "lemma": "confesión",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "confession"
+      ]
+    },
+    "count": 8556,
+    "inflections": [
+      "confesiones"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "confesiones"
+      }
+    }
+  },
+  {
+    "id": "limpieza-n",
+    "lemma": "limpieza",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "cleanliness",
+        "cleaning"
+      ]
+    },
+    "count": 8548,
+    "inflections": [
+      "limpiezas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "limpiezas"
+      }
+    }
+  },
+  {
+    "id": "relacionado-adj",
+    "lemma": "relacionado",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "related"
+      ]
+    },
+    "count": 8539.5,
+    "inflections": [
+      "relacionada",
+      "relacionados",
+      "relacionadas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "relacionados",
+        "fem": "relacionada"
+      }
+    }
+  },
+  {
+    "id": "porquería-n",
+    "lemma": "porquería",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "crap, trash, filth, junk, rubbish",
+        "nonsense"
+      ]
+    },
+    "count": 8538,
+    "inflections": [
+      "porquerías"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "porquerías"
+      }
+    }
+  },
+  {
+    "id": "obedecer-v",
+    "lemma": "obedecer",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to obey",
+        "to be caused by, to be due to, to be attributable to"
+      ]
+    },
+    "count": 8534,
+    "inflections": [
+      "obedezco",
+      "obedecí",
+      "obedecido",
+      "obedecer",
+      "obedeciendo",
+      "obedecida",
+      "obedecidos",
+      "obedecidas",
+      "obedeces",
+      "obedecés",
+      "obedece",
+      "obedecemos",
+      "obedecéis",
+      "obedecen",
+      "obedecía",
+      "obedecías",
+      "obedecíamos",
+      "obedecíais",
+      "obedecían",
+      "obedeciste",
+      "obedeció",
+      "obedecimos",
+      "obedecisteis",
+      "obedecieron",
+      "obedeceré",
+      "obedecerás",
+      "obedecerá",
+      "obedeceremos",
+      "obedeceréis",
+      "obedecerán",
+      "obedecería",
+      "obedecerías",
+      "obedeceríamos",
+      "obedeceríais",
+      "obedecerían",
+      "obedezca",
+      "obedezcas",
+      "obedezcás",
+      "obedezcamos",
+      "obedezcáis",
+      "obedezcan",
+      "obedeciera",
+      "obedecieras",
+      "obedeciéramos",
+      "obedecierais",
+      "obedecieran",
+      "obedeciese",
+      "obedecieses",
+      "obedeciésemos",
+      "obedecieseis",
+      "obedeciesen",
+      "obedeciere",
+      "obedecieres",
+      "obedeciéremos",
+      "obedeciereis",
+      "obedecieren",
+      "obedecé",
+      "obedeced",
+      "obedecerme",
+      "obedecerte",
+      "obedecerle",
+      "obedecerse",
+      "obedecernos",
+      "obedeceros",
+      "obedecerles",
+      "obedecerlo",
+      "obedecerla",
+      "obedecerlos",
+      "obedecerlas",
+      "obedeciéndome",
+      "obedeciéndote",
+      "obedeciéndole",
+      "obedeciéndose",
+      "obedeciéndonos",
+      "obedeciéndoos",
+      "obedeciéndoles",
+      "obedeciéndolo",
+      "obedeciéndola",
+      "obedeciéndolos",
+      "obedeciéndolas",
+      "obedéceme",
+      "obedécete",
+      "obedécele",
+      "obedécenos",
+      "obedéceles",
+      "obedécelo",
+      "obedécela",
+      "obedécelos",
+      "obedécelas",
+      "obedeceme",
+      "obedecete",
+      "obedecele",
+      "obedecenos",
+      "obedeceles",
+      "obedecelo",
+      "obedecela",
+      "obedecelos",
+      "obedecelas",
+      "obedézcame",
+      "obedézcale",
+      "obedézcase",
+      "obedézcanos",
+      "obedézcales",
+      "obedézcalo",
+      "obedézcala",
+      "obedézcalos",
+      "obedézcalas",
+      "obedezcámoste",
+      "obedezcámosle",
+      "obedezcámonos",
+      "obedezcámoos",
+      "obedezcámosles",
+      "obedezcámoslo",
+      "obedezcámosla",
+      "obedezcámoslos",
+      "obedezcámoslas",
+      "obedecedme",
+      "obedecedle",
+      "obedecednos",
+      "obedeceos",
+      "obedecedles",
+      "obedecedlo",
+      "obedecedla",
+      "obedecedlos",
+      "obedecedlas",
+      "obedézcanme",
+      "obedézcanle",
+      "obedézcannos",
+      "obedézcanles",
+      "obedézcanse",
+      "obedézcanlo",
+      "obedézcanla",
+      "obedézcanlos",
+      "obedézcanlas"
+    ]
+  },
+  {
+    "id": "vecindario-n",
+    "lemma": "vecindario",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "neighbourhood"
+      ]
+    },
+    "count": 8531,
+    "inflections": [
+      "vecindarios"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "vecindarios"
+      }
+    }
+  },
+  {
+    "id": "producción-n",
+    "lemma": "producción",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "production",
+        "product; output"
+      ]
+    },
+    "count": 8526,
+    "inflections": [
+      "producciones"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "producciones"
+      }
+    }
+  },
+  {
+    "id": "gerente-n",
+    "lemma": "gerente",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "manager"
+      ]
+    },
+    "count": 8525,
+    "inflections": [
+      "gerentes",
+      "gerente",
+      "gerenta",
+      "gerentas"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "gerentes",
+        "fem": "gerente"
+      }
+    }
+  },
+  {
+    "id": "pulmón-n",
+    "lemma": "pulmón",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "lung"
+      ]
+    },
+    "count": 8524,
+    "inflections": [
+      "pulmones"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "pulmones"
+      }
+    }
+  },
+  {
+    "id": "conservar-v",
+    "lemma": "conservar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to conserve",
+        "to preserve, retain."
+      ]
+    },
+    "count": 8520,
+    "inflections": [
+      "conservo",
+      "conservé",
+      "conservado",
+      "conservar",
+      "conservando",
+      "conservada",
+      "conservados",
+      "conservadas",
+      "conservas",
+      "conservás",
+      "conserva",
+      "conservamos",
+      "conserváis",
+      "conservan",
+      "conservaba",
+      "conservabas",
+      "conservábamos",
+      "conservabais",
+      "conservaban",
+      "conservaste",
+      "conservó",
+      "conservasteis",
+      "conservaron",
+      "conservaré",
+      "conservarás",
+      "conservará",
+      "conservaremos",
+      "conservaréis",
+      "conservarán",
+      "conservaría",
+      "conservarías",
+      "conservaríamos",
+      "conservaríais",
+      "conservarían",
+      "conserve",
+      "conserves",
+      "conservés",
+      "conservemos",
+      "conservéis",
+      "conserven",
+      "conservara",
+      "conservaras",
+      "conserváramos",
+      "conservarais",
+      "conservaran",
+      "conservase",
+      "conservases",
+      "conservásemos",
+      "conservaseis",
+      "conservasen",
+      "conservare",
+      "conservares",
+      "conserváremos",
+      "conservareis",
+      "conservaren",
+      "conservá",
+      "conservad",
+      "conservarme",
+      "conservarte",
+      "conservarle",
+      "conservarse",
+      "conservarnos",
+      "conservaros",
+      "conservarles",
+      "conservarlo",
+      "conservarla",
+      "conservarlos",
+      "conservarlas",
+      "conservándome",
+      "conservándote",
+      "conservándole",
+      "conservándose",
+      "conservándonos",
+      "conservándoos",
+      "conservándoles",
+      "conservándolo",
+      "conservándola",
+      "conservándolos",
+      "conservándolas",
+      "consérvame",
+      "consérvate",
+      "consérvale",
+      "consérvanos",
+      "consérvales",
+      "consérvalo",
+      "consérvala",
+      "consérvalos",
+      "consérvalas",
+      "conservame",
+      "conservate",
+      "conservale",
+      "conservanos",
+      "conservales",
+      "conservalo",
+      "conservala",
+      "conservalos",
+      "conservalas",
+      "consérveme",
+      "consérvele",
+      "consérvese",
+      "consérvenos",
+      "consérveles",
+      "consérvelo",
+      "consérvela",
+      "consérvelos",
+      "consérvelas",
+      "conservémoste",
+      "conservémosle",
+      "conservémonos",
+      "conservémoos",
+      "conservémosles",
+      "conservémoslo",
+      "conservémosla",
+      "conservémoslos",
+      "conservémoslas",
+      "conservadme",
+      "conservadle",
+      "conservadnos",
+      "conservaos",
+      "conservadles",
+      "conservadlo",
+      "conservadla",
+      "conservadlos",
+      "conservadlas",
+      "consérvenme",
+      "consérvenle",
+      "consérvennos",
+      "consérvenles",
+      "consérvense",
+      "consérvenlo",
+      "consérvenla",
+      "consérvenlos",
+      "consérvenlas"
+    ]
+  },
+  {
+    "id": "puesta-n",
+    "lemma": "puesta",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "clutch (of eggs)",
+        "sunset",
+        "tie, draw",
+        "placement"
+      ]
+    },
+    "count": 8518,
+    "inflections": [
+      "puestas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "puestas"
+      }
+    }
+  },
+  {
+    "id": "patada-n",
+    "lemma": "patada",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "kick",
+        "electric shock",
+        "hit, dose"
+      ]
+    },
+    "count": 8516,
+    "inflections": [
+      "patadas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "patadas"
+      }
+    }
+  },
+  {
+    "id": "bombero-n",
+    "lemma": "bombero",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "firefighter",
+        "seller of gasoline"
+      ]
+    },
+    "count": 8509,
+    "inflections": [
+      "bomberos",
+      "bombera",
+      "bomberas"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "bomberos",
+        "fem": "bombera"
+      }
+    }
+  },
+  {
+    "id": "escándalo-n",
+    "lemma": "escándalo",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "scandal"
+      ]
+    },
+    "count": 8501.5,
+    "inflections": [
+      "escándalos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "escándalos"
+      }
+    }
+  },
+  {
+    "id": "dibujar-v",
+    "lemma": "dibujar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to draw, to sketch",
+        "to describe vividly, to detail",
+        "to outline",
+        "to be outlined, to stand out"
+      ]
+    },
+    "count": 8496,
+    "inflections": [
+      "dibujo",
+      "dibujé",
+      "dibujado",
+      "dibujar",
+      "dibujando",
+      "dibujada",
+      "dibujados",
+      "dibujadas",
+      "dibujas",
+      "dibujás",
+      "dibuja",
+      "dibujamos",
+      "dibujáis",
+      "dibujan",
+      "dibujaba",
+      "dibujabas",
+      "dibujábamos",
+      "dibujabais",
+      "dibujaban",
+      "dibujaste",
+      "dibujó",
+      "dibujasteis",
+      "dibujaron",
+      "dibujaré",
+      "dibujarás",
+      "dibujará",
+      "dibujaremos",
+      "dibujaréis",
+      "dibujarán",
+      "dibujaría",
+      "dibujarías",
+      "dibujaríamos",
+      "dibujaríais",
+      "dibujarían",
+      "dibuje",
+      "dibujes",
+      "dibujés",
+      "dibujemos",
+      "dibujéis",
+      "dibujen",
+      "dibujara",
+      "dibujaras",
+      "dibujáramos",
+      "dibujarais",
+      "dibujaran",
+      "dibujase",
+      "dibujases",
+      "dibujásemos",
+      "dibujaseis",
+      "dibujasen",
+      "dibujare",
+      "dibujares",
+      "dibujáremos",
+      "dibujareis",
+      "dibujaren",
+      "dibujá",
+      "dibujad",
+      "dibujarme",
+      "dibujarte",
+      "dibujarle",
+      "dibujarse",
+      "dibujarnos",
+      "dibujaros",
+      "dibujarles",
+      "dibujarlo",
+      "dibujarla",
+      "dibujarlos",
+      "dibujarlas",
+      "dibujándome",
+      "dibujándote",
+      "dibujándole",
+      "dibujándose",
+      "dibujándonos",
+      "dibujándoos",
+      "dibujándoles",
+      "dibujándolo",
+      "dibujándola",
+      "dibujándolos",
+      "dibujándolas",
+      "dibújame",
+      "dibújate",
+      "dibújale",
+      "dibújanos",
+      "dibújales",
+      "dibújalo",
+      "dibújala",
+      "dibújalos",
+      "dibújalas",
+      "dibujame",
+      "dibujate",
+      "dibujale",
+      "dibujanos",
+      "dibujales",
+      "dibujalo",
+      "dibujala",
+      "dibujalos",
+      "dibujalas",
+      "dibújeme",
+      "dibújele",
+      "dibújese",
+      "dibújenos",
+      "dibújeles",
+      "dibújelo",
+      "dibújela",
+      "dibújelos",
+      "dibújelas",
+      "dibujémoste",
+      "dibujémosle",
+      "dibujémonos",
+      "dibujémoos",
+      "dibujémosles",
+      "dibujémoslo",
+      "dibujémosla",
+      "dibujémoslos",
+      "dibujémoslas",
+      "dibujadme",
+      "dibujadle",
+      "dibujadnos",
+      "dibujaos",
+      "dibujadles",
+      "dibujadlo",
+      "dibujadla",
+      "dibujadlos",
+      "dibujadlas",
+      "dibújenme",
+      "dibújenle",
+      "dibújennos",
+      "dibújenles",
+      "dibújense",
+      "dibújenlo",
+      "dibújenla",
+      "dibújenlos",
+      "dibújenlas"
+    ]
+  },
+  {
+    "id": "aniversario-adj",
+    "lemma": "aniversario",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "annual; yearly"
+      ],
+      "noun": [
+        "anniversary",
+        "birthday"
+      ]
+    },
+    "count": 8494,
+    "inflections": [
+      "aniversaria",
+      "aniversarios",
+      "aniversarias"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "adj": {
+        "plural": "aniversarios",
+        "fem": "aniversaria"
+      },
+      "noun": {
+        "plural": "aniversarios"
+      }
+    }
+  },
+  {
+    "id": "hada-n",
+    "lemma": "hada",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "fairy",
+        "one of the Fates"
+      ]
+    },
+    "count": 8488,
+    "inflections": [
+      "hadas",
+      "fada"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "hadas"
+      }
+    }
+  },
+  {
+    "id": "rollo-n",
+    "lemma": "rollo",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "roll",
+        "coil",
+        "reel",
+        "boring talk"
+      ]
+    },
+    "count": 8486,
+    "inflections": [
+      "rollos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "rollos"
+      }
+    }
+  },
+  {
+    "id": "acostumbrado-adj",
+    "lemma": "acostumbrado",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "customary",
+        "accustomed to, used to"
+      ]
+    },
+    "count": 8484,
+    "inflections": [
+      "acostumbrada",
+      "acostumbrados",
+      "acostumbradas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "acostumbrados",
+        "fem": "acostumbrada"
+      }
+    }
+  },
+  {
+    "id": "conectado-adj",
+    "lemma": "conectado",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "connected"
+      ]
+    },
+    "count": 8484,
+    "inflections": [
+      "conectada",
+      "conectados",
+      "conectadas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "conectados",
+        "fem": "conectada"
+      }
+    }
+  },
+  {
+    "id": "paraíso-n",
+    "lemma": "paraíso",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "paradise",
+        "heaven"
+      ]
+    },
+    "count": 8469,
+    "inflections": [
+      "paraísos"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "paraísos"
+      }
+    }
+  },
+  {
+    "id": "gallina-n",
+    "lemma": "gallina",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "hen",
+        "chicken (coward)",
+        "Club Atlético River Plate fan"
+      ]
+    },
+    "count": 8464,
+    "inflections": [
+      "gallinas",
+      "gallo",
+      "gallos"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "gallinas"
+      }
+    }
+  },
+  {
+    "id": "cocinero-n",
+    "lemma": "cocinero",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "cook"
+      ]
+    },
+    "count": 8455,
+    "inflections": [
+      "cocineros",
+      "cocinera",
+      "cocineras"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "cocineros",
+        "fem": "cocinera"
+      }
+    }
+  },
+  {
+    "id": "lentamente-adv",
+    "lemma": "lentamente",
+    "posCandidates": [
+      "adv"
+    ],
+    "glosses": {
+      "adv": [
+        "slowly"
+      ]
+    },
+    "count": 8445,
+    "inflections": []
+  },
+  {
+    "id": "breve-adj",
+    "lemma": "breve",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "brief, short"
+      ],
+      "noun": [
+        "breve"
+      ]
+    },
+    "count": 8441,
+    "inflections": [
+      "breves",
+      "brevísimo"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "adj": {
+        "plural": "breves"
+      },
+      "noun": {
+        "plural": "breves"
+      }
+    }
+  },
+  {
+    "id": "infantil-adj",
+    "lemma": "infantil",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "childish; childlike",
+        "immature",
+        "of, relating, or for children."
+      ]
+    },
+    "count": 8437,
+    "inflections": [
+      "infantiles"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "infantiles"
+      }
+    }
+  },
+  {
+    "id": "patrulla-n",
+    "lemma": "patrulla",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "patrol"
+      ]
+    },
+    "count": 8435,
+    "inflections": [
+      "patrullas"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "patrullas"
+      }
+    }
+  },
+  {
+    "id": "fiel-adj",
+    "lemma": "fiel",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "faithful, true",
+        "loyal"
+      ]
+    },
+    "count": 8429,
+    "inflections": [
+      "fieles",
+      "fidelísimo"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "fieles"
+      }
+    }
+  },
+  {
+    "id": "transformar-v",
+    "lemma": "transformar",
+    "posCandidates": [
+      "verb"
+    ],
+    "glosses": {
+      "verb": [
+        "to transform"
+      ]
+    },
+    "count": 8426,
+    "inflections": [
+      "transformo",
+      "transformé",
+      "transformado",
+      "transformar",
+      "transformando",
+      "transformada",
+      "transformados",
+      "transformadas",
+      "transformas",
+      "transformás",
+      "transforma",
+      "transformamos",
+      "transformáis",
+      "transforman",
+      "transformaba",
+      "transformabas",
+      "transformábamos",
+      "transformabais",
+      "transformaban",
+      "transformaste",
+      "transformó",
+      "transformasteis",
+      "transformaron",
+      "transformaré",
+      "transformarás",
+      "transformará",
+      "transformaremos",
+      "transformaréis",
+      "transformarán",
+      "transformaría",
+      "transformarías",
+      "transformaríamos",
+      "transformaríais",
+      "transformarían",
+      "transforme",
+      "transformes",
+      "transformés",
+      "transformemos",
+      "transforméis",
+      "transformen",
+      "transformara",
+      "transformaras",
+      "transformáramos",
+      "transformarais",
+      "transformaran",
+      "transformase",
+      "transformases",
+      "transformásemos",
+      "transformaseis",
+      "transformasen",
+      "transformare",
+      "transformares",
+      "transformáremos",
+      "transformareis",
+      "transformaren",
+      "transformá",
+      "transformad",
+      "transformarme",
+      "transformarte",
+      "transformarle",
+      "transformarse",
+      "transformarnos",
+      "transformaros",
+      "transformarles",
+      "transformarlo",
+      "transformarla",
+      "transformarlos",
+      "transformarlas",
+      "transformándome",
+      "transformándote",
+      "transformándole",
+      "transformándose",
+      "transformándonos",
+      "transformándoos",
+      "transformándoles",
+      "transformándolo",
+      "transformándola",
+      "transformándolos",
+      "transformándolas",
+      "transfórmame",
+      "transfórmate",
+      "transfórmale",
+      "transfórmanos",
+      "transfórmales",
+      "transfórmalo",
+      "transfórmala",
+      "transfórmalos",
+      "transfórmalas",
+      "transformame",
+      "transformate",
+      "transformale",
+      "transformanos",
+      "transformales",
+      "transformalo",
+      "transformala",
+      "transformalos",
+      "transformalas",
+      "transfórmeme",
+      "transfórmele",
+      "transfórmese",
+      "transfórmenos",
+      "transfórmeles",
+      "transfórmelo",
+      "transfórmela",
+      "transfórmelos",
+      "transfórmelas",
+      "transformémoste",
+      "transformémosle",
+      "transformémonos",
+      "transformémoos",
+      "transformémosles",
+      "transformémoslo",
+      "transformémosla",
+      "transformémoslos",
+      "transformémoslas",
+      "transformadme",
+      "transformadle",
+      "transformadnos",
+      "transformaos",
+      "transformadles",
+      "transformadlo",
+      "transformadla",
+      "transformadlos",
+      "transformadlas",
+      "transfórmenme",
+      "transfórmenle",
+      "transfórmennos",
+      "transfórmenles",
+      "transfórmense",
+      "transfórmenlo",
+      "transfórmenla",
+      "transfórmenlos",
+      "transfórmenlas",
+      "trasformar"
+    ]
+  },
+  {
+    "id": "alejado-adj",
+    "lemma": "alejado",
+    "posCandidates": [
+      "adj"
+    ],
+    "glosses": {
+      "adj": [
+        "far, faraway, distant"
+      ]
+    },
+    "count": 8417,
+    "inflections": [
+      "alejada",
+      "alejados",
+      "alejadas"
+    ],
+    "formsByPos": {
+      "adj": {
+        "plural": "alejados",
+        "fem": "alejada"
+      }
+    }
+  },
+  {
+    "id": "petición-n",
+    "lemma": "petición",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "request",
+        "request"
+      ]
+    },
+    "count": 8415,
+    "inflections": [
+      "peticiones"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "peticiones"
+      }
+    }
+  },
+  {
+    "id": "función-n",
+    "lemma": "función",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "function",
+        "showing",
+        "a function; a subroutine, method, or procedure which returns an output value and may accept input values"
+      ]
+    },
+    "count": 8405.5,
+    "inflections": [
+      "funciones"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "funciones"
+      }
+    }
+  },
+  {
+    "id": "figura-n",
+    "lemma": "figura",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "figure",
+        "charge",
+        "part, role",
+        "actor"
+      ]
+    },
+    "count": 8402,
+    "inflections": [
+      "figuras"
+    ],
+    "gender": "f",
+    "formsByPos": {
+      "noun": {
+        "plural": "figuras"
+      }
+    }
+  },
+  {
+    "id": "secuestro-n",
+    "lemma": "secuestro",
+    "posCandidates": [
+      "noun"
+    ],
+    "glosses": {
+      "noun": [
+        "kidnapping"
+      ]
+    },
+    "count": 8397,
+    "inflections": [
+      "secuestros"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "noun": {
+        "plural": "secuestros"
+      }
+    }
+  },
+  {
+    "id": "griego-adj",
+    "lemma": "griego",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "Greek (from or native to Greece)",
+        "Greek (pertaining to Greece)"
+      ],
+      "noun": [
+        "a Greek",
+        "anal sex",
+        "Greek (language)",
+        "an unintelligible language"
+      ]
+    },
+    "count": 8384,
+    "inflections": [
+      "griega",
+      "griegos",
+      "griegas"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "adj": {
+        "plural": "griegos",
+        "fem": "griega"
+      },
+      "noun": {
+        "plural": "griegos",
+        "fem": "griega"
+      }
+    }
+  },
+  {
+    "id": "vaquero-adj",
+    "lemma": "vaquero",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "cowboy"
+      ],
+      "noun": [
+        "cowherd, cowboy",
+        "jeans",
+        "a kind of bird:",
+        "squirrel cuckoo (Piaya cayana)"
+      ]
+    },
+    "count": 8383,
+    "inflections": [
+      "vaquera",
+      "vaqueros",
+      "vaqueras"
+    ],
+    "gender": "m",
+    "formsByPos": {
+      "adj": {
+        "plural": "vaqueros",
+        "fem": "vaquera"
+      },
+      "noun": {
+        "plural": "vaqueros"
+      }
+    }
+  },
+  {
+    "id": "rebelde-adj",
+    "lemma": "rebelde",
+    "posCandidates": [
+      "adj",
+      "noun"
+    ],
+    "glosses": {
+      "adj": [
+        "rebellious; rebel",
+        "stubborn, intractable"
+      ],
+      "noun": [
+        "rebel"
+      ]
+    },
+    "count": 8372,
+    "inflections": [
+      "rebeldes"
+    ],
+    "gender": "mf",
+    "formsByPos": {
+      "adj": {
+        "plural": "rebeldes"
+      },
+      "noun": {
+        "plural": "rebeldes"
+      }
+    }
+  }
+]
