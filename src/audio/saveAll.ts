@@ -2,7 +2,7 @@ import type { Word } from '../domain/types';
 import { clipUrl, type AudioPlayer } from './player';
 
 /** Size of all clips in MB; update when the audio changes. */
-export const AUDIO_TOTAL_MB = 39;
+export const AUDIO_TOTAL_MB = 157;
 const CONCURRENCY = 3;
 
 export function allClipUrls(words: readonly Word[]): string[] {

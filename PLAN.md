@@ -1,6 +1,6 @@
 # Spanish Flash Cards — Plan
 
-> Status: **Phase 2 done, Phase 5a (5,000 words) in progress** · Last updated: 2026-12-27
+> Status: **Phases 2 and 5a (5,000 words) done; next: Phase 3** · Last updated: 2026-12-27
 > Owner: CastleAf · Repo: `CastleAf/spanish-flash-cards`
 
 A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
@@ -377,7 +377,7 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 - Backup reminder (F30): shown when no export has been made in 14 days. Moved here from Phase 2.
 
 ### Phase 5 — Content scale-up
-- **5a (in progress):** 1k → 5k lemmas through the pipeline, with audio, still served as static assets.
+- **5a (done 2026-12-27):** 1k → 5k lemmas through the pipeline, with audio, still served as static assets.
 - **5b (later):** 5k → 10k lemmas; lazy-loaded chunks; audio moves to R2.
 - 5a also adds the "Report a problem" link on each word's page (§6.2). Moved here from Phase 2.
 - Cross-check the frequency ranking with a written-corpus list (deferred from §6 step 1).

@@ -6612,6 +6612,7 @@
       "plural": "serios",
       "fem": "seria"
     },
+    "enNote": "(of a person or tone)",
     "audio": {
       "word": "a5b27baa55a75ad7.mp3",
       "example": "fc2903a4e6e3e91f.mp3"
@@ -7716,6 +7717,7 @@
     "forms": {
       "plural": "lados"
     },
+    "enNote": "(of a thing or place)",
     "audio": {
       "word": "d8c352fe8eaa4543.mp3",
       "example": "f7ffb7ef95d395f4.mp3"
@@ -10283,6 +10285,7 @@
     "forms": {
       "plural": "hablas"
     },
+    "enNote": "(the ability to speak)",
     "audio": {
       "word": "e94641bbd3a3d27e.mp3",
       "example": "829a091c0f534828.mp3"
@@ -14086,6 +14089,7 @@
     "forms": {
       "plural": "oficinas"
     },
+    "enNote": "(a workplace)",
     "audio": {
       "word": "842fcbf05fa64b20.mp3",
       "example": "c690d19e4fc74b54.mp3"
@@ -15167,6 +15171,7 @@
     },
     "variant": "es-ES",
     "dataVersion": 1,
+    "enNote": "(say something untrue)",
     "audio": {
       "word": "7559f4cf6227b2e5.mp3",
       "example": "da9aaa8844215b5c.mp3"
@@ -15675,6 +15680,7 @@
     "forms": {
       "plural": "fuegos"
     },
+    "enNote": "(flames)",
     "audio": {
       "word": "a2e85b96e0731024.mp3",
       "example": "0463af148720e70f.mp3"
@@ -15865,6 +15871,7 @@
     "forms": {
       "plural": "libres"
     },
+    "enNote": "(not busy, not captive)",
     "audio": {
       "word": "63f0b7b067755346.mp3",
       "example": "ea9b9b825814ed70.mp3"
@@ -22475,6 +22482,7 @@
     "forms": {
       "plural": "ataques"
     },
+    "enNote": "(in general, or of an illness)",
     "audio": {
       "word": "55be34dba167e586.mp3",
       "example": "5119b55f4dfa9367.mp3"
@@ -30062,6 +30070,7 @@
     "forms": {
       "plural": "paredes"
     },
+    "enNote": "(of a room)",
     "audio": {
       "word": "6dee35d648d613aa.mp3",
       "example": "03ec953f62ff6aca.mp3"
@@ -30729,7 +30738,7 @@
     "topics": [
       "emotions-character"
     ],
-    "freqRank": 1141,
+    "freqRank": 1175,
     "example": {
       "es": "Me alegro de que hayas venido a la fiesta.",
       "en": "I'm glad that you've come to the party."
@@ -30759,7 +30768,7 @@
     "topics": [
       "food-drink"
     ],
-    "freqRank": 1142,
+    "freqRank": 1179,
     "example": {
       "es": "No creo que mi hermano sepa cocinar.",
       "en": "I don't think my brother knows how to cook."
@@ -30788,7 +30797,7 @@
     "topics": [
       "school-education"
     ],
-    "freqRank": 1143,
+    "freqRank": 1187,
     "example": {
       "es": "Ayer tuvimos un examen muy difícil.",
       "en": "Yesterday we had a very difficult exam."
@@ -30818,7 +30827,7 @@
     "topics": [
       "body-health"
     ],
-    "freqRank": 1144,
+    "freqRank": 1209,
     "example": {
       "es": "Quiero que el médico vea esta herida.",
       "en": "I want the doctor to see this wound."
@@ -30847,7 +30856,7 @@
     "topics": [
       "school-education"
     ],
-    "freqRank": 1145,
+    "freqRank": 1216,
     "example": {
       "es": "Prefiero que los niños vayan al colegio andando.",
       "en": "I prefer the children to walk to school."
@@ -30878,7 +30887,7 @@
       "sports-leisure",
       "arts-culture"
     ],
-    "freqRank": 1146,
+    "freqRank": 1253,
     "example": {
       "es": "Si tuviera más tiempo, aprendería a tocar la guitarra.",
       "en": "If I had more time, I would learn to play the guitar."
@@ -30908,7 +30917,7 @@
     "topics": [
       "school-education"
     ],
-    "freqRank": 1147,
+    "freqRank": 1254,
     "example": {
       "es": "El profesor quiere que hagan los ejercicios en casa.",
       "en": "The teacher wants them to do the exercises at home."
@@ -30938,7 +30947,7 @@
     "topics": [
       "nature-weather"
     ],
-    "freqRank": 1148,
+    "freqRank": 1277,
     "example": {
       "es": "El domingo fuimos al campo con los niños.",
       "en": "On Sunday we went to the countryside with the kids."
@@ -30970,7 +30979,7 @@
     "topics": [
       "daily-routine"
     ],
-    "freqRank": 1149,
+    "freqRank": 1289,
     "example": {
       "es": "Mi madre no quiere que salga tan tarde.",
       "en": "My mother doesn't want me to go out so late."
@@ -30999,7 +31008,7 @@
     "topics": [
       "technology"
     ],
-    "freqRank": 1150,
+    "freqRank": 1322,
     "example": {
       "es": "Mis padres me dieron un móvil por mi cumpleaños.",
       "en": "My parents gave me a mobile for my birthday."
@@ -31028,7 +31037,7 @@
     "topics": [
       "food-drink"
     ],
-    "freqRank": 1151,
+    "freqRank": 1330,
     "example": {
       "es": "Mi hermano no podrá venir a la cena.",
       "en": "My brother won't be able to come to dinner."
@@ -31057,7 +31066,7 @@
     "topics": [
       "time-dates"
     ],
-    "freqRank": 1152,
+    "freqRank": 1334,
     "example": {
       "es": "¿Dónde estuviste ayer por la tarde?",
       "en": "Where were you yesterday afternoon?"
@@ -31087,7 +31096,7 @@
       "work-jobs",
       "communication"
     ],
-    "freqRank": 1153,
+    "freqRank": 1348,
     "example": {
       "es": "¿Has escrito ya el correo a tu jefe?",
       "en": "Have you written the email to your boss yet?"
@@ -31116,7 +31125,7 @@
     "topics": [
       "people-family"
     ],
-    "freqRank": 1154,
+    "freqRank": 1358,
     "example": {
       "es": "Espero que tus padres estén bien.",
       "en": "I hope your parents are well."
@@ -31146,7 +31155,7 @@
     "topics": [
       "movement-position"
     ],
-    "freqRank": 1155,
+    "freqRank": 1369,
     "example": {
       "es": "¿Adónde ibas tan rápido esta mañana?",
       "en": "Where were you going so fast this morning?"
@@ -31176,7 +31185,7 @@
     "topics": [
       "transport-travel"
     ],
-    "freqRank": 1156,
+    "freqRank": 1377,
     "example": {
       "es": "Es mejor que vayamos en tren, no en coche.",
       "en": "It's better for us to go by train, not by car."
@@ -31205,7 +31214,7 @@
     "topics": [
       "people-family"
     ],
-    "freqRank": 1157,
+    "freqRank": 1387,
     "example": {
       "es": "Mi abuela vendrá a vernos en verano.",
       "en": "My grandmother will come to see us in the summer."
@@ -31234,7 +31243,7 @@
     "topics": [
       "transport-travel"
     ],
-    "freqRank": 1158,
+    "freqRank": 1388,
     "example": {
       "es": "Yendo en bici, llego antes al trabajo.",
       "en": "Going by bike, I get to work sooner."
@@ -31265,7 +31274,7 @@
     "topics": [
       "sports-leisure"
     ],
-    "freqRank": 1159,
+    "freqRank": 1396,
     "example": {
       "es": "¿Qué quieres que hagamos esta noche?",
       "en": "What do you want us to do tonight?"
@@ -31294,7 +31303,7 @@
     "topics": [
       "movement-position"
     ],
-    "freqRank": 1160,
+    "freqRank": 1400,
     "example": {
       "es": "El niño se cayó de la bicicleta.",
       "en": "The boy fell off his bike."
@@ -31323,7 +31332,7 @@
     "topics": [
       "people-family"
     ],
-    "freqRank": 1161,
+    "freqRank": 1405,
     "example": {
       "es": "Quiero que mis amigos vengan a mi boda.",
       "en": "I want my friends to come to my wedding."
@@ -31353,7 +31362,7 @@
     "topics": [
       "communication"
     ],
-    "freqRank": 1162,
+    "freqRank": 1413,
     "example": {
       "es": "Si me hubiese llamado, habría ido con él.",
       "en": "If he had called me, I would have gone with him."
@@ -31382,7 +31391,7 @@
     "topics": [
       "transport-travel"
     ],
-    "freqRank": 1163,
+    "freqRank": 1414,
     "example": {
       "es": "¿Qué tal? ¿Tuviste un buen viaje?",
       "en": "How was it? Did you have a good trip?"
@@ -31412,7 +31421,7 @@
       "people-family",
       "home"
     ],
-    "freqRank": 1164,
+    "freqRank": 1436,
     "example": {
       "es": "¿Vosotros sois los nuevos vecinos del quinto?",
       "en": "Are you the new neighbours on the fifth floor?"
@@ -31443,7 +31452,7 @@
       "food-drink",
       "daily-routine"
     ],
-    "freqRank": 1165,
+    "freqRank": 1443,
     "example": {
       "es": "Vengo a esta cafetería todas las mañanas.",
       "en": "I come to this café every morning."
@@ -31472,7 +31481,7 @@
     "topics": [
       "technology"
     ],
-    "freqRank": 1166,
+    "freqRank": 1461,
     "example": {
       "es": "Se me ha roto el móvil otra vez.",
       "en": "My mobile has broken again."
@@ -31502,7 +31511,7 @@
     "topics": [
       "home"
     ],
-    "freqRank": 1167,
+    "freqRank": 1464,
     "example": {
       "es": "¿Dónde puse las llaves? No las encuentro.",
       "en": "Where did I put the keys? I can't find them."
@@ -31532,7 +31541,7 @@
     "topics": [
       "home"
     ],
-    "freqRank": 1168,
+    "freqRank": 1504,
     "example": {
       "es": "¿Quién ha abierto la ventana? Hace frío.",
       "en": "Who has opened the window? It's cold."
@@ -31561,7 +31570,7 @@
     "topics": [
       "food-drink"
     ],
-    "freqRank": 1169,
+    "freqRank": 1510,
     "example": {
       "es": "Mi vecino me trajo una tarta de chocolate.",
       "en": "My neighbour brought me a chocolate cake."
@@ -31590,7 +31599,7 @@
     "topics": [
       "nature-weather"
     ],
-    "freqRank": 1170,
+    "freqRank": 1515,
     "example": {
       "es": "Ojalá tengan buen tiempo en sus vacaciones.",
       "en": "I hope they have good weather on their holiday."
@@ -31619,7 +31628,7 @@
     "topics": [
       "people-family"
     ],
-    "freqRank": 1171,
+    "freqRank": 1519,
     "example": {
       "es": "¿Le diste el regalo a tu madre?",
       "en": "Did you give the present to your mother?"
@@ -31650,7 +31659,7 @@
     "topics": [
       "school-education"
     ],
-    "freqRank": 1172,
+    "freqRank": 1524,
     "example": {
       "es": "Me pidió que hiciera los deberes con él.",
       "en": "He asked me to do the homework with him."
@@ -31682,7 +31691,7 @@
       "greetings-basics",
       "communication"
     ],
-    "freqRank": 1173,
+    "freqRank": 1525,
     "example": {
       "es": "Te agradezco mucho tu ayuda.",
       "en": "I thank you very much for your help."
@@ -31711,7 +31720,7 @@
     "topics": [
       "emotions-character"
     ],
-    "freqRank": 1174,
+    "freqRank": 1527,
     "example": {
       "es": "Quiero que sepas que puedes contar conmigo.",
       "en": "I want you to know that you can count on me."
@@ -31742,7 +31751,7 @@
       "communication",
       "thinking-knowing"
     ],
-    "freqRank": 1175,
+    "freqRank": 1540,
     "example": {
       "es": "No supe qué decir en ese momento.",
       "en": "I didn't know what to say at that moment."
@@ -31772,7 +31781,7 @@
     "topics": [
       "people-family"
     ],
-    "freqRank": 1176,
+    "freqRank": 1557,
     "example": {
       "es": "Cuando éramos niños, jugábamos en la calle.",
       "en": "When we were children, we used to play in the street."
@@ -31803,7 +31812,7 @@
       "work-jobs",
       "communication"
     ],
-    "freqRank": 1177,
+    "freqRank": 1568,
     "example": {
       "es": "Querría hablar con el director, por favor.",
       "en": "I would like to speak to the manager, please."
@@ -31832,7 +31841,7 @@
     "topics": [
       "school-education"
     ],
-    "freqRank": 1178,
+    "freqRank": 1575,
     "example": {
       "es": "Mañana no podré ir a clase.",
       "en": "Tomorrow I won't be able to go to class."
@@ -31864,7 +31873,7 @@
       "food-drink",
       "home"
     ],
-    "freqRank": 1179,
+    "freqRank": 1596,
     "example": {
       "es": "Pon la leche en la nevera, por favor.",
       "en": "Put the milk in the fridge, please."
@@ -31894,7 +31903,7 @@
       "clothes",
       "nature-weather"
     ],
-    "freqRank": 1180,
+    "freqRank": 1597,
     "example": {
       "es": "Ponte el abrigo, hace mucho frío fuera.",
       "en": "Put your coat on, it's very cold outside."
@@ -31925,7 +31934,7 @@
       "transport-travel",
       "home"
     ],
-    "freqRank": 1181,
+    "freqRank": 1603,
     "example": {
       "es": "¿Dónde quieres que ponga las maletas?",
       "en": "Where do you want me to put the suitcases?"
@@ -31956,7 +31965,7 @@
       "communication",
       "technology"
     ],
-    "freqRank": 1182,
+    "freqRank": 1608,
     "example": {
       "es": "Dile que me dé su número de teléfono.",
       "en": "Tell him to give me his phone number."
@@ -31985,7 +31994,7 @@
     "topics": [
       "food-drink"
     ],
-    "freqRank": 1183,
+    "freqRank": 1625,
     "example": {
       "es": "Esta comida huele muy bien, ¿qué es?",
       "en": "This food smells really good, what is it?"
@@ -32015,7 +32024,7 @@
     "topics": [
       "communication"
     ],
-    "freqRank": 1184,
+    "freqRank": 1638,
     "example": {
       "es": "Dígame su nombre, por favor.",
       "en": "Tell me your name, please."
@@ -32047,7 +32056,7 @@
       "home",
       "shopping-money"
     ],
-    "freqRank": 1185,
+    "freqRank": 1642,
     "example": {
       "es": "Aunque fuese caro, compraría ese piso.",
       "en": "Even if it were expensive, I would buy that flat."
@@ -32078,7 +32087,7 @@
     "topics": [
       "food-drink"
     ],
-    "freqRank": 1186,
+    "freqRank": 1653,
     "example": {
       "es": "Mi hijo no quiso comer la verdura.",
       "en": "My son didn't want to eat his vegetables."
@@ -32107,7 +32116,7 @@
     "topics": [
       "home"
     ],
-    "freqRank": 1187,
+    "freqRank": 1670,
     "example": {
       "es": "¿Oyes la música de los vecinos?",
       "en": "Can you hear the neighbours' music?"
@@ -32137,7 +32146,7 @@
     "topics": [
       "home"
     ],
-    "freqRank": 1188,
+    "freqRank": 1721,
     "example": {
       "es": "Siempre pongo las llaves en la mesa.",
       "en": "I always put the keys on the table."
@@ -32166,7 +32175,7 @@
     "topics": [
       "communication"
     ],
-    "freqRank": 1189,
+    "freqRank": 1989,
     "example": {
       "es": "No te oigo bien, habla más alto.",
       "en": "I can't hear you well, speak louder."
@@ -32195,7 +32204,7 @@
     "topics": [
       "school-education"
     ],
-    "freqRank": 1190,
+    "freqRank": 2179,
     "example": {
       "es": "Mañana te traigo el libro que me dejaste.",
       "en": "Tomorrow I'll bring you the book you lent me."
@@ -32225,7 +32234,7 @@
     "topics": [
       "daily-routine"
     ],
-    "freqRank": 1191,
+    "freqRank": 2287,
     "example": {
       "es": "Salgo de casa a las ocho cada mañana.",
       "en": "I leave home at eight every morning."

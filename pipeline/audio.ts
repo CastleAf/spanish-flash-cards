@@ -52,7 +52,7 @@ for (const f of plan.orphans) {
 }
 
 let generated = 0;
-await runPool(plan.toGenerate, 4, async (clip) => {
+await runPool(plan.toGenerate, 16, async (clip) => {
   const bytes = await synthesize(clip.ssml, {
     key,
     region,

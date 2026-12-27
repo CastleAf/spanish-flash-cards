@@ -294,7 +294,7 @@ it('save all audio shows progress, Cancel, done and failure copy', async () => {
   const total = allClipUrls(data.words).length;
   let cached = 3;
   data.player.cachedCount = vi.fn(() => cached);
-  const SAVE = { name: 'Save all audio for offline (39 MB)' };
+  const SAVE = { name: 'Save all audio for offline (157 MB)' };
 
   const idle = renderWithState(data, {});
   expect(
