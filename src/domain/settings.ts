@@ -3,6 +3,10 @@ export interface Settings {
   maxReviews: number | null;
   retention: number;
   autoplay: boolean;
+  /** Type the Spanish of EN→ES cards in the daily review instead of swiping. */
+  typeInReview: boolean;
+  strictAccents: boolean;
+  requireArticle: boolean;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -10,6 +14,9 @@ export const DEFAULT_SETTINGS: Settings = {
   maxReviews: null,
   retention: 0.9,
   autoplay: true,
+  typeInReview: false,
+  strictAccents: false,
+  requireArticle: false,
 };
 
 function clampNumber(
@@ -27,6 +34,12 @@ export function normalizeSettings(input: unknown): Settings {
     typeof input === 'object' && input !== null
       ? (input as Record<string, unknown>)
       : {};
+  const flag = (
+    key: 'autoplay' | 'typeInReview' | 'strictAccents' | 'requireArticle',
+  ): boolean => {
+    const value = raw[key];
+    return typeof value === 'boolean' ? value : DEFAULT_SETTINGS[key];
+  };
   return {
     newPerDay: Math.round(
       clampNumber(raw.newPerDay, 0, 50, DEFAULT_SETTINGS.newPerDay),
@@ -39,9 +52,9 @@ export function normalizeSettings(input: unknown): Settings {
       Math.round(
         clampNumber(raw.retention, 0.8, 0.95, DEFAULT_SETTINGS.retention) * 100,
       ) / 100,
-    autoplay:
-      typeof raw.autoplay === 'boolean'
-        ? raw.autoplay
-        : DEFAULT_SETTINGS.autoplay,
+    autoplay: flag('autoplay'),
+    typeInReview: flag('typeInReview'),
+    strictAccents: flag('strictAccents'),
+    requireArticle: flag('requireArticle'),
   };
 }

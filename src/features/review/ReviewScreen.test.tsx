@@ -351,3 +351,36 @@ it('autoplay plays the ES→EN word on arrival but not the first card after Star
   );
   expect(data.player.play).toHaveBeenCalledTimes(1);
 });
+
+it('with typing on, an EN→ES card is typed, and the answer schedules it', async () => {
+  const data = await testAppData({
+    settings: { typeInReview: true, newPerDay: 1 },
+  });
+  // Passed yesterday, so today introduces its EN→ES card.
+  const yesterday = new Date(Date.now() - 86_400_000);
+  await gradeCard(
+    data.ctx,
+    {
+      wordId: data.words[0]!.id,
+      direction: 'es-en',
+      rating: 'easy',
+      mode: 'daily',
+      answerMs: 0,
+    },
+    yesterday,
+  );
+  renderReview(data);
+  const input = await screen.findByLabelText('Your answer in Spanish');
+  fireEvent.change(input, { target: { value: 'palabra1' } });
+  fireEvent.click(button('Check'));
+  expect(await screen.findByText('Correct.')).toBeInTheDocument();
+  await waitFor(() => expect(button('Next card')).toBeEnabled());
+  const card = await data.db.cards.get(cardIdOf(data.words[0]!.id, 'en-es'));
+  expect(card?.passedAt).toBeDefined();
+  expect((await reviews(data)).filter((e) => e.mode === 'typed')).toHaveLength(
+    1,
+  );
+  fireEvent.click(button('Next card'));
+  // The ES→EN card that follows is still swiped.
+  await showing('palabra2');
+});

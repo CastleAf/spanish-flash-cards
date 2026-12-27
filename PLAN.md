@@ -1,6 +1,6 @@
 # Spanish Flash Cards — Plan
 
-> Status: **Phases 2 and 5a (5,000 words) done; Phase 3 in progress (topic/level and endless practice built)** · Last updated: 2026-12-27
+> Status: **Phases 2 and 5a (5,000 words) done; Phase 3 (study modes) built; next: Phase 4** · Last updated: 2026-12-27
 > Owner: CastleAf · Repo: `CastleAf/spanish-flash-cards`
 
 A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
@@ -71,9 +71,10 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 ### 2.2 Other study modes (Phase 3)
 - **F8** Endless random practice (random, or weighted toward weak cards). As built: "Keep practicing" on the Done screen. Studied words only, ES→EN, drawn at random with weaker words (shorter interval) more often; no setting to choose between the two.
 - **F9** Practice by topic and/or CEFR level (filters can be combined). As built: "Practice these words" on the Words page practices whatever its filters show (search and status too), 20 random words at a time, ES→EN only, without suspended words.
-- **F10** Typed-answer mode (EN→ES): an on-screen helper row for `á é í ó ú ü ñ ¿ ¡`, with accent-tolerant checking (see defaults) and an article check for nouns (`perro` vs `el perro`; configurable).
-- **F11** Multiple-choice mode (4 options, distractors from the same POS/topic).
-- **F12** (Suggestion) Listening mode: audio only, then recall the meaning.
+- **F10** Typed-answer mode (EN→ES): an on-screen helper row for `á é í ó ú ü ñ`, with accent-tolerant checking (see defaults) and an article check for nouns (`perro` vs `el perro`; configurable). As built: `ñ` is a letter, not an accent (`ano` is wrong for `año`); a missing article passes unless "Require the article" is on, a wrong one never does; another word with the same English (ser/estar) asks for a new try and is not graded. No `¿ ¡` keys, because no word contains them. "Type Spanish in daily review" (off by default) uses it for the daily EN→ES cards.
+- **F11** Multiple-choice mode (4 options, distractors from the same POS/topic). As built: ES→EN, in practice only.
+- **F12** (Suggestion) Listening mode: audio only, then recall the meaning. As built: swiped like a normal card, in practice only.
+- Typed, multiple choice and listening are picked at the top of the practice screen (`?answer=` in the URL), for both topic and endless practice.
 
 ### 2.3 Word list
 - **F13** Browse every word, with search (accent-insensitive) and filters by CEFR, topic, POS, and status (`new` / `learning` / `known` / `suspended`).
@@ -102,7 +103,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 - **F28** Variant switch es-ES ↔ Latin American Spanish (vocabulary differences such as `ordenador/computadora` and `coche/carro`, *ustedes* instead of *vosotros*, and a seseo voice).
 
 ### 2.8 Settings and data
-- **F29** Settings: new/day, max reviews, retention, audio autoplay, accent strictness, and theme (light/dark/system).
+- **F29** Settings: new/day, max reviews, retention, audio autoplay, typed daily review, accent strictness, required article, and theme (light/dark/system).
 - **F30** Export/import all progress as a JSON file (the backup before sync exists). A reminder appears if no backup has been made in 14 days (the reminder is built in Phase 4; Phase 2 ships export/import only).
 
 ### 2.9 Backlog (ideas, not planned)
@@ -250,8 +251,11 @@ interface Settings {            // Dexie `meta` row `settings`
   maxReviews: number | null;    // default null (unlimited), or 0–9999
   retention: number;            // default 0.90, range 0.80–0.95, two decimals
   autoplay: boolean;            // default true
+  typeInReview: boolean;        // default false
+  strictAccents: boolean;       // default false
+  requireArticle: boolean;      // default false
 }
-// The theme stays in localStorage (`sfc.theme`, read before paint). accentMode waits for Phase 3.
+// The theme stays in localStorage (`sfc.theme`, read before paint).
 ```
 **Mark known, reset, suspend, unsuspend** are word-level: one event per direction, all with the same `at`. Replay applies mark-known as an Easy review, then pushes `due` to `at` + 180 days (`scheduledDays = 180`), leaving FSRS's memory state untouched.
 
@@ -370,8 +374,7 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 **Before the public launch (Phase 7):** verify the Microsoft Product Terms clause granting paid-tier commercial use of TTS output. It was quoted from Microsoft Q&A; the terms page blocks automated fetches.
 
 ### Phase 3 — More study modes
-- ✅ Built 2026-12-27: topic/level practice (F9), endless practice (F8).
-- To do: typed answers (accent helper row, tolerant checking), multiple choice, listening mode.
+- ✅ Built 2026-12-27: topic/level practice (F9), endless practice (F8), typed answers (F10), multiple choice (F11), listening (F12).
 
 ### Phase 4 — Progress and motivation
 - Daily goal, streak, stats dashboard (per-level progress, heatmap, retention, forecast).

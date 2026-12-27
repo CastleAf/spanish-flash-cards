@@ -14,6 +14,7 @@ describe('normalizeSettings', () => {
         autoplay: false,
       }),
     ).toEqual({
+      ...DEFAULT_SETTINGS,
       newPerDay: 50,
       maxReviews: 0,
       retention: 0.95,

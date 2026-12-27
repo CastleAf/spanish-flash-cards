@@ -93,6 +93,48 @@ function StepButton({
   );
 }
 
+function SwitchRow({
+  label,
+  note,
+  on,
+  onChange,
+}: {
+  label: string;
+  note?: string;
+  on: boolean;
+  onChange: (on: boolean) => void;
+}) {
+  return (
+    <Row>
+      <span className="flex flex-col">
+        <span className="text-[15px] font-bold">{label}</span>
+        {note && <span className="text-[12px] text-muted">{note}</span>}
+      </span>
+      <button
+        type="button"
+        role="switch"
+        aria-checked={on}
+        aria-label={label}
+        onClick={() => onChange(!on)}
+        className="flex h-11 w-[50px] items-center"
+      >
+        <span
+          aria-hidden="true"
+          className={`relative h-[30px] w-[50px] rounded-full ${
+            on ? 'bg-primary' : 'bg-line'
+          }`}
+        >
+          <span
+            className={`absolute top-[3px] size-6 rounded-full bg-surface shadow-chip ${
+              on ? 'right-[3px]' : 'left-[3px]'
+            }`}
+          />
+        </span>
+      </button>
+    </Row>
+  );
+}
+
 export default function SettingsScreen() {
   const {
     db,
@@ -330,32 +372,29 @@ export default function SettingsScreen() {
               Lower means fewer reviews; higher means stronger memory.
             </span>
           </div>
-          <Row>
-            <span id="autoplay-label" className="text-[15px] font-bold">
-              Autoplay word audio
-            </span>
-            <button
-              type="button"
-              role="switch"
-              aria-checked={settings.autoplay}
-              aria-labelledby="autoplay-label"
-              onClick={() => void save({ autoplay: !settings.autoplay })}
-              className="flex h-11 w-[50px] items-center"
-            >
-              <span
-                aria-hidden="true"
-                className={`relative h-[30px] w-[50px] rounded-full ${
-                  settings.autoplay ? 'bg-primary' : 'bg-line'
-                }`}
-              >
-                <span
-                  className={`absolute top-[3px] size-6 rounded-full bg-surface shadow-chip ${
-                    settings.autoplay ? 'right-[3px]' : 'left-[3px]'
-                  }`}
-                />
-              </span>
-            </button>
-          </Row>
+          <SwitchRow
+            label="Autoplay word audio"
+            on={settings.autoplay}
+            onChange={(autoplay) => void save({ autoplay })}
+          />
+          <SwitchRow
+            label="Type Spanish in daily review"
+            note="For English → Spanish cards"
+            on={settings.typeInReview}
+            onChange={(typeInReview) => void save({ typeInReview })}
+          />
+          <SwitchRow
+            label="Strict accents"
+            note="Typed answers need every accent"
+            on={settings.strictAccents}
+            onChange={(strictAccents) => void save({ strictAccents })}
+          />
+          <SwitchRow
+            label="Require the article"
+            note="Typed nouns need el or la"
+            on={settings.requireArticle}
+            onChange={(requireArticle) => void save({ requireArticle })}
+          />
         </div>
         {saveFailed && (
           <p role="alert" className="px-2 text-[13px] text-accent-deep">

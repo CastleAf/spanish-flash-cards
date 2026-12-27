@@ -5,23 +5,45 @@ import { practiceCard, undoLast } from '../../db/actions';
 import { loadCardMap } from '../../db/words';
 import { endlessBatch, practiceBatch } from '../../domain/practice';
 import type { QueueItem } from '../../domain/session';
+import { cardIdOf } from '../../domain/ids';
 import type { Rating } from '../../domain/types';
 import { filterWords } from '../../domain/words';
 import { Button } from '../../ui/Button';
 import { sessionClipUrls } from '../review/prefetch';
-import { CardSession } from '../review/ReviewScreen';
+import { CardSession, type AnswerStyle } from '../review/ReviewScreen';
 import { SAVE_ERROR } from '../review/useDailySession';
 import { readFilter } from '../words/filterParams';
 
 // Endless practice loads the next batch when this few cards are left.
 const LOW = 5;
 
+const STYLES: { value: AnswerStyle; label: string }[] = [
+  { value: 'cards', label: 'Flash cards' },
+  { value: 'typed', label: 'Type the Spanish' },
+  { value: 'mc', label: 'Multiple choice' },
+  { value: 'listening', label: 'Listening' },
+];
+
+/** Batches are ES→EN; typed answers ask for the Spanish instead. */
+const asked = (items: QueueItem[], style: AnswerStyle): QueueItem[] =>
+  style === 'typed'
+    ? items.map((q) => ({
+        ...q,
+        cardId: cardIdOf(q.word.id, 'en-es'),
+        direction: 'en-es',
+      }))
+    : items;
+
 export default function PracticeScreen({ endless = false }) {
   const [round, setRound] = useState(0);
+  const [params] = useSearchParams();
+  const style =
+    STYLES.find((s) => s.value === params.get('answer'))?.value ?? 'cards';
   return (
     <PracticeRound
-      key={round}
+      key={`${style}-${round}`}
       endless={endless}
+      style={style}
       onAgain={() => setRound((n) => n + 1)}
     />
   );
@@ -30,13 +52,15 @@ export default function PracticeScreen({ endless = false }) {
 /** One batch of the words that match the filters in the URL, or studied words without end. */
 function PracticeRound({
   endless,
+  style,
   onAgain,
 }: {
   endless: boolean;
+  style: AnswerStyle;
   onAgain: () => void;
 }) {
   const { db, words, ctx, player } = useAppData();
-  const [params] = useSearchParams();
+  const [params, setParams] = useSearchParams();
   const navigate = useNavigate();
   const search = params.toString();
   const exitTo = endless ? '/' : `/words${search ? `?${search}` : ''}`;
@@ -58,9 +82,9 @@ function PracticeRound({
               cards,
               Math.random,
             );
-        setBatch((b) => b ?? next);
+        setBatch((b) => b ?? asked(next, style));
       }),
-    [db, words, search, endless],
+    [db, words, search, endless, style],
   );
 
   useEffect(() => {
@@ -86,7 +110,7 @@ function PracticeRound({
     if (left.length > LOW) return;
     const skip = new Set([current, ...left].map((q) => q.word.id));
     const next = endlessBatch(words, await loadCardMap(db), Math.random, skip);
-    setBatch((b) => [...b!, ...next]);
+    setBatch((b) => [...b!, ...asked(next, style)]);
     player.prefetch(sessionClipUrls(next));
   };
 
@@ -97,7 +121,7 @@ function PracticeRound({
         {
           cardId: item.cardId,
           rating,
-          mode: endless ? 'endless' : 'topic',
+          mode: style !== 'cards' ? style : endless ? 'endless' : 'topic',
           answerMs,
         },
         new Date(),
@@ -114,6 +138,37 @@ function PracticeRound({
       if (ids.length > 0) setAnswered((n) => n - 1);
       return ids;
     }, [] as string[]);
+
+  const pickStyle = (value: string) => {
+    // Inside the tap, so iOS lets listening practice play on its own.
+    player.unlock();
+    const next = new URLSearchParams(params);
+    if (value === 'cards') next.delete('answer');
+    else next.set('answer', value);
+    setParams(next, { replace: true });
+  };
+  const control = (
+    <label className="relative flex h-11 items-center">
+      <span
+        aria-hidden="true"
+        className="rounded-full bg-header-track px-4 py-1.5 text-[14px] font-bold text-header-text"
+      >
+        {STYLES.find((s) => s.value === style)!.label} ▾
+      </span>
+      <select
+        aria-label="Answer by"
+        value={style}
+        onChange={(e) => pickStyle(e.target.value)}
+        className="absolute inset-0 size-full opacity-0"
+      >
+        {STYLES.map((s) => (
+          <option key={s.value} value={s.value}>
+            {s.label}
+          </option>
+        ))}
+      </select>
+    </label>
+  );
 
   const total = batch?.length ?? 0;
   return (
@@ -132,6 +187,8 @@ function PracticeRound({
       exitTo={exitTo}
       title="Practice"
       endless={endless}
+      styleOf={() => style}
+      control={control}
       nextCaption="Marked as forgotten."
       done={{
         card: (

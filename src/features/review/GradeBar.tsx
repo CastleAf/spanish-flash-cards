@@ -46,7 +46,7 @@ export function GradeBar(props: {
   mode: 'grade' | 'next';
   isNew: boolean;
   disabled: boolean;
-  nextCaption?: string;
+  nextCaption?: ReactNode;
   onGrade(dir: SwipeDir): void;
   onNext(): void;
   onKnowIt(): void;

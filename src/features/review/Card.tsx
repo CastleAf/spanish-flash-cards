@@ -25,6 +25,8 @@ export function Card(props: {
   frontHint: string;
   allowUp: boolean;
   disabled: boolean;
+  /** Hides the Spanish word on the front: it is only heard. */
+  listening?: boolean;
   onFlip(): void;
   onSwipe(dir: SwipeDir): void;
   onPlay(url: string, slow: boolean): Promise<void>;
@@ -113,7 +115,11 @@ export function Card(props: {
               {levelChip}
               {direction === 'es-en' && wordSpeaker}
             </div>
-            {direction === 'es-en' ? (
+            {props.listening ? (
+              <div className="flex flex-1 items-center justify-center text-center text-2xl font-bold">
+                What does it mean?
+              </div>
+            ) : direction === 'es-en' ? (
               <div
                 lang="es"
                 className="flex flex-1 flex-col items-center justify-center gap-1 text-center"

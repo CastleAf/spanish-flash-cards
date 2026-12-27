@@ -132,3 +132,102 @@ it('a failed save shows the error and keeps the card', async () => {
   expect(await screen.findByRole('alert')).toHaveTextContent("Couldn't save");
   expect(screen.getByText('1 of 2')).toBeInTheDocument();
 });
+
+const ANIMAL = [
+  makeWord('ratón', 1, {
+    article: 'el',
+    topics: ['animals'],
+    en: ['mouse'],
+    audio: { word: 'raton.mp3', example: 'e.mp3' },
+  }),
+];
+const OTHERS = ['casa', 'mesa', 'silla'].map((w, i) =>
+  makeWord(w, i + 2, { topics: ['home'] }),
+);
+const logged = async (data: AppData) =>
+  (await data.db.events.toArray()).map((e) => [e.cardId, e.mode, e.rating]);
+
+it('typed answers: the accent keys work, a missing accent passes, a miss is forgotten', async () => {
+  const data = await testAppData({ words: ANIMAL });
+  open(data, '/practice?topic=animals');
+  await screen.findByText('1 of 1');
+  fireEvent.change(screen.getByLabelText('Answer by'), {
+    target: { value: 'typed' },
+  });
+  const input = () =>
+    screen.findByLabelText<HTMLInputElement>('Your answer in Spanish');
+
+  fireEvent.change(await input(), { target: { value: 'ratn' } });
+  (await input()).setSelectionRange(3, 3);
+  await press('ó');
+  expect(await input()).toHaveValue('ratón');
+  await press('Check');
+  expect(await screen.findByText('Correct.')).toBeInTheDocument();
+
+  await press('Undo last grade');
+  fireEvent.change(await input(), { target: { value: 'raton' } });
+  await press('Check');
+  expect(
+    await screen.findByText('Correct, but mind the accent: ratón'),
+  ).toBeInTheDocument();
+
+  await press('Undo last grade');
+  fireEvent.change(await input(), { target: { value: 'gato' } });
+  await press('Check');
+  expect(
+    await screen.findByText('Not quite. You typed “gato”.'),
+  ).toBeInTheDocument();
+  await press('Next card');
+  await screen.findByText('Practiced 1 word.');
+  expect((await logged(data)).filter(([, , rating]) => rating).sort()).toEqual([
+    ['ratón-n:en-es', 'typed', 'again'],
+    ['ratón-n:en-es', 'typed', 'good'],
+    ['ratón-n:en-es', 'typed', 'good'],
+  ]);
+});
+
+it('typed answers: another word with the same meaning is not graded', async () => {
+  const rata = makeWord('rata', 9, { topics: ['home'], en: ['mouse'] });
+  const data = await testAppData({ words: [...ANIMAL, rata] });
+  open(data, '/practice?topic=animals&answer=typed');
+  fireEvent.change(await screen.findByLabelText('Your answer in Spanish'), {
+    target: { value: 'rata' },
+  });
+  await press('Check');
+  expect(await screen.findByText(/Try again/)).toBeInTheDocument();
+  expect(await data.db.events.count()).toBe(0);
+});
+
+it('multiple choice: four options, and the card cannot be flipped to peek', async () => {
+  const data = await testAppData({ words: [...ANIMAL, ...OTHERS] });
+  open(data, '/practice?topic=animals&answer=mc');
+  await button('mouse');
+  for (const w of OTHERS) await button(w.en[0]!);
+  fireEvent.click(await button('Reveal the answer'));
+  expect(await button('mouse')).toBeInTheDocument();
+  await press('casa-en');
+  expect(
+    await screen.findByText('Not quite. You chose “casa-en”.'),
+  ).toBeInTheDocument();
+  await waitFor(async () =>
+    expect(await logged(data)).toEqual([['ratón-n:es-en', 'mc', 'again']]),
+  );
+});
+
+it('listening: plays the word even with autoplay off, and hides it until the flip', async () => {
+  const data = await testAppData({
+    words: ANIMAL,
+    settings: { autoplay: false },
+  });
+  open(data, '/practice?topic=animals&answer=listening');
+  await screen.findByText('What does it mean?');
+  expect(
+    within(screen.getByTestId('face-front')).queryByText('ratón'),
+  ).not.toBeInTheDocument();
+  await waitFor(() =>
+    expect(data.player.play).toHaveBeenCalledWith('/audio/raton.mp3'),
+  );
+  await press('Knew it');
+  await screen.findByText('Practiced 1 word.');
+  expect(await logged(data)).toEqual([['ratón-n:es-en', 'listening', 'good']]);
+});

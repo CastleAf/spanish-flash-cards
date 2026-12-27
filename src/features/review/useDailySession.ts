@@ -3,9 +3,14 @@ import { useAppData } from '../../app/useAppData';
 import { gradeCard, markWordKnown, undoLast } from '../../db/actions';
 import { loadDailySession } from '../../db/dailySession';
 import type { QueueItem } from '../../domain/session';
+import type { Settings } from '../../domain/settings';
 import type { Rating } from '../../domain/types';
 
 export const SAVE_ERROR = "Couldn't save. Try again.";
+
+/** The daily review swipes, unless the setting asks to type the Spanish. */
+export const isTyped = (settings: Settings, item: QueueItem) =>
+  settings.typeInReview && item.direction === 'en-es';
 
 export interface DailySessionApi {
   status: 'loading' | 'ready';
@@ -35,7 +40,7 @@ function pinFirst(queue: QueueItem[], ids: readonly string[]): QueueItem[] {
 }
 
 export function useDailySession(): DailySessionApi {
-  const { db, words, ctx } = useAppData();
+  const { db, words, ctx, settings } = useAppData();
   const [session, setSession] = useState<{
     queue: QueueItem[];
     doneToday: number;
@@ -124,7 +129,7 @@ export function useDailySession(): DailySessionApi {
               wordId: item.word.id,
               direction: item.direction,
               rating,
-              mode: 'daily',
+              mode: isTyped(settings, item) ? 'typed' : 'daily',
               answerMs,
             },
             new Date(),
@@ -136,7 +141,7 @@ export function useDailySession(): DailySessionApi {
         false,
         (q) => q.cardId === item.cardId,
       ),
-    [ctx, run],
+    [ctx, run, settings],
   );
 
   const knowIt = useCallback(

@@ -3,13 +3,23 @@ import { Navigate, useLocation, useNavigate } from 'react-router';
 import { useAppData } from '../../app/useAppData';
 import { clipUrl, type AudioPlayer } from '../../audio/player';
 import type { QueueItem } from '../../domain/session';
+import type { Rating } from '../../domain/types';
 import { Card, type CardExit } from './Card';
+import { Choices } from './Choices';
 import { GradeBar } from './GradeBar';
 import { ReviewHeader } from './ReviewHeader';
 import { ReviewLayout } from './ReviewLayout';
 import type { SwipeDir } from './swipe';
+import { TypedFront } from './TypedFront';
 import { sessionClipUrls } from './prefetch';
-import { useDailySession, type DailySessionApi } from './useDailySession';
+import {
+  isTyped,
+  useDailySession,
+  type DailySessionApi,
+} from './useDailySession';
+
+/** How a card is answered: swiped, typed, one of four choices, or swiped after only hearing it. */
+export type AnswerStyle = 'cards' | 'typed' | 'mc' | 'listening';
 
 const EXIT_MS = 330;
 
@@ -28,7 +38,14 @@ function autoplay(player: AudioPlayer, enabled: boolean, item: QueueItem) {
 }
 
 export default function ReviewScreen() {
-  return <CardSession api={useDailySession()} exitTo="/" />;
+  const { settings } = useAppData();
+  return (
+    <CardSession
+      api={useDailySession()}
+      exitTo="/"
+      styleOf={(item) => (isTyped(settings, item) ? 'typed' : 'cards')}
+    />
+  );
 }
 
 /** Shows a queue card by card. Once it is empty: `done`, or straight to `exitTo` without one. */
@@ -38,6 +55,8 @@ export function CardSession({
   title,
   nextCaption,
   endless,
+  control,
+  styleOf,
   done,
 }: {
   api: Omit<DailySessionApi, 'knowIt'> &
@@ -46,6 +65,8 @@ export function CardSession({
   title?: string;
   nextCaption?: string;
   endless?: boolean;
+  control?: ReactNode;
+  styleOf: (item: QueueItem) => AnswerStyle;
   done?: { card: ReactNode; footer: ReactNode };
 }) {
   const { settings, player } = useAppData();
@@ -56,6 +77,10 @@ export function CardSession({
   const [flipped, setFlipped] = useState(false);
   const [exit, setExit] = useState<CardExit>(null);
   const [pendingNext, setPendingNext] = useState(false);
+  // What to say about a typed or chosen answer, once it is recorded.
+  const [verdict, setVerdict] = useState<{ ok: boolean; text: string } | null>(
+    null,
+  );
   // Show queue[0] on the next render that has the fresh queue; true for the first load.
   const [advance, setAdvance] = useState(true);
   const [nonce, setNonce] = useState(0);
@@ -70,6 +95,9 @@ export function CardSession({
   const prefetchedGen = useRef(-1);
 
   const { status, queue, reload } = api;
+  const style = shown ? styleOf(shown) : 'cards';
+  // Typed and multiple-choice cards are answered on the front, then show the back.
+  const asking = !flipped && (style === 'typed' || style === 'mc');
 
   // Adjusted during render, so the old card never paints with the new state.
   if (advance && status === 'ready') {
@@ -78,6 +106,7 @@ export function CardSession({
     setFlipped(false);
     setExit(null);
     setPendingNext(false);
+    setVerdict(null);
     setNonce((n) => n + 1);
   }
 
@@ -114,8 +143,8 @@ export function CardSession({
     const skip = skipAutoplay.current;
     skipAutoplay.current = false;
     if (!skip && shown.direction === 'es-en')
-      autoplay(player, settings.autoplay, shown);
-  }, [shown, player, settings.autoplay]);
+      autoplay(player, settings.autoplay || style === 'listening', shown);
+  }, [shown, player, settings.autoplay, style]);
 
   const finished =
     status === 'ready' && !shown && !advance && queue.length === 0;
@@ -138,27 +167,56 @@ export function CardSession({
   };
 
   const next = () => {
-    if (!acting.current) leave('left', Promise.resolve(true));
+    if (acting.current) return;
+    // No exit animation: iOS opens the keyboard only for a focus inside the tap.
+    if (style === 'typed') setAdvance(true);
+    else leave('left', Promise.resolve(true));
+  };
+
+  /** Record the answer given on the front, show the back, wait for Next card. */
+  const answer = (item: QueueItem, rating: Rating) => {
+    acting.current = true;
+    setFlipped(true);
+    setPendingNext(true);
+    if (item.direction === 'en-es') playWord(item);
+    void api.grade(item, rating, Date.now() - shownAt.current).then((ok) => {
+      if (!ok) setPendingNext(false);
+      acting.current = false;
+    });
   };
 
   const onGrade = (dir: SwipeDir) => {
     if (!shown || acting.current) return;
     if (pendingNext) return next();
     const answerMs = Date.now() - shownAt.current;
-    if (dir === 'left' && !flipped) {
-      // Forgot on the front: record it, show the answer, wait for Next card.
-      acting.current = true;
-      setFlipped(true);
-      setPendingNext(true);
-      if (shown.direction === 'en-es') playWord(shown);
-      void api.grade(shown, 'again', answerMs).then((ok) => {
-        if (!ok) setPendingNext(false);
-        acting.current = false;
-      });
-      return;
-    }
+    if (dir === 'left' && !flipped) return answer(shown, 'again');
     const rating = dir === 'left' ? 'again' : dir === 'right' ? 'good' : 'easy';
     leave(dir, api.grade(shown, rating, answerMs));
+  };
+
+  const onTyped = (result: 'correct' | 'accent' | 'wrong', typed: string) => {
+    if (!shown || acting.current) return;
+    setVerdict({
+      ok: result !== 'wrong',
+      text:
+        result === 'correct'
+          ? 'Correct.'
+          : result === 'accent'
+            ? `Correct, but mind the accent: ${shown.word.lemma}`
+            : typed
+              ? `Not quite. You typed “${typed}”.`
+              : 'Marked as forgotten.',
+    });
+    answer(shown, result === 'wrong' ? 'again' : 'good');
+  };
+
+  const onChoice = (correct: boolean, chosen: string) => {
+    if (!shown || acting.current) return;
+    setVerdict({
+      ok: correct,
+      text: correct ? 'Correct.' : `Not quite. You chose “${chosen}”.`,
+    });
+    answer(shown, correct ? 'good' : 'again');
   };
 
   const onFlip = () => {
@@ -188,6 +246,7 @@ export function CardSession({
         <ReviewHeader
           title={title}
           endless={endless}
+          control={control}
           doneToday={api.doneToday}
           remaining={queue.length}
           canUndo={api.canUndo}
@@ -198,20 +257,30 @@ export function CardSession({
       card={
         finished
           ? done?.card
-          : shown && (
+          : shown &&
+            (asking && style === 'typed' ? (
+              <TypedFront
+                key={`${shown.cardId}#${nonce}`}
+                word={shown.word}
+                onAnswer={onTyped}
+              />
+            ) : (
               <Card
                 key={`${shown.cardId}#${nonce}`}
                 item={shown}
                 flipped={flipped}
                 exit={exit}
-                frontHint="Tap to reveal"
+                frontHint={
+                  style === 'mc' ? 'Choose the meaning' : 'Tap to reveal'
+                }
+                listening={style === 'listening'}
                 allowUp
-                disabled={locked}
+                disabled={locked || asking}
                 onFlip={onFlip}
                 onSwipe={onGrade}
                 onPlay={(url, slow) => player.play(url, { slow })}
               />
-            )
+            ))
       }
       footer={
         <>
@@ -223,12 +292,31 @@ export function CardSession({
               {api.error}
             </p>
           )}
-          {shown && (
+          {shown && asking && style === 'mc' && (
+            <Choices
+              key={`${shown.cardId}#${nonce}`}
+              word={shown.word}
+              disabled={locked}
+              onAnswer={onChoice}
+            />
+          )}
+          {shown && !asking && (
             <GradeBar
               mode={pendingNext ? 'next' : 'grade'}
               isNew={shown.isNew}
               disabled={locked}
-              nextCaption={nextCaption}
+              nextCaption={
+                verdict ? (
+                  <strong
+                    role="status"
+                    className={`text-[15px] ${verdict.ok ? 'text-primary' : 'text-accent-deep'}`}
+                  >
+                    {verdict.text}
+                  </strong>
+                ) : (
+                  nextCaption
+                )
+              }
               onGrade={onGrade}
               onNext={next}
               onKnowIt={onKnowIt}

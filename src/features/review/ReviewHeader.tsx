@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import { HeaderBubble } from '../../ui/HeaderBubble';
 
 const ICON_BUTTON =
@@ -32,6 +33,8 @@ export function ReviewHeader(props: {
   onUndo(): void;
   title?: string;
   endless?: boolean;
+  /** Between the back and undo buttons. */
+  control?: ReactNode;
   backLabel?: string;
   undoLabel?: string;
 }) {
@@ -48,6 +51,7 @@ export function ReviewHeader(props: {
         >
           <Icon size={22} paths={['M19 12H5M11 6l-6 6 6 6']} />
         </button>
+        {props.control}
         <button
           type="button"
           aria-label={props.undoLabel ?? 'Undo last grade'}

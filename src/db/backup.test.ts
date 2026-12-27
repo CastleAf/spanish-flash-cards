@@ -248,6 +248,9 @@ describe('backup', () => {
       maxReviews: null,
       retention: 0.9,
       autoplay: true,
+      typeInReview: false,
+      strictAccents: false,
+      requireArticle: false,
     });
   });
 
