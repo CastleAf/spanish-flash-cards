@@ -46,6 +46,7 @@ export function GradeBar(props: {
   mode: 'grade' | 'next';
   isNew: boolean;
   disabled: boolean;
+  nextCaption?: string;
   onGrade(dir: SwipeDir): void;
   onNext(): void;
   onKnowIt(): void;
@@ -58,7 +59,8 @@ export function GradeBar(props: {
           Next card
         </Button>
         <span className={CAPTION}>
-          Marked as forgotten. It comes back later today.
+          {props.nextCaption ??
+            'Marked as forgotten. It comes back later today.'}
         </span>
         {/* Same height as the grade row, so a new card does not move. */}
         {props.isNew && <div className="h-11" />}

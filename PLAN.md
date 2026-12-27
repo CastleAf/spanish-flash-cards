@@ -1,6 +1,6 @@
 # Spanish Flash Cards — Plan
 
-> Status: **Phases 2 and 5a (5,000 words) done; next: Phase 3** · Last updated: 2026-12-27
+> Status: **Phases 2 and 5a (5,000 words) done; Phase 3 in progress (topic/level practice built)** · Last updated: 2026-12-27
 > Owner: CastleAf · Repo: `CastleAf/spanish-flash-cards`
 
 A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
@@ -49,7 +49,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 
   Then siblings are buried: a card is dropped if its sibling has a live review today or appears earlier in the queue. Suspended cards and cards whose word was retired are skipped. Max reviews (when set) caps the Review-state cards of part 1 (never the (re)learning cards due now), minus the reviews already done today. A card reviewed today counts toward the cap unless it was introduced today.
 - **Swipe → FSRS rating:** left = `Again`, right = `Good`, up = `Easy` (`Hard` is not used).
-- **Practice modes and the schedule:** Endless / topic practice only update FSRS when the card is actually due; otherwise they're "free practice" and are logged but don't reschedule. Typed/quiz answers in the daily session map to: wrong → `Again`, correct (or accent-flagged) → `Good`.
+- **Practice modes and the schedule:** Endless / topic practice only update FSRS when the card is actually due; otherwise they're "free practice" and are logged but don't reschedule. Free practice counts toward no daily number or limit (Today stats, max reviews, sibling burying). Never-studied words may appear, always as free practice, so they stay `new` (decided 2026-12-27). Typed/quiz answers in the daily session map to: wrong → `Again`, correct (or accent-flagged) → `Good`.
 - **Target retention:** 90% (FSRS `request_retention = 0.9`, setting 80–95%).
 - **Audio:** autoplay the Spanish word when the Spanish side is shown (setting); tap to replay; long-press for slow speed.
 - **App UI language:** English.
@@ -70,7 +70,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 
 ### 2.2 Other study modes (Phase 3)
 - **F8** Endless random practice (random, or weighted toward weak cards).
-- **F9** Practice by topic and/or CEFR level (filters can be combined).
+- **F9** Practice by topic and/or CEFR level (filters can be combined). As built: "Practice these words" on the Words page practices whatever its filters show (search and status too), 20 random words at a time, ES→EN only, without suspended words.
 - **F10** Typed-answer mode (EN→ES): an on-screen helper row for `á é í ó ú ü ñ ¿ ¡`, with accent-tolerant checking (see defaults) and an article check for nouns (`perro` vs `el perro`; configurable).
 - **F11** Multiple-choice mode (4 options, distractors from the same POS/topic).
 - **F12** (Suggestion) Listening mode: audio only, then recall the meaning.
@@ -370,7 +370,8 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 **Before the public launch (Phase 7):** verify the Microsoft Product Terms clause granting paid-tier commercial use of TTS output. It was quoted from Microsoft Q&A; the terms page blocks automated fetches.
 
 ### Phase 3 — More study modes
-- Endless practice, topic/level practice, typed answers (accent helper row, tolerant checking), multiple choice, listening mode.
+- ✅ Built 2026-12-27: topic/level practice (F9).
+- To do: endless practice, typed answers (accent helper row, tolerant checking), multiple choice, listening mode.
 
 ### Phase 4 — Progress and motivation
 - Daily goal, streak, stats dashboard (per-level progress, heatmap, retention, forecast).

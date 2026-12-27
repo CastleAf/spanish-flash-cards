@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Navigate, useLocation, useNavigate } from 'react-router';
 import { useAppData } from '../../app/useAppData';
 import { clipUrl, type AudioPlayer } from '../../audio/player';
@@ -9,7 +9,7 @@ import { ReviewHeader } from './ReviewHeader';
 import { ReviewLayout } from './ReviewLayout';
 import type { SwipeDir } from './swipe';
 import { sessionClipUrls } from './prefetch';
-import { useDailySession } from './useDailySession';
+import { useDailySession, type DailySessionApi } from './useDailySession';
 
 const EXIT_MS = 330;
 
@@ -28,8 +28,25 @@ function autoplay(player: AudioPlayer, enabled: boolean, item: QueueItem) {
 }
 
 export default function ReviewScreen() {
+  return <CardSession api={useDailySession()} exitTo="/" />;
+}
+
+/** Shows a queue card by card. Once it is empty: `done`, or straight to `exitTo` without one. */
+export function CardSession({
+  api,
+  exitTo,
+  title,
+  nextCaption,
+  done,
+}: {
+  api: Omit<DailySessionApi, 'knowIt'> &
+    Partial<Pick<DailySessionApi, 'knowIt'>>;
+  exitTo: string;
+  title?: string;
+  nextCaption?: string;
+  done?: { card: ReactNode; footer: ReactNode };
+}) {
   const { settings, player } = useAppData();
-  const api = useDailySession();
   const navigate = useNavigate();
   const location = useLocation();
 
@@ -98,8 +115,9 @@ export default function ReviewScreen() {
       autoplay(player, settings.autoplay, shown);
   }, [shown, player, settings.autoplay]);
 
-  if (status === 'ready' && !shown && !advance && queue.length === 0)
-    return <Navigate to="/" />;
+  const finished =
+    status === 'ready' && !shown && !advance && queue.length === 0;
+  if (finished && !done) return <Navigate to={exitTo} />;
 
   const locked = api.busy || exit !== null;
 
@@ -149,7 +167,7 @@ export default function ReviewScreen() {
   };
 
   const onKnowIt = () => {
-    if (!shown || acting.current) return;
+    if (!shown || acting.current || !api.knowIt) return;
     leave('up', api.knowIt(shown));
   };
 
@@ -166,28 +184,31 @@ export default function ReviewScreen() {
     <ReviewLayout
       header={
         <ReviewHeader
+          title={title}
           doneToday={api.doneToday}
           remaining={queue.length}
           canUndo={api.canUndo}
-          onBack={() => navigate('/')}
+          onBack={() => navigate(exitTo)}
           onUndo={onUndo}
         />
       }
       card={
-        shown && (
-          <Card
-            key={`${shown.cardId}#${nonce}`}
-            item={shown}
-            flipped={flipped}
-            exit={exit}
-            frontHint="Tap to reveal"
-            allowUp
-            disabled={locked}
-            onFlip={onFlip}
-            onSwipe={onGrade}
-            onPlay={(url, slow) => player.play(url, { slow })}
-          />
-        )
+        finished
+          ? done?.card
+          : shown && (
+              <Card
+                key={`${shown.cardId}#${nonce}`}
+                item={shown}
+                flipped={flipped}
+                exit={exit}
+                frontHint="Tap to reveal"
+                allowUp
+                disabled={locked}
+                onFlip={onFlip}
+                onSwipe={onGrade}
+                onPlay={(url, slow) => player.play(url, { slow })}
+              />
+            )
       }
       footer={
         <>
@@ -204,11 +225,13 @@ export default function ReviewScreen() {
               mode={pendingNext ? 'next' : 'grade'}
               isNew={shown.isNew}
               disabled={locked}
+              nextCaption={nextCaption}
               onGrade={onGrade}
               onNext={next}
               onKnowIt={onKnowIt}
             />
           )}
+          {finished && done?.footer}
         </>
       }
     />

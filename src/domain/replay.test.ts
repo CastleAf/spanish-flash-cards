@@ -141,6 +141,16 @@ describe('replayCard', () => {
     );
   });
 
+  it('free practice before the first scheduled review leaves no trace', () => {
+    const free = makeEvent(C, 'review', T0, {
+      rating: 'good',
+      scheduled: false,
+    });
+    const g = makeEvent(C, 'review', T1, { rating: 'good' });
+    expect(replayCard(C, [free], pool)).toBeUndefined();
+    expect(replayCard(C, [free, g], pool)).toEqual(replayCard(C, [g], pool));
+  });
+
   it('each event uses its own retention', () => {
     const at = (r: number) =>
       replayCard(

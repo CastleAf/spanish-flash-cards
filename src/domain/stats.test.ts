@@ -35,6 +35,16 @@ describe('todayStats', () => {
     });
   });
 
+  it('free practice does not count', () => {
+    const free = {
+      ...rate(`${words[0]!.id}:es-en`, local(12, 8), 'good'),
+      scheduled: false,
+    };
+    expect(
+      todayStats({ cards: [], todayEvents: [free], now: NOW }).reviewed,
+    ).toBe(0);
+  });
+
   it('undone reviews do not count; no reviews → null', () => {
     expect(
       todayStats({ cards: [], todayEvents: [], now: NOW }).rememberedPct,

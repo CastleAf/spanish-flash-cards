@@ -19,7 +19,7 @@ export function todayStats(input: {
   // liveEvents is sorted by (at, id), so the first one seen per card is its first review.
   const firstRating = new Map<string, ReviewLog['rating']>();
   for (const e of liveEvents(input.todayEvents)) {
-    if (e.kind !== 'review' || e.at < startIso) continue;
+    if (e.kind !== 'review' || !e.scheduled || e.at < startIso) continue;
     if (!firstRating.has(e.cardId)) firstRating.set(e.cardId, e.rating);
   }
   const reviewed = firstRating.size;

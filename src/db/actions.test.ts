@@ -6,6 +6,7 @@ import { createSchedulerPool, type SchedulerPool } from '../domain/scheduler';
 import {
   gradeCard,
   markWordKnown,
+  practiceCard,
   resetWord,
   rebuildCards,
   setWordSuspended,
@@ -44,6 +45,31 @@ describe('actions', () => {
     expect(await db.events.count()).toBe(1);
     expect(await db.cards.get('perro-n:es-en')).toEqual(s);
     expect(s).toEqual(replayCard(s.id, await db.events.toArray(), pool));
+  });
+
+  it('practice reschedules a due card, and only logs the others', async () => {
+    const cardId = 'perro-n:es-en';
+    const input = {
+      cardId,
+      rating: 'good',
+      mode: 'topic',
+      answerMs: 0,
+    } as const;
+    const lastScheduled = async () =>
+      (await db.events.orderBy('at').last())!.scheduled;
+
+    await practiceCard(ctx, input, T0); // never studied
+    expect(await lastScheduled()).toBe(false);
+    expect(await db.cards.count()).toBe(0);
+
+    const card = await gradeCard(ctx, good, T1);
+    await practiceCard(ctx, input, T2); // not due yet
+    expect(await lastScheduled()).toBe(false);
+    expect(await db.cards.get(cardId)).toEqual(card);
+
+    await practiceCard(ctx, input, card.fsrs.dueAt);
+    expect(await lastScheduled()).toBe(true);
+    expect((await db.cards.get(cardId))!.fsrs.reps).toBe(card.fsrs.reps + 1);
   });
 
   it('a card read back from IndexedDB can be graded again (Dates survive)', async () => {

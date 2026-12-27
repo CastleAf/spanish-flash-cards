@@ -31,7 +31,10 @@ export function replayCard(
   events: readonly ReviewLog[],
   pool: SchedulerPool,
 ): CardState | undefined {
-  const live = liveEvents(events);
+  // Free practice never touches a card, so on its own it creates no row either.
+  const live = liveEvents(events).filter(
+    (e) => e.kind !== 'review' || e.scheduled,
+  );
   const first = live[0];
   if (!first) return undefined;
 
@@ -58,7 +61,7 @@ export function replayCard(
     };
     switch (e.kind) {
       case 'review': {
-        if (!e.scheduled || !e.rating) break;
+        if (!e.rating) break;
         const wasNew = state.fsrs.state === 0;
         review(toGrade(e.rating));
         if (wasNew) state.introducedAt ??= e.at;

@@ -23,7 +23,7 @@ function Icon({ size, paths }: { size: number; paths: string[] }) {
   );
 }
 
-/** "N of M": N = doneToday + 1, M = doneToday + queue length; the bar is at (N − 1) / M. */
+/** "N of M": N = doneToday + 1, M = doneToday + queue length; the bar is at doneToday / M. */
 export function ReviewHeader(props: {
   doneToday: number;
   remaining: number;
@@ -35,7 +35,7 @@ export function ReviewHeader(props: {
   undoLabel?: string;
 }) {
   const total = props.doneToday + props.remaining;
-  const n = props.doneToday + 1;
+  const n = Math.min(props.doneToday + 1, total);
   return (
     <HeaderBubble height={176}>
       <div className="-mx-4 -mt-8 flex items-center justify-between">
@@ -77,7 +77,9 @@ export function ReviewHeader(props: {
         >
           <span
             className="block h-1.5 rounded-full bg-accent transition-[width] duration-500 ease-[cubic-bezier(.2,.8,.2,1)] motion-reduce:transition-none"
-            style={{ width: total > 0 ? `${((n - 1) / total) * 100}%` : 0 }}
+            style={{
+              width: total > 0 ? `${(props.doneToday / total) * 100}%` : 0,
+            }}
           />
         </span>
       </div>

@@ -7,49 +7,29 @@ import {
   useRef,
   useState,
 } from 'react';
-import { useLocation, useNavigationType, useSearchParams } from 'react-router';
+import {
+  useLocation,
+  useNavigate,
+  useNavigationType,
+  useSearchParams,
+} from 'react-router';
 import { TOPICS, type Topic } from '../../../pipeline/taxonomy';
 import { useAppData } from '../../app/useAppData';
 import { loadCardMap } from '../../db/words';
 import {
   filterWords,
   isLeech,
-  NO_FILTER,
   wordStatus,
   type CardMap,
-  type StatusFilter,
-  type WordFilter,
 } from '../../domain/words';
 import { Button } from '../../ui/Button';
 import { HeaderBubble } from '../../ui/HeaderBubble';
 import { TAB_BAR_SPACE, TabBar } from '../../ui/TabBar';
 import { TOPIC_LABELS } from '../review/labels';
+import { LEVELS, readFilter, STATUS_CHIPS } from './filterParams';
 import { WordRow } from './WordRow';
 
 const SHELL = `flex min-h-dvh flex-col bg-bg pr-[env(safe-area-inset-right)] pl-[env(safe-area-inset-left)] text-ink ${TAB_BAR_SPACE}`;
-
-const STATUS_CHIPS: { value: StatusFilter; label: string }[] = [
-  { value: 'all', label: 'All' },
-  { value: 'new', label: 'New' },
-  { value: 'learning', label: 'Learning' },
-  { value: 'known', label: 'Known' },
-  { value: 'leech', label: 'Leeches' },
-];
-const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const;
-
-function readFilter(params: URLSearchParams): WordFilter {
-  const status = params.get('status');
-  const level = params.get('level');
-  const topic = params.get('topic');
-  return {
-    query: params.get('q') ?? NO_FILTER.query,
-    status:
-      STATUS_CHIPS.find((c) => c.value === status && c.value !== 'all')
-        ?.value ?? NO_FILTER.status,
-    level: LEVELS.find((l) => l === level) ?? NO_FILTER.level,
-    topic: TOPICS.find((t) => t === topic) ?? NO_FILTER.topic,
-  };
-}
 
 function Chip({
   label,
@@ -98,7 +78,8 @@ const rowsFor = (key: string) =>
   PAGE + Math.ceil((scrollByKey.get(key) ?? 0) / MIN_ROW_HEIGHT);
 
 export default function WordsScreen() {
-  const { db, words } = useAppData();
+  const { db, words, settings, player } = useAppData();
+  const navigate = useNavigate();
   const [params, setParams] = useSearchParams();
   const [cards, setCards] = useState<CardMap | null>(() =>
     lastLoaded?.db === db ? lastLoaded.cards : null,
@@ -324,6 +305,19 @@ export default function WordsScreen() {
           />
         ))}
       </div>
+      {shown.length > 0 && (
+        <Button
+          variant="secondary"
+          onClick={() => {
+            // Inside the tap, so iOS lets later autoplay through.
+            if (settings.autoplay) player.unlock();
+            navigate(`/practice${search ? `?${search}` : ''}`);
+          }}
+          className="mx-6 my-3 shrink-0"
+        >
+          Practice these words
+        </Button>
+      )}
       <div className="mx-4 mt-1.5 rounded-t-list bg-surface px-1 shadow-raised">
         {shown.length === 0 ? (
           <div className="flex flex-col items-center gap-4 px-6 py-10 text-center">

@@ -27,6 +27,14 @@ export interface DailySession {
 const NEW = 0;
 const REVIEW = 2;
 
+/** Due for review now: a Review card any time this study day, a (re)learning card once its step is up. */
+export function isDue({ fsrs }: CardState, now: Date): boolean {
+  if (fsrs.state === NEW) return false;
+  return fsrs.state === REVIEW
+    ? fsrs.dueAt < studyDayEnd(now)
+    : fsrs.dueAt <= now;
+}
+
 const byDueThenId = (a: CardState, b: CardState): number =>
   a.fsrs.dueAt.getTime() - b.fsrs.dueAt.getTime() ||
   (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
@@ -45,7 +53,7 @@ export function buildDailySession(input: {
 
   const reviewedToday = new Set(
     liveEvents(todayEvents)
-      .filter((e) => e.kind === 'review' && e.at >= startIso)
+      .filter((e) => e.kind === 'review' && e.scheduled && e.at >= startIso)
       .map((e) => e.cardId),
   );
   const introducedToday = (direction: Direction) =>
@@ -63,13 +71,7 @@ export function buildDailySession(input: {
   const isLearning = (c: CardState) =>
     c.fsrs.state !== NEW && c.fsrs.state !== REVIEW;
 
-  let due = usable
-    .filter(
-      (c) =>
-        (c.fsrs.state === REVIEW && c.fsrs.dueAt < end) ||
-        (isLearning(c) && c.fsrs.dueAt <= now),
-    )
-    .sort(byDueThenId);
+  let due = usable.filter((c) => isDue(c, now)).sort(byDueThenId);
   if (settings.maxReviews !== null) {
     // The cap counts Review-state cards only; (re)learning cards due now stay.
     const doneOld = [...reviewedToday].filter((id) => {

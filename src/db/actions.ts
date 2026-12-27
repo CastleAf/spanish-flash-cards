@@ -1,6 +1,7 @@
 import { DIRECTIONS, cardIdOf } from '../domain/ids';
 import { replayCard } from '../domain/replay';
 import type { SchedulerPool } from '../domain/scheduler';
+import { isDue } from '../domain/session';
 import type {
   CardState,
   Direction,
@@ -19,7 +20,7 @@ export interface ActionContext {
 }
 
 export type NewEvent = Pick<ReviewLog, 'cardId' | 'kind' | 'mode'> &
-  Partial<Pick<ReviewLog, 'rating' | 'undoes' | 'answerMs'>>;
+  Partial<Pick<ReviewLog, 'rating' | 'undoes' | 'answerMs' | 'scheduled'>>;
 
 /** Replays each card from its events and writes the row (or deletes it). Call inside a `rw` transaction on cards and events. */
 async function replayInto(
@@ -55,7 +56,7 @@ export async function appendEvents(
     deviceId: ctx.deviceId,
     retention: ctx.retention,
     answerMs: e.answerMs ?? 0,
-    scheduled: true,
+    scheduled: e.scheduled ?? true,
   }));
 
   await db.transaction('rw', db.events, db.cards, async () => {
@@ -156,6 +157,17 @@ export async function gradeCard(
     now,
   );
   return (await ctx.db.cards.get(cardId))!;
+}
+
+/** Practice reschedules a card only when it is due; otherwise the review is just logged. */
+export async function practiceCard(
+  ctx: ActionContext,
+  input: Pick<ReviewLog, 'cardId' | 'mode' | 'answerMs'> & { rating: Rating },
+  now: Date,
+): Promise<void> {
+  const card = await ctx.db.cards.get(input.cardId);
+  const scheduled = card !== undefined && isDue(card, now);
+  await appendEvents(ctx, [{ ...input, kind: 'review', scheduled }], now);
 }
 
 function wordEvents(

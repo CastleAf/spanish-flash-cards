@@ -29,6 +29,16 @@ describe('buildDailySession', () => {
     expect(s.queue.every((q) => q.isNew)).toBe(true);
   });
 
+  it('free practice today changes neither the queue nor the counts', () => {
+    const due = makeCard({ wordId: wid(20), state: 2, dueAt: local(11, 9) });
+    const free = [`${wid(1)}:es-en`, `${wid(20)}:en-es`].map((id) => ({
+      ...review(id, local(12, 9)),
+      scheduled: false,
+    }));
+    const capped = { ...S, maxReviews: 1 };
+    expect(build([due], free, capped)).toEqual(build([due], [], capped));
+  });
+
   it('due reviews come first, most overdue first', () => {
     const a = makeCard({ wordId: wid(20), state: 2, dueAt: local(11, 9) });
     const b = makeCard({ wordId: wid(21), state: 2, dueAt: local(10, 9) });
