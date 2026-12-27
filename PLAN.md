@@ -1,6 +1,6 @@
 # Spanish Flash Cards — Plan
 
-> Status: **Phase 2c done** · Last updated: 2026-11-14
+> Status: **Phase 2 done, Phase 5a (5,000 words) in progress** · Last updated: 2026-12-27
 > Owner: CastleAf · Repo: `CastleAf/spanish-flash-cards`
 
 A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
@@ -180,7 +180,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
   enriched/        reviewed batch JSON (committed)
   review/          spot-check review sheet (generated)
   curated/         hand-curated inputs: irregular-forms, excluded-lemmas,
-                   kept-homographs, gender-overrides, force-headwords,
+                   kept-homographs, gender-overrides, no-feminine, force-headwords,
                    ignored-forms, retired, tts-overrides (JSON)
   SOURCES.md       licences and attribution
 /docs              design mockups, decisions
@@ -279,11 +279,11 @@ The pipeline runs locally, and its output is committed so the build is determini
 7. **Build:** emit `words-0001-1000.json`, `words-1001-2000.json`, … plus `index.json` (search index) into `public/data/`.
 
 ### 6.1 Scale plan
-1,000 (MVP) → 2,000 → 5,000 → 10,000 lemmas. Each step is a pipeline run, a review pass, and a data-version bump. Adding words never resets progress, because word IDs are stable. Word IDs are never deleted or renamed: a word that has to go is removed from the build and listed in `data/curated/retired.json` (a retired ID can never come back), and the app must handle card states whose word no longer exists.
+1,000 (MVP) → 5,000 (Phase 5a) → 10,000 lemmas (Phase 5b). Each step is a pipeline run and a small sample check. Adding words never resets progress, because word IDs are stable. Word IDs are never deleted or renamed: a word that has to go is removed from the build and listed in `data/curated/retired.json` (a retired ID can never come back), and the app must handle card states whose word no longer exists.
 
 ### 6.2 Quality control
-- I spot-check about 10% of each batch, plus every A1/A2 word.
-- An in-app **"Report a problem"** button on each card writes to a local list, which can be exported into the next pipeline pass. (Moved to Phase 5, when the dataset grows; until then I fix problems directly in the data.)
+- The validator checks every word. I spot-check a small random sample of each expansion (since 2026-12-27; the first 1,000 words had a 10% sample plus every A1/A2 word).
+- An in-app **"Report a problem"** link on each word's page opens a prefilled GitHub issue with the word ID and example, never the learner's progress. (Built in Phase 5a. The repository is public, so issues replace the exportable local list planned earlier.)
 
 ### 6.3 Topic taxonomy
 The fixed taxonomy (28 topics) lives in `pipeline/taxonomy.ts`; each word has 1–3 of them.
@@ -300,6 +300,8 @@ The fixed taxonomy (28 topics) lives in `pipeline/taxonomy.ts`; each word has 1�
 ## 7. Roadmap
 
 Each phase ends with a deploy to Cloudflare (Workers static assets) and a push to `main`.
+
+**Order since 2026-12-27:** 5a (5,000 words) → 3 → 4 → 6 → 5b (10,000 words) → 7 → 8. The Phase 2 iPhone checks and daily-use week run alongside instead of blocking the next phase.
 
 ### Phase 0 — Foundations
 - Scaffold Vite + React + TS + Tailwind + PWA; oxlint/Prettier; Vitest + Playwright; GitHub Actions CI; Cloudflare Workers static-assets auto-deploy.
@@ -375,8 +377,9 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 - Backup reminder (F30): shown when no export has been made in 14 days. Moved here from Phase 2.
 
 ### Phase 5 — Content scale-up
-- 2k → 5k → 10k lemmas through the pipeline; lazy-loaded chunks; audio generation for each new chunk.
-- "Report a problem" button on each card (§6.2). Moved here from Phase 2.
+- **5a (in progress):** 1k → 5k lemmas through the pipeline, with audio, still served as static assets.
+- **5b (later):** 5k → 10k lemmas; lazy-loaded chunks; audio moves to R2.
+- 5a also adds the "Report a problem" link on each word's page (§6.2). Moved here from Phase 2.
 - Cross-check the frequency ranking with a written-corpus list (deferred from §6 step 1).
 - Before audio passes ~18,000 files: move it to an R2 bucket on a custom domain (the `r2.dev` URL is rate-limited and not for production) with CORS allowing the app origin.
 
@@ -424,7 +427,7 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 | Licence surprises when going public | Track every source in `SOURCES.md` from day 1; commercial-safe sources only |
 | TTS cost and licence | Paid S0 tier (commercial use for paid-tier output; confirm the Product Terms wording before public launch). Hash-based idempotent generation, so only new or changed texts cost anything |
 | iOS storage eviction | `persist()`, backup reminders, sync in Phase 7 |
-| Scope creep (it's a big feature list) | Strict phase gates; MVP first and used daily before moving on |
+| Scope creep (it's a big feature list) | One phase at a time, in the order at the top of §7 |
 
 ---
 
