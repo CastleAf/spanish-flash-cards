@@ -1,7 +1,8 @@
 Spanish Flash Cards word data
 =============================
 
-The word data in this folder (words-*.json, index.json) is licensed under
+The word data in this folder (words-*.json, index.json,
+verbs.json) is licensed under
 Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0):
 https://creativecommons.org/licenses/by-sa/4.0/
 
@@ -10,7 +11,8 @@ It is derived from:
 - Word frequencies: FrequencyWords by Hermit Dave
   (https://github.com/hermitdave/FrequencyWords), Spanish 2018 list built
   from OpenSubtitles 2018. CC BY-SA 4.0.
-- Lemmas, parts of speech, glosses and inflected forms: Wiktionary
+- Lemmas, parts of speech, glosses, inflected forms and verb conjugations
+  (verbs.json, only the forms that are not regular): Wiktionary
   contributors (https://en.wiktionary.org/), extracted by wiktextract and
   published by kaikki.org (https://kaikki.org/). CC BY-SA 4.0.
 

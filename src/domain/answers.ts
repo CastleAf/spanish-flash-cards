@@ -4,7 +4,7 @@ import type { Word } from './types';
 /** `accent`: right except for accents. `other`: a different word with the same meaning. */
 export type Verdict = 'correct' | 'accent' | 'other' | 'wrong';
 
-const clean = (s: string) =>
+export const clean = (s: string) =>
   s
     .normalize('NFC')
     .toLowerCase()
@@ -13,7 +13,7 @@ const clean = (s: string) =>
     .trim();
 
 /** Drops á à ü marks but keeps ñ, which is a letter of its own (año is not ano). */
-const fold = (s: string) =>
+export const fold = (s: string) =>
   s
     .normalize('NFD')
     .replace(/[\u0300\u0301\u0308]/g, '')

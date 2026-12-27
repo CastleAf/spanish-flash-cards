@@ -84,13 +84,17 @@ const LETTER_NAME = /name of the (Latin[- ]script )?letter/i;
 const MAX_GLOSSES = 4;
 const MAX_GLOSS_LENGTH = 120;
 
-export async function* readKaikki(path: string): AsyncIterable<KaikkiEntry> {
+/** `keep` sees the raw line, so unwanted entries skip the slow JSON parsing. */
+export async function* readKaikki(
+  path: string,
+  keep: (line: string) => boolean = () => true,
+): AsyncIterable<KaikkiEntry> {
   const lines = createInterface({
     input: createReadStream(path, { encoding: 'utf8' }),
     crlfDelay: Infinity,
   });
   for await (const line of lines) {
-    if (line.trim()) yield JSON.parse(line) as KaikkiEntry;
+    if (line.trim() && keep(line)) yield JSON.parse(line) as KaikkiEntry;
   }
 }
 

@@ -4,7 +4,10 @@ interface IndexEntry {
   chunk: string;
 }
 
-async function getJson<T>(fetchFn: typeof fetch, url: string): Promise<T> {
+export async function getJson<T>(
+  fetchFn: typeof fetch,
+  url: string,
+): Promise<T> {
   const res = await fetchFn(url);
   if (!res.ok) throw new Error(`Failed to load ${url}: ${res.status}`);
   return (await res.json()) as T;

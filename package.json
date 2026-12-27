@@ -22,6 +22,7 @@
     "pipeline:validate-batch": "tsx pipeline/validate-batch.ts",
     "pipeline:audio": "tsx pipeline/audio.ts",
     "pipeline:build": "tsx pipeline/build.ts",
+    "pipeline:verbs": "tsx pipeline/verbs.ts",
     "pipeline:review": "tsx pipeline/review.ts",
     "pipeline:voice-samples": "tsx pipeline/voice-samples.ts",
     "pipeline:audio-review": "tsx pipeline/audio-review.ts"

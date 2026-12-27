@@ -18,6 +18,7 @@ import {
   wordStatus,
   type CardMap,
 } from '../../domain/words';
+import { BackLink } from '../../ui/BackLink';
 import { Button } from '../../ui/Button';
 import { ConfirmDialog } from '../../ui/ConfirmDialog';
 import { HeaderBubble } from '../../ui/HeaderBubble';
@@ -67,31 +68,6 @@ function progressDetail(
   if (!card || status === 'new')
     return locked ? 'Unlocks after Spanish → English is passed' : 'Not started';
   return `Next review ${dueLabel(card.fsrs.dueAt, now)} · ${plural(card.fsrs.reps, 'review')} · ${plural(card.fsrs.lapses, 'lapse')}`;
-}
-
-function BackLink({ search }: { search: string }) {
-  return (
-    <Link
-      to={`/words${search}`}
-      aria-label="Back to words"
-      className="-ml-3 flex h-11 items-center gap-1 rounded-full pr-3 pl-1.5 text-[15px] font-bold text-header-text"
-    >
-      <svg
-        width="22"
-        height="22"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.9"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        aria-hidden="true"
-      >
-        <path d="M15 6l-6 6 6 6" />
-      </svg>
-      Words
-    </Link>
-  );
 }
 
 function Detail({
@@ -179,6 +155,12 @@ function Detail({
     .map((id) => words.find((w) => w.id === id))
     .filter((w) => !!w);
 
+  // "había" has its own card but is no infinitive, so it has no table.
+  const verbs = (word.formOf ? lemmas : [word])
+    .filter((w) => w.pos === 'verb')
+    .map((w) => w.lemma.replace(/se$/, ''))
+    .filter((lemma) => /[aeií]r$/.test(lemma));
+
   const subtitle = [
     posLabel(word),
     word.cefr,
@@ -197,7 +179,7 @@ function Detail({
     <main className={SHELL}>
       <HeaderBubble height={210}>
         <div className="flex items-center justify-between">
-          <BackLink search={search} />
+          <BackLink to={`/words${search}`} label="Words" />
           <span
             className={`rounded-[13px] px-[11px] py-[5px] text-[12px] font-bold ${pill.look}`}
           >
@@ -264,6 +246,15 @@ function Detail({
             </span>
           )}
         </div>
+        {verbs.map((lemma) => (
+          <Link
+            key={lemma}
+            to={`/grammar/verbs/${lemma}`}
+            className="-my-2 flex min-h-11 items-center self-start text-[14px] font-bold text-primary underline"
+          >
+            Conjugation of&nbsp;<span lang="es">{lemma}</span>
+          </Link>
+        ))}
         <div className="flex items-start justify-between gap-2.5 rounded-control bg-primary-soft p-4">
           <span className="flex min-w-0 flex-col gap-1">
             <span lang="es" className="text-[16px] leading-[1.4] font-semibold">
@@ -484,7 +475,7 @@ export default function WordDetailScreen() {
     return (
       <main className={SHELL}>
         <HeaderBubble height={176}>
-          <BackLink search={search} />
+          <BackLink to={`/words${search}`} label="Words" />
         </HeaderBubble>
         <p className="mx-6 mt-8 text-[15px]">
           This word isn't in the word list.

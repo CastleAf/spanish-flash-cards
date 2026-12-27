@@ -1,6 +1,6 @@
 # Spanish Flash Cards — Plan
 
-> Status: **Phases 2 and 5a (5,000 words) done; Phases 3 (study modes) and 4 (progress) built; next: Phase 6** · Last updated: 2026-12-27
+> Status: **Phases 2 and 5a (5,000 words) done; Phases 3 (study modes), 4 (progress) and 6 (grammar) built; next: Phase 5b** · Last updated: 2026-12-27
 > Owner: CastleAf · Repo: `CastleAf/spanish-flash-cards`
 
 A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
@@ -78,7 +78,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 
 ### 2.3 Word list
 - **F13** Browse every word, with search (accent-insensitive) and filters by CEFR, topic, POS, and status (`new` / `learning` / `known` / `suspended`).
-- **F14** Word detail page: all fields, both card states (next due, stability), review history, and (once Phase 6 exists) a link to the conjugation table for verbs.
+- **F14** Word detail page: all fields, both card states (next due, stability), review history, and a link to the conjugation table for verbs (an irregular-form card links to its verb's table).
 - **F15** Manual actions: suspend, reset, mark as known.
 
 ### 2.4 Progress (Phase 4)
@@ -87,11 +87,11 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 - **F18** Daily reminder push notifications (Phase 7, which needs a backend; iOS requires the installed PWA).
 
 ### 2.5 Grammar (Phase 6)
-- **F19** Verb search (accent-insensitive, also finds a verb from a conjugated form: `tuve` → `tener`).
-- **F20** Full conjugation tables covering indicative (presente, pretérito perfecto, pretérito indefinido, imperfecto, pluscuamperfecto, futuro, condicional, plus compound tenses), subjunctive (presente, imperfecto -ra/-se, perfecto, pluscuamperfecto), imperative (affirmative/negative), gerund and participle. All persons, including **vosotros**. Irregular forms are highlighted.
-- **F21** A short explanation per tense at the top: usage, formation, and 2–3 examples.
-- **F22** Conjugation drills (verb + person + tense → type the form), optionally scheduled with FSRS.
-- **F23** Grammar topic pages: ser vs estar, por vs para, articles and gender, pronouns (direct/indirect/reflexive), *gustar*-type verbs, preterite vs imperfect, and so on.
+- **F19** Verb search (accent-insensitive, also finds a verb from a conjugated form: `tuve` → `tener`). As built: in the Grammar tab (a fifth tab), also by English meaning; a match on a form says which form it is. Compound forms (`he tenido`) are not searched.
+- **F20** Full conjugation tables covering indicative (presente, pretérito perfecto, pretérito indefinido, imperfecto, pluscuamperfecto, futuro, condicional, plus compound tenses), subjunctive (presente, imperfecto -ra/-se, perfecto, pluscuamperfecto), imperative (affirmative/negative), gerund and participle. All persons, including **vosotros**. Irregular forms are highlighted. As built: 918 verbs, 15 tenses. A form is highlighted when it differs from the plain regular pattern, so spelling changes (`toqué`) are too. Left out as literary: the future subjunctive and the *pretérito anterior*. Reflexive verbs show their forms without the pronoun.
+- **F21** A short explanation per tense at the top: usage, formation, and 2–3 examples. As built: it opens above each tense in a verb's table, and has its own page under Grammar.
+- **F22** Conjugation drills (verb + person + tense → type the form), optionally scheduled with FSRS. As built: rounds of 10, for one tense or all of them, with the 100 most common verbs or one chosen verb. Practice only: nothing is scheduled or logged, so drills don't count toward the daily goal. A missing accent passes with a note, unless it makes another form of the verb (`hablo` for `habló`) or strict accents are on.
+- **F23** Grammar topic pages: ser vs estar, por vs para, articles and gender, pronouns (direct/indirect/reflexive), *gustar*-type verbs, preterite vs imperfect, and so on. As built: those six, plus gerund and participle.
 
 ### 2.6 Accounts, sync, public launch (Phase 7)
 - **F24** Optional account (email magic link and/or Sign in with Apple/Google).
@@ -390,6 +390,7 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 - Before audio passes ~18,000 files: move it to an R2 bucket on a custom domain (the `r2.dev` URL is rate-limited and not for production) with CORS allowing the app origin.
 
 ### Phase 6 — Grammar
+- ✅ Built 2026-12-27: all of F19–F23 and the F14 link. `pipeline:verbs` checks every table for consistency (commands, subjunctives, future and conditional must agree with the forms they derive from) and stores only the tenses that differ from the rule-based conjugator the app uses.
 - Conjugation data from Wiktionary inflections (validated against a rule-based conjugator to catch errors).
 - Verb search (including from conjugated forms), full tables with irregulars highlighted, tense explanations, drills (FSRS optional), and grammar topic pages.
 

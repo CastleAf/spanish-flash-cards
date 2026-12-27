@@ -25,6 +25,7 @@ import {
 } from '../../domain/words';
 import { Button } from '../../ui/Button';
 import { HeaderBubble } from '../../ui/HeaderBubble';
+import { SearchField } from '../../ui/SearchField';
 import { TAB_BAR_SPACE, TabBar } from '../../ui/TabBar';
 import { TOPIC_LABELS } from '../review/labels';
 import { readFilter, STATUS_CHIPS } from './filterParams';
@@ -208,37 +209,16 @@ export default function WordsScreen() {
           </span>
         </div>
       </HeaderBubble>
-      <div className="relative mx-6 mt-[22px]">
-        <label htmlFor="words-search" className="sr-only">
-          Search words
-        </label>
-        <input
-          id="words-search"
-          type="search"
-          aria-label="Search words"
-          placeholder="Search Spanish or English"
-          value={text}
-          onChange={(e) => {
-            setText(e.target.value);
-            setParam('q', e.target.value, true);
-          }}
-          className="h-[52px] w-full rounded-control bg-surface pr-[18px] pl-12 text-[16px] text-ink shadow-raised placeholder:text-muted"
-        />
-        <svg
-          width="19"
-          height="19"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-          strokeLinecap="round"
-          aria-hidden="true"
-          className="pointer-events-none absolute top-[16px] left-[18px] text-primary"
-        >
-          <circle cx="11" cy="11" r="6.5" />
-          <path d="M16 16l4.5 4.5" />
-        </svg>
-      </div>
+      <SearchField
+        id="words-search"
+        label="Search words"
+        placeholder="Search Spanish or English"
+        value={text}
+        onChange={(value) => {
+          setText(value);
+          setParam('q', value, true);
+        }}
+      />
       <div
         role="group"
         aria-label="Status"

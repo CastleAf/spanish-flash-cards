@@ -444,3 +444,15 @@ it('Report a problem opens a prefilled GitHub issue for the word', async () => {
   expect(url.searchParams.get('title')).toBe('Word problem: perro');
   expect(url.searchParams.get('body')).toContain('perro-n');
 });
+
+test('a verb and its irregular forms link to the conjugation; other words do not', async () => {
+  const data = await testAppData({ words: WORDS });
+  renderDetail(data, '/words/comi-v');
+  expect(
+    await screen.findByRole('link', { name: /Conjugation of/ }),
+  ).toHaveAttribute('href', '/grammar/verbs/comer');
+  cleanup();
+  renderDetail(data, '/words/perro-n');
+  await screen.findByRole('heading', { level: 1 });
+  expect(screen.queryByRole('link', { name: /Conjugation of/ })).toBeNull();
+});
