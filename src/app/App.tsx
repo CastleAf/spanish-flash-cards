@@ -16,6 +16,7 @@ export function AppRoutes() {
       <Route path="/review" element={<ReviewScreen />} />
       <Route path="/placement" element={<PlacementScreen />} />
       <Route path="/practice" element={<PracticeScreen />} />
+      <Route path="/practice/endless" element={<PracticeScreen endless />} />
       <Route path="/words" element={<WordsScreen />} />
       <Route path="/words/:id" element={<WordDetailScreen />} />
       <Route path="/settings" element={<SettingsScreen />} />

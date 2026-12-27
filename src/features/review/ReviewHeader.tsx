@@ -23,7 +23,7 @@ function Icon({ size, paths }: { size: number; paths: string[] }) {
   );
 }
 
-/** "N of M": N = doneToday + 1, M = doneToday + queue length; the bar is at doneToday / M. */
+/** Endless: "N done" and no bar. Otherwise "N of M": N = doneToday + 1, M = doneToday + queue length; the bar is at doneToday / M. */
 export function ReviewHeader(props: {
   doneToday: number;
   remaining: number;
@@ -31,6 +31,7 @@ export function ReviewHeader(props: {
   onBack(): void;
   onUndo(): void;
   title?: string;
+  endless?: boolean;
   backLabel?: string;
   undoLabel?: string;
 }) {
@@ -67,21 +68,23 @@ export function ReviewHeader(props: {
           </h1>
           {total > 0 && (
             <span className="text-[14px] font-bold text-header-muted">
-              {`${n} of ${total}`}
+              {props.endless ? `${props.doneToday} done` : `${n} of ${total}`}
             </span>
           )}
         </div>
-        <span
-          aria-hidden="true"
-          className="block h-1.5 rounded-full bg-header-track"
-        >
+        {!props.endless && (
           <span
-            className="block h-1.5 rounded-full bg-accent transition-[width] duration-500 ease-[cubic-bezier(.2,.8,.2,1)] motion-reduce:transition-none"
-            style={{
-              width: total > 0 ? `${(props.doneToday / total) * 100}%` : 0,
-            }}
-          />
-        </span>
+            aria-hidden="true"
+            className="block h-1.5 rounded-full bg-header-track"
+          >
+            <span
+              className="block h-1.5 rounded-full bg-accent transition-[width] duration-500 ease-[cubic-bezier(.2,.8,.2,1)] motion-reduce:transition-none"
+              style={{
+                width: total > 0 ? `${(props.doneToday / total) * 100}%` : 0,
+              }}
+            />
+          </span>
+        )}
       </div>
     </HeaderBubble>
   );

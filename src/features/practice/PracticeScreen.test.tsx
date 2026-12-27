@@ -10,6 +10,7 @@ import { MemoryRouter } from 'react-router';
 import { AppRoutes } from '../../app/App';
 import type { AppData } from '../../app/appData';
 import { AppDataProvider } from '../../app/AppDataProvider';
+import { gradeCard } from '../../db/actions';
 import { testAppData } from '../../test/appData';
 import { makeWord } from '../../test/fixtures';
 
@@ -35,7 +36,7 @@ const press = async (name: string) => {
   fireEvent.click(b);
 };
 const shownWord = () =>
-  within(screen.getByTestId('face-front')).getByText(/^(perro|gato)$/)
+  within(screen.getByTestId('face-front')).getByText(/^(perro|gato|tejón)$/)
     .textContent;
 
 beforeEach(() => {
@@ -82,6 +83,38 @@ it('practices exactly the filtered words, without starting them', async () => {
   await press('End session');
   expect(await screen.findByText('perro')).toBeInTheDocument();
   expect(screen.queryByText('agua')).not.toBeInTheDocument();
+});
+
+it('Keep practicing on the Done screen never ends and never repeats a word back to back', async () => {
+  const data = await testAppData({ words: WORDS, settings: { newPerDay: 0 } });
+  for (const word of WORDS.slice(0, 3))
+    await gradeCard(
+      data.ctx,
+      {
+        wordId: word.id,
+        direction: 'es-en',
+        rating: 'good',
+        mode: 'daily',
+        answerMs: 0,
+      },
+      new Date(),
+    );
+  open(data, '/');
+  await press('Keep practicing');
+  await screen.findByText('0 done');
+  for (let i = 1; i <= 12; i++) {
+    const before = shownWord(); // throws for agua, which was never studied
+    await press('Knew it');
+    await screen.findByText(`${i} done`);
+    await waitFor(() => expect(shownWord()).not.toBe(before));
+  }
+  const logged = (await data.db.events.toArray()).filter(
+    (e) => e.mode === 'endless',
+  );
+  expect(logged).toHaveLength(12);
+  expect(logged.some((e) => e.scheduled)).toBe(false);
+  await press('End session');
+  expect(await screen.findByText('Done for today')).toBeInTheDocument();
 });
 
 it('says so when nothing matches', async () => {

@@ -37,6 +37,7 @@ export function CardSession({
   exitTo,
   title,
   nextCaption,
+  endless,
   done,
 }: {
   api: Omit<DailySessionApi, 'knowIt'> &
@@ -44,6 +45,7 @@ export function CardSession({
   exitTo: string;
   title?: string;
   nextCaption?: string;
+  endless?: boolean;
   done?: { card: ReactNode; footer: ReactNode };
 }) {
   const { settings, player } = useAppData();
@@ -185,6 +187,7 @@ export function CardSession({
       header={
         <ReviewHeader
           title={title}
+          endless={endless}
           doneToday={api.doneToday}
           remaining={queue.length}
           canUndo={api.canUndo}

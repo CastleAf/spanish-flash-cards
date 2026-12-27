@@ -3,27 +3,43 @@ import { useNavigate, useSearchParams } from 'react-router';
 import { useAppData } from '../../app/useAppData';
 import { practiceCard, undoLast } from '../../db/actions';
 import { loadCardMap } from '../../db/words';
-import { practiceBatch } from '../../domain/practice';
+import { endlessBatch, practiceBatch } from '../../domain/practice';
 import type { QueueItem } from '../../domain/session';
 import type { Rating } from '../../domain/types';
 import { filterWords } from '../../domain/words';
 import { Button } from '../../ui/Button';
+import { sessionClipUrls } from '../review/prefetch';
 import { CardSession } from '../review/ReviewScreen';
 import { SAVE_ERROR } from '../review/useDailySession';
 import { readFilter } from '../words/filterParams';
 
-export default function PracticeScreen() {
+// Endless practice loads the next batch when this few cards are left.
+const LOW = 5;
+
+export default function PracticeScreen({ endless = false }) {
   const [round, setRound] = useState(0);
-  return <PracticeRound key={round} onAgain={() => setRound((n) => n + 1)} />;
+  return (
+    <PracticeRound
+      key={round}
+      endless={endless}
+      onAgain={() => setRound((n) => n + 1)}
+    />
+  );
 }
 
-/** One batch of the words that match the filters in the URL. */
-function PracticeRound({ onAgain }: { onAgain: () => void }) {
-  const { db, words, ctx } = useAppData();
+/** One batch of the words that match the filters in the URL, or studied words without end. */
+function PracticeRound({
+  endless,
+  onAgain,
+}: {
+  endless: boolean;
+  onAgain: () => void;
+}) {
+  const { db, words, ctx, player } = useAppData();
   const [params] = useSearchParams();
   const navigate = useNavigate();
   const search = params.toString();
-  const wordsUrl = `/words${search ? `?${search}` : ''}`;
+  const exitTo = endless ? '/' : `/words${search ? `?${search}` : ''}`;
 
   const [batch, setBatch] = useState<QueueItem[] | null>(null);
   const [answered, setAnswered] = useState(0);
@@ -35,14 +51,16 @@ function PracticeRound({ onAgain }: { onAgain: () => void }) {
     () =>
       loadCardMap(db).then((cards) => {
         const filter = readFilter(new URLSearchParams(search));
-        const next = practiceBatch(
-          filterWords(words, cards, filter),
-          cards,
-          Math.random,
-        );
+        const next = endless
+          ? endlessBatch(words, cards, Math.random)
+          : practiceBatch(
+              filterWords(words, cards, filter),
+              cards,
+              Math.random,
+            );
         setBatch((b) => b ?? next);
       }),
-    [db, words, search],
+    [db, words, search, endless],
   );
 
   useEffect(() => {
@@ -62,13 +80,30 @@ function PracticeRound({ onAgain }: { onAgain: () => void }) {
     }
   };
 
-  const grade = ({ cardId }: QueueItem, rating: Rating, answerMs: number) =>
+  /** Adds a batch without the words still queued or just shown. */
+  const topUp = async (current: QueueItem) => {
+    const left = batch!.slice(answered + 1);
+    if (left.length > LOW) return;
+    const skip = new Set([current, ...left].map((q) => q.word.id));
+    const next = endlessBatch(words, await loadCardMap(db), Math.random, skip);
+    setBatch((b) => [...b!, ...next]);
+    player.prefetch(sessionClipUrls(next));
+  };
+
+  const grade = (item: QueueItem, rating: Rating, answerMs: number) =>
     save(async () => {
       await practiceCard(
         ctx,
-        { cardId, rating, mode: 'topic', answerMs },
+        {
+          cardId: item.cardId,
+          rating,
+          mode: endless ? 'endless' : 'topic',
+          answerMs,
+        },
         new Date(),
       );
+      // The answer is saved, so a failed load is no error: the next answer retries.
+      if (endless) await topUp(item).catch(() => {});
       setAnswered((n) => n + 1);
       return true;
     }, false);
@@ -94,8 +129,9 @@ function PracticeRound({ onAgain }: { onAgain: () => void }) {
         undo,
         reload,
       }}
-      exitTo={wordsUrl}
+      exitTo={exitTo}
       title="Practice"
+      endless={endless}
       nextCaption="Marked as forgotten."
       done={{
         card: (
@@ -114,8 +150,8 @@ function PracticeRound({ onAgain }: { onAgain: () => void }) {
                 Keep practicing
               </Button>
             )}
-            <Button variant="secondary" onClick={() => navigate(wordsUrl)}>
-              Back to words
+            <Button variant="secondary" onClick={() => navigate(exitTo)}>
+              {endless ? 'Back to today' : 'Back to words'}
             </Button>
           </div>
         ),

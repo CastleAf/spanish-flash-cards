@@ -1,6 +1,6 @@
 # Spanish Flash Cards — Plan
 
-> Status: **Phases 2 and 5a (5,000 words) done; Phase 3 in progress (topic/level practice built)** · Last updated: 2026-12-27
+> Status: **Phases 2 and 5a (5,000 words) done; Phase 3 in progress (topic/level and endless practice built)** · Last updated: 2026-12-27
 > Owner: CastleAf · Repo: `CastleAf/spanish-flash-cards`
 
 A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (es-ES)** vocabulary with spaced repetition, native-quality audio, and a grammar/conjugation reference. It is built for personal use first, and designed so it can become a **public (possibly paid) product** later.
@@ -69,7 +69,7 @@ A mobile-first, installable, offline-capable PWA for learning **Spain Spanish (e
 - **F7** Leech detection: a card forgotten 8+ times is flagged and offered for suspension or review in the word list.
 
 ### 2.2 Other study modes (Phase 3)
-- **F8** Endless random practice (random, or weighted toward weak cards).
+- **F8** Endless random practice (random, or weighted toward weak cards). As built: "Keep practicing" on the Done screen. Studied words only, ES→EN, drawn at random with weaker words (shorter interval) more often; no setting to choose between the two.
 - **F9** Practice by topic and/or CEFR level (filters can be combined). As built: "Practice these words" on the Words page practices whatever its filters show (search and status too), 20 random words at a time, ES→EN only, without suspended words.
 - **F10** Typed-answer mode (EN→ES): an on-screen helper row for `á é í ó ú ü ñ ¿ ¡`, with accent-tolerant checking (see defaults) and an article check for nouns (`perro` vs `el perro`; configurable).
 - **F11** Multiple-choice mode (4 options, distractors from the same POS/topic).
@@ -370,8 +370,8 @@ Original scope, now spread over 2a–2c: Dexie schema, FSRS scheduler wrapper, s
 **Before the public launch (Phase 7):** verify the Microsoft Product Terms clause granting paid-tier commercial use of TTS output. It was quoted from Microsoft Q&A; the terms page blocks automated fetches.
 
 ### Phase 3 — More study modes
-- ✅ Built 2026-12-27: topic/level practice (F9).
-- To do: endless practice, typed answers (accent helper row, tolerant checking), multiple choice, listening mode.
+- ✅ Built 2026-12-27: topic/level practice (F9), endless practice (F8).
+- To do: typed answers (accent helper row, tolerant checking), multiple choice, listening mode.
 
 ### Phase 4 — Progress and motivation
 - Daily goal, streak, stats dashboard (per-level progress, heatmap, retention, forecast).

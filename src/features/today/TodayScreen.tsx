@@ -237,6 +237,17 @@ export default function TodayScreen() {
               </svg>
             </Button>
           )}
+          {!isToday && (
+            <Button
+              variant="secondary"
+              onClick={() => {
+                unlockAudio();
+                navigate('/practice/endless');
+              }}
+            >
+              Keep practicing
+            </Button>
+          )}
           <Button
             variant="secondary"
             onClick={() => {
